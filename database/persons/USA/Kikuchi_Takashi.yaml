@@ -1,0 +1,45 @@
+type: Person
+id: 01M8FAVMHM45AMF31N5AGMXV1C
+name:
+  en: Takashi Kikuchi
+description:
+  en: >-
+    Judo teacher, 7th dan; head instructor of Hollywood Judo Dojo in Los
+    Angeles from 1945 to the 1970s, and sensei of Sawtelle Dojo.
+notes: >-
+  Dates unknown. 5dn.org (https://5dn.org/ja/journal/2014/01/02/) calls him
+  "Ryushi Kikuchi"; not checked.
+hasTeacherAssertion:
+  - id: 01M8FAVMHM0WTJVMEA6CKFHRNH
+    assertedStyle: 01KJJAWN29MA64W22606R3WD9B
+    role: teachrole:student
+    hasConfidence:
+      confidenceLevel: conflevel:probable
+      assessedBy: agent:FSM
+      confidenceRationale: >-
+        The dojo history says he was a student there before the war. Teacher
+        not named; Yokoyama and Iida were the instructors then. Period runs
+        from the dojo's founding to its wartime closure.
+    hasInteraction:
+      - interactionPlace: 01M8FA6QA404G9J1NPYB1M58JZ
+        interactionPeriod:
+          startYear: 1932
+          endYear: 1941
+        hasEvidence:
+          - basedOnSource: 01M8FA6QA42CSK74PJSXW2Z3WB
+            quotation: >-
+              Kikuchi Sensei was a student at Hollywood Dojo during the pre-war
+              days.
+            informationType: infotype:secondary
+            supports: true
+            evidenceType: evidencetype:direct
+hasEvidence:
+  - basedOnSource: 01M8FA6QA42CSK74PJSXW2Z3WB
+    quotation: >-
+      At the time, Kikuchi wasa [sic] the sensei of both Hollywood Dojo and
+      Sawtelle Dojo.
+    informationType: infotype:secondary
+    supports: true
+    evidenceType: evidencetype:direct
+tags:
+  - judo

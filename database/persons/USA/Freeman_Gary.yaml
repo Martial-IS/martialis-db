@@ -1,0 +1,48 @@
+type: Person
+id: 01M8FAVMHMJAMF4HS2XWPDDF3V
+name:
+  en: Gary Freeman
+deathEvent:
+  deathDate: '2023-12'
+  hasEvidence:
+    - basedOnSource: 01M8FA6QA42CSK74PJSXW2Z3WB
+      quotation: Freeman Sensei passed away in December of 2023.
+      informationType: infotype:secondary
+      supports: true
+      evidenceType: evidencetype:direct
+description:
+  en: >-
+    American judo teacher, 6th dan; head instructor of Hollywood Judo Dojo
+    from 2010 to 2023.
+hasTeacherAssertion:
+  - id: 01M8FAVMHM24EMRS2RASJ89AJ1
+    teacher: 01M8FAVMHM45AMF31N5AGMXV1C
+    assertedStyle: 01KJJAWN29MA64W22606R3WD9B
+    role: teachrole:student
+    hasConfidence:
+      confidenceLevel: conflevel:probable
+      assessedBy: agent:FSM
+      confidenceRationale: >-
+        The Hollywood dojo history says Freeman began judo under Kikuchi at
+        Sawtelle Dojo in 1949. One source, so probable.
+    hasInteraction:
+      - interactionPeriod:
+          startYear: 1949
+        hasEvidence:
+          - basedOnSource: 01M8FA6QA42CSK74PJSXW2Z3WB
+            quotation: >-
+              Gary Freeman began Judo in 1949 at Sawtelle Dojo under Kikuchi
+              Sensei.
+            informationType: infotype:secondary
+            supports: true
+            evidenceType: evidencetype:direct
+hasEvidence:
+  - basedOnSource: 01M8FA6QA42CSK74PJSXW2Z3WB
+    quotation: >-
+      Gary consequently joined Hollywood Dojo in 1960 making him our oldest and
+      longest member.
+    informationType: infotype:secondary
+    supports: true
+    evidenceType: evidencetype:direct
+tags:
+  - judo

@@ -1,0 +1,52 @@
+type: Event
+id: 01M8HGQG6PKBHAZRJZHR6CVX4F
+name:
+  en: Shodan grading at the Papendal kata course (1977)
+eventType: eventclass:grading
+eventDate: '1977'
+superEvent: 01M8H8E5S2Q495BW19ZXAMM1Y0
+eventPlace: 01M8H8E5S22GMFKCPDXZKS3XRK
+location:
+  label: Arnhem
+  countryCode: eucountry:NLD
+  wikidata: wd:Q1310
+about:
+  - 01KJJAWN29MA64W22606R3WD9B
+hasParticipation:
+  - id: 01M8HGQG6PFHV5EPEMFT2G10HD
+    participant: 01M015RNEV8D2DR0J67PC1091F
+    participationRole: eventrole:examiner
+    hasConfidence:
+      confidenceLevel: conflevel:probable
+      assessedBy: agent:FSM
+      confidenceRationale: >-
+        Morotti names Bluming as the examiner for all the shodan
+        gradings that day (Tatami Talk, 2020). Single account.
+    hasEvidence:
+      - basedOnSource: 01M8GYATAXRCJTMR455GPCZX9Q
+        locator: '24:41'
+        locatorLabel: timestamp
+        quotation: >-
+          And the man who supervised all this and standing like a Eiffel
+          Tower over me, staring very angrily at me, his name was Jon
+          Bluming. [...] he was the examiner that day for all the shodans.
+        informationType: infotype:primary
+        supports: true
+        evidenceType: evidencetype:direct
+hasEvidence:
+  - basedOnSource: 01M8GYATAXRCJTMR455GPCZX9Q
+    locator: '24:13'
+    locatorLabel: timestamp
+    quotation: >-
+      going back to Papendal in Holland, you could take kata
+      classes there, one of many classes. And I took kata. I was 17
+      years old
+    informationType: infotype:primary
+    supports: true
+    evidenceType: evidencetype:direct
+notes: >-
+  Year from Morotti's age (17, born about 1960). Kata, seven matches
+  (five wins needed) and technical demonstrations. Who issued the
+  certificate is not stated, possibly the Judo Bond Nederland.
+tags:
+  - judo

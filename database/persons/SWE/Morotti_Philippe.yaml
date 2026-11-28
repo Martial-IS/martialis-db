@@ -37,7 +37,8 @@ hasTeacherAssertion:
       confidenceLevel: conflevel:probable
       assessedBy: agent:FSM
       confidenceRationale: >-
-        Morotti names Michlewicz as his first teacher (Shoutout LA, 2024).
+        Morotti names Michlewicz as his first teacher (Shoutout LA, 2024,
+        Tatami Talk, 2020).
     hasInteraction:
       - hasEvidence:
           - basedOnSource: 01M8EYTMF3DS7EJ39WANDC5BYA
@@ -48,10 +49,20 @@ hasTeacherAssertion:
             informationType: infotype:primary
             supports: true
             evidenceType: evidencetype:direct
+          - basedOnSource: 01M8GYATAXRCJTMR455GPCZX9Q
+            locator: '4:00'
+            locatorLabel: timestamp
+            quotation: >-
+              I was also very, very lucky to have a very good sensei, my
+              first one. His name is Józef Michlewicz. He was on the Polish
+              national team and he became also Swedish champion.
+            informationType: infotype:primary
+            supports: true
+            evidenceType: evidencetype:direct
   - id: 01M8EYTMF3VJ0BK3F7A4FTXB0J
     teacher: 01M8CRJFWS10SYJFMZ8PHX9RAH
     assertedStyle: 01KJJAWN29MA64W22606R3WD9B
-    role: teachrole:student
+    role: teachrole:coach
     hasConfidence:
       confidenceLevel: conflevel:probable
       assessedBy: agent:FSM
@@ -60,10 +71,13 @@ hasTeacherAssertion:
         Club de France "période Neil Adams" (2025). The English
         translation hosted by his dojo reads "trained under Neil
         Adams", which is assumed to reflect his intended meaning. Both
-        original and translation added as separate sources.
+        original and translation added as separate sources. On Tatami
+        Talk (2020) he says he trained there nightly for two years while
+        Adams was the club's head coach. Recorded as coach.
     hasInteraction:
       - interactionPlace: 01M8EYTMF3K5BWFMTNRJSG51CQ
         interactionPeriod:
+          startYear: 1987
           endYear: 1989
         hasEvidence:
           - basedOnSource: 01M8EZQ0B77BNTVTWEN40Q04BW
@@ -83,7 +97,77 @@ hasTeacherAssertion:
             informationType: infotype:secondary
             supports: true
             evidenceType: evidencetype:direct
+          - basedOnSource: 01M8GYATAXRCJTMR455GPCZX9Q
+            locator: '39:46'
+            locatorLabel: timestamp
+            quotation: >-
+              Then I lived in Paris for 2 years and I was a member of Racing
+              Club de France, [...] And ironically enough, Neil Adams at
+              that time was the head coach, the instructor at Racing Club de
+              France.
+            informationType: infotype:primary
+            supports: true
+            evidenceType: evidencetype:direct
+  - id: 01M8GYATAX0V5K5GJQCFXYCWT1
+    teacher: 01KJJAWN29MA64W22606R3WD7K
+    assertedStyle: 01KJJAWN29MA64W22606R3WD9B
+    role: teachrole:student
+    hasConfidence:
+      confidenceLevel: conflevel:probable
+      assessedBy: agent:FSM
+      confidenceRationale: >-
+        Morotti says he took all of Hirano's master classes at the
+        Papendal summer camps from age 14 to 17 (Tatami Talk, 2020).
+        Period from his age, born about 1960.
+    hasInteraction:
+      - atEvent:
+          - 01M8H8E5S2Q495BW19ZXAMM1Y0
+        interactionPlace: 01M8H8E5S22GMFKCPDXZKS3XRK
+        interactionPeriod:
+          startYear: 1974
+          endYear: 1977
+        hasEvidence:
+          - basedOnSource: 01M8GYATAXRCJTMR455GPCZX9Q
+            locator: '9:28'
+            locatorLabel: timestamp
+            quotation: >-
+              And, the people that held these master classes were people like
+              Hoffman, who had won silver at the '64 Olympics. There were
+              people like Hirano, Tokio Hirano, who I took all his classes.
+              And, really admired and I learned a lot from him from the age
+              of 14 to 17 cuz I kept going back to Papendal every summer.
+            informationType: infotype:primary
+            supports: true
+            evidenceType: evidencetype:direct
 hasRankAssertion:
+  - id: 01M8HGQG6PQVD4CPW2Z3R5V1C5
+    rankStyle: 01KJJAWN29MA64W22606R3WD9B
+    rankSystem: 01M11K25NF0E7HG8HWVWM2P3FG
+    rankType: ranktype:dan
+    rankOrdinal: 1
+    atEvent:
+      - 01M8HGQG6PKBHAZRJZHR6CVX4F
+    dateConferred: '1977'
+    hasConfidence:
+      confidenceLevel: conflevel:probable
+      assessedBy: agent:FSM
+      confidenceRationale: >-
+        Morotti says he passed his shodan at 17 at a Papendal grading
+        examined by Jon Bluming, and Sweden then recognised it (Tatami
+        Talk, 2020). Year from his age. Conferring body not stated, we
+        can assumed that Bluming was the examinar for the Dutch Judo
+        Federation (or one of its bodies) but that is not stated.
+    hasEvidence:
+      - basedOnSource: 01M8GYATAXRCJTMR455GPCZX9Q
+        locator: '25:05'
+        locatorLabel: timestamp
+        quotation: >-
+          And fortunately, I passed. So, when I came back to Sweden, and I
+          presented a certificate that Jon Bluming had given me a shodan,
+          they couldn't really say no. So, they gave me my shodan at 17.
+        informationType: infotype:primary
+        supports: true
+        evidenceType: evidencetype:direct
   - id: 01M8F098TGFRXS8TJ6EDS99TN9
     rankStyle: 01KJJAWN29MA64W22606R3WD9B
     rankSystem: 01M11K25NF0E7HG8HWVWM2P3FG
@@ -95,9 +179,9 @@ hasRankAssertion:
       confidenceLevel: conflevel:confirmed
       assessedBy: agent:FSM
       confidenceRationale: >-
-        The USJA lists Morotti, Hollywood Judo, among its January 2023 dan
-        promotions as rokudan (USJA news, 2023). Conferrer's own list, so
-        confirmed.
+        The USJA lists Morotti, Hollywood Judo, among its January 2023
+        dan promotions as rokudan (USJA news, 2023). Conferrer's own
+        list, confirmed.
     hasEvidence:
       - basedOnSource: 01M8F098TGJ3B9JQ4HD14VFPC5
         quotation: Philippe Morotti Rokudan Hollywood Judo
@@ -123,9 +207,7 @@ hasEvidence:
     evidenceType: evidencetype:direct
 notes: >-
   JudoInside gives birth date 6 May 1960 (not checked).
-  Hollywood Judo Dojo not yet a Place: add it with the Kikuchi, Emi, Freeman
-  succession and Morotti's head-instructor role (dojo history page conflicts
-  on dates). Hosts of the Tatami Talk podcast, Juan Rodriguez and Anthony
+  Hosts of the Tatami Talk podcast, Juan Rodriguez and Anthony
   Lau, instruct at the dojo.
 tags:
   - judo
