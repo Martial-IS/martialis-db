@@ -67,7 +67,8 @@ description:
 #             supports: true
 #             evidenceType: evidencetype:direct
 # Rank: `rankStyle` is the style and `rankSystem` the RankingSystem; `conferredBy`
-# is the conferring organization and `grantedBy` the awarding person. rankType
+# is the conferring organization and `grantedBy` the list of persons with the
+# power to confer it; examiners go in a grading Event (`atEvent`). rankType
 # is ranktype:dan | ranktype:kyu | ranktype:dan_unspecified, and rankGrade is
 # set only for an 'enumerated' RankingSystem (see database/ranking-systems/).
 # Evidence for the record as a whole. Each entry cites a Source by ULID

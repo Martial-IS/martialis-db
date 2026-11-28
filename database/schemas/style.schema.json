@@ -824,11 +824,13 @@
       "enum": [
         "eventrole:competitor",
         "eventrole:demonstrator",
+        "eventrole:examiner",
         "eventrole:guest",
         "eventrole:instructor",
         "eventrole:official",
         "eventrole:organizer",
         "eventrole:other",
+        "eventrole:recommender",
         "eventrole:signatory"
       ],
       "title": "EventRole",
@@ -1050,9 +1052,12 @@
           ]
         },
         "grantedBy": {
-          "description": "Person that granted the rank or honor. Granting organizations use conferredBy.",
+          "description": "The person with the power, own or delegated, to confer the rank or honor: a koryu headmaster, the teacher who gave a belt, an organization's representative who awarded it. Multivalued for co-granters, each of whom conferred it. An organization that conferred or recognized it uses conferredBy. An examiner or panel member without that power is a Participation (eventrole:examiner) in the grading Event that the assertion links with martialis:atEvent.",
+          "items": {
+            "type": "string"
+          },
           "type": [
-            "string",
+            "array",
             "null"
           ]
         },
@@ -1677,7 +1682,7 @@
         },
         "participationRole": {
           "$ref": "#/$defs/EventRole",
-          "description": "The role an agent played in an Event: competitor, official, organizer, demonstrator, guest, instructor, signatory, or other. A student's attendance is a TeacherAssertion on the student's record, linked with martialis:atEvent."
+          "description": "The role an agent played in an Event: competitor, official, organizer, demonstrator, guest, instructor, signatory, examiner, recommender, or other. A student's attendance is a TeacherAssertion on the student's record, linked with martialis:atEvent."
         },
         "participationStyle": {
           "description": "The style a participant specifically taught or practised at this event. Optional; omitted on single-style events.",
@@ -2206,9 +2211,12 @@
           ]
         },
         "grantedBy": {
-          "description": "Person that granted the rank or honor. Granting organizations use conferredBy.",
+          "description": "The person with the power, own or delegated, to confer the rank or honor: a koryu headmaster, the teacher who gave a belt, an organization's representative who awarded it. Multivalued for co-granters, each of whom conferred it. An organization that conferred or recognized it uses conferredBy. An examiner or panel member without that power is a Participation (eventrole:examiner) in the grading Event that the assertion links with martialis:atEvent.",
+          "items": {
+            "type": "string"
+          },
           "type": [
-            "string",
+            "array",
             "null"
           ]
         },

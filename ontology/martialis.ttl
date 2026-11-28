@@ -765,7 +765,7 @@ martialis:gradeScheme rdf:type owl:ObjectProperty ;
 ###  https://w3id.org/martialis/ontology#grantedBy
 martialis:grantedBy rdf:type owl:ObjectProperty ;
                     rdfs:range martialis:Person ;
-                    rdfs:comment "Person that granted the rank or honor. Granting organizations use conferredBy."@en ;
+                    rdfs:comment "The person with the power, own or delegated, to confer the rank or honor: a koryu headmaster, the teacher who gave a belt, an organization's representative who awarded it. Multivalued for co-granters, each of whom conferred it. An organization that conferred or recognized it uses conferredBy. An examiner or panel member without that power is a Participation (eventrole:examiner) in the grading Event that the assertion links with martialis:atEvent."@en ;
                     rdfs:isDefinedBy <https://w3id.org/martialis/ontology> ;
                     rdfs:label "concedido por"@es ,
                                "concedido por"@pt ,
@@ -1515,7 +1515,7 @@ martialis:participantOrganization rdf:type owl:ObjectProperty ;
 martialis:participationRole rdf:type owl:ObjectProperty ;
                             rdfs:domain martialis:Participation ;
                             rdfs:range skos:Concept ;
-                            rdfs:comment "The role an agent played in an Event: competitor, official, organizer, demonstrator, guest, instructor, signatory, or other. A student's attendance is a TeacherAssertion on the student's record, linked with martialis:atEvent."@en ;
+                            rdfs:comment "The role an agent played in an Event: competitor, official, organizer, demonstrator, guest, instructor, signatory, examiner, recommender, or other. A student's attendance is a TeacherAssertion on the student's record, linked with martialis:atEvent."@en ;
                             rdfs:isDefinedBy <https://w3id.org/martialis/ontology> ;
                             rdfs:label "Teilnahmerolle"@de ,
                                        "función en la participación"@es ,
@@ -3816,10 +3816,6 @@ martialis:HonorAssertion rdf:type owl:Class ;
                                            owl:maxCardinality "1"^^xsd:nonNegativeInteger
                                          ] ,
                                          [ rdf:type owl:Restriction ;
-                                           owl:onProperty martialis:grantedBy ;
-                                           owl:maxCardinality "1"^^xsd:nonNegativeInteger
-                                         ] ,
-                                         [ rdf:type owl:Restriction ;
                                            owl:onProperty martialis:honorGrade ;
                                            owl:maxCardinality "1"^^xsd:nonNegativeInteger
                                          ] ,
@@ -4632,10 +4628,6 @@ martialis:RankAssertion rdf:type owl:Class ;
                                         ] ,
                                         [ rdf:type owl:Restriction ;
                                           owl:onProperty martialis:dateCalendar ;
-                                          owl:maxCardinality "1"^^xsd:nonNegativeInteger
-                                        ] ,
-                                        [ rdf:type owl:Restriction ;
-                                          owl:onProperty martialis:grantedBy ;
                                           owl:maxCardinality "1"^^xsd:nonNegativeInteger
                                         ] ,
                                         [ rdf:type owl:Restriction ;

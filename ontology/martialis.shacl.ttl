@@ -1757,8 +1757,7 @@ martialis:RankAssertionShape
 
 <https://w3id.org/martialis/ontology#RankAssertionShape/grantedBy>
         sh:class        martialis:Person;
-        sh:description  "Person that granted the rank or honor. Granting organizations use conferredBy.";
-        sh:maxCount     1;
+        sh:description  "The person with the power, own or delegated, to confer the rank or honor: a koryu headmaster, the teacher who gave a belt, an organization's representative who awarded it. Multivalued for co-granters, each of whom conferred it. An organization that conferred or recognized it uses conferredBy. An examiner or panel member without that power is a Participation (eventrole:examiner) in the grading Event that the assertion links with martialis:atEvent.";
         sh:nodeKind     sh:IRI;
         sh:order        5;
         sh:path         martialis:grantedBy .
@@ -2294,7 +2293,7 @@ martialis:ParticipationShape
         sh:path         martialis:participationStyle .
 
 <https://w3id.org/martialis/ontology#ParticipationShape/participationRole>
-        sh:description  "The role an agent played in an Event: competitor, official, organizer, demonstrator, guest, instructor, signatory, or other. A student's attendance is a TeacherAssertion on the student's record, linked with martialis:atEvent.";
+        sh:description  "The role an agent played in an Event: competitor, official, organizer, demonstrator, guest, instructor, signatory, examiner, recommender, or other. A student's attendance is a TeacherAssertion on the student's record, linked with martialis:atEvent.";
         sh:in           <https://w3id.org/martialis/ontology#ParticipationShape/participationRole/in>;
         sh:maxCount     1;
         sh:minCount     1;
@@ -2305,28 +2304,36 @@ martialis:ParticipationShape
         rdf:first  eventrole:competitor;
         rdf:rest   <https://w3id.org/martialis/ontology#ParticipationShape/participationRole/in/1> .
 
-<https://w3id.org/martialis/ontology#ParticipationShape/participationRole/in/7>
+<https://w3id.org/martialis/ontology#ParticipationShape/participationRole/in/9>
         rdf:first  eventrole:signatory;
         rdf:rest   () .
 
-<https://w3id.org/martialis/ontology#ParticipationShape/participationRole/in/6>
+<https://w3id.org/martialis/ontology#ParticipationShape/participationRole/in/8>
+        rdf:first  eventrole:recommender;
+        rdf:rest   <https://w3id.org/martialis/ontology#ParticipationShape/participationRole/in/9> .
+
+<https://w3id.org/martialis/ontology#ParticipationShape/participationRole/in/7>
         rdf:first  eventrole:other;
+        rdf:rest   <https://w3id.org/martialis/ontology#ParticipationShape/participationRole/in/8> .
+
+<https://w3id.org/martialis/ontology#ParticipationShape/participationRole/in/6>
+        rdf:first  eventrole:organizer;
         rdf:rest   <https://w3id.org/martialis/ontology#ParticipationShape/participationRole/in/7> .
 
 <https://w3id.org/martialis/ontology#ParticipationShape/participationRole/in/5>
-        rdf:first  eventrole:organizer;
+        rdf:first  eventrole:official;
         rdf:rest   <https://w3id.org/martialis/ontology#ParticipationShape/participationRole/in/6> .
 
 <https://w3id.org/martialis/ontology#ParticipationShape/participationRole/in/4>
-        rdf:first  eventrole:official;
+        rdf:first  eventrole:instructor;
         rdf:rest   <https://w3id.org/martialis/ontology#ParticipationShape/participationRole/in/5> .
 
 <https://w3id.org/martialis/ontology#ParticipationShape/participationRole/in/3>
-        rdf:first  eventrole:instructor;
+        rdf:first  eventrole:guest;
         rdf:rest   <https://w3id.org/martialis/ontology#ParticipationShape/participationRole/in/4> .
 
 <https://w3id.org/martialis/ontology#ParticipationShape/participationRole/in/2>
-        rdf:first  eventrole:guest;
+        rdf:first  eventrole:examiner;
         rdf:rest   <https://w3id.org/martialis/ontology#ParticipationShape/participationRole/in/3> .
 
 <https://w3id.org/martialis/ontology#ParticipationShape/participationRole/in/1>
@@ -2908,8 +2915,7 @@ martialis:HonorAssertionShape
 
 <https://w3id.org/martialis/ontology#HonorAssertionShape/grantedBy>
         sh:class        martialis:Person;
-        sh:description  "Person that granted the rank or honor. Granting organizations use conferredBy.";
-        sh:maxCount     1;
+        sh:description  "The person with the power, own or delegated, to confer the rank or honor: a koryu headmaster, the teacher who gave a belt, an organization's representative who awarded it. Multivalued for co-granters, each of whom conferred it. An organization that conferred or recognized it uses conferredBy. An examiner or panel member without that power is a Participation (eventrole:examiner) in the grading Event that the assertion links with martialis:atEvent.";
         sh:nodeKind     sh:IRI;
         sh:order        4;
         sh:path         martialis:grantedBy .

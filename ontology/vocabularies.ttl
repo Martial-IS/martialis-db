@@ -959,7 +959,7 @@ eventclass:other a skos:Concept ;
     vann:preferredNamespacePrefix "eventrole" ;
     vann:preferredNamespaceUri <https://w3id.org/martialis/vocab/event-role/> ;
     rdfs:seeAlso <https://w3id.org/martialis/ontology#participationRole> ;
-    skos:hasTopConcept eventrole:competitor , eventrole:official , eventrole:organizer , eventrole:demonstrator , eventrole:guest , eventrole:instructor , eventrole:signatory , eventrole:other .
+    skos:hasTopConcept eventrole:competitor , eventrole:official , eventrole:organizer , eventrole:demonstrator , eventrole:guest , eventrole:instructor , eventrole:signatory , eventrole:examiner , eventrole:recommender , eventrole:other .
 
 eventrole:competitor a skos:Concept ;
     skos:topConceptOf <https://w3id.org/martialis/vocab/event-role> ;
@@ -1015,7 +1015,23 @@ eventrole:signatory a skos:Concept ;
     skos:inScheme <https://w3id.org/martialis/vocab/event-role> ;
     skos:notation "signatory" ;
     skos:prefLabel "Signatory"@en , "Signatário"@pt , "Firmante"@es , "Signataire"@fr , "Unterzeichner"@de , "Undirritari"@is , "署名者"@ja , "签署人"@zh ;
-    skos:definition "A person who signed the petition, declaration or other document the event records."@en ;
+    skos:definition "A person who signed the petition, declaration, certificate or other document the event records."@en ;
+    rdfs:seeAlso <https://w3id.org/martialis/ontology#participationRole> .
+
+eventrole:examiner a skos:Concept ;
+    skos:topConceptOf <https://w3id.org/martialis/vocab/event-role> ;
+    skos:inScheme <https://w3id.org/martialis/vocab/event-role> ;
+    skos:notation "examiner" ;
+    skos:prefLabel "Examiner"@en , "Examinador"@pt , "Examinador"@es , "Examinateur"@fr , "Prüfer"@de , "Prófdómari"@is , "審査員"@ja , "考官"@zh ;
+    skos:definition "A person who assessed candidates at a grading. The rank is conferred by the person or organization with the power to confer it (martialis:grantedBy, martialis:conferredBy)."@en ;
+    rdfs:seeAlso <https://w3id.org/martialis/ontology#participationRole> .
+
+eventrole:recommender a skos:Concept ;
+    skos:topConceptOf <https://w3id.org/martialis/vocab/event-role> ;
+    skos:inScheme <https://w3id.org/martialis/vocab/event-role> ;
+    skos:notation "recommender" ;
+    skos:prefLabel "Recommender"@en , "Recomendador"@pt , "Recomendante"@es , "Parrain"@fr , "Empfehlender"@de , "Meðmælandi"@is , "推薦者"@ja , "推荐人"@zh ;
+    skos:definition "A person who recommended a candidate to the person or organization that confers the rank."@en ;
     rdfs:seeAlso <https://w3id.org/martialis/ontology#participationRole> .
 
 eventrole:other a skos:Concept ;
