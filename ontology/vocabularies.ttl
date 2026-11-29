@@ -1817,7 +1817,7 @@ country:XRY a skos:Concept ;
         mediarights:cc-by-2.0 , mediarights:cc-by-2.5 , mediarights:cc-by-3.0 ,
         mediarights:cc-by-4.0 , mediarights:cc-by-sa-2.0 , mediarights:cc-by-sa-2.5 ,
         mediarights:cc-by-sa-3.0 , mediarights:cc-by-sa-3.0-de , mediarights:cc-by-sa-3.0-nl , mediarights:cc-by-sa-2.0-at ,
-        mediarights:cc-by-sa-4.0 , mediarights:attribution ,
+        mediarights:cc-by-sa-4.0 , mediarights:cc-by-nc-sa-4.0 , mediarights:attribution ,
         mediarights:in_copyright , mediarights:no_known_copyright ,
         mediarights:copyright_undetermined .
 
@@ -1860,6 +1860,16 @@ mediarights:cc-by-sa-4.0 a skos:Concept ;
     skos:altLabel "CC-BY-SA-4.0"@en ;
     skos:definition "Reuse is permitted with attribution, and derivatives must carry the same licence."@en ;
     skos:exactMatch <https://creativecommons.org/licenses/by-sa/4.0/> , <http://spdx.org/licenses/CC-BY-SA-4.0> ;
+    rdfs:seeAlso <https://w3id.org/martialis/ontology#mediaRights> .
+
+mediarights:cc-by-nc-sa-4.0 a skos:Concept ;
+    skos:topConceptOf <https://w3id.org/martialis/vocab/media-rights> ;
+    skos:inScheme <https://w3id.org/martialis/vocab/media-rights> ;
+    skos:notation "cc-by-nc-sa-4.0" ;
+    skos:prefLabel "CC BY-NC-SA 4.0"@en , "CC BY-NC-SA 4.0"@pt , "CC BY-NC-SA 4.0"@es , "CC BY-NC-SA 4.0"@fr , "CC BY-NC-SA 4.0"@de , "CC BY-NC-SA 4.0"@is , "CC BY-NC-SA 4.0"@ja , "CC BY-NC-SA 4.0"@zh ;
+    skos:altLabel "CC-BY-NC-SA-4.0"@en ;
+    skos:definition "Non-commercial reuse is permitted with attribution, and derivatives must carry the same licence."@en ;
+    skos:exactMatch <https://creativecommons.org/licenses/by-nc-sa/4.0/> , <http://spdx.org/licenses/CC-BY-NC-SA-4.0> ;
     rdfs:seeAlso <https://w3id.org/martialis/ontology#mediaRights> .
 
 mediarights:cc-by-sa-3.0 a skos:Concept ;
