@@ -9917,7 +9917,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         void:classPartition   <https://martial.is/data.ttl#dataset/class/Event>;
         void:dataDump         <https://martial.is/data.ttl>;
         void:entities         3133;
-        void:triples          174060;
+        void:triples          174082;
         void:uriSpace         "https://martial.is/entity/";
         void:vocabulary       <http://purl.org/ontology/bibo/>;
         void:vocabulary       prov:;
@@ -33800,6 +33800,7 @@ void:classPartition  rdf:type  owl:ObjectProperty .
         martialis:hasInstructorRole  <https://martial.is/entity/01M8FAVMHM1ZJBACZ3ZNNN4JK5>;
         martialis:hasInstructorRole  <https://martial.is/entity/01M8FAVMHMVYC7WFR2D8R7V9C7>;
         martialis:hasInstructorRole  <https://martial.is/entity/01M8FAVMHM9ZR14N9FSCC00KDJ>;
+        martialis:hasInstructorRole  <https://martial.is/entity/01M8MFB7HY9P0AY9YHZ5YMCM35>;
         martialis:hasInstructorRole  <https://martial.is/entity/01M8FAVMHMWE1ZZV63QQ3MRQ9M>;
         martialis:hasInstructorRole  <https://martial.is/entity/01M8FAVMHMQFG24N2X6HNCAJN3>;
         martialis:hasInstructorRole  <https://martial.is/entity/01M8FA6QA4JEB27T785JEXKYQR>;
@@ -37862,7 +37863,7 @@ void:classPartition  rdf:type  owl:ObjectProperty .
         martialis:assertedStyle   <https://martial.is/entity/01M0SRTF2GB4E0YCHY9E2J99V3>;
         martialis:hasConfidence   <https://martial.is/entity/01M3YH7N5GJMAYY7GZ4C5AAFXN/hasConfidence>;
         martialis:hasInteraction  <https://martial.is/entity/01M3YH7N5GJMAYY7GZ4C5AAFXN/hasInteraction/0>;
-        martialis:role            <https://w3id.org/martialis/vocab/teacher-role/coach>;
+        martialis:role            <https://w3id.org/martialis/vocab/teacher-role/student>;
         martialis:teacher         <https://martial.is/entity/01M0SP452B3B8K3TY6V8K5FM9Q> .
 
 <https://martial.is/entity/01M6A2JTJ5T30HXFQWCGJFMDQC/birthEvent>
@@ -83397,6 +83398,13 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:sourceLocatorLabel  "page";
         martialis:supports            true .
 
+<https://martial.is/entity/01M8MFB7HY9P0AY9YHZ5YMCM35/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:probable;
+        martialis:confidenceRationale  "The dojo history calls him assistant instructor before he succeeded Kikuchi in the 1970s. Period is a guess, from the 1945 reopening to his succession." .
+
 <https://martial.is/entity/01M3YH7N5G6NR8W7YG3AEQ9QCQ/hasEvidence/2>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01KZ1TRSW0KZNNX4ZW5EN1NYAX>;
@@ -109652,6 +109660,11 @@ dcat:Dataset  rdf:type  owl:Class .
         martialis:quotation        "Trevor Pryce Leggett (22 August 1914 – 2 August 2000)";
         martialis:supports         true .
 
+<https://martial.is/entity/01M8MFB7HY9P0AY9YHZ5YMCM35/instructorPeriod>
+        rdf:type             martialis:TimeInterval;
+        martialis:endYear    1975;
+        martialis:startYear  1945 .
+
 <https://martial.is/entity/01M5KV9GA7CCVJ23MD4CPE9WMK/image>
         rdf:type                    martialis:Photo;
         schema:contentUrl           <https://upload.wikimedia.org/wikipedia/commons/1/19/Leonora_Cohen_OBE.jpg>;
@@ -129562,6 +129575,15 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         martialis:quotation        "7th dan Aikikai, 1989.";
         martialis:supports         true .
 
+<https://martial.is/entity/01M8MFB7HY9P0AY9YHZ5YMCM35>
+        rdf:type                      martialis:InstructorRole;
+        prov:wasDerivedFrom           <https://martial.is/entity/01M8FA6QA42CSK74PJSXW2Z3WB>;
+        martialis:hasConfidence       <https://martial.is/entity/01M8MFB7HY9P0AY9YHZ5YMCM35/hasConfidence>;
+        martialis:hasEvidence         <https://martial.is/entity/01M8MFB7HY9P0AY9YHZ5YMCM35/hasEvidence/0>;
+        martialis:instructor          <https://martial.is/entity/01M8FAVMHM4Q96QE74VKMW4C7P>;
+        martialis:instructorCapacity  <https://w3id.org/martialis/vocab/instructor-capacity/instructor>;
+        martialis:instructorPeriod    <https://martial.is/entity/01M8MFB7HY9P0AY9YHZ5YMCM35/instructorPeriod> .
+
 <https://martial.is/entity/01M6BS8174E6EG9KFHBZ2Q68AY/hasEvidence/0>
         rdf:type                      martialis:SourceAssertionRelation;
         martialis:basedOnSource       <https://martial.is/entity/01M6BQSYG5G95JWRDX3V4BBGJ4>;
@@ -136499,7 +136521,7 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         schema:birthPlace              <https://martial.is/entity/01M8FAVMHM4Q96QE74VKMW4C7P/birthEvent/birthPlace>;
         schema:deathDate               "2010-12-01";
         schema:deathPlace              <https://martial.is/entity/01M8FAVMHM4Q96QE74VKMW4C7P/deathEvent/deathPlace>;
-        schema:description             "Japanese American civil rights figure, a leader of the Heart Mountain Fair Play Committee against the drafting of incarcerated Japanese Americans; judo teacher, 8th dan, head instructor of Hollywood Judo Dojo until 2010."@en;
+        schema:description             "Japanese American civil rights figure, a leader of the Heart Mountain Fair Play Committee against the drafting of incarcerated Japanese Americans; Judo teacher, 8th dan, head instructor of Hollywood Judo Dojo until 2010."@en;
         schema:keywords                "judo";
         schema:name                    "Frank Emi"@en;
         schema:name                    "江見フランク誠之"@ja;
@@ -180047,6 +180069,14 @@ dcterms:RightsStatement
         martialis:earliestYear  1944;
         martialis:hasEvidence   <https://martial.is/entity/01M6BGKGNV4FRVM551GTSNN470/birthEvent/hasEvidence/0>;
         martialis:latestYear    1944 .
+
+<https://martial.is/entity/01M8MFB7HY9P0AY9YHZ5YMCM35/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8FA6QA42CSK74PJSXW2Z3WB>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Assistant instructor, Frank Emi, became head instructor at this time.";
+        martialis:supports         true .
 
 <https://martial.is/entity/01M2WGWA1YG2SSC4PASW0TXXQC/hasEvidence/3>
         rdf:type                   martialis:SourceAssertionRelation;
