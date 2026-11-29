@@ -2,44 +2,77 @@ type: Person
 id: 01M8FAVMHM4Q96QE74VKMW4C7P
 name:
   en: Frank Emi
+  ja: 江見フランク誠之
 aka:
   en: Frank S. Emi
+nationality:
+  - countryCode: eucountry:USA
+    wikidata: wd:Q30
 birthEvent:
   birthDate: '1916-09-23'
+  birthPlace:
+    label: Los Angeles
+    countryCode: eucountry:USA
+    wikidata: wd:Q65
   hasEvidence:
     - basedOnSource: 01M8FA6QA42CSK74PJSXW2Z3WB
       quotation: 9/23/1916 - 12/1/2010
+      informationType: infotype:secondary
+      supports: true
+      evidenceType: evidencetype:direct
+    - basedOnSource: 01M8HJ54BK2GDWP2EN30T140FJ
+      quotation: Emi was born in downtown Los Angeles on Sept. 23, 1916.
       informationType: infotype:secondary
       supports: true
       evidenceType: evidencetype:direct
 deathEvent:
   deathDate: '2010-12-01'
+  deathPlace:
+    label: West Covina
+    countryCode: eucountry:USA
+    wikidata: wd:Q494728
   hasEvidence:
     - basedOnSource: 01M8FA6QA42CSK74PJSXW2Z3WB
       quotation: 9/23/1916 - 12/1/2010
       informationType: infotype:secondary
       supports: true
       evidenceType: evidencetype:direct
+    - basedOnSource: 01M8HJ54BKG5GHR03QX7HJGYMG
+      quotation: 病気療養中のところ十二月一日午後二時三十分ウエストコビナ市のシトラスバレーホスピスで死去致しました
+      informationType: infotype:primary
+      supports: true
+      evidenceType: evidencetype:direct
+image:
+  contentUrl: https://ddr.densho.org/media/ddr-densho-122/denshovh-efrank-02-a.jpg
+  rights: mediarights:cc-by-nc-sa-4.0
+  imageAttribution:
+    uri: https://ddr.densho.org/interviews/ddr-densho-122-5-10/
+    cite: "Courtesy of Frank Abe, Densho"
+    informationType: infotype:secondary
 description:
   en: >-
     Japanese American civil rights figure, a leader of the Heart Mountain Fair
     Play Committee against the drafting of incarcerated Japanese Americans;
-    judo teacher, 8th dan, head instructor of Hollywood Judo Dojo until 2010.
+    Judo teacher, 8th dan, head instructor of Hollywood Judo Dojo until 2010.
 notes: >-
-  Inducted into the Nanka Hall of Fame in 2007. Densho has his oral history
-  and dojo footage (https://ddr.densho.org/ddr-densho-1007-1745/). Arthur Emi
-  (6th dan), also a student from 1937, was an assistant instructor; relation
-  not stated.
+  Began judo at San Fernando High School (LA Times). 1937: three
+  months in Japan with a "wrestling team" (Heart Mountain Foundation
+  profile), could this be Judo perhaps? Staged a Judo exhibition at
+  Leavenworth (NYT, apud Muller). His brother Art died before him
+  (Nikkei West), maybe he is Arthur Emi (6th dan). Student: Masanori
+  Hase, from 1998 (Nikkei West). Densho videos didn't had teachers on
+  a first pass.
 hasTeacherAssertion:
   - id: 01M8FAVMHM51RM5WJ6H3BTAHP3
     assertedStyle: 01KJJAWN29MA64W22606R3WD9B
     role: teachrole:student
     hasConfidence:
-      confidenceLevel: conflevel:probable
+      confidenceLevel: conflevel:confirmed
       assessedBy: agent:FSM
       confidenceRationale: >-
-        The dojo history says he was a student there from 1937. Teacher not
-        named; Iida was head instructor until 1941.
+        The dojo history and the Nikkei West obituary (2010) both say he was a
+        student there from 1937, and he says so himself in a 1986 interview.
+        Teacher not named; Iida was head instructor until 1941.
     hasInteraction:
       - interactionPlace: 01M8FA6QA404G9J1NPYB1M58JZ
         interactionPeriod:
@@ -53,6 +86,76 @@ hasTeacherAssertion:
             informationType: infotype:secondary
             supports: true
             evidenceType: evidencetype:direct
+          - basedOnSource: 01M8HPAQMHSE0HS60CST0F7CWT
+            quotation: >-
+              He started out as a student at the Hollywood Judo Dojo in 1937,
+              and eventually became the dojo’s head instructor.
+            informationType: infotype:secondary
+            supports: true
+            evidenceType: evidencetype:direct
+          - basedOnSource: 01M8HXPTXHJM9JV93JSMJZZP89
+            locator: '8:55'
+            locatorLabel: timestamp
+            quotation: This dojo has been here since 1932, and I've been here since 1937.
+            informationType: infotype:primary
+            supports: true
+            evidenceType: evidencetype:direct
+hasRankAssertion:
+  - id: 01M8HJ54BKXHEFCZEWXPSZDZYS
+    rankStyle: 01KJJAWN29MA64W22606R3WD9B
+    rankSystem: 01M11K25NF0E7HG8HWVWM2P3FG
+    rankType: ranktype:dan
+    rankOrdinal: 8
+    hasConfidence:
+      confidenceLevel: conflevel:confirmed
+      assessedBy: agent:FSM
+      confidenceRationale: >-
+        The dojo history and the LA Times and Nikkei West obituaries (2010) all
+        give 8th dan. None names the conferring body or the date.
+    hasEvidence:
+      - basedOnSource: 01M8FA6QA42CSK74PJSXW2Z3WB
+        quotation: Emi sensei, Hachidan (8th degree black belt)
+        informationType: infotype:secondary
+        supports: true
+        evidenceType: evidencetype:direct
+      - basedOnSource: 01M8HJ54BK2GDWP2EN30T140FJ
+        quotation: >-
+          He also was a highly respected senior teacher with an 8th-degree
+          black belt at the Hollywood Judo Dojo.
+        informationType: infotype:secondary
+        supports: true
+        evidenceType: evidencetype:direct
+      - basedOnSource: 01M8HPAQMHSE0HS60CST0F7CWT
+        quotation: He reached the 8th dan
+        informationType: infotype:secondary
+        supports: true
+        evidenceType: evidencetype:direct
+hasHonorAssertion:
+  - id: 01M8HJ54BKC5072G7Y7QQD6YRD
+    honorValue: Nanka Hall of Fame
+    honorType: honortype:other
+    dateConferred: '2007'
+    hasConfidence:
+      confidenceLevel: conflevel:confirmed
+      assessedBy: agent:FSM
+      confidenceRationale: >-
+        The dojo history and the Nikkei West obituary (2010) both give 2007;
+        Nikkei West names the Southern California Judo Association as the
+        presenter.
+    hasEvidence:
+      - basedOnSource: 01M8FA6QA42CSK74PJSXW2Z3WB
+        quotation: 2007 Nanka Hall of Fame inductee
+        informationType: infotype:secondary
+        supports: true
+        evidenceType: evidencetype:direct
+      - basedOnSource: 01M8HPAQMHSE0HS60CST0F7CWT
+        quotation: >-
+          In 2007, the Southern California Judo Association, the largest judo
+          organization in the United States, presented Emi with the Nanka Hall
+          of Fame award.
+        informationType: infotype:secondary
+        supports: true
+        evidenceType: evidencetype:direct
 hasEvidence:
   - basedOnSource: 01M8FA6QA42CSK74PJSXW2Z3WB
     quotation: >-
@@ -62,5 +165,9 @@ hasEvidence:
     informationType: infotype:secondary
     supports: true
     evidenceType: evidencetype:direct
+sameAs:
+  - wd:Q5489333
+  - viaf:49024563
+  - lcnaf:no2008002509
 tags:
   - judo

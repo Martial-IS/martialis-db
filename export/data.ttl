@@ -1898,6 +1898,12 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         martialis:teaches              <https://martial.is/entity/01KJJAWN29MA64W22606R3WD7F>;
         martialis:wasTaughtBy          <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1TE> .
 
+<https://martial.is/entity/01M8HPAQMHSE0HS60CST0F7CWT/hasContributor/0>
+        rdf:type                   martialis:Contributor;
+        schema:familyName          "Nakagawa";
+        schema:givenName           "Martha";
+        martialis:contributorRole  "author" .
+
 <https://martial.is/entity/01M5JG4Y25H3040ABEHRCYZW4M/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01M5JG4Y25K7AEMWBE9BXZ7M1P>;
@@ -6198,6 +6204,16 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         martialis:sourceLocatorLabel  "page";
         martialis:supports            true .
 
+<https://martial.is/entity/01M8FAVMHM51RM5WJ6H3BTAHP3/hasInteraction/0/hasEvidence/2>
+        rdf:type                      martialis:SourceAssertionRelation;
+        martialis:basedOnSource       <https://martial.is/entity/01M8HXPTXHJM9JV93JSMJZZP89>;
+        martialis:evidenceType        <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType     infotype:primary;
+        martialis:quotation           "This dojo has been here since 1932, and I've been here since 1937.";
+        martialis:sourceLocation      "8:55";
+        martialis:sourceLocatorLabel  "timestamp";
+        martialis:supports            true .
+
 <https://martial.is/entity/01M7TEQ5WT2J2Y8W468QY70YJJ/hasInteraction/0/hasEvidence/1>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01M7TEQ5WT9EBK6K06SEAG4BQF>;
@@ -6758,6 +6774,25 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         rdf:type             martialis:TimeInterval;
         martialis:endYear    1976;
         martialis:startYear  1972 .
+
+<https://martial.is/entity/01M8HPAQMHSE0HS60CST0F7CWT>
+        rdf:type                        martialis:Source;
+        schema:archivedAt               <https://web.archive.org/web/20140225102351/http://www.nikkeiwest.com/index.php/the-news/archived-article-list/166-frank-emi-leader-of-heart-mountain-draft-resisters-dies-at-94>;
+        schema:datePublished            "2010-12-19";
+        schema:description              "Nikkei West obituary of Frank Emi, with his draft resistance and his judo at Hollywood Judo Dojo."@en;
+        schema:inLanguage               "en";
+        schema:keywords                 "judo";
+        schema:name                     "Frank Emi, Leader of Heart Mountain Draft Resisters, Dies at 94";
+        schema:publisher                <https://martial.is/entity/01M8HPAQMHSE0HS60CST0F7CWT/publisher>;
+        schema:url                      <http://www.nikkeiwest.com/index.php/the-news/archived-article-list/166-frank-emi-leader-of-heart-mountain-draft-resisters-dies-at-94>;
+        martialis:accessed              "2026-11-28";
+        martialis:archiveDate           "2014-02-25";
+        martialis:earliestYear          2010;
+        martialis:hasContributor        <https://martial.is/entity/01M8HPAQMHSE0HS60CST0F7CWT/hasContributor/0>;
+        martialis:latestYear            2010;
+        martialis:sourceClassification  srcclass:authored;
+        martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/obituary>;
+        martialis:sourceType            "article-newspaper" .
 
 <https://martial.is/entity/01M61PWHY3YSWYVW9FNTPSAS3T>
         rdf:type                  martialis:TeacherAssertion;
@@ -9881,8 +9916,8 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         void:classPartition   <https://martial.is/data.ttl#dataset/class/Organization>;
         void:classPartition   <https://martial.is/data.ttl#dataset/class/Event>;
         void:dataDump         <https://martial.is/data.ttl>;
-        void:entities         3129;
-        void:triples          173849;
+        void:entities         3133;
+        void:triples          174060;
         void:uriSpace         "https://martial.is/entity/";
         void:vocabulary       <http://purl.org/ontology/bibo/>;
         void:vocabulary       prov:;
@@ -13609,6 +13644,14 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         martialis:hasInteraction  <https://martial.is/entity/01M5JEC1RVC3M6RX7KZWDGG3VF/hasInteraction/0>;
         martialis:role            <https://w3id.org/martialis/vocab/teacher-role/student>;
         martialis:teacher         <https://martial.is/entity/01M5H3WJ4FFYW21VZ36306373H> .
+
+<https://martial.is/entity/01M8HJ54BKC5072G7Y7QQD6YRD/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8HPAQMHSE0HS60CST0F7CWT>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "In 2007, the Southern California Judo Association, the largest judo organization in the United States, presented Emi with the Nanka Hall of Fame award.";
+        martialis:supports         true .
 
 <https://martial.is/entity/01M3YH7N5F3NVTX704XF25E9MV/hasInteraction/0/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -30369,6 +30412,14 @@ void:classPartition  rdf:type  owl:ObjectProperty .
         martialis:confidenceLevel      conflevel:confirmed;
         martialis:confidenceRationale  "Exact date given in the Japanese Wikipedia chronology drawn from the collected-works chronological tables, and corroborated by Bolling's independent resume (April 1961)." .
 
+<https://martial.is/entity/01M8FAVMHM4Q96QE74VKMW4C7P/deathEvent/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8HJ54BKG5GHR03QX7HJGYMG>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:primary;
+        martialis:quotation        "病気療養中のところ十二月一日午後二時三十分ウエストコビナ市のシトラスバレーホスピスで死去致しました";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M3YH7N5GZPJ1SW0B3V4D5HSP/hasInteraction/0/interactionPeriod>
         rdf:type             martialis:TimeInterval;
         martialis:startYear  1966 .
@@ -30884,6 +30935,20 @@ void:classPartition  rdf:type  owl:ObjectProperty .
         martialis:informationType  infotype:secondary;
         martialis:quotation        "Shōrin-ryū combines elements of Shaolin kung fu with the traditional Okinawan fighting style of Shuri-te.";
         martialis:supports         true .
+
+<https://martial.is/entity/01M8HJ54BKXHEFCZEWXPSZDZYS>
+        rdf:type                 martialis:RankAssertion;
+        prov:wasDerivedFrom      <https://martial.is/entity/01M8HPAQMHSE0HS60CST0F7CWT>;
+        prov:wasDerivedFrom      <https://martial.is/entity/01M8FA6QA42CSK74PJSXW2Z3WB>;
+        prov:wasDerivedFrom      <https://martial.is/entity/01M8HJ54BK2GDWP2EN30T140FJ>;
+        martialis:hasConfidence  <https://martial.is/entity/01M8HJ54BKXHEFCZEWXPSZDZYS/hasConfidence>;
+        martialis:hasEvidence    <https://martial.is/entity/01M8HJ54BKXHEFCZEWXPSZDZYS/hasEvidence/2>;
+        martialis:hasEvidence    <https://martial.is/entity/01M8HJ54BKXHEFCZEWXPSZDZYS/hasEvidence/1>;
+        martialis:hasEvidence    <https://martial.is/entity/01M8HJ54BKXHEFCZEWXPSZDZYS/hasEvidence/0>;
+        martialis:rankOrdinal    8;
+        martialis:rankStyle      <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9B>;
+        martialis:rankSystem     <https://martial.is/entity/01M11K25NF0E7HG8HWVWM2P3FG>;
+        martialis:rankType       <https://w3id.org/martialis/vocab/rank-type/dan> .
 
 <https://martial.is/entity/01M8FAVMHMQFG24N2X6HNCAJN3/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -43481,7 +43546,7 @@ dcat:downloadURL  rdf:type  owl:ObjectProperty .
         prov:wasAttributedTo           <https://martial.is/agent/FSM>;
         martialis:assessedBy           <https://martial.is/agent/FSM>;
         martialis:confidenceLevel      conflevel:probable;
-        martialis:confidenceRationale  "Morotti names Opa Schutte as the newaza teacher at the courses (Tatami Talk, 2020). Single account." .
+        martialis:confidenceRationale  "Morotti names Opa Schutte as the newaza teacher at the courses." .
 
 <https://martial.is/entity/01KYSNKBS7T4VMBNKEXV23RB0D/image>
         rdf:type                    martialis:Photo;
@@ -48694,6 +48759,12 @@ dcat:landingPage  rdf:type  owl:ObjectProperty .
         schema:givenName           "Anne-Grethe";
         martialis:contributorRole  "author" .
 
+<https://martial.is/entity/01M8FAVMHM4Q96QE74VKMW4C7P/image/imageAttribution>
+        rdf:type                   martialis:Attribution;
+        schema:citation            "Courtesy of Frank Abe, Densho";
+        schema:url                 <https://ddr.densho.org/interviews/ddr-densho-122-5-10/>;
+        martialis:informationType  infotype:secondary .
+
 <https://martial.is/entity/01M5KV9GA7GNE7WV6DPBG49CGT/birthEvent/birthPlace>
         rdf:type               martialis:GeoRef;
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/GBR>;
@@ -52326,6 +52397,12 @@ void:triples  rdf:type  owl:DatatypeProperty .
         martialis:informationType  infotype:primary;
         martialis:supports         true .
 
+<https://martial.is/entity/01M8FAVMHM4Q96QE74VKMW4C7P/image>
+        rdf:type                    martialis:Photo;
+        schema:contentUrl           <https://ddr.densho.org/media/ddr-densho-122/denshovh-efrank-02-a.jpg>;
+        martialis:imageAttribution  <https://martial.is/entity/01M8FAVMHM4Q96QE74VKMW4C7P/image/imageAttribution>;
+        martialis:mediaRights       <https://w3id.org/martialis/vocab/media-rights/cc-by-nc-sa-4.0> .
+
 <https://martial.is/entity/01M6ENVCFAVXM3Q0XRPY74BJH2/hasInteraction/0/hasEvidence/2>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01M6ENPY5W22E726R7YXZ7E24Y>;
@@ -54178,6 +54255,14 @@ void:triples  rdf:type  owl:DatatypeProperty .
         martialis:supports         true .
 
 void:entities  rdf:type  owl:DatatypeProperty .
+
+<https://martial.is/entity/01M8HJ54BKXHEFCZEWXPSZDZYS/hasEvidence/2>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8HPAQMHSE0HS60CST0F7CWT>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "He reached the 8th dan";
+        martialis:supports         true .
 
 <https://martial.is/entity/01M5JRHX02GF4HXDK6E53714X1/hasSite/0/location>
         rdf:type               martialis:GeoRef;
@@ -56342,7 +56427,7 @@ void:entities  rdf:type  owl:DatatypeProperty .
         prov:wasAttributedTo           <https://martial.is/agent/FSM>;
         martialis:assessedBy           <https://martial.is/agent/FSM>;
         martialis:confidenceLevel      conflevel:probable;
-        martialis:confidenceRationale  "The L’Esprit du Judo interview places Morotti at the Racing Club de France \"période Neil Adams\" (2025). The English translation hosted by his dojo reads \"trained under Neil Adams\", which is assumed to reflect his intended meaning. Both original and translation added as separate sources. On Tatami Talk (2020) he says he trained there nightly for two years while Adams was the club's head coach; recorded as coach." .
+        martialis:confidenceRationale  "The L’Esprit du Judo interview places Morotti at the Racing Club de France \"période Neil Adams\" (2025). The English translation hosted by his dojo reads \"trained under Neil Adams\", which is assumed to reflect his intended meaning. Both original and translation added as separate sources. On Tatami Talk (2020) he says he trained there nightly for two years while Adams was the club's head coach. Recorded as coach." .
 
 <https://martial.is/entity/01M3YH7N5GB98XKYBCTSPCQE66/hasInteraction/0>
         rdf:type                     martialis:TeacherInteraction;
@@ -58344,6 +58429,10 @@ void:entities  rdf:type  owl:DatatypeProperty .
         martialis:selfPublished         false;
         martialis:sourceClassification  srcclass:authored;
         martialis:sourceType            "website" .
+
+<https://martial.is/entity/01M8HXPTXHJM9JV93JSMJZZP89/publisher>
+        rdf:type     martialis:Publisher;
+        schema:name  "Densho" .
 
 <https://martial.is/entity/01KXTSQXW6P83R31HCRY2PRTB4>
         rdf:type                        martialis:Source;
@@ -63611,6 +63700,11 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:informationType  infotype:secondary;
         martialis:quotation        "Ivanka Trump mostra treino com Guilherme Valente";
         martialis:supports         true .
+
+<https://martial.is/entity/01M8FAVMHM4Q96QE74VKMW4C7P/nationality/0>
+        rdf:type               martialis:NationalityEntry;
+        schema:addressCountry  <http://publications.europa.eu/resource/authority/country/USA>;
+        schema:sameAs          <http://www.wikidata.org/entity/Q30> .
 
 <https://martial.is/entity/01KZ6D9E8Q0V5Y8Y88RMM4W7G6/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -76161,9 +76255,12 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
 <https://martial.is/entity/01M8FAVMHM4Q96QE74VKMW4C7P/birthEvent>
         rdf:type                martialis:BirthEvent;
         prov:wasDerivedFrom     <https://martial.is/entity/01M8FA6QA42CSK74PJSXW2Z3WB>;
+        prov:wasDerivedFrom     <https://martial.is/entity/01M8HJ54BK2GDWP2EN30T140FJ>;
+        schema:location         <https://martial.is/entity/01M8FAVMHM4Q96QE74VKMW4C7P/birthEvent/birthPlace>;
         schema:startDate        "1916-09-23";
         martialis:earliestYear  1916;
         martialis:hasEvidence   <https://martial.is/entity/01M8FAVMHM4Q96QE74VKMW4C7P/birthEvent/hasEvidence/0>;
+        martialis:hasEvidence   <https://martial.is/entity/01M8FAVMHM4Q96QE74VKMW4C7P/birthEvent/hasEvidence/1>;
         martialis:latestYear    1916 .
 
 <https://martial.is/entity/01KJJAWN29MA64W22606R3WD7T/hasEvidence/1>
@@ -85561,6 +85658,14 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/obituary>;
         martialis:sourceType            "article" .
 
+<https://martial.is/entity/01M8HJ54BKXHEFCZEWXPSZDZYS/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8HJ54BK2GDWP2EN30T140FJ>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "He also was a highly respected senior teacher with an 8th-degree black belt at the Hollywood Judo Dojo.";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M7T8V5TQJBYXA4G7EZNHSKQF/nationality/0>
         rdf:type               martialis:NationalityEntry;
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/GBR>;
@@ -87767,8 +87872,8 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         rdf:type                       martialis:Confidence;
         prov:wasAttributedTo           <https://martial.is/agent/FSM>;
         martialis:assessedBy           <https://martial.is/agent/FSM>;
-        martialis:confidenceLevel      conflevel:probable;
-        martialis:confidenceRationale  "The dojo history says he was a student there from 1937. Teacher not named; Iida was head instructor until 1941." .
+        martialis:confidenceLevel      conflevel:confirmed;
+        martialis:confidenceRationale  "The dojo history and the Nikkei West obituary (2010) both say he was a student there from 1937, and he says so himself in a 1986 interview. Teacher not named; Iida was head instructor until 1941." .
 
 <https://martial.is/entity/01M3YH7N5G1C2WDCZ7Q0V2W2DQ/hasConfidence>
         rdf:type                       martialis:Confidence;
@@ -88646,6 +88751,23 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         rdf:type             martialis:TimeInterval;
         martialis:endYear    1914;
         martialis:startYear  1913 .
+
+<https://martial.is/entity/01M8HJ54BK2GDWP2EN30T140FJ>
+        rdf:type                        martialis:Source;
+        schema:datePublished            "2010-12-09";
+        schema:description              "Los Angeles Times obituary of Frank S. Emi, with his early life, draft resistance and judo teaching."@en;
+        schema:inLanguage               "en";
+        schema:keywords                 "judo";
+        schema:name                     "Frank S. Emi dies at 94; Japanese American fought effort to draft WWII internees";
+        schema:publisher                <https://martial.is/entity/01M8HJ54BK2GDWP2EN30T140FJ/publisher>;
+        schema:url                      <https://www.latimes.com/local/obituaries/la-me-frank-emi-20101209-story.html>;
+        martialis:accessed              "2026-11-28";
+        martialis:earliestYear          2010;
+        martialis:hasContributor        <https://martial.is/entity/01M8HJ54BK2GDWP2EN30T140FJ/hasContributor/0>;
+        martialis:latestYear            2010;
+        martialis:sourceClassification  srcclass:authored;
+        martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/obituary>;
+        martialis:sourceType            "article-newspaper" .
 
 <https://martial.is/entity/01M64QW2FNKTJMG4YJ7NNWF4VW/publisher>
         rdf:type                martialis:Publisher;
@@ -97435,7 +97557,7 @@ void:dataDump  rdf:type  owl:ObjectProperty .
         prov:wasAttributedTo           <https://martial.is/agent/FSM>;
         martialis:assessedBy           <https://martial.is/agent/FSM>;
         martialis:confidenceLevel      conflevel:probable;
-        martialis:confidenceRationale  "Morotti names Hirano among the master-class teachers (Tatami Talk, 2020). Single account." .
+        martialis:confidenceRationale  "Morotti names Hirano among the master-class teachers (Tatami Talk, 2020)." .
 
 <https://martial.is/entity/01M5H6E6RGZMENSWHA3AF7K1WV/nationality/0>
         rdf:type               martialis:NationalityEntry;
@@ -100880,6 +101002,13 @@ void:dataDump  rdf:type  owl:ObjectProperty .
         martialis:sourceLocatorLabel  "page";
         martialis:supports            true .
 
+<https://martial.is/entity/01M8HJ54BKXHEFCZEWXPSZDZYS/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:confirmed;
+        martialis:confidenceRationale  "The dojo history and the LA Times and Nikkei West obituaries (2010) all give 8th dan. None names the conferring body or the date." .
+
 <https://martial.is/entity/01KYD5XMNMNAG3CPC17GKACPW0/hasEvidence/1>
         rdf:type                   martialis:SourceAssertionRelation;
         schema:citation            "Bruce Lee (Baidu Baike ZH)";
@@ -102032,6 +102161,14 @@ void:dataDump  rdf:type  owl:ObjectProperty .
         martialis:sourceLocation      "90";
         martialis:sourceLocatorLabel  "page";
         martialis:supports            true .
+
+<https://martial.is/entity/01M8FAVMHM51RM5WJ6H3BTAHP3/hasInteraction/0/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8HPAQMHSE0HS60CST0F7CWT>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "He started out as a student at the Hollywood Judo Dojo in 1937, and eventually became the dojo’s head instructor.";
+        martialis:supports         true .
 
 <https://martial.is/entity/01KYHF558ACS4T9K0BR6YWXABY>
         rdf:type                martialis:Style;
@@ -106280,6 +106417,12 @@ dcat:Dataset  rdf:type  owl:Class .
 <https://martial.is/entity/01M7TD2BTK7V8N9B4R6BRXXB9C/instructorPeriod>
         rdf:type             martialis:TimeInterval;
         martialis:startYear  1968 .
+
+<https://martial.is/entity/01M8HJ54BK2GDWP2EN30T140FJ/hasContributor/0>
+        rdf:type                   martialis:Contributor;
+        schema:familyName          "Woo";
+        schema:givenName           "Elaine";
+        martialis:contributorRole  "author" .
 
 <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1TW/image/imageAttribution>
         rdf:type                   martialis:Attribution;
@@ -113870,6 +114013,13 @@ dcat:Dataset  rdf:type  owl:Class .
         martialis:sourceLocatorLabel  "page";
         martialis:supports            true .
 
+<https://martial.is/entity/01M8HJ54BKC5072G7Y7QQD6YRD/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:confirmed;
+        martialis:confidenceRationale  "The dojo history and the Nikkei West obituary (2010) both give 2007; Nikkei West names the Southern California Judo Association as the presenter." .
+
 <https://martial.is/entity/01KYSNKBS5KSZZQJRZNJ3YXS9Y/hasEvidence/1>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01KYSNKBS1JGV5BBCN1GEXZTHV>;
@@ -114522,6 +114672,23 @@ dcat:Dataset  rdf:type  owl:Class .
         rdf:type               martialis:NationalityEntry;
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/JPN>;
         schema:sameAs          <http://www.wikidata.org/entity/Q17> .
+
+<https://martial.is/entity/01M8HXPTXHJM9JV93JSMJZZP89>
+        rdf:type                        martialis:Source;
+        schema:datePublished            "1986-05-31";
+        schema:description              "Loni Ding's 1986 filmed interview with Frank Emi, with a discussion of the history of Hollywood Judo Dojo and footage of the dojo. Loni Ding Oral History and Film Research Collection."@en;
+        schema:inLanguage               "en";
+        schema:keywords                 "judo";
+        schema:name                     "Interview with Frank Emi, part 6 of 6; Hollywood Judo Dojo footage, part 1 of 3";
+        schema:publisher                <https://martial.is/entity/01M8HXPTXHJM9JV93JSMJZZP89/publisher>;
+        schema:url                      <https://ddr.densho.org/ddr-densho-1007-1745/>;
+        martialis:accessed              "2026-11-28";
+        martialis:earliestYear          1986;
+        martialis:hasContributor        <https://martial.is/entity/01M8HXPTXHJM9JV93JSMJZZP89/hasContributor/0>;
+        martialis:latestYear            1986;
+        martialis:sourceClassification  srcclass:original;
+        martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/interview>;
+        martialis:sourceType            "interview" .
 
 <https://martial.is/entity/01M3YH7N5GYC1909BMDY5AJPXA/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -136019,7 +136186,7 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
 
 <https://martial.is/data.ttl#dataset/class/Source>
         void:class     martialis:Source;
-        void:entities  1595 .
+        void:entities  1599 .
 
 <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1SC/nationality/0>
         rdf:type               martialis:NationalityEntry;
@@ -136329,14 +136496,24 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         rdf:type                       martialis:Person;
         schema:alternateName           "Frank S. Emi"@en;
         schema:birthDate               "1916-09-23";
+        schema:birthPlace              <https://martial.is/entity/01M8FAVMHM4Q96QE74VKMW4C7P/birthEvent/birthPlace>;
         schema:deathDate               "2010-12-01";
+        schema:deathPlace              <https://martial.is/entity/01M8FAVMHM4Q96QE74VKMW4C7P/deathEvent/deathPlace>;
         schema:description             "Japanese American civil rights figure, a leader of the Heart Mountain Fair Play Committee against the drafting of incarcerated Japanese Americans; judo teacher, 8th dan, head instructor of Hollywood Judo Dojo until 2010."@en;
         schema:keywords                "judo";
         schema:name                    "Frank Emi"@en;
+        schema:name                    "江見フランク誠之"@ja;
+        schema:nationality             <https://martial.is/entity/01M8FAVMHM4Q96QE74VKMW4C7P/nationality/0>;
+        schema:sameAs                  <http://www.wikidata.org/entity/Q5489333>;
+        schema:sameAs                  <http://id.loc.gov/authorities/names/no2008002509>;
+        schema:sameAs                  <http://viaf.org/viaf/49024563>;
         martialis:birthEvent           <https://martial.is/entity/01M8FAVMHM4Q96QE74VKMW4C7P/birthEvent>;
         martialis:deathEvent           <https://martial.is/entity/01M8FAVMHM4Q96QE74VKMW4C7P/deathEvent>;
         martialis:hasEvidence          <https://martial.is/entity/01M8FAVMHM4Q96QE74VKMW4C7P/hasEvidence/0>;
+        martialis:hasHonorAssertion    <https://martial.is/entity/01M8HJ54BKC5072G7Y7QQD6YRD>;
+        martialis:hasRankAssertion     <https://martial.is/entity/01M8HJ54BKXHEFCZEWXPSZDZYS>;
         martialis:hasTeacherAssertion  <https://martial.is/entity/01M8FAVMHM51RM5WJ6H3BTAHP3>;
+        martialis:primaryImage         <https://martial.is/entity/01M8FAVMHM4Q96QE74VKMW4C7P/image>;
         martialis:trainedAt            <https://martial.is/entity/01M8FA6QA404G9J1NPYB1M58JZ> .
 
 <https://martial.is/entity/01M3YH7N5GB8TC27KYE43M6KC5/hasInteraction/0/interactionPeriod>
@@ -145967,7 +146144,12 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
 
 <https://martial.is/entity/01M8FAVMHM51RM5WJ6H3BTAHP3/hasInteraction/0>
         rdf:type                     martialis:TeacherInteraction;
+        prov:hadPrimarySource        <https://martial.is/entity/01M8HXPTXHJM9JV93JSMJZZP89>;
+        prov:wasDerivedFrom          <https://martial.is/entity/01M8HPAQMHSE0HS60CST0F7CWT>;
         prov:wasDerivedFrom          <https://martial.is/entity/01M8FA6QA42CSK74PJSXW2Z3WB>;
+        prov:wasDerivedFrom          <https://martial.is/entity/01M8HXPTXHJM9JV93JSMJZZP89>;
+        martialis:hasEvidence        <https://martial.is/entity/01M8FAVMHM51RM5WJ6H3BTAHP3/hasInteraction/0/hasEvidence/2>;
+        martialis:hasEvidence        <https://martial.is/entity/01M8FAVMHM51RM5WJ6H3BTAHP3/hasInteraction/0/hasEvidence/1>;
         martialis:hasEvidence        <https://martial.is/entity/01M8FAVMHM51RM5WJ6H3BTAHP3/hasInteraction/0/hasEvidence/0>;
         martialis:interactionPeriod  <https://martial.is/entity/01M8FAVMHM51RM5WJ6H3BTAHP3/hasInteraction/0/interactionPeriod>;
         martialis:interactionPlace   <https://martial.is/entity/01M8FA6QA404G9J1NPYB1M58JZ> .
@@ -146393,6 +146575,14 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:rankGrade      <https://w3id.org/martialis/vocab/rank-grade/menkyo_gokui>;
         martialis:rankStyle      <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9T>;
         martialis:rankSystem     <https://martial.is/entity/01M11K25NF0E7HG8HWVWM2P3FJ> .
+
+<https://martial.is/entity/01M8HJ54BKXHEFCZEWXPSZDZYS/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8FA6QA42CSK74PJSXW2Z3WB>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Emi sensei, Hachidan (8th degree black belt)";
+        martialis:supports         true .
 
 <https://martial.is/entity/01M6EFJQBC7XNH7S3PSCSC1Y0M/birthEvent/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -157415,6 +157605,19 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         rdf:type         martialis:Site;
         schema:location  <https://martial.is/entity/01M00414V96M7XZTQJZRZM76RZ/hasSite/0/location> .
 
+<https://martial.is/entity/01M8HJ54BKC5072G7Y7QQD6YRD>
+        rdf:type                 martialis:HonorAssertion;
+        prov:wasDerivedFrom      <https://martial.is/entity/01M8HPAQMHSE0HS60CST0F7CWT>;
+        prov:wasDerivedFrom      <https://martial.is/entity/01M8FA6QA42CSK74PJSXW2Z3WB>;
+        martialis:dateConferred  "2007";
+        martialis:earliestYear   2007;
+        martialis:hasConfidence  <https://martial.is/entity/01M8HJ54BKC5072G7Y7QQD6YRD/hasConfidence>;
+        martialis:hasEvidence    <https://martial.is/entity/01M8HJ54BKC5072G7Y7QQD6YRD/hasEvidence/1>;
+        martialis:hasEvidence    <https://martial.is/entity/01M8HJ54BKC5072G7Y7QQD6YRD/hasEvidence/0>;
+        martialis:honorType      <https://w3id.org/martialis/vocab/honor-type/other>;
+        martialis:honorValue     "Nanka Hall of Fame";
+        martialis:latestYear     2007 .
+
 <https://martial.is/entity/01M3YH7N5GW5TBZMPPK05C7BX6/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
         schema:citation            "Kenji Tomiki - Wikipedia";
@@ -158877,6 +159080,14 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:confidenceLevel      conflevel:confirmed;
         martialis:confidenceRationale  "Wikipedia, the Zen Bei Butoku Kai biography, and the Kokusai Butokukai timeline all state Kim received the Daito-ryu menkyo kaiden from Yoshida Kotaro; Wikipedia notes it was confirmed in 2024 by the Zen Bei Butoku Kai archives" .
 
+<https://martial.is/entity/01M8HJ54BKC5072G7Y7QQD6YRD/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8FA6QA42CSK74PJSXW2Z3WB>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "2007 Nanka Hall of Fame inductee";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M3YH7N5G9K40KR96MTJET6KK>
         rdf:type                 martialis:RankAssertion;
         prov:wasDerivedFrom      <https://martial.is/entity/01M3S8C80TZCGF3H64Z1WKZ31Q>;
@@ -160217,6 +160428,23 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:hasInstructorRole  <https://martial.is/entity/01M5HP829FQMNY461HEKBRSPE6>;
         martialis:hasSite            <https://martial.is/entity/01M5HP829FCME22NXYEMCTEPVW/hasSite/0>;
         martialis:placeType          <https://w3id.org/martialis/vocab/place-classification/dojo> .
+
+<https://martial.is/entity/01M8HJ54BKG5GHR03QX7HJGYMG>
+        rdf:type                        martialis:Source;
+        schema:alternateName            "江見フランク誠之";
+        schema:datePublished            "2010-12-04";
+        schema:description              "Family death notice (ご通知) for Frank Emi in the Rafu Shimpo, with the time and place of death and the mourning family and organizations."@en;
+        schema:inLanguage               "ja";
+        schema:keywords                 "judo";
+        schema:name                     "江見フランク誠之";
+        schema:publisher                <https://martial.is/entity/01M8HJ54BKG5GHR03QX7HJGYMG/publisher>;
+        schema:url                      <https://rafu.com/2010/12/%E6%B1%9F%E8%A6%8B%E3%83%95%E3%83%A9%E3%83%B3%E3%82%AF%E8%AA%A0%E4%B9%8B/>;
+        martialis:accessed              "2026-11-28";
+        martialis:earliestYear          2010;
+        martialis:latestYear            2010;
+        martialis:sourceClassification  srcclass:authored;
+        martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/obituary>;
+        martialis:sourceType            "article-newspaper" .
 
 <https://martial.is/change/01KZ3KA57C3KJ4401TD0EYXQH4-derived_from-2004>
         rdf:type                   org:ChangeEvent;
@@ -170050,6 +170278,14 @@ dcat:Distribution  rdf:type  owl:Class .
         martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
         martialis:informationType  infotype:secondary;
         martialis:quotation        "Zahabi, a black belt under Danaher himself, was direct in his response.";
+        martialis:supports         true .
+
+<https://martial.is/entity/01M8FAVMHM4Q96QE74VKMW4C7P/birthEvent/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8HJ54BK2GDWP2EN30T140FJ>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Emi was born in downtown Los Angeles on Sept. 23, 1916.";
         martialis:supports         true .
 
 <https://martial.is/entity/01KZBVGHHA2S95DPKR6CGDPZ8W/hasEvidence/5>
@@ -182500,6 +182736,10 @@ dcterms:RightsStatement
         rdf:type         martialis:Site;
         schema:location  <https://martial.is/entity/01M5HP829FHJ2FD250C1YC2SXE/hasSite/0/location> .
 
+<https://martial.is/entity/01M8HJ54BK2GDWP2EN30T140FJ/publisher>
+        rdf:type     martialis:Publisher;
+        schema:name  "Los Angeles Times" .
+
 <https://martial.is/entity/01M08HGZGH128RP08VVXX43PAV/publisher>
         rdf:type     martialis:Publisher;
         schema:name  "The Bartitsu Society" .
@@ -182873,8 +183113,11 @@ dcterms:RightsStatement
 <https://martial.is/entity/01M8FAVMHM4Q96QE74VKMW4C7P/deathEvent>
         rdf:type                martialis:DeathEvent;
         prov:wasDerivedFrom     <https://martial.is/entity/01M8FA6QA42CSK74PJSXW2Z3WB>;
+        prov:wasDerivedFrom     <https://martial.is/entity/01M8HJ54BKG5GHR03QX7HJGYMG>;
+        schema:location         <https://martial.is/entity/01M8FAVMHM4Q96QE74VKMW4C7P/deathEvent/deathPlace>;
         schema:startDate        "2010-12-01";
         martialis:earliestYear  2010;
+        martialis:hasEvidence   <https://martial.is/entity/01M8FAVMHM4Q96QE74VKMW4C7P/deathEvent/hasEvidence/1>;
         martialis:hasEvidence   <https://martial.is/entity/01M8FAVMHM4Q96QE74VKMW4C7P/deathEvent/hasEvidence/0>;
         martialis:latestYear    2010 .
 
@@ -193019,6 +193262,10 @@ dcterms:RightsStatement
         martialis:sourceLocatorLabel  "section";
         martialis:supports            true .
 
+<https://martial.is/entity/01M8HPAQMHSE0HS60CST0F7CWT/publisher>
+        rdf:type     martialis:Publisher;
+        schema:name  "Nikkei West" .
+
 <https://martial.is/entity/01M5H4EE3X9SRGSWC6B3F4Z9YJ/hasInteraction/0>
         rdf:type               martialis:TeacherInteraction;
         prov:wasDerivedFrom    <https://martial.is/entity/01M5G930MN1VM84DEZNGEZP48E>;
@@ -198900,6 +199147,12 @@ dcterms:RightsStatement
         martialis:sourceClassification  srcclass:authored;
         martialis:sourceType            "entry-encyclopedia" .
 
+<https://martial.is/entity/01M8FAVMHM4Q96QE74VKMW4C7P/birthEvent/birthPlace>
+        rdf:type               martialis:GeoRef;
+        schema:addressCountry  <http://publications.europa.eu/resource/authority/country/USA>;
+        schema:name            "Los Angeles";
+        schema:sameAs          <http://www.wikidata.org/entity/Q65> .
+
 <https://martial.is/entity/01KZBVW8NFCS8PS3RR0PDQ1936/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01KZC8XAP85VEJ4KZG8H81DH86>;
@@ -200358,7 +200611,7 @@ dcterms:RightsStatement
         prov:wasAttributedTo           <https://martial.is/agent/FSM>;
         martialis:assessedBy           <https://martial.is/agent/FSM>;
         martialis:confidenceLevel      conflevel:probable;
-        martialis:confidenceRationale  "Morotti names Michlewicz as his first teacher (Shoutout LA, 2024; Tatami Talk, 2020)." .
+        martialis:confidenceRationale  "Morotti names Michlewicz as his first teacher (Shoutout LA, 2024, Tatami Talk, 2020)." .
 
 <https://martial.is/entity/01M3YH7N5GR2D7PACB9R8DXSWV>
         rdf:type                  martialis:TeacherAssertion;
@@ -200400,6 +200653,12 @@ dcterms:RightsStatement
         martialis:foundedEvent  <https://martial.is/entity/01KYHF558ARZ926BRSVJNWCTGE/foundedEvent>;
         martialis:hasEvidence   <https://martial.is/entity/01KYHF558ARZ926BRSVJNWCTGE/hasEvidence/0>;
         martialis:styleType     <https://w3id.org/martialis/vocab/style-classification/traditional> .
+
+<https://martial.is/entity/01M8HXPTXHJM9JV93JSMJZZP89/hasContributor/0>
+        rdf:type                   martialis:Contributor;
+        schema:familyName          "Ding";
+        schema:givenName           "Loni";
+        martialis:contributorRole  "interviewer" .
 
 <https://martial.is/entity/01M6BS8174E6EG9KFHBZ2Q68AY/officerPeriod>
         rdf:type             martialis:TimeInterval;
@@ -202521,6 +202780,12 @@ dcterms:RightsStatement
         martialis:informationType  infotype:secondary;
         martialis:quotation        "1885年7月8日に茨城県南部の駒塚村（現在の稲敷市の一部）に生まれた。";
         martialis:supports         true .
+
+<https://martial.is/entity/01M8FAVMHM4Q96QE74VKMW4C7P/deathEvent/deathPlace>
+        rdf:type               martialis:GeoRef;
+        schema:addressCountry  <http://publications.europa.eu/resource/authority/country/USA>;
+        schema:name            "West Covina";
+        schema:sameAs          <http://www.wikidata.org/entity/Q494728> .
 
 <https://martial.is/entity/01M3YH7N5GYSCY1946EGPCNW19/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -209108,6 +209373,10 @@ dcterms:RightsStatement
         martialis:informationType  infotype:secondary;
         martialis:quotation        "The classification was established in 1935 and was based on separate classifications, which existed for several sports disciplines before.";
         martialis:supports         true .
+
+<https://martial.is/entity/01M8HJ54BKG5GHR03QX7HJGYMG/publisher>
+        rdf:type     martialis:Publisher;
+        schema:name  "The Rafu Shimpo" .
 
 <https://martial.is/entity/01M3YH7N5GK13QH54EP8SAZ1F0/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -219515,7 +219784,7 @@ void:vocabulary  rdf:type  owl:ObjectProperty .
         prov:wasAttributedTo           <https://martial.is/agent/FSM>;
         martialis:assessedBy           <https://martial.is/agent/FSM>;
         martialis:confidenceLevel      conflevel:probable;
-        martialis:confidenceRationale  "Morotti says he passed his shodan at 17 at a Papendal grading examined by Jon Bluming, and Sweden then recognised it (Tatami Talk, 2020). Year from his age. Conferring body not stated." .
+        martialis:confidenceRationale  "Morotti says he passed his shodan at 17 at a Papendal grading examined by Jon Bluming, and Sweden then recognised it (Tatami Talk, 2020). Year from his age. Conferring body not stated, we can assumed that Bluming was the examinar for the Dutch Judo Federation (or one of its bodies) but that is not stated." .
 
 <https://martial.is/entity/01M3YH7N5GXN6QF4V9FF7B6SMY/hasInteraction/0/interactionPeriod>
         rdf:type             martialis:TimeInterval;
@@ -223435,7 +223704,7 @@ dcterms:identifier  rdf:type  owl:AnnotationProperty .
         prov:wasAttributedTo           <https://martial.is/agent/FSM>;
         martialis:assessedBy           <https://martial.is/agent/FSM>;
         martialis:confidenceLevel      conflevel:confirmed;
-        martialis:confidenceRationale  "The USJA lists Morotti, Hollywood Judo, among its January 2023 dan promotions as rokudan (USJA news, 2023). Conferrer's own list, so confirmed." .
+        martialis:confidenceRationale  "The USJA lists Morotti, Hollywood Judo, among its January 2023 dan promotions as rokudan (USJA news, 2023). Conferrer's own list, confirmed." .
 
 <https://martial.is/entity/01KYS8C0AFDCCVD9SFTADQ7ST2/hasContributor/0>
         rdf:type                   martialis:Contributor;
