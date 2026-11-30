@@ -338,6 +338,19 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         martialis:endYear    2002;
         martialis:startYear  1991 .
 
+<https://martial.is/entity/01M8MKSK6ZM34TPF33MJX6JEVS/hasInteraction/0>
+        rdf:type                    martialis:TeacherInteraction;
+        prov:hadPrimarySource       <https://martial.is/entity/01M8MKSK6Z7PWY9FMSKY56JWNJ>;
+        prov:wasDerivedFrom         <https://martial.is/entity/01M8MKSK6ZADHYXJBAQRDN7CH9>;
+        prov:wasDerivedFrom         <https://martial.is/entity/01M8MKSK6Z7PWY9FMSKY56JWNJ>;
+        prov:wasDerivedFrom         <https://martial.is/entity/01M8MKSK6Z8W810GKQ90FG2NPZ>;
+        prov:wasDerivedFrom         <https://martial.is/entity/01M8MKSK6ZB2H0VK6S6GQF7JXZ>;
+        martialis:hasEvidence       <https://martial.is/entity/01M8MKSK6ZM34TPF33MJX6JEVS/hasInteraction/0/hasEvidence/1>;
+        martialis:hasEvidence       <https://martial.is/entity/01M8MKSK6ZM34TPF33MJX6JEVS/hasInteraction/0/hasEvidence/3>;
+        martialis:hasEvidence       <https://martial.is/entity/01M8MKSK6ZM34TPF33MJX6JEVS/hasInteraction/0/hasEvidence/2>;
+        martialis:hasEvidence       <https://martial.is/entity/01M8MKSK6ZM34TPF33MJX6JEVS/hasInteraction/0/hasEvidence/0>;
+        martialis:interactionPlace  <https://martial.is/entity/01KYEZC87AX510ZSYXWYCWEPCJ> .
+
 <https://martial.is/entity/01M3YH7N5GD2870M50KSK8V8HJ>
         rdf:type                  martialis:TeacherAssertion;
         martialis:assertedStyle   <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9B>;
@@ -9916,8 +9929,8 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         void:classPartition   <https://martial.is/data.ttl#dataset/class/Organization>;
         void:classPartition   <https://martial.is/data.ttl#dataset/class/Event>;
         void:dataDump         <https://martial.is/data.ttl>;
-        void:entities         3133;
-        void:triples          174082;
+        void:entities         3141;
+        void:triples          174451;
         void:uriSpace         "https://martial.is/entity/";
         void:vocabulary       <http://purl.org/ontology/bibo/>;
         void:vocabulary       prov:;
@@ -11581,6 +11594,12 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/JPN>;
         schema:name            "Kanazawa";
         schema:sameAs          <http://www.wikidata.org/entity/Q16874603> .
+
+<https://martial.is/entity/01M8MKSK6Z7PWY9FMSKY56JWNJ/hasContributor/0>
+        rdf:type                   martialis:Contributor;
+        schema:familyName          "Encarnacao";
+        schema:givenName           "Jack";
+        martialis:contributorRole  "author" .
 
 <https://martial.is/entity/01KJJAWN29MA64W22606R3WD6K/birthEvent/birthPlace>
         rdf:type               martialis:GeoRef;
@@ -13286,7 +13305,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         prov:wasAttributedTo           <https://martial.is/agent/FSM>;
         martialis:assessedBy           <https://martial.is/agent/FSM>;
         martialis:confidenceLevel      conflevel:probable;
-        martialis:confidenceRationale  "His dojo bio says instructor since 2010. The dojo history makes Gary Freeman head instructor from Frank Emi's death in 2010 to his own in December 2023, so the end year is a guess. Morotti says he has headed the dojo since 2010 (VoyageLA, 2026), possibly as head coach." .
+        martialis:confidenceRationale  "Dojo bio says instructor since 2010, and dojo history makes Gary Freeman head instructor from Emi's death in 2010 to his own in December 2023, so the end year is currently an informed guess... P. Morotti says he has headed the dojo since 2010 (VoyageLA, 2026), possibly as head coach." .
 
 <https://martial.is/entity/01M5JVVMHMSYXCRC343E3TV3EK/hasEvidence/1>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -14772,6 +14791,30 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         martialis:informationType  infotype:secondary;
         martialis:quotation        "Yasuichi Matsumoto (1918–1996)";
         martialis:supports         true .
+
+<https://martial.is/entity/01M8MKSK6Z0SH3M5C84HS3N3DX>
+        rdf:type                       martialis:Person;
+        schema:alternateName           "ビル・ロビンソン"@ja;
+        schema:birthPlace              <https://martial.is/entity/01M8MKSK6Z0SH3M5C84HS3N3DX/birthEvent/birthPlace>;
+        schema:deathDate               "2014-03-03";
+        schema:deathPlace              <https://martial.is/entity/01M8MKSK6Z0SH3M5C84HS3N3DX/deathEvent/deathPlace>;
+        schema:description             "English catch-wrestler and professional wrestler, British national wrestling champion in 1957 and later coached catch wrestling in Japan, at UWF International and the UWF Snake Pit in Tokyo, and also in the United States."@en;
+        schema:keywords                "catch-wrestling";
+        schema:keywords                "coach";
+        schema:keywords                "pro-wrestling";
+        schema:keywords                "snake-pit";
+        schema:name                    "Billy Robinson"@en;
+        schema:nationality             <https://martial.is/entity/01M8MKSK6Z0SH3M5C84HS3N3DX/nationality/0>;
+        schema:sameAs                  <http://www.wikidata.org/entity/Q4913250>;
+        martialis:birthEvent           <https://martial.is/entity/01M8MKSK6Z0SH3M5C84HS3N3DX/birthEvent>;
+        martialis:deathEvent           <https://martial.is/entity/01M8MKSK6Z0SH3M5C84HS3N3DX/deathEvent>;
+        martialis:hasEvidence          <https://martial.is/entity/01M8MKSK6Z0SH3M5C84HS3N3DX/hasEvidence/0>;
+        martialis:hasEvidence          <https://martial.is/entity/01M8MKSK6Z0SH3M5C84HS3N3DX/hasEvidence/1>;
+        martialis:hasTeacherAssertion  <https://martial.is/entity/01M8MKSK6ZM34TPF33MJX6JEVS>;
+        martialis:primaryImage         <https://martial.is/entity/01M8MKSK6Z0SH3M5C84HS3N3DX/image>;
+        martialis:teaches              <https://martial.is/entity/01M8MKSK6Z2PB4Y27NCNGGC0V1>;
+        martialis:trainedAt            <https://martial.is/entity/01KYEZC87AX510ZSYXWYCWEPCJ>;
+        martialis:wasTaughtBy          <https://martial.is/entity/01KYEZC879D48ZHB2QX45XRS35> .
 
 <https://martial.is/entity/01M4R9845WFEYWMMYBCTA3AYT3/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -18542,6 +18585,14 @@ void:class  rdf:type  owl:ObjectProperty .
         martialis:hasInteraction  <https://martial.is/entity/01M5HP2J2C36FJKC29CMYJ7MY7/hasInteraction/0>;
         martialis:role            <https://w3id.org/martialis/vocab/teacher-role/student>;
         martialis:teacher         <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1S1> .
+
+<https://martial.is/entity/01M8MKSK6Z0SH3M5C84HS3N3DX/deathEvent/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8MKSK6Z7PWY9FMSKY56JWNJ>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Billy Robinson died in his sleep on March 3";
+        martialis:supports         true .
 
 <https://martial.is/entity/01M00NPBTP54749WW3KHS1M0HY/hasEvidence/3>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -33964,6 +34015,16 @@ void:classPartition  rdf:type  owl:ObjectProperty .
         rdf:type     martialis:Publisher;
         schema:name  "Wikimedia Foundation" .
 
+<https://martial.is/entity/01M8MKSK6Z2PB4Y27NCNGGC0V1/birthEvent/hasEvidence/0>
+        rdf:type                      martialis:SourceAssertionRelation;
+        martialis:basedOnSource       <https://martial.is/entity/01M6C13E8N9XJPMGPK31D6W0CX>;
+        martialis:evidenceType        <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType     infotype:secondary;
+        martialis:quotation           "Born: 7/14/69";
+        martialis:sourceLocation      "373";
+        martialis:sourceLocatorLabel  "page";
+        martialis:supports            true .
+
 <https://martial.is/entity/01M5JG4Y2593DAA50HFR1Y326S>
         rdf:type                        martialis:Source;
         schema:archivedAt               <https://fr.wikipedia.org/w/index.php?title=Charles_Lecour&oldid=230054700>;
@@ -34658,6 +34719,11 @@ void:classPartition  rdf:type  owl:ObjectProperty .
         martialis:informationType  infotype:secondary;
         martialis:quotation        "(摩文仁 賢和, Mabuni Kenwa; 14 November 1889 - 23 May 1952)";
         martialis:supports         true .
+
+<https://martial.is/entity/01M8MKSK6Z0SH3M5C84HS3N3DX/image>
+        rdf:type                    martialis:Photo;
+        schema:contentUrl           <https://upload.wikimedia.org/wikipedia/commons/6/6d/Billy_Robinson_-_Wrestling_programme_NWA_267_1976_magazine.jpg>;
+        martialis:imageAttribution  <https://martial.is/entity/01M8MKSK6Z0SH3M5C84HS3N3DX/image/imageAttribution> .
 
 <https://martial.is/entity/01M5JSGG50HJCMXAZY7SMNZRTQ/hasInteraction/0/hasEvidence/1>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -44129,6 +44195,14 @@ dcat:downloadURL  rdf:type  owl:ObjectProperty .
         martialis:sourceLocatorLabel  "page";
         martialis:supports            true .
 
+<https://martial.is/entity/01M8MKSK6ZYWS27D4631VMGPRC/hasInteraction/0/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8MKSK6Z15AKNCM35HKPXBT0>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Sakuraba was a ranked amateur wrestler who’d been trained in the art of catch wrestling by the fabled Billy Robinson";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M84FERQJES5TKR3EAXK7KDZ9/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01M84FERQJCF80P4TP1BDC6W1Z>;
@@ -45996,6 +46070,26 @@ void:Dataset  rdf:type  owl:Class .
         martialis:hasEvidence   <https://martial.is/entity/01KYYP8SJVQZKV315BK2M8597R/foundedEvent/hasEvidence/1>;
         martialis:hasEvidence   <https://martial.is/entity/01KYYP8SJVQZKV315BK2M8597R/foundedEvent/hasEvidence/0>;
         martialis:latestYear    1978 .
+
+<https://martial.is/entity/01M8MKSK6Z15AKNCM35HKPXBT0>
+        rdf:type                        martialis:Source;
+        schema:archivedAt               <https://web.archive.org/web/20260721191309/https://www.ufc.com/news/sakuraba-tabbed-join-ufc-hall-fame-2017>;
+        schema:datePublished            "2017-06-03";
+        schema:description              "UFC.com announcement of Kazushi Sakuraba's induction into the UFC Hall of Fame as a Pioneer Era inductee, with a short career summary. The ufc.com address now redirects to the same article on ufcespanol.com."@en;
+        schema:inLanguage               "en";
+        schema:keywords                 "ufc";
+        schema:keywords                 "mma";
+        schema:name                     "Sakuraba tabbed to join UFC Hall of Fame in 2017";
+        schema:publisher                <https://martial.is/entity/01M8MKSK6Z15AKNCM35HKPXBT0/publisher>;
+        schema:url                      <https://www.ufc.com/news/sakuraba-tabbed-join-ufc-hall-fame-2017>;
+        martialis:accessed              "2026-11-29";
+        martialis:archiveDate           "2026-07-21";
+        martialis:earliestYear          2017;
+        martialis:hasContributor        <https://martial.is/entity/01M8MKSK6Z15AKNCM35HKPXBT0/hasContributor/0>;
+        martialis:latestYear            2017;
+        martialis:sourceClassification  srcclass:authored;
+        martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/news>;
+        martialis:sourceType            "article" .
 
 <https://martial.is/entity/01M34JZ4B35GG3BPMHTZYX11XP>
         rdf:type                        martialis:Source;
@@ -56902,6 +56996,14 @@ void:entities  rdf:type  owl:DatatypeProperty .
         martialis:confidenceLevel      conflevel:probable;
         martialis:confidenceRationale  "Single kenshi247 article." .
 
+<https://martial.is/entity/01M8MKSK6ZM34TPF33MJX6JEVS/hasInteraction/0/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8MKSK6ZADHYXJBAQRDN7CH9>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Billy was then introduced to a long time friend of his father, Billy Riley. Young Billy began the gruelling task of learning catch as catch can under the tutorship of Riley";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M5HMNG4QHWWA645WHHT20ZVX/nationality/0>
         rdf:type               martialis:NationalityEntry;
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/BRA>;
@@ -57671,6 +57773,16 @@ void:entities  rdf:type  owl:DatatypeProperty .
         martialis:assessedBy           <https://martial.is/agent/FSM>;
         martialis:confidenceLevel      conflevel:probable;
         martialis:confidenceRationale  "Single source." .
+
+<https://martial.is/entity/01M8MKSK6ZM34TPF33MJX6JEVS/hasInteraction/0/hasEvidence/3>
+        rdf:type                      martialis:SourceAssertionRelation;
+        martialis:basedOnSource       <https://martial.is/entity/01M8MKSK6Z8W810GKQ90FG2NPZ>;
+        martialis:evidenceType        <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType     infotype:secondary;
+        martialis:quotation           "亡き師のライレーからの言葉を彼は繰り返す。";
+        martialis:sourceLocation      "2";
+        martialis:sourceLocatorLabel  "page";
+        martialis:supports            true .
 
 <https://martial.is/entity/01M0DCY9PE84GGVJWAAB906KQR>
         rdf:type                        martialis:Source;
@@ -58841,6 +58953,12 @@ void:entities  rdf:type  owl:DatatypeProperty .
 <https://martial.is/entity/01M8EWHQFPRYQ4Q6SA5VYBEFFV/publisher>
         rdf:type     martialis:Publisher;
         schema:name  "Judo Ltd" .
+
+<https://martial.is/entity/01M8MKSK6Z15AKNCM35HKPXBT0/hasContributor/0>
+        rdf:type                   martialis:Contributor;
+        schema:familyName          "Evans";
+        schema:givenName           "Ant";
+        martialis:contributorRole  "author" .
 
 <https://martial.is/entity/01KZQ7BS7KEK0VTFM54EWE64TQ/image/imageAttribution>
         rdf:type                   martialis:Attribution;
@@ -70023,6 +70141,14 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/JPN>;
         schema:sameAs          <http://www.wikidata.org/entity/Q17> .
 
+<https://martial.is/entity/01M8MKSK6Z0SH3M5C84HS3N3DX/birthEvent/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8MKSK6ZB2H0VK6S6GQF7JXZ>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Robinson was born on September 18, 1939, in Manchester, England.";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M5KQTRGXAZNMP4NQ4M6FC0Y1/image/imageAttribution>
         rdf:type                   martialis:Attribution;
         schema:citation            "Leslie Ward, Wikimedia Commons";
@@ -73330,6 +73456,13 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:earliestYear  1897;
         martialis:hasEvidence   <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1SM/deathEvent/hasEvidence/0>;
         martialis:latestYear    1897 .
+
+<https://martial.is/entity/01M8MKSK6Z0SH3M5C84HS3N3DX/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8MKSK6ZB2H0VK6S6GQF7JXZ>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:supports         true .
 
 <https://martial.is/entity/01M5HNE76PTEMTP9FP582GC60R/hasConfidence>
         rdf:type                       martialis:Confidence;
@@ -78297,6 +78430,22 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         prov:wasDerivedFrom    <https://martial.is/entity/01M5JSGG50DGJAP2ZGAH7HKD5W>;
         martialis:hasEvidence  <https://martial.is/entity/01M5JSGG50SRMBZRBAF9JM6FMR/hasInteraction/0/hasEvidence/0> .
 
+<https://martial.is/entity/01M8MKSK6ZADHYXJBAQRDN7CH9>
+        rdf:type                        martialis:Source;
+        schema:archivedAt               <https://web.archive.org/web/20261129213944/https://wrestlingheritage.co.uk/billy-robinson/>;
+        schema:description              "Biographical article on Billy Robinson from a British professional wrestling history site: amateur start at the Manchester YMCA, training at Billy Riley's Wigan gymnasium, and his British championship matches."@en;
+        schema:inLanguage               "en";
+        schema:keywords                 "catch-wrestling";
+        schema:keywords                 "pro-wrestling";
+        schema:name                     "Billy Robinson";
+        schema:publisher                <https://martial.is/entity/01M8MKSK6ZADHYXJBAQRDN7CH9/publisher>;
+        schema:url                      <https://wrestlingheritage.co.uk/billy-robinson/>;
+        martialis:accessed              "2026-11-29";
+        martialis:archiveDate           "2026-11-29";
+        martialis:sourceClassification  srcclass:authored;
+        martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/biography>;
+        martialis:sourceType            "webpage" .
+
 <https://martial.is/entity/01M7TD2BTKJJ2GGAE0P4YD180N/birthEvent/hasEvidence/1>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01M7TD2BTKD126JAB143XK9KFV>;
@@ -79090,6 +79239,29 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
 <https://martial.is/entity/01M0DAPE2TQH2MRBECJBV2VK35/publisher>
         rdf:type     martialis:Publisher;
         schema:name  "Wikimedia Foundation" .
+
+<https://martial.is/entity/01M8MKSK6Z7PWY9FMSKY56JWNJ>
+        rdf:type                        martialis:Source;
+        schema:archivedAt               <https://web.archive.org/web/20260101192022/https://www.sherdog.com/news/articles/Sherdog-Rewind-An-Interview-with-Billy-Robinson-66305>;
+        schema:datePublished            "2014-04-08";
+        schema:description              "Transcript of a July 2012 Sherdog Radio Network \"Rewind\" interview with Billy Robinson, published after his death, on Billy Riley's Snake Pit in Wigan, catch wrestling, and his years coaching in the UWFi camp, including Kazushi Sakuraba and Kiyoshi Tamura."@en;
+        schema:inLanguage               "en";
+        schema:keywords                 "interview";
+        schema:keywords                 "catch-wrestling";
+        schema:keywords                 "mma";
+        schema:name                     "Sherdog Rewind: An Interview with Billy Robinson";
+        schema:publisher                <https://martial.is/entity/01M8MKSK6Z7PWY9FMSKY56JWNJ/publisher>;
+        schema:url                      <https://www.sherdog.com/news/articles/Sherdog-Rewind-An-Interview-with-Billy-Robinson-66305>;
+        martialis:accessed              "2026-11-29";
+        martialis:archiveDate           "2026-01-01";
+        martialis:earliestYear          2014;
+        martialis:hasContributor        <https://martial.is/entity/01M8MKSK6Z7PWY9FMSKY56JWNJ/hasContributor/0>;
+        martialis:latestYear            2014;
+        martialis:partOf                <https://martial.is/entity/01M6EHHZQ675FXET28EK19H4A8>;
+        martialis:peerReview            <https://w3id.org/martialis/vocab/peer-review/not_peer_reviewed>;
+        martialis:sourceClassification  srcclass:original;
+        martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/interview>;
+        martialis:sourceType            "interview" .
 
 <https://martial.is/entity/01M6BQSYG60V0EXN023NGJQX90/logo>
         rdf:type                    martialis:Photo;
@@ -81109,6 +81281,11 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:informationType  infotype:secondary;
         martialis:quotation        "(Korean: 황기; Hanja: 黄琦; Hwang Gi; November 9, 1914 – July 14, 2002)";
         martialis:supports         true .
+
+<https://martial.is/entity/01M8MKSK6Z0SH3M5C84HS3N3DX/nationality/0>
+        rdf:type               martialis:NationalityEntry;
+        schema:addressCountry  <http://publications.europa.eu/resource/authority/country/GBR>;
+        schema:sameAs          <http://www.wikidata.org/entity/Q145> .
 
 <https://martial.is/entity/01M3YH7N5G6PMSY8TG7HWVAKH6/hasInteraction/0>
         rdf:type                     martialis:TeacherInteraction;
@@ -89241,6 +89418,11 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         schema:contentUrl           <https://archive.org/download/draeger/draeger.jpg>;
         martialis:imageAttribution  <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1SF/image/imageAttribution> .
 
+<https://martial.is/entity/01M8MKSK6Z2PB4Y27NCNGGC0V1/image>
+        rdf:type                    martialis:Photo;
+        schema:contentUrl           <https://upload.wikimedia.org/wikipedia/commons/4/45/Kazushi_Sakuraba_2015.jpg>;
+        martialis:imageAttribution  <https://martial.is/entity/01M8MKSK6Z2PB4Y27NCNGGC0V1/image/imageAttribution> .
+
 <https://martial.is/entity/01M5H43V0TQ5QQR5V65B8D6N9F/hasConfidence>
         rdf:type                       martialis:Confidence;
         prov:wasAttributedTo           <https://martial.is/agent/FSM>;
@@ -92333,6 +92515,11 @@ void:dataDump  rdf:type  owl:ObjectProperty .
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/NLD>;
         schema:sameAs          <http://www.wikidata.org/entity/Q55> .
 
+<https://martial.is/entity/01M8MKSK6Z2PB4Y27NCNGGC0V1/nationality/0>
+        rdf:type               martialis:NationalityEntry;
+        schema:addressCountry  <http://publications.europa.eu/resource/authority/country/JPN>;
+        schema:sameAs          <http://www.wikidata.org/entity/Q17> .
+
 <https://martial.is/entity/01KZBJ73N38EN6MTDDQC8F0J2X/foundedEvent>
         rdf:type                martialis:FoundingEvent;
         prov:wasDerivedFrom     <https://martial.is/entity/01KZBJ73N3V32BTJ70G8AZ4TQK>;
@@ -93631,6 +93818,10 @@ void:dataDump  rdf:type  owl:ObjectProperty .
         martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
         martialis:informationType  infotype:secondary;
         martialis:supports         true .
+
+<https://martial.is/entity/01M8MKSK6ZTHR0M6ZQBKBXAKW7/publisher>
+        rdf:type     martialis:Publisher;
+        schema:name  "Scientific Wrestling" .
 
 <https://martial.is/entity/01M7FFK0TPFHQD412B8WB5PF5W/hasContributor/0>
         rdf:type                     martialis:Contributor;
@@ -97939,6 +98130,14 @@ void:dataDump  rdf:type  owl:ObjectProperty .
         schema:address   "6, 大角咀海泓道, Tai Kok Tsui, Kowloon, Hong Kong";
         schema:location  <https://martial.is/entity/01KYMEA0X5BZ7HGQP7N96B7XB3/hasSite/0/location> .
 
+<https://martial.is/entity/01M8MKSK6ZYWS27D4631VMGPRC/hasInteraction/0/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8MKSK6Z7PWY9FMSKY56JWNJ>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:primary;
+        martialis:quotation        "How would you rank Sakuraba among guys you trained? Robinson: One of the best. [...] So his basics, by the time I got hold of him, his basics were great, and I didn’t have to spend time on the basics with him.";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M6A2A5YYQ1AQ8EXTBEF1SQAD/instructorPeriod>
         rdf:type             martialis:TimeInterval;
         martialis:endYear    1955;
@@ -99143,6 +99342,24 @@ void:dataDump  rdf:type  owl:ObjectProperty .
         schema:familyName          "Takahashi";
         schema:givenName           "Yuko";
         martialis:contributorRole  "editor" .
+
+<https://martial.is/entity/01M8MKSK6Z8W810GKQ90FG2NPZ>
+        rdf:type                        martialis:Source;
+        schema:datePublished            "2006-05-25";
+        schema:description              "Two-page feature, based on an interview, on Billy Robinson as head coach of UWF Snake Pit Japan in Kōenji, Tokyo, with Miyato Yūkō: his profile, his start at Billy Riley's gym at fifteen, and his teaching."@en;
+        schema:inLanguage               "ja";
+        schema:keywords                 "interview";
+        schema:keywords                 "catch-wrestling";
+        schema:name                     "「人間風車」で知られた元プロレスラー ビル･ロビンソン＆宮戸優光";
+        schema:publisher                <https://martial.is/entity/01M8MKSK6Z8W810GKQ90FG2NPZ/publisher>;
+        schema:url                      <https://www.suginamigaku.org/docs/007_bill%20robinson.pdf>;
+        martialis:accessed              "2026-11-29";
+        martialis:earliestYear          2006;
+        martialis:hasContributor        <https://martial.is/entity/01M8MKSK6Z8W810GKQ90FG2NPZ/hasContributor/0>;
+        martialis:latestYear            2006;
+        martialis:sourceClassification  srcclass:authored;
+        martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/interview>;
+        martialis:sourceType            "article" .
 
 <https://martial.is/entity/01KYPR30B0C068BEA1FY08VTE0/nationality/0>
         rdf:type               martialis:NationalityEntry;
@@ -100497,6 +100714,18 @@ void:dataDump  rdf:type  owl:ObjectProperty .
         martialis:confidenceLevel      conflevel:confirmed;
         martialis:confidenceRationale  "Two independent sources (Le Soleil; Snowden and Shields)." .
 
+<https://martial.is/entity/01M8MKSK6ZYWS27D4631VMGPRC/hasInteraction/0>
+        rdf:type               martialis:TeacherInteraction;
+        prov:hadPrimarySource  <https://martial.is/entity/01M8MKSK6Z7PWY9FMSKY56JWNJ>;
+        prov:wasDerivedFrom    <https://martial.is/entity/01M8MKSK6Z15AKNCM35HKPXBT0>;
+        prov:wasDerivedFrom    <https://martial.is/entity/01M8MKSK6Z7PWY9FMSKY56JWNJ>;
+        prov:wasDerivedFrom    <https://martial.is/entity/01M6C13E8N9XJPMGPK31D6W0CX>;
+        prov:wasDerivedFrom    <https://martial.is/entity/01M8MKSK6ZTHR0M6ZQBKBXAKW7>;
+        martialis:hasEvidence  <https://martial.is/entity/01M8MKSK6ZYWS27D4631VMGPRC/hasInteraction/0/hasEvidence/1>;
+        martialis:hasEvidence  <https://martial.is/entity/01M8MKSK6ZYWS27D4631VMGPRC/hasInteraction/0/hasEvidence/0>;
+        martialis:hasEvidence  <https://martial.is/entity/01M8MKSK6ZYWS27D4631VMGPRC/hasInteraction/0/hasEvidence/3>;
+        martialis:hasEvidence  <https://martial.is/entity/01M8MKSK6ZYWS27D4631VMGPRC/hasInteraction/0/hasEvidence/2> .
+
 <https://martial.is/entity/01M6BGKGNV03B60NFGWWX81QM5>
         rdf:type                  martialis:TraditionOnlyAssertion;
         rdf:type                  martialis:TeacherAssertion;
@@ -101443,6 +101672,10 @@ void:dataDump  rdf:type  owl:ObjectProperty .
         martialis:hasEvidence        <https://martial.is/entity/01M3YH7N5F90BQSNY7JHDTD0S6/hasEvidence/0>;
         martialis:participant        <https://martial.is/entity/01M37J0JPXCNWW17Q73ZA2TAPC>;
         martialis:participationRole  <https://w3id.org/martialis/vocab/event-role/competitor> .
+
+<https://martial.is/entity/01M8MKSK6ZADHYXJBAQRDN7CH9/publisher>
+        rdf:type     martialis:Publisher;
+        schema:name  "Wrestling Heritage" .
 
 <https://martial.is/entity/01KYFXCETRD92QSRTMDFPK7VTG/hasEvidence/4>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -102920,6 +103153,14 @@ void:dataDump  rdf:type  owl:ObjectProperty .
         martialis:quotation        "A total of ten techniques were eventually adapted for the kenjutsu kata from the Jikishin Kage-ryū, Kurama-ryū, Hozan-ryū, Tatsumi-ryū, Hokushin Ittō-ryū, Asayama Ichiden-ryū, Jigen-ryū, Shintō Munen-ryū, Yagyū-ryū, and Kyōshin Meichi-ryū.";
         martialis:supports         true .
 
+<https://martial.is/entity/01M8MKSK6ZM34TPF33MJX6JEVS/hasInteraction/0/hasEvidence/2>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8MKSK6ZB2H0VK6S6GQF7JXZ>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Robinson later attended Billy Riley’s “Snake Pit,” one of the most respected catch wrestling schools in the world, where he would spend approximately eight years learning under Riley.";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M3YH7N5GZDPE4B6CZ5HKM2YF/hasConfidence>
         rdf:type                       martialis:Confidence;
         prov:wasAttributedTo           <https://martial.is/agent/FSM>;
@@ -103303,6 +103544,10 @@ void:dataDump  rdf:type  owl:ObjectProperty .
         martialis:quotation        "Meanwhile a Shotokan stylist named Tsuneyoshi Tanaka (not related to another Shotokan teacher named Yasutaka Tanaka) turned to Kyokushin Kai karate. At first he learned from books but later he went to Japan to study with Mas Oyama.";
         martialis:supports         true .
 
+<https://martial.is/entity/01M8MKSK6ZB2H0VK6S6GQF7JXZ/publisher>
+        rdf:type     martialis:Publisher;
+        schema:name  "Sherdog" .
+
 <https://martial.is/entity/01M5H43V0TVKXWKRMCRZWCYMYQ/deathEvent/hasEvidence/0>
         rdf:type                      martialis:SourceAssertionRelation;
         martialis:basedOnSource       <https://martial.is/entity/01M5G930MN1VM84DEZNGEZP48E>;
@@ -103493,7 +103738,7 @@ void:dataDump  rdf:type  owl:ObjectProperty .
 
 <https://martial.is/data.ttl#dataset/class/Person>
         void:class     martialis:Person;
-        void:entities  1067 .
+        void:entities  1069 .
 
 <https://martial.is/entity/01M5HMRGB7WN9HHYCGJYQZPTAB/hasEvidence/1>
         rdf:type                      martialis:SourceAssertionRelation;
@@ -117003,6 +117248,13 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         rdf:type     martialis:Publisher;
         schema:name  "Wikimedia Foundation" .
 
+<https://martial.is/entity/01M8MKSK6ZYWS27D4631VMGPRC/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:confirmed;
+        martialis:confidenceRationale  "Robinson names Sakuraba among those he trained in the Sherdog interview. UFC.com (Evans 2017), Scientific Wrestling (Shannon) and Snowden and Shields each state that Sakuraba learned catch wrestling under Robinson in the UWFi." .
+
 <https://martial.is/entity/01KYD5XMNMNAG3CPC17GKACPW0/hasEvidence/4>
         rdf:type                   martialis:SourceAssertionRelation;
         schema:citation            "Maeda (2022) - Like Water: A Cultural History of Bruce Lee";
@@ -117423,6 +117675,28 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         martialis:assessedBy           <https://martial.is/agent/FSM>;
         martialis:confidenceLevel      conflevel:probable;
         martialis:confidenceRationale  "Founded his own Aikido system called Tomiki-Ryu/Shodokan Aikido, which he taught from 1960." .
+
+<https://martial.is/entity/01M8MKSK6ZB2H0VK6S6GQF7JXZ>
+        rdf:type                        martialis:Source;
+        schema:archivedAt               <https://web.archive.org/web/20250831022133/https://www.sherdog.com/news/news/Catch-Wrestling-Legend-Billy-Robinson-Dead-at-74-64547>;
+        schema:datePublished            "2014-03-03";
+        schema:description              "Obituary of Billy Robinson: birth in Manchester, amateur titles, years at Billy Riley's Snake Pit, career in the United States and Japan, and his last years teaching in Little Rock, Arkansas."@en;
+        schema:inLanguage               "en";
+        schema:keywords                 "catch-wrestling";
+        schema:keywords                 "obituary";
+        schema:name                     "Catch Wrestling Legend Billy Robinson Dead at 74";
+        schema:publisher                <https://martial.is/entity/01M8MKSK6ZB2H0VK6S6GQF7JXZ/publisher>;
+        schema:url                      <https://www.sherdog.com/news/news/Catch-Wrestling-Legend-Billy-Robinson-Dead-at-74-64547>;
+        martialis:accessed              "2026-11-29";
+        martialis:archiveDate           "2025-08-31";
+        martialis:earliestYear          2014;
+        martialis:hasContributor        <https://martial.is/entity/01M8MKSK6ZB2H0VK6S6GQF7JXZ/hasContributor/0>;
+        martialis:latestYear            2014;
+        martialis:partOf                <https://martial.is/entity/01M6EHHZQ675FXET28EK19H4A8>;
+        martialis:peerReview            <https://w3id.org/martialis/vocab/peer-review/not_peer_reviewed>;
+        martialis:sourceClassification  srcclass:authored;
+        martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/obituary>;
+        martialis:sourceType            "article" .
 
 <https://martial.is/entity/01M61T316B391PK0TAQGHA2NW2/deathEvent>
         rdf:type                martialis:DeathEvent;
@@ -119068,6 +119342,12 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         martialis:informationType  infotype:secondary;
         martialis:quotation        "4e dan de kendo, 3e dan de judo, 3e dan d'iaidō, 2e dan d'aïkido";
         martialis:supports         true .
+
+<https://martial.is/entity/01M8MKSK6Z2PB4Y27NCNGGC0V1/image/imageAttribution>
+        rdf:type                   martialis:Attribution;
+        schema:citation            "ゾーヒョー, CC BY-SA 4.0, Wikimedia Commons";
+        schema:url                 <https://commons.wikimedia.org/wiki/File:Kazushi_Sakuraba_2015.jpg>;
+        martialis:informationType  infotype:secondary .
 
 <https://martial.is/entity/01M36K93Y5JKRWKPRAGBTPJY9V>
         rdf:type                martialis:Person;
@@ -121889,6 +122169,16 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         schema:citation  "Fight Commentary Breakdowns, YouTube";
         schema:url       <https://www.youtube.com/watch?v=TFFGo14oSxg> .
 
+<https://martial.is/entity/01M8MKSK6ZYWS27D4631VMGPRC/hasInteraction/0/hasEvidence/3>
+        rdf:type                      martialis:SourceAssertionRelation;
+        martialis:basedOnSource       <https://martial.is/entity/01M6C13E8N9XJPMGPK31D6W0CX>;
+        martialis:evidenceType        <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType     infotype:secondary;
+        martialis:quotation           "the catch wrestling he studied under the legendary Billy Robinson in his uwfi days";
+        martialis:sourceLocation      "374";
+        martialis:sourceLocatorLabel  "page";
+        martialis:supports            true .
+
 <https://martial.is/entity/01M5JGQAC766RGJ98YE2VYDNB0/hasEvidence/1>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01M5JGQAC70J4S7D09CDXF0V2E>;
@@ -122299,6 +122589,12 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         martialis:informationType  infotype:secondary;
         martialis:quotation        "明治30年（1897年）、大日本武徳会から精錬証を授与される。";
         martialis:supports         true .
+
+<https://martial.is/entity/01M8MKSK6Z0SH3M5C84HS3N3DX/image/imageAttribution>
+        rdf:type                   martialis:Attribution;
+        schema:citation            "Wrestling programme NWA 267 (1976), public domain, Wikimedia Commons";
+        schema:url                 <https://commons.wikimedia.org/wiki/File:Billy_Robinson_-_Wrestling_programme_NWA_267_1976_magazine.jpg>;
+        martialis:informationType  infotype:secondary .
 
 <https://martial.is/entity/01M3YH7N5G6EPJ958EHRB5ZQ23>
         rdf:type                 martialis:RankAssertion;
@@ -122768,6 +123064,16 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         rdf:type               martialis:NationalityEntry;
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/CHN>;
         schema:sameAs          <http://www.wikidata.org/entity/Q148> .
+
+<https://martial.is/entity/01M8MKSK6Z0SH3M5C84HS3N3DX/birthEvent/hasEvidence/1>
+        rdf:type                      martialis:SourceAssertionRelation;
+        martialis:basedOnSource       <https://martial.is/entity/01M8MKSK6Z8W810GKQ90FG2NPZ>;
+        martialis:evidenceType        <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType     infotype:secondary;
+        martialis:quotation           "プロフィール：1938年生まれ。67歳。";
+        martialis:sourceLocation      "1";
+        martialis:sourceLocatorLabel  "page";
+        martialis:supports            true .
 
 <https://martial.is/entity/01KJJAWN29MA64W22606R3WD81/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -130481,6 +130787,10 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         martialis:quotation        "This became reality in 1935, when the Butokukai awarded Konishi Soke the title (\"shogo\") of Karate-do Kyōshi";
         martialis:supports         true .
 
+<https://martial.is/entity/01M8MKSK6Z15AKNCM35HKPXBT0/publisher>
+        rdf:type     martialis:Publisher;
+        schema:name  "UFC" .
+
 <https://martial.is/entity/01M5KV9GA72J3YA53WBYS98TY6>
         rdf:type                        martialis:Source;
         schema:alternateName            "Lillian Dove-Willcox";
@@ -133731,6 +134041,13 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/biography>;
         martialis:sourceType            "entry-encyclopedia" .
 
+<https://martial.is/entity/01M8MKSK6Z0SH3M5C84HS3N3DX/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8MKSK6ZADHYXJBAQRDN7CH9>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:supports         true .
+
 <https://martial.is/entity/01M3YH7N5GQ4B4P144F00213N7>
         rdf:type                  martialis:TeacherAssertion;
         martialis:assertedStyle   <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9B>;
@@ -135998,6 +136315,24 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:informationType  infotype:primary;
         martialis:supports         true .
 
+<https://martial.is/entity/01M8MKSK6Z2PB4Y27NCNGGC0V1>
+        rdf:type                       martialis:Person;
+        schema:alternateName           "Kazushi Sakuraba"@en;
+        schema:birthDate               "1969-07-14";
+        schema:description             "Japanese professional wrestler and mixed martial artist. He won the heavyweight tournament at UFC Japan in 1997 and became the top draw of Pride. He was also known as \"The Gracie Hunter\" for his wins over members of the Gracie family."@en;
+        schema:keywords                "catch-wrestling";
+        schema:keywords                "pro-wrestling";
+        schema:keywords                "mma";
+        schema:name                    "桜庭和志"@ja;
+        schema:name                    "Sakuraba Kazushi"@ja-Latn;
+        schema:nationality             <https://martial.is/entity/01M8MKSK6Z2PB4Y27NCNGGC0V1/nationality/0>;
+        schema:sameAs                  <http://www.wikidata.org/entity/Q1154771>;
+        martialis:birthEvent           <https://martial.is/entity/01M8MKSK6Z2PB4Y27NCNGGC0V1/birthEvent>;
+        martialis:hasEvidence          <https://martial.is/entity/01M8MKSK6Z2PB4Y27NCNGGC0V1/hasEvidence/0>;
+        martialis:hasTeacherAssertion  <https://martial.is/entity/01M8MKSK6ZYWS27D4631VMGPRC>;
+        martialis:primaryImage         <https://martial.is/entity/01M8MKSK6Z2PB4Y27NCNGGC0V1/image>;
+        martialis:wasTaughtBy          <https://martial.is/entity/01M8MKSK6Z0SH3M5C84HS3N3DX> .
+
 <https://martial.is/entity/01KZW2JNB8HZM2V4KCRPSF9X6Z/birthEvent>
         rdf:type                martialis:BirthEvent;
         prov:wasDerivedFrom     <https://martial.is/entity/01KZW2NHP2H7W72WMCVFAWXKD2>;
@@ -136208,7 +136543,7 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
 
 <https://martial.is/data.ttl#dataset/class/Source>
         void:class     martialis:Source;
-        void:entities  1599 .
+        void:entities  1605 .
 
 <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1SC/nationality/0>
         rdf:type               martialis:NationalityEntry;
@@ -151391,6 +151726,12 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:informationType  infotype:secondary;
         martialis:supports         true .
 
+<https://martial.is/entity/01M8MKSK6ZB2H0VK6S6GQF7JXZ/hasContributor/0>
+        rdf:type                   martialis:Contributor;
+        schema:familyName          "Critchfield";
+        schema:givenName           "Tristen";
+        martialis:contributorRole  "author" .
+
 <https://martial.is/entity/01KZXXSB98G9EWV0HR390VXFX4>
         rdf:type                        martialis:Source;
         schema:archivedAt               <https://web.archive.org/web/20130927195911/http://www.judo-karatemechelen.be/historiek.html>;
@@ -156464,6 +156805,14 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:quotation        "The successful appointment of Prince Komatsu-no-Miya Akihito on May 28, 1895, as superintendent of the organization gave it the powerful legitimacy of imperial benefaction.";
         martialis:supports         true .
 
+<https://martial.is/entity/01M8MKSK6Z2PB4Y27NCNGGC0V1/birthEvent>
+        rdf:type                martialis:BirthEvent;
+        prov:wasDerivedFrom     <https://martial.is/entity/01M6C13E8N9XJPMGPK31D6W0CX>;
+        schema:startDate        "1969-07-14";
+        martialis:earliestYear  1969;
+        martialis:hasEvidence   <https://martial.is/entity/01M8MKSK6Z2PB4Y27NCNGGC0V1/birthEvent/hasEvidence/0>;
+        martialis:latestYear    1969 .
+
 <https://martial.is/entity/01M5JTMYPEF12BQ52S2YBSKGZ9/image/imageAttribution>
         rdf:type                   martialis:Attribution;
         schema:citation            "Diego Velázquez, Wikimedia Commons";
@@ -157700,6 +158049,14 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:earliestYear  1928;
         martialis:latestYear    1928 .
 
+<https://martial.is/entity/01M8MKSK6ZM34TPF33MJX6JEVS>
+        rdf:type                  martialis:TeacherAssertion;
+        martialis:assertedStyle   <https://martial.is/entity/01KYEWRMWERM1HW12W53HE9G4A>;
+        martialis:hasConfidence   <https://martial.is/entity/01M8MKSK6ZM34TPF33MJX6JEVS/hasConfidence>;
+        martialis:hasInteraction  <https://martial.is/entity/01M8MKSK6ZM34TPF33MJX6JEVS/hasInteraction/0>;
+        martialis:role            <https://w3id.org/martialis/vocab/teacher-role/student>;
+        martialis:teacher         <https://martial.is/entity/01KYEZC879D48ZHB2QX45XRS35> .
+
 <https://martial.is/entity/01M3YH7N5GWR59BM0VMQBTZN19/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01KZC19BDCMBAKPJV1WMSVN2FA>;
@@ -158221,6 +158578,7 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:hasTeacherAssertion  <https://martial.is/entity/01M3YH7N5GX080FQFME54YJ5DG>;
         martialis:primaryImage         <https://martial.is/entity/01KYEZC879D48ZHB2QX45XRS35/image>;
         martialis:taughtAt             <https://martial.is/entity/01KYEZC87AX510ZSYXWYCWEPCJ>;
+        martialis:teaches              <https://martial.is/entity/01M8MKSK6Z0SH3M5C84HS3N3DX>;
         martialis:teaches              <https://martial.is/entity/01KYDPMZ5JJKGQ5DDGFGM8FBJN>;
         martialis:wasTaughtBy          <https://martial.is/entity/01M1KJ1TY2A7WN2BYYW1AMQ1B3>;
         martialis:wasTaughtBy          <https://martial.is/entity/01M1KJ1TY26C6SAFAX7BRASZPK>;
@@ -166456,6 +166814,12 @@ dcat:Distribution  rdf:type  owl:Class .
         martialis:hasEvidence        <https://martial.is/entity/01M3YH7N5F179BFX0Z6R4G357T/hasInteraction/0/hasEvidence/0>;
         martialis:hasEvidence        <https://martial.is/entity/01M3YH7N5F179BFX0Z6R4G357T/hasInteraction/0/hasEvidence/1>;
         martialis:interactionPeriod  <https://martial.is/entity/01M3YH7N5F179BFX0Z6R4G357T/hasInteraction/0/interactionPeriod> .
+
+<https://martial.is/entity/01M8MKSK6Z0SH3M5C84HS3N3DX/birthEvent/birthPlace>
+        rdf:type               martialis:GeoRef;
+        schema:addressCountry  <http://publications.europa.eu/resource/authority/country/GBR>;
+        schema:name            "Manchester";
+        schema:sameAs          <http://www.wikidata.org/entity/Q18125> .
 
 <https://martial.is/entity/01M3YH7N5GN3Z1RCXRT52DNEBE/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -175461,6 +175825,12 @@ dcterms:RightsStatement
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/JPN>;
         schema:sameAs          <http://www.wikidata.org/entity/Q17> .
 
+<https://martial.is/entity/01M8MKSK6Z8W810GKQ90FG2NPZ/hasContributor/0>
+        rdf:type                   martialis:Contributor;
+        schema:familyName          "豊田";
+        schema:givenName           "のり子";
+        martialis:contributorRole  "author" .
+
 <https://martial.is/entity/01M5JPY6FN12XN53MHGVXKM5JE/hasEvidence/0>
         rdf:type                      martialis:SourceAssertionRelation;
         martialis:basedOnSource       <https://martial.is/entity/01M5G930MN1VM84DEZNGEZP48E>;
@@ -175984,6 +176354,14 @@ dcterms:RightsStatement
         rdf:type     martialis:Publisher;
         schema:name  "MEDSPORTPRESS" .
 
+<https://martial.is/entity/01M8MKSK6ZYWS27D4631VMGPRC>
+        rdf:type                  martialis:TeacherAssertion;
+        martialis:assertedStyle   <https://martial.is/entity/01KYEWRMWERM1HW12W53HE9G4A>;
+        martialis:hasConfidence   <https://martial.is/entity/01M8MKSK6ZYWS27D4631VMGPRC/hasConfidence>;
+        martialis:hasInteraction  <https://martial.is/entity/01M8MKSK6ZYWS27D4631VMGPRC/hasInteraction/0>;
+        martialis:role            <https://w3id.org/martialis/vocab/teacher-role/student>;
+        martialis:teacher         <https://martial.is/entity/01M8MKSK6Z0SH3M5C84HS3N3DX> .
+
 <https://martial.is/entity/01M3YH7N5GWZXSKS3HDR7D02SH/hasInteraction/0/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01KZ1Y9KD1XBW3W20VGE945NZK>;
@@ -176256,6 +176634,10 @@ dcterms:RightsStatement
         schema:location        <https://martial.is/entity/01KZDXQH2M13NARPG06PK203W4/foundedEvent/location>;
         martialis:founder      <https://martial.is/entity/01KZBWDNRGXRYQHHCB1BSY6R8W>;
         martialis:hasEvidence  <https://martial.is/entity/01KZDXQH2M13NARPG06PK203W4/foundedEvent/hasEvidence/0> .
+
+<https://martial.is/entity/01M8MKSK6Z7PWY9FMSKY56JWNJ/publisher>
+        rdf:type     martialis:Publisher;
+        schema:name  "Sherdog" .
 
 <https://martial.is/entity/01KZEFJ55DYXZHDHV1WXX6MGAX/birthEvent/hasEvidence/1>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -179405,6 +179787,17 @@ dcterms:RightsStatement
         martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
         martialis:informationType  infotype:primary;
         martialis:supports         true .
+
+<https://martial.is/entity/01M8MKSK6Z0SH3M5C84HS3N3DX/deathEvent>
+        rdf:type                martialis:DeathEvent;
+        prov:wasDerivedFrom     <https://martial.is/entity/01M8MKSK6Z7PWY9FMSKY56JWNJ>;
+        prov:wasDerivedFrom     <https://martial.is/entity/01M8MKSK6ZB2H0VK6S6GQF7JXZ>;
+        schema:location         <https://martial.is/entity/01M8MKSK6Z0SH3M5C84HS3N3DX/deathEvent/deathPlace>;
+        schema:startDate        "2014-03-03";
+        martialis:earliestYear  2014;
+        martialis:hasEvidence   <https://martial.is/entity/01M8MKSK6Z0SH3M5C84HS3N3DX/deathEvent/hasEvidence/0>;
+        martialis:hasEvidence   <https://martial.is/entity/01M8MKSK6Z0SH3M5C84HS3N3DX/deathEvent/hasEvidence/1>;
+        martialis:latestYear    2014 .
 
 <https://martial.is/entity/01M3YH7N5GQKTRMGTK7ZHQNPHN/hasConfidence>
         rdf:type                       martialis:Confidence;
@@ -183329,6 +183722,12 @@ dcterms:RightsStatement
         rdf:type               martialis:NationalityEntry;
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/BRA>;
         schema:sameAs          <http://www.wikidata.org/entity/Q155> .
+
+<https://martial.is/entity/01M8MKSK6ZTHR0M6ZQBKBXAKW7/hasContributor/0>
+        rdf:type                   martialis:Contributor;
+        schema:familyName          "Shannon";
+        schema:givenName           "Jake";
+        martialis:contributorRole  "author" .
 
 <https://martial.is/entity/01M7SP7A80C885XSN2X0GGT088>
         rdf:type                  martialis:Place;
@@ -193107,6 +193506,17 @@ dcterms:RightsStatement
         martialis:hasEvidence        <https://martial.is/entity/01M8CRJFWSRWV28Y5S06WS5W5W/hasInteraction/0/hasEvidence/0>;
         martialis:interactionPeriod  <https://martial.is/entity/01M8CRJFWSRWV28Y5S06WS5W5W/hasInteraction/0/interactionPeriod> .
 
+<https://martial.is/entity/01M8MKSK6Z0SH3M5C84HS3N3DX/birthEvent>
+        rdf:type                martialis:BirthEvent;
+        prov:wasDerivedFrom     <https://martial.is/entity/01M8MKSK6Z8W810GKQ90FG2NPZ>;
+        prov:wasDerivedFrom     <https://martial.is/entity/01M8MKSK6ZB2H0VK6S6GQF7JXZ>;
+        schema:location         <https://martial.is/entity/01M8MKSK6Z0SH3M5C84HS3N3DX/birthEvent/birthPlace>;
+        schema:startDate        "[1938,1939]";
+        martialis:earliestYear  1938;
+        martialis:hasEvidence   <https://martial.is/entity/01M8MKSK6Z0SH3M5C84HS3N3DX/birthEvent/hasEvidence/0>;
+        martialis:hasEvidence   <https://martial.is/entity/01M8MKSK6Z0SH3M5C84HS3N3DX/birthEvent/hasEvidence/1>;
+        martialis:latestYear    1939 .
+
 <https://martial.is/entity/01M325EAQG4P41V98G5PZWNJ4F/foundedEvent/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01KY52HE43YW6GXDPGPTRD08ZB>;
@@ -196956,6 +197366,19 @@ dcterms:RightsStatement
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/JPN>;
         schema:name            "Kawasaki";
         schema:sameAs          <http://www.wikidata.org/entity/Q164234> .
+
+<https://martial.is/entity/01M8MKSK6ZTHR0M6ZQBKBXAKW7>
+        rdf:type                        martialis:Source;
+        schema:description              "Jake Shannon's account of Billy Robinson's catch wrestling clinic in the United States in March 2007, with a short note on his coaching career at the UWFi and the UWF Snake Pit in Japan."@en;
+        schema:inLanguage               "en";
+        schema:keywords                 "catch-wrestling";
+        schema:name                     "Meeting Mr. Robinson";
+        schema:publisher                <https://martial.is/entity/01M8MKSK6ZTHR0M6ZQBKBXAKW7/publisher>;
+        schema:url                      <https://www.scientificwrestling.com/public/467.cfm>;
+        martialis:accessed              "2026-11-29";
+        martialis:hasContributor        <https://martial.is/entity/01M8MKSK6ZTHR0M6ZQBKBXAKW7/hasContributor/0>;
+        martialis:sourceClassification  srcclass:authored;
+        martialis:sourceType            "webpage" .
 
 <https://martial.is/entity/01M6C1ZABV6FHQ2EXVCNW3NV8P/hasEvidence/0>
         rdf:type                      martialis:SourceAssertionRelation;
@@ -202766,6 +203189,14 @@ dcterms:RightsStatement
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/JPN>;
         schema:sameAs          <http://www.wikidata.org/entity/Q17> .
 
+<https://martial.is/entity/01M8MKSK6Z0SH3M5C84HS3N3DX/deathEvent/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8MKSK6ZB2H0VK6S6GQF7JXZ>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/indirect>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Catch wrestling legend Billy Robinson has died at the age of 74. [...] Robinson was living in Little Rock, Ark.";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M5JRHX02EE52PVHNJYHM7XQX/hasConfidence>
         rdf:type                       martialis:Confidence;
         prov:wasAttributedTo           <https://martial.is/agent/FSM>;
@@ -206713,6 +207144,13 @@ dcterms:RightsStatement
         martialis:hasEvidence        <https://martial.is/entity/01M3YH7N5G88FG4TT1FR72MKY3/hasInteraction/0/hasEvidence/0>;
         martialis:interactionPeriod  <https://martial.is/entity/01M3YH7N5G88FG4TT1FR72MKY3/hasInteraction/0/interactionPeriod> .
 
+<https://martial.is/entity/01M8MKSK6ZM34TPF33MJX6JEVS/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:confirmed;
+        martialis:confidenceRationale  "Robinson in the Sherdog interview quotes Riley's teaching to him; Wrestling Heritage independently states he learned catch as catch can under Riley at Riley's Wigan gymnasium. Own account plus a second independent source, hence confirmed. No account from Riley, who died in 1977." .
+
 <https://martial.is/entity/01KYYYTTW3C6YEVWBH1GZQXD0W/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01M4R5BSEQ9RF1RKRS43AJA1SX>;
@@ -209080,6 +209518,12 @@ dcterms:RightsStatement
         schema:startDate        "1883-12-14";
         martialis:earliestYear  1883;
         martialis:latestYear    1883 .
+
+<https://martial.is/entity/01M8MKSK6Z0SH3M5C84HS3N3DX/deathEvent/deathPlace>
+        rdf:type               martialis:GeoRef;
+        schema:addressCountry  <http://publications.europa.eu/resource/authority/country/USA>;
+        schema:name            "Little Rock";
+        schema:sameAs          <http://www.wikidata.org/entity/Q33405> .
 
 <https://martial.is/entity/01M5JSGG50423XV4WT85WN3PTG/birthEvent/birthPlace>
         rdf:type               martialis:GeoRef;
@@ -211609,6 +212053,10 @@ dcterms:RightsStatement
         rdf:type             martialis:TimeInterval;
         martialis:endYear    1975;
         martialis:startYear  1952 .
+
+<https://martial.is/entity/01M8MKSK6Z8W810GKQ90FG2NPZ/publisher>
+        rdf:type     martialis:Publisher;
+        schema:name  "すぎなみ学倶楽部" .
 
 <https://martial.is/entity/01M7DRBMCWMWWBM44F2DVWZ3H1>
         rdf:type                       martialis:AffiliationAssertion;
@@ -216978,6 +217426,15 @@ dcterms:RightsStatement
         schema:givenName           "Naoki";
         martialis:contributorRole  "author" .
 
+<https://martial.is/entity/01M8MKSK6Z2PB4Y27NCNGGC0V1/hasEvidence/0>
+        rdf:type                      martialis:SourceAssertionRelation;
+        martialis:basedOnSource       <https://martial.is/entity/01M6C13E8N9XJPMGPK31D6W0CX>;
+        martialis:evidenceType        <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType     infotype:secondary;
+        martialis:sourceLocation      "373-374";
+        martialis:sourceLocatorLabel  "page";
+        martialis:supports            true .
+
 <https://martial.is/entity/01M1KR4J6E4JP79JVVG7AQVZF8/hasEvidence/1>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01KZM518KZFC3R1B9VVFS90HBF>;
@@ -217751,6 +218208,14 @@ dcterms:RightsStatement
         schema:familyName          "Farkas";
         schema:givenName           "Emil";
         martialis:contributorRole  "author" .
+
+<https://martial.is/entity/01M8MKSK6ZYWS27D4631VMGPRC/hasInteraction/0/hasEvidence/2>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8MKSK6ZTHR0M6ZQBKBXAKW7>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Before that Bill was the grappling trainer for the UWFi, where he coached perhaps his most successful pupil, Kazushi Sakuraba.";
+        martialis:supports         true .
 
 <https://martial.is/entity/01M8EYTMF3J9W8V3KVEHNZH4HV/birthEvent/birthPlace>
         rdf:type               martialis:GeoRef;
@@ -222675,6 +223140,14 @@ dcterms:identifier  rdf:type  owl:AnnotationProperty .
         schema:url                 <https://pt.wikipedia.org/wiki/Paysandu_Sport_Club>;
         martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
         martialis:informationType  infotype:secondary;
+        martialis:supports         true .
+
+<https://martial.is/entity/01M8MKSK6ZM34TPF33MJX6JEVS/hasInteraction/0/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8MKSK6Z7PWY9FMSKY56JWNJ>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:primary;
+        martialis:quotation        "I used to have nightmares of Billy Riley saying to “Do it again, do it again, do it again.” Billy Riley said, “I’m not teaching you how to wrestle. I’m teaching you to learn how to learn.”";
         martialis:supports         true .
 
 <https://martial.is/entity/01M6BGZPMBSZFED2M100XCXRZX/hasEvidence/0>
