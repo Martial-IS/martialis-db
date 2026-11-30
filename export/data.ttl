@@ -10050,7 +10050,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         prov:wasAttributedTo           <https://martial.is/agent/FSM>;
         martialis:assessedBy           <https://martial.is/agent/FSM>;
         martialis:confidenceLevel      conflevel:confirmed;
-        martialis:confidenceRationale  "Snowden and Shields call Smith Couture's standup trainer, and Couture tells Hikari Takano he went to train with Mo (Smith's nickname, Snowden p. 430) and of time at Maurice's school. Two independent sources." .
+        martialis:confidenceRationale  "Snowden and Shields call Smith Couture's standup trainer, and Couture tells Hikari Takano he went to train with Mo (Smith's nickname, Snowden p. 430) and of time at Maurice's school." .
 
 <https://martial.is/entity/01M69Z4SFXMVX10YJPFJMNGKDN/hasInteraction/0>
         rdf:type               martialis:TeacherInteraction;
@@ -10104,8 +10104,8 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         void:classPartition   <https://martial.is/data.ttl#dataset/class/Organization>;
         void:classPartition   <https://martial.is/data.ttl#dataset/class/Event>;
         void:dataDump         <https://martial.is/data.ttl>;
-        void:entities         3185;
-        void:triples          176819;
+        void:entities         3188;
+        void:triples          176991;
         void:uriSpace         "https://martial.is/entity/";
         void:vocabulary       <http://purl.org/ontology/bibo/>;
         void:vocabulary       prov:;
@@ -17094,6 +17094,14 @@ void:class  rdf:type  owl:ObjectProperty .
         martialis:role            <https://w3id.org/martialis/vocab/teacher-role/student>;
         martialis:teacher         <https://martial.is/entity/01M5H4AFG2ZHJ3H82H0DPJQJ1V> .
 
+<https://martial.is/entity/01M8PQVXFV6BCEET1VX2TTYZJ6/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8PQVXFV3R5W7FJS2MC1NJ7D>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "the term kickboxing originated in Japan, in the 1960s, and developed in the late 1950s from karate mixed with boxing";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M06K0RMZNWJ90EEQ7CXBFHGS/birthEvent/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01M06K0RMZV3APZVDQBBYVCKEQ>;
@@ -21385,6 +21393,14 @@ void:classPartition  rdf:type  owl:ObjectProperty .
         martialis:teaches              <https://martial.is/entity/01KYFPRMG73S8Q8M1YKQ3S5EQF>;
         martialis:wasTaughtBy          <https://martial.is/entity/01KJJAWN29MA64W22606R3WD7M>;
         martialis:wasTaughtBy          <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1VB> .
+
+<https://martial.is/entity/01M8PQVXFV1YG2JWFY68W7M3H4/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8PQVXFV3R5W7FJS2MC1NJ7D>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "the term kickboxing originated in Japan, in the 1960s, and developed in the late 1950s from karate mixed with boxing";
+        martialis:supports         true .
 
 <https://martial.is/entity/01KZEK9QGV96VNKWRF8WS7GKBB>
         rdf:type                        martialis:Source;
@@ -30690,6 +30706,7 @@ void:classPartition  rdf:type  owl:ObjectProperty .
 
 <https://martial.is/entity/01M3YH7N5F6D4N6DG8TNEYK2GF>
         rdf:type                  martialis:TeacherAssertion;
+        martialis:assertedStyle   <https://martial.is/entity/01M8PQVXFVBAP8BW59E03F57PP>;
         martialis:hasConfidence   <https://martial.is/entity/01M3YH7N5F6D4N6DG8TNEYK2GF/hasConfidence>;
         martialis:hasInteraction  <https://martial.is/entity/01M3YH7N5F6D4N6DG8TNEYK2GF/hasInteraction/0>;
         martialis:role            <https://w3id.org/martialis/vocab/teacher-role/student>;
@@ -38022,6 +38039,16 @@ void:classPartition  rdf:type  owl:ObjectProperty .
         martialis:informationType  infotype:secondary;
         martialis:supports         true .
 
+<https://martial.is/entity/01M8PQVXFV0XMEPYX6TXGSB6BC/hasEvidence/1>
+        rdf:type                      martialis:SourceAssertionRelation;
+        martialis:basedOnSource       <https://martial.is/entity/01M5G930MN1VM84DEZNGEZP48E>;
+        martialis:evidenceType        <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType     infotype:secondary;
+        martialis:quotation           "Diluted versions of Muay Thai began to be exported internationally in the 1970s (especially in Japanese variants of kickboxing and K-1)";
+        martialis:sourceLocation      "319";
+        martialis:sourceLocatorLabel  "page";
+        martialis:supports            true .
+
 <https://martial.is/entity/01M6A2VG38HFHFQK68VP0B71R2/hasConfidence>
         rdf:type                       martialis:Confidence;
         prov:wasAttributedTo           <https://martial.is/agent/FSM>;
@@ -42202,6 +42229,10 @@ dcat:downloadURL  rdf:type  owl:ObjectProperty .
         rdf:type               martialis:TeacherInteraction;
         prov:wasDerivedFrom    <https://martial.is/entity/01M6BGKGNVNKEBSQTX26JY51AB>;
         martialis:hasEvidence  <https://martial.is/entity/01M6BGKGNVPB1RVDH2M5Q4E0E3/hasInteraction/0/hasEvidence/0> .
+
+<https://martial.is/entity/01M8PQVXFVHHHDRMDBEPFTTZ8B/publisher>
+        rdf:type     martialis:Publisher;
+        schema:name  "Wikimedia Foundation" .
 
 <https://martial.is/entity/01KZBV66ESXMDBA25X5H4ABXKZ/nationality/0>
         rdf:type               martialis:NationalityEntry;
@@ -56878,6 +56909,14 @@ void:entities  rdf:type  owl:DatatypeProperty .
         rdf:type     martialis:Publisher;
         schema:name  "Wikimedia Foundation" .
 
+<https://martial.is/entity/01M8PQVXFVBAP8BW59E03F57PP/foundedEvent/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8PQVXFVHHHDRMDBEPFTTZ8B>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "タイでの空手対ムエタイの交流戦の成功に自信をつけた野口は1966年1月30日に「キックボクシング」の名称を考案し、日本キックボクシング協会を設立。";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M69YZDB9JKZJ0YG82EWDR60F/hasEvidence/0>
         rdf:type                      martialis:SourceAssertionRelation;
         martialis:basedOnSource       <https://martial.is/entity/01M69VJBQCHMMFMBTHKD733P9H>;
@@ -69992,6 +70031,12 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         rdf:type     martialis:Publisher;
         schema:name  "Wikimedia Foundation" .
 
+<https://martial.is/entity/01M8PQVXFVBAP8BW59E03F57PP/photos/0>
+        rdf:type                    martialis:Photo;
+        schema:contentUrl           <https://upload.wikimedia.org/wikipedia/commons/8/89/USMC-050716-M-1837P-001.jpg>;
+        martialis:imageAttribution  <https://martial.is/entity/01M8PQVXFVBAP8BW59E03F57PP/photos/0/imageAttribution>;
+        martialis:mediaRights       <https://w3id.org/martialis/vocab/media-rights/public_domain_mark> .
+
 <https://martial.is/entity/01M0A7YYEFMKPM42VNW79WTSWR/hasEvidence/4>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01M0A7YYEFVW10TY6Q3N4R61QW>;
@@ -70414,6 +70459,23 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:sourceLocation      "Introduction";
         martialis:sourceLocatorLabel  "section";
         martialis:supports            true .
+
+<https://martial.is/entity/01M8PQVXFVHHHDRMDBEPFTTZ8B>
+        rdf:type                        martialis:Source;
+        schema:alternateName            "キックボクシング";
+        schema:archivedAt               <https://ja.wikipedia.org/w/index.php?title=%E3%82%AD%E3%83%83%E3%82%AF%E3%83%9C%E3%82%AF%E3%82%B7%E3%83%B3%E3%82%B0&oldid=111664640>;
+        schema:description              "Japanese Wikipedia article on kickboxing. Covers the first Muay Thai bouts in Japan (1959), Tatsuo Yamada's plan for full-contact karate, the 1963 karate-versus-Muay Thai bouts in Bangkok, Osamu Noguchi's naming of kickboxing and the Japan Kickboxing Association (1966), Tadashi Sawamura, the American full-contact karate strand, and K-1."@en;
+        schema:inLanguage               "ja";
+        schema:keywords                 "kickboxing";
+        schema:keywords                 "wikipedia-ja";
+        schema:name                     "キックボクシング";
+        schema:publisher                <https://martial.is/entity/01M8PQVXFVHHHDRMDBEPFTTZ8B/publisher>;
+        schema:url                      <https://ja.wikipedia.org/wiki/%E3%82%AD%E3%83%83%E3%82%AF%E3%83%9C%E3%82%AF%E3%82%B7%E3%83%B3%E3%82%B0>;
+        martialis:accessed              "2026-11-30";
+        martialis:partOf                <https://martial.is/entity/01M0DAPE2TRR4PSK6ZDQSAJ09G>;
+        martialis:peerReview            <https://w3id.org/martialis/vocab/peer-review/not_peer_reviewed>;
+        martialis:sourceClassification  srcclass:authored;
+        martialis:sourceType            "entry-encyclopedia" .
 
 <https://martial.is/entity/01KJJAWN29MA64W22606R3WD7V/hasEvidence/3>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -76648,6 +76710,13 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:quotation        "These definitions are almost certainly taken directly from Camillo Agrippa’s Trattato di Scientia d’Arme, Part I, Ch. I, pp. 1 verso to 2 recto.";
         martialis:supports         true .
 
+<https://martial.is/entity/01M8PQVXFV6BCEET1VX2TTYZJ6/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:probable;
+        martialis:confidenceRationale  "en Wikipedia: developed from karate, its main techniques from full-contact karate. Green and Svinth: karate free sparring directly influenced its development." .
+
 <https://martial.is/entity/01M4X6GT6AV5YV71V8YX4WZWF4/hasEvidence/1>
         rdf:type                   martialis:SourceAssertionRelation;
         schema:archivedAt          <https://en.wikipedia.org/w/index.php?title=Keiko_Fukuda&oldid=1380861180>;
@@ -79475,6 +79544,12 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:quotation        "1956年（昭和31年）、剣道五段位、杖道五段位を授与される。";
         martialis:supports         true .
 
+<https://martial.is/entity/01M8PQVXFVBAP8BW59E03F57PP/photos/0/imageAttribution>
+        rdf:type                   martialis:Attribution;
+        schema:citation            "Pfc. C. Warren Peace, USMC, Wikimedia Commons";
+        schema:url                 <https://commons.wikimedia.org/wiki/File:USMC-050716-M-1837P-001.jpg>;
+        martialis:informationType  infotype:secondary .
+
 <https://martial.is/entity/01KZBXVRR5TS3KVTB7NHE47YRA/publisher>
         rdf:type     martialis:Publisher;
         schema:name  "Hiden (BAB Japan)" .
@@ -81264,6 +81339,21 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         rdf:type               martialis:NationalityEntry;
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/USA>;
         schema:sameAs          <http://www.wikidata.org/entity/Q30> .
+
+<https://martial.is/entity/01M8PQVXFV3R5W7FJS2MC1NJ7D>
+        rdf:type                        martialis:Source;
+        schema:archivedAt               <https://en.wikipedia.org/w/index.php?title=Kickboxing&oldid=1382970529>;
+        schema:description              "English Wikipedia article on kickboxing as an umbrella term for stand-up punching and kicking sports. Covers the Japanese origin of the term with Tatsuo Yamada and Osamu Noguchi, the 1966 Kickboxing Association, American kickboxing from full-contact karate, Dutch kickboxing, and the main rule sets."@en;
+        schema:inLanguage               "en";
+        schema:keywords                 "secondary-source";
+        schema:name                     "Kickboxing";
+        schema:publisher                <https://martial.is/entity/01M8PQVXFV3R5W7FJS2MC1NJ7D/publisher>;
+        schema:url                      <https://en.wikipedia.org/wiki/Kickboxing>;
+        martialis:accessed              "2026-11-30";
+        martialis:partOf                <https://martial.is/entity/01M0DAPE2TQH2MRBECJBV2VK35>;
+        martialis:peerReview            <https://w3id.org/martialis/vocab/peer-review/not_peer_reviewed>;
+        martialis:sourceClassification  srcclass:authored;
+        martialis:sourceType            "entry-encyclopedia" .
 
 <https://martial.is/entity/01M3YH7N5G517588GTSCW7JK5E/hasInteraction/0/hasEvidence/1>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -84749,6 +84839,14 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:hasInteraction  <https://martial.is/entity/01M3YH7N5GF4616HT9NJ1217MP/hasInteraction/0>;
         martialis:role            <https://w3id.org/martialis/vocab/teacher-role/student>;
         martialis:teacher         <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1TT> .
+
+<https://martial.is/entity/01M8PQVXFVBAP8BW59E03F57PP/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8PQVXFV3R5W7FJS2MC1NJ7D>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Kickboxing is an umbrella term for different styles of full-contact hybrid boxing type, combat sports, and martial arts based on punching and kicking.";
+        martialis:supports         true .
 
 <https://martial.is/entity/01M4XCA3K46KG8MZQSAYX7AK1P/hasInteraction/0/hasEvidence/1>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -89252,6 +89350,14 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:quotation        "A proposal was agreed upon to reconstruct Emperor Kammu's ancient Hall of Martial Virtue (Butokuden) near the Heian Shrine for use as their main dojo";
         martialis:supports         true .
 
+<https://martial.is/entity/01M8PQVXFV1YG2JWFY68W7M3H4/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8PQVXFV3R5W7FJS2MC1NJ7D>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "The fight takes place in a boxing ring, normally with boxing gloves";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M6C5JZZGVVN3CHJWJNWBKDHM/hasInteraction/0>
         rdf:type               martialis:TeacherInteraction;
         prov:wasDerivedFrom    <https://martial.is/entity/01M6C5JZZGFC3JVM9PPSCR85EX>;
@@ -89381,6 +89487,13 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:assessedBy           <https://martial.is/agent/FSM>;
         martialis:confidenceLevel      conflevel:probable;
         martialis:confidenceRationale  "Vaz states in his 2003 interview that he is a 3rd dan" .
+
+<https://martial.is/entity/01M8PQVXFV1YG2JWFY68W7M3H4/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:probable;
+        martialis:confidenceRationale  "en Wikipedia: developed from karate mixed with boxing, fought in a boxing ring with boxing gloves. Boxing gave rules and equipment, so influence seems right." .
 
 <https://martial.is/entity/01M3YH7N5GFDADYNRK1DGY8E3P/hasEvidence/1>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -109451,6 +109564,16 @@ dcat:Dataset  rdf:type  owl:Class .
         schema:name            "Ipanema, Rio de Janeiro";
         schema:sameAs          <http://www.wikidata.org/entity/Q8678> .
 
+<https://martial.is/entity/01M8PQVXFV6BCEET1VX2TTYZJ6/hasEvidence/2>
+        rdf:type                      martialis:SourceAssertionRelation;
+        martialis:basedOnSource       <https://martial.is/entity/01M5G930MN1VM84DEZNGEZP48E>;
+        martialis:evidenceType        <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType     infotype:secondary;
+        martialis:quotation           "This pragmatic aspect directly influenced the development of kickboxing and, indirectly, the mixed martial arts venues that are widely popular today.";
+        martialis:sourceLocation      "477";
+        martialis:sourceLocatorLabel  "page";
+        martialis:supports            true .
+
 <https://martial.is/entity/01KZC8S2GE67DNYXP9BWXGM3ZE>
         rdf:type                        martialis:Source;
         schema:archivedAt               <https://en.wikipedia.org/w/index.php?title=Matsubayashi-ry%C5%AB&oldid=1379788859>;
@@ -114224,7 +114347,7 @@ dcat:Dataset  rdf:type  owl:Class .
 
 <https://martial.is/entity/01M8PM9NP89JSEN1C2RJENHCMS>
         rdf:type                  martialis:TeacherAssertion;
-        martialis:assertedStyle   <https://martial.is/entity/01KYSS3B587WR241FHHW19X24T>;
+        martialis:assertedStyle   <https://martial.is/entity/01M8PQVXFVBAP8BW59E03F57PP>;
         martialis:hasConfidence   <https://martial.is/entity/01M8PM9NP89JSEN1C2RJENHCMS/hasConfidence>;
         martialis:hasInteraction  <https://martial.is/entity/01M8PM9NP89JSEN1C2RJENHCMS/hasInteraction/0>;
         martialis:role            <https://w3id.org/martialis/vocab/teacher-role/student>;
@@ -124147,6 +124270,13 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         martialis:rankSystem     <https://martial.is/entity/01M11K25NF0E7HG8HWVWM2P3FG>;
         martialis:rankType       <https://w3id.org/martialis/vocab/rank-type/dan> .
 
+<https://martial.is/entity/01M8PQVXFVBAP8BW59E03F57PP/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8PQVXFVHHHDRMDBEPFTTZ8B>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:supports         true .
+
 <https://martial.is/entity/01M5MFZ126633G0X2S0ZREQN2J/foundedEvent>
         rdf:type               martialis:FoundingEvent;
         prov:wasDerivedFrom    <https://martial.is/entity/01M5G930MNMCTZWM3RM7X4VCPV>;
@@ -127569,7 +127699,7 @@ dcat:version  rdf:type  owl:DatatypeProperty .
 
 <https://martial.is/entity/01M8PM9NP8FDFXG3E026MWXVFR>
         rdf:type                  martialis:TeacherAssertion;
-        martialis:assertedStyle   <https://martial.is/entity/01KYSS3B587WR241FHHW19X24T>;
+        martialis:assertedStyle   <https://martial.is/entity/01M8PQVXFVBAP8BW59E03F57PP>;
         martialis:hasConfidence   <https://martial.is/entity/01M8PM9NP8FDFXG3E026MWXVFR/hasConfidence>;
         martialis:hasInteraction  <https://martial.is/entity/01M8PM9NP8FDFXG3E026MWXVFR/hasInteraction/0>;
         martialis:role            <https://w3id.org/martialis/vocab/teacher-role/student>;
@@ -129371,6 +129501,14 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/USA>;
         schema:name            "White House, Washington, D.C.";
         schema:sameAs          <http://www.wikidata.org/entity/Q35525> .
+
+<https://martial.is/entity/01M8PQVXFV0XMEPYX6TXGSB6BC/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8PQVXFVHHHDRMDBEPFTTZ8B>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "1966年に日本のプロモーターである野口修がムエタイを参考にして考案";
+        martialis:supports         true .
 
 <https://martial.is/entity/01M5JPY6FNPEC9P92Z9ZHEPNHF/birthEvent>
         rdf:type                martialis:BirthEvent;
@@ -138312,7 +138450,7 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
 
 <https://martial.is/data.ttl#dataset/class/Source>
         void:class     martialis:Source;
-        void:entities  1637 .
+        void:entities  1639 .
 
 <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1SC/nationality/0>
         rdf:type               martialis:NationalityEntry;
@@ -139730,6 +139868,15 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:hasEvidence        <https://martial.is/entity/01M3YH7N5GFTRS6RHH549TN7XW/hasInteraction/0/hasEvidence/1>;
         martialis:hasEvidence        <https://martial.is/entity/01M3YH7N5GFTRS6RHH549TN7XW/hasInteraction/0/hasEvidence/0>;
         martialis:interactionPeriod  <https://martial.is/entity/01M3YH7N5GFTRS6RHH549TN7XW/hasInteraction/0/interactionPeriod> .
+
+<https://martial.is/entity/01M8PQVXFV1YG2JWFY68W7M3H4>
+        rdf:type                     martialis:StyleRelationAssertion;
+        prov:wasDerivedFrom          <https://martial.is/entity/01M8PQVXFV3R5W7FJS2MC1NJ7D>;
+        martialis:hasConfidence      <https://martial.is/entity/01M8PQVXFV1YG2JWFY68W7M3H4/hasConfidence>;
+        martialis:hasEvidence        <https://martial.is/entity/01M8PQVXFV1YG2JWFY68W7M3H4/hasEvidence/0>;
+        martialis:hasEvidence        <https://martial.is/entity/01M8PQVXFV1YG2JWFY68W7M3H4/hasEvidence/1>;
+        martialis:relatedStyle       <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9N>;
+        martialis:styleRelationType  stylerel:influenced_by .
 
 <https://martial.is/entity/01M3YH7N5FE0Y8Y4AVJ5Q1A2HN/hasConfidence>
         rdf:type                       martialis:Confidence;
@@ -149578,6 +149725,10 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         schema:startDate        "1904";
         martialis:earliestYear  1904;
         martialis:latestYear    1904 .
+
+<https://martial.is/entity/01M8PQVXFVBAP8BW59E03F57PP/foundedEvent/location>
+        rdf:type               martialis:GeoRef;
+        schema:addressCountry  <http://publications.europa.eu/resource/authority/country/JPN> .
 
 <https://martial.is/entity/01M3YH7N5GKRVZCBX3RZ8MWVHW/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -167275,7 +167426,7 @@ dcat:Distribution  rdf:type  owl:Class .
 
 <https://martial.is/data.ttl#dataset/class/Style>
         void:class     martialis:Style;
-        void:entities  163 .
+        void:entities  164 .
 
 <https://martial.is/entity/01M0CXZHZN8KGE9DWJF1Z507RG/hasContributor/1>
         rdf:type                   martialis:Contributor;
@@ -168340,6 +168491,13 @@ dcat:Distribution  rdf:type  owl:Class .
         martialis:hasEvidence   <https://martial.is/entity/01KJJAWN29MA64W22606R3WD7Z/foundedEvent/hasEvidence/0>;
         martialis:hasEvidence   <https://martial.is/entity/01KJJAWN29MA64W22606R3WD7Z/foundedEvent/hasEvidence/1>;
         martialis:latestYear    1936 .
+
+<https://martial.is/entity/01M8PQVXFV0XMEPYX6TXGSB6BC/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:probable;
+        martialis:confidenceRationale  "ja Wikipedia is the most extensive version and describes how Noguchi devised it after Muay Thai. Green and Svinth concur: Muay Thai was exported through Japanese kickboxing. Kickboxers are not counted as Muay Thai practitioners, hence not a variant." .
 
 <https://martial.is/entity/01KYEZC87AX510ZSYXWYCWEPCJ/logo>
         rdf:type                    martialis:Photo;
@@ -173494,7 +173652,7 @@ dcat:Distribution  rdf:type  owl:Class .
         prov:wasAttributedTo           <https://martial.is/agent/FSM>;
         martialis:assessedBy           <https://martial.is/agent/FSM>;
         martialis:confidenceLevel      conflevel:probable;
-        martialis:confidenceRationale  "The Martial Arts Entertainment profile of Lewis and BJJ Heroes name Couture among the fighters Lewis trained. Both come from Lewis's side; nothing from Couture." .
+        martialis:confidenceRationale  "The Martial Arts Entertainment profile of Lewis and BJJ Heroes name Couture among the fighters Lewis trained. Both come from Lewis's side." .
 
 <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9P/photos/0/imageAttribution>
         rdf:type         martialis:Attribution;
@@ -186894,6 +187052,15 @@ dcterms:RightsStatement
 <https://martial.is/entity/01M3YH7N5GGA2Y1K3M7W0NQR7T/hasInteraction/0>
         rdf:type               martialis:TeacherInteraction;
         martialis:hasEvidence  <https://martial.is/entity/01M3YH7N5GGA2Y1K3M7W0NQR7T/hasInteraction/0/hasEvidence/0> .
+
+<https://martial.is/entity/01M8PQVXFVBAP8BW59E03F57PP/foundedEvent>
+        rdf:type                martialis:FoundingEvent;
+        prov:wasDerivedFrom     <https://martial.is/entity/01M8PQVXFVHHHDRMDBEPFTTZ8B>;
+        schema:location         <https://martial.is/entity/01M8PQVXFVBAP8BW59E03F57PP/foundedEvent/location>;
+        schema:startDate        "1966";
+        martialis:earliestYear  1966;
+        martialis:hasEvidence   <https://martial.is/entity/01M8PQVXFVBAP8BW59E03F57PP/foundedEvent/hasEvidence/0>;
+        martialis:latestYear    1966 .
 
 <https://martial.is/entity/01M7TEQ5WTJJGJJG7SJ0W3WT6J/nationality/0>
         rdf:type               martialis:NationalityEntry;
@@ -200871,6 +201038,14 @@ dcterms:RightsStatement
         martialis:hasEvidence  <https://martial.is/entity/01M3YH7N5GNH8NSGTX6X5DGH67/hasInteraction/0/hasEvidence/1>;
         martialis:hasEvidence  <https://martial.is/entity/01M3YH7N5GNH8NSGTX6X5DGH67/hasInteraction/0/hasEvidence/0> .
 
+<https://martial.is/entity/01M8PQVXFV6BCEET1VX2TTYZJ6/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8PQVXFV3R5W7FJS2MC1NJ7D>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "The main techniques of kickboxing are still derived from a form of Japanese full contact karate where kicks to the legs are allowed, kyokushin.";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M6A2JTHW1SEYHG9JVK41V6QM/hasSite/0>
         rdf:type               martialis:Site;
         prov:wasDerivedFrom    <https://martial.is/entity/01M6A208ZNPSHKF5VJ6T8GGKH5>;
@@ -202371,6 +202546,10 @@ dcterms:RightsStatement
         martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
         martialis:informationType  infotype:secondary;
         martialis:supports         true .
+
+<https://martial.is/entity/01M8PQVXFV3R5W7FJS2MC1NJ7D/publisher>
+        rdf:type     martialis:Publisher;
+        schema:name  "Wikimedia Foundation" .
 
 <https://martial.is/entity/01M0DAPE2TV6T758Z2E183QWFW/image/imageAttribution>
         rdf:type                   martialis:Attribution;
@@ -204582,6 +204761,28 @@ dcterms:RightsStatement
         martialis:assessedBy           <https://martial.is/agent/FSM>;
         martialis:confidenceLevel      conflevel:probable;
         martialis:confidenceRationale  "Documented as judo instructor for Brazilian Navy with multiple sources confirming his teaching role" .
+
+<https://martial.is/entity/01M8PQVXFVBAP8BW59E03F57PP>
+        rdf:type                martialis:Style;
+        schema:description      "Combat sport of gloved punching and kicking. The name was coined in Japan in 1966 by the promoter Osamu Noguchi for a sport that joined karate with Muay Thai, after karate-versus-Muay Thai bouts in 1963. In the United States the parallel full-contact karate of the 1970s later took the same name, and Dutch kickboxing grew from the Japanese form. \"Kickboxing\" can have a broader or narrower sense: this entry is about the narrower definition, with the broader including all modern stand-up combat sports that allow both punching and kicking."@en;
+        schema:description      "グローブを着用してパンチとキックで戦う立ち技格闘技。1966年にプロモーターの野口修が空手とムエタイを合わせた競技として名付けた。"@ja;
+        schema:image            <https://martial.is/entity/01M8PQVXFVBAP8BW59E03F57PP/photos/0>;
+        schema:keywords         "combat-sport";
+        schema:keywords         "full-contact";
+        schema:keywords         "kickboxing";
+        schema:keywords         "striking";
+        schema:name             "Kickboxing"@en;
+        schema:name             "キックボクシング"@ja;
+        schema:sameAs           <http://www.wikidata.org/entity/Q178678>;
+        martialis:foundedEvent  <https://martial.is/entity/01M8PQVXFVBAP8BW59E03F57PP/foundedEvent>;
+        martialis:hasEvidence   <https://martial.is/entity/01M8PQVXFVBAP8BW59E03F57PP/hasEvidence/0>;
+        martialis:hasEvidence   <https://martial.is/entity/01M8PQVXFVBAP8BW59E03F57PP/hasEvidence/1>;
+        martialis:hasStyleRelationAssertion  <https://martial.is/entity/01M8PQVXFV1YG2JWFY68W7M3H4>;
+        martialis:hasStyleRelationAssertion  <https://martial.is/entity/01M8PQVXFV6BCEET1VX2TTYZJ6>;
+        martialis:hasStyleRelationAssertion  <https://martial.is/entity/01M8PQVXFV0XMEPYX6TXGSB6BC>;
+        martialis:styleForm     <https://w3id.org/martialis/vocab/style-form/hybrid>;
+        martialis:styleForm     <https://w3id.org/martialis/vocab/style-form/sport>;
+        martialis:styleType     <https://w3id.org/martialis/vocab/style-classification/modern> .
 
 <https://martial.is/entity/01M7NXN3MGT530KM1JHS4HZS16/hasSite/0/location>
         rdf:type               martialis:GeoRef;
@@ -215654,6 +215855,17 @@ dcterms:RightsStatement
         martialis:quotation        "Helen Crawfurd (née Jack, later Anderson; 9 November 1877 – 18 April 1954) was a Scottish suffragette, rent strike organiser, Communist activist and politician.";
         martialis:supports         true .
 
+<https://martial.is/entity/01M8PQVXFV6BCEET1VX2TTYZJ6>
+        rdf:type                     martialis:StyleRelationAssertion;
+        prov:wasDerivedFrom          <https://martial.is/entity/01M5G930MN1VM84DEZNGEZP48E>;
+        prov:wasDerivedFrom          <https://martial.is/entity/01M8PQVXFV3R5W7FJS2MC1NJ7D>;
+        martialis:hasConfidence      <https://martial.is/entity/01M8PQVXFV6BCEET1VX2TTYZJ6/hasConfidence>;
+        martialis:hasEvidence        <https://martial.is/entity/01M8PQVXFV6BCEET1VX2TTYZJ6/hasEvidence/0>;
+        martialis:hasEvidence        <https://martial.is/entity/01M8PQVXFV6BCEET1VX2TTYZJ6/hasEvidence/2>;
+        martialis:hasEvidence        <https://martial.is/entity/01M8PQVXFV6BCEET1VX2TTYZJ6/hasEvidence/1>;
+        martialis:relatedStyle       <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9S>;
+        martialis:styleRelationType  stylerel:derived_from .
+
 <https://martial.is/entity/01M5HNE76PYBE5HSGF2XCJ38C0/image/imageAttribution>
         rdf:type                   martialis:Attribution;
         schema:citation            "Mike Searson, Wikimedia Commons";
@@ -218049,6 +218261,16 @@ dcterms:RightsStatement
 <https://martial.is/entity/01M8CRJFWSFTV4FRR5PSZW8XQ8/publisher>
         rdf:type     martialis:Publisher;
         schema:name  "YouTube (Raspberry Ape)" .
+
+<https://martial.is/entity/01M8PQVXFV0XMEPYX6TXGSB6BC>
+        rdf:type                     martialis:StyleRelationAssertion;
+        prov:wasDerivedFrom          <https://martial.is/entity/01M5G930MN1VM84DEZNGEZP48E>;
+        prov:wasDerivedFrom          <https://martial.is/entity/01M8PQVXFVHHHDRMDBEPFTTZ8B>;
+        martialis:hasConfidence      <https://martial.is/entity/01M8PQVXFV0XMEPYX6TXGSB6BC/hasConfidence>;
+        martialis:hasEvidence        <https://martial.is/entity/01M8PQVXFV0XMEPYX6TXGSB6BC/hasEvidence/1>;
+        martialis:hasEvidence        <https://martial.is/entity/01M8PQVXFV0XMEPYX6TXGSB6BC/hasEvidence/0>;
+        martialis:relatedStyle       <https://martial.is/entity/01KYEY02EJDAF10TC75D1V8DX0>;
+        martialis:styleRelationType  stylerel:derived_from .
 
 <https://martial.is/entity/01M3YH7N5G822SXNEB5KYCHXA6/hasEvidence/2>
         rdf:type                   martialis:SourceAssertionRelation;
