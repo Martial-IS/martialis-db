@@ -888,6 +888,10 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         martialis:rankSystem     <https://martial.is/entity/01M11K25NF0E7HG8HWVWM2P3FG>;
         martialis:rankType       <https://w3id.org/martialis/vocab/rank-type/dan> .
 
+<https://martial.is/entity/01M8RR11NQ2Q84Z616X1STS4F3/publisher>
+        rdf:type     martialis:Publisher;
+        schema:name  "Sherdog" .
+
 <https://martial.is/entity/01M6BQSYG6PZAJA4T6A7JFSMQ0/hasInteraction/0>
         rdf:type               martialis:TeacherInteraction;
         prov:wasDerivedFrom    <https://martial.is/entity/01KYJ42SQPE9AT05GKA3G4K4M6>;
@@ -4583,6 +4587,8 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         martialis:hasRankAssertion     <https://martial.is/entity/01M8PCJ05FJ6D7DGGAXMVAT3DJ>;
         martialis:hasTeacherAssertion  <https://martial.is/entity/01M8PCJ05FQFXNX0MDSXD80ZP9>;
         martialis:hasTeacherAssertion  <https://martial.is/entity/01M8PCJ05FZ0PEE58MR2K42WWG>;
+        martialis:primaryImage         <https://martial.is/entity/01M8PCJ05FERP2VPGE00XHJG8H/image>;
+        martialis:teaches              <https://martial.is/entity/01M8RR11NQ6NMCQ1YPDJ6EF5BS>;
         martialis:teaches              <https://martial.is/entity/01M8PCJ05FRV8WPP06NG5STW7V>;
         martialis:teaches              <https://martial.is/entity/01M8PCJ05FVZSG5EKMPM3ZFNXN>;
         martialis:wasTaughtBy          <https://martial.is/entity/01M5H6JAFS9KGBBV499VG8XW4W>;
@@ -4617,6 +4623,16 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         martialis:assessedBy           <https://martial.is/agent/FSM>;
         martialis:confidenceLevel      conflevel:probable;
         martialis:confidenceRationale  "His own club's page; one side only." .
+
+<https://martial.is/entity/01M8RR11NQTRYGY7ZGZBK29FV4/hasInteraction/0>
+        rdf:type               martialis:TeacherInteraction;
+        prov:hadPrimarySource  <https://martial.is/entity/01M8PCJ05FJN924E1YM5949FFP>;
+        prov:wasDerivedFrom    <https://martial.is/entity/01M8RR11NQQY6E5R2F238FE17A>;
+        prov:wasDerivedFrom    <https://martial.is/entity/01M8RR11NQBFQN24FW9ZN1VHMZ>;
+        prov:wasDerivedFrom    <https://martial.is/entity/01M8PCJ05FJN924E1YM5949FFP>;
+        martialis:hasEvidence  <https://martial.is/entity/01M8RR11NQTRYGY7ZGZBK29FV4/hasInteraction/0/hasEvidence/2>;
+        martialis:hasEvidence  <https://martial.is/entity/01M8RR11NQTRYGY7ZGZBK29FV4/hasInteraction/0/hasEvidence/0>;
+        martialis:hasEvidence  <https://martial.is/entity/01M8RR11NQTRYGY7ZGZBK29FV4/hasInteraction/0/hasEvidence/1> .
 
 <https://martial.is/entity/01KZSPHPJ7QDX4B0HE2HSVEZ4Z/hasContributor/0>
         rdf:type                     martialis:Contributor;
@@ -5290,6 +5306,12 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         martialis:informationType  infotype:secondary;
         martialis:supports         true .
 
+<https://martial.is/entity/01M8RR11NQDN45Q9197EB3T3SY/hasContributor/0>
+        rdf:type                   martialis:Contributor;
+        schema:familyName          "Alonso";
+        schema:givenName           "Marcelo";
+        martialis:contributorRole  "author" .
+
 <https://martial.is/entity/01M64QW2FNX2NVZ6FMRJ6CVN2Z/publisher>
         rdf:type                martialis:Publisher;
         schema:name             "Fédération Française de Judo, Jujitsu, Kendo et Disciplines Associées";
@@ -5813,6 +5835,24 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         martialis:hasEvidence    <https://martial.is/entity/01M3YH7N5GH37AYT064R4AS9NY/hasEvidence/0>;
         martialis:honorType      <https://w3id.org/martialis/vocab/honor-type/other>;
         martialis:honorValue     "Nihon Budō Shōgi Kai Budō Kōrōsha" .
+
+<https://martial.is/entity/01M8RR11NQQY6E5R2F238FE17A>
+        rdf:type                        martialis:Source;
+        schema:alternateName            "Cristiano Marcello comenta rivalidade entre Chute Boxe e BTT: \"Era sensacional\"";
+        schema:datePublished            "2025-06-18";
+        schema:description              "Report of a Mundo da Luta podcast interview with Cristiano Marcello on his years as jiu-jitsu coach at Chute Boxe and on training Anderson Silva."@en;
+        schema:inLanguage               "pt";
+        schema:keywords                 "bjj";
+        schema:keywords                 "mma";
+        schema:name                     "Cristiano Marcello comenta rivalidade entre Chute Boxe e BTT: \"Era sensacional\"";
+        schema:publisher                <https://martial.is/entity/01M8RR11NQQY6E5R2F238FE17A/publisher>;
+        schema:url                      <https://ge.globo.com/combate/noticia/2025/06/18/cristiano-marcello-comenta-rivalidade-entre-chute-boxe-e-btt-era-sensacional.ghtml>;
+        martialis:accessed              "2026-12-01";
+        martialis:earliestYear          2025;
+        martialis:latestYear            2025;
+        martialis:sourceClassification  srcclass:authored;
+        martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/interview>;
+        martialis:sourceType            "article" .
 
 <https://martial.is/entity/01KZDXQH2MZV48WR0RZ9GKTSN5/foundedEvent/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -10166,8 +10206,8 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         void:classPartition   <https://martial.is/data.ttl#dataset/class/Organization>;
         void:classPartition   <https://martial.is/data.ttl#dataset/class/Event>;
         void:dataDump         <https://martial.is/data.ttl>;
-        void:entities         3199;
-        void:triples          177741;
+        void:entities         3221;
+        void:triples          178887;
         void:uriSpace         "https://martial.is/entity/";
         void:vocabulary       <http://purl.org/ontology/bibo/>;
         void:vocabulary       prov:;
@@ -12019,6 +12059,14 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         martialis:assessedBy           <https://martial.is/agent/FSM>;
         martialis:confidenceLevel      conflevel:confirmed;
         martialis:confidenceRationale  "Byron's own note in Don Juan calls Jackson his master; Miles says Jackson taught him." .
+
+<https://martial.is/entity/01M8S03H3F1WZV8M882H2E4GZX/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8RR11NQ1R4NA41XH50BPYJJ>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "UFC champion Junior Cigano was promoted to black belt by his instructor Yuri Carlton this Saturday.";
+        martialis:supports         true .
 
 <https://martial.is/entity/01KZBZ509FN2PBWZZQRGXGRA72/hasEvidence/2>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -14827,6 +14875,14 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         martialis:imageAttribution  <https://martial.is/entity/01M7TD2BTKJJ2GGAE0P4YD180N/image/imageAttribution>;
         martialis:mediaRights       <https://w3id.org/martialis/vocab/media-rights/in_copyright> .
 
+<https://martial.is/entity/01M8RR11NQC5YCQP75V93ZQPJN/birthEvent/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8RR11NQ2Q84Z616X1STS4F3>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Rio de Janeiro";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M5H62JEMYH70NAS2MFAKDVVH/hasEvidence/0>
         rdf:type                      martialis:SourceAssertionRelation;
         martialis:basedOnSource       <https://martial.is/entity/01M5G930MN7DVCGK42EP9G1XK9>;
@@ -15037,6 +15093,13 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         rdf:type               martialis:TeacherInteraction;
         prov:wasDerivedFrom    <https://martial.is/entity/01M6BEFR8FVX43FSESEHG9QKA2>;
         martialis:hasEvidence  <https://martial.is/entity/01M6BFF6ZQTKG333EZR7MPH5EY/hasInteraction/0/hasEvidence/0> .
+
+<https://martial.is/entity/01M8S03H3F1WZV8M882H2E4GZX/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:probable;
+        martialis:confidenceRationale  "Single report (Graciemag 2012), with dos Santos's own words. The day is \"this Saturday\" before the 2012-12-09 article." .
 
 <https://martial.is/entity/01M377JZDNHAZZ4GJ8YCB6B8WH/hasSite/0>
         rdf:type         martialis:Site;
@@ -16135,6 +16198,14 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         rdf:type               martialis:NationalityEntry;
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/JPN>;
         schema:sameAs          <http://www.wikidata.org/entity/Q17> .
+
+<https://martial.is/entity/01M8S03H3FXK4B8X1HHGQQT5H7>
+        rdf:type                  martialis:TeacherAssertion;
+        martialis:assertedStyle   <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9J>;
+        martialis:hasConfidence   <https://martial.is/entity/01M8S03H3FXK4B8X1HHGQQT5H7/hasConfidence>;
+        martialis:hasInteraction  <https://martial.is/entity/01M8S03H3FXK4B8X1HHGQQT5H7/hasInteraction/0>;
+        martialis:role            <https://w3id.org/martialis/vocab/teacher-role/student>;
+        martialis:teacher         <https://martial.is/entity/01M6C1R0051SHWDNBK2HK0Y893> .
 
 <https://martial.is/entity/01KZEK9QGVYNFDG0PK8BFQ82N2/publisher>
         rdf:type     martialis:Publisher;
@@ -18789,6 +18860,11 @@ void:class  rdf:type  owl:ObjectProperty .
         martialis:confidenceLevel      conflevel:probable;
         martialis:confidenceRationale  "Single source." .
 
+<https://martial.is/entity/01M8RR11NQWT38R1BWSA6QJNY1/nationality/0>
+        rdf:type               martialis:NationalityEntry;
+        schema:addressCountry  <http://publications.europa.eu/resource/authority/country/BRA>;
+        schema:sameAs          <http://www.wikidata.org/entity/Q155> .
+
 <https://martial.is/entity/01M3YH7N5G1VWDB58079BRYYHX/hasInteraction/0/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
         schema:citation            "Kenneth Kuniyuki - USJF";
@@ -20858,6 +20934,13 @@ void:class  rdf:type  owl:ObjectProperty .
         schema:name            "Aizu";
         schema:sameAs          <http://www.wikidata.org/entity/Q1205071> .
 
+<https://martial.is/entity/01M8S03H3F4STSXSD99APM8F34/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:confirmed;
+        martialis:confidenceRationale  "Dos Santos calls Carlton his master (Graciemag 2012); Nogueira, a third party, says Carlton trained him for over a year and a half (Sherdog 2011)." .
+
 <https://martial.is/entity/01M5H5TCKZW50M5WFGCD2KCNR1>
         rdf:type                    martialis:Person;
         schema:alternateName        "Hiroshi Nakamura"@en;
@@ -21448,6 +21531,14 @@ void:classPartition  rdf:type  owl:ObjectProperty .
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/USA>;
         schema:name            "Philadelphia";
         schema:sameAs          <http://www.wikidata.org/entity/Q1345> .
+
+<https://martial.is/entity/01M8S03H3F4PR2DA8XYEB581EZ>
+        rdf:type                  martialis:TeacherAssertion;
+        martialis:assertedStyle   <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9J>;
+        martialis:hasConfidence   <https://martial.is/entity/01M8S03H3F4PR2DA8XYEB581EZ/hasConfidence>;
+        martialis:hasInteraction  <https://martial.is/entity/01M8S03H3F4PR2DA8XYEB581EZ/hasInteraction/0>;
+        martialis:role            <https://w3id.org/martialis/vocab/teacher-role/student>;
+        martialis:teacher         <https://martial.is/entity/01M8RR11NQC5YCQP75V93ZQPJN> .
 
 <https://martial.is/entity/01M7Q9PPT7VYZBVCSF6F1N1GHN/hasEvidence/0>
         rdf:type                      martialis:SourceAssertionRelation;
@@ -22068,6 +22159,14 @@ void:classPartition  rdf:type  owl:ObjectProperty .
         martialis:wasTaughtBy          <https://martial.is/entity/01M5JPY6FNJBK7WVKR797CX3WY>;
         martialis:wasTaughtBy          <https://martial.is/entity/01M5JPY6FNZ219F9GMWP2YDSQ3> .
 
+<https://martial.is/entity/01M8RR11NQGAPTVP7EB938C82N/hasEvidence/2>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8RR11NQVNKRYTY8SH5YXZ7X>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Nogueira improved Anderson’s ground game and promoted him to BJJ black belt in 2005.";
+        martialis:supports         true .
+
 <https://martial.is/entity/01KYHT5WPXM8YSZH28CGZ9DCA6/deathEvent>
         rdf:type                martialis:DeathEvent;
         prov:wasDerivedFrom     <https://martial.is/entity/01KYHT5WPXCQHGM7XFKVBGSEQY>;
@@ -22105,6 +22204,10 @@ void:classPartition  rdf:type  owl:ObjectProperty .
         martialis:assessedBy           <https://martial.is/agent/FSM>;
         martialis:confidenceLevel      conflevel:probable;
         martialis:confidenceRationale  "Single source." .
+
+<https://martial.is/entity/01M8RR11NQJBPQ6WYKRZ9EN3RE/publisher>
+        rdf:type     martialis:Publisher;
+        schema:name  "Fighters Only" .
 
 <https://martial.is/entity/01M3YH7N5GQYNMAKAG852F1PWJ>
         rdf:type                  martialis:TeacherAssertion;
@@ -22543,6 +22646,39 @@ void:classPartition  rdf:type  owl:ObjectProperty .
         martialis:assessedBy           <https://martial.is/agent/FSM>;
         martialis:confidenceLevel      conflevel:confirmed;
         martialis:confidenceRationale  "Independent sources state it." .
+
+<https://martial.is/entity/01M8RR11NQ6NMCQ1YPDJ6EF5BS>
+        rdf:type                       martialis:Person;
+        schema:alternateName           "The Spider"@en;
+        schema:birthDate               "1975-04-14";
+        schema:birthPlace              <https://martial.is/entity/01M8RR11NQ6NMCQ1YPDJ6EF5BS/birthEvent/birthPlace>;
+        schema:description             "Brazilian mixed martial artist, UFC middleweight champion from 2006 to 2013."@en;
+        schema:keywords                "bjj";
+        schema:keywords                "muay-thai";
+        schema:keywords                "mma";
+        schema:name                    "Anderson Silva"@pt;
+        schema:nationality             <https://martial.is/entity/01M8RR11NQ6NMCQ1YPDJ6EF5BS/nationality/0>;
+        schema:sameAs                  <http://www.wikidata.org/entity/Q356871>;
+        martialis:birthEvent           <https://martial.is/entity/01M8RR11NQ6NMCQ1YPDJ6EF5BS/birthEvent>;
+        martialis:hasEvidence          <https://martial.is/entity/01M8RR11NQ6NMCQ1YPDJ6EF5BS/hasEvidence/0>;
+        martialis:hasRankAssertion     <https://martial.is/entity/01M8S03H3F5BAYRS0QBW4RK2DS>;
+        martialis:hasRankAssertion     <https://martial.is/entity/01M8RR11NQGAPTVP7EB938C82N>;
+        martialis:hasTeacherAssertion  <https://martial.is/entity/01M8RR11NQTRYGY7ZGZBK29FV4>;
+        martialis:hasTeacherAssertion  <https://martial.is/entity/01M8RR11NQ46BC8979DRFSZ58X>;
+        martialis:hasTeacherAssertion  <https://martial.is/entity/01M8RR11NQX9JM5KR4RQNN28W9>;
+        martialis:primaryImage         <https://martial.is/entity/01M8RR11NQ6NMCQ1YPDJ6EF5BS/image>;
+        martialis:trainedAt            <https://martial.is/entity/01M6C1R0053W95F0Y687M3EP9Z>;
+        martialis:wasTaughtBy          <https://martial.is/entity/01M8PCJ05FERP2VPGE00XHJG8H>;
+        martialis:wasTaughtBy          <https://martial.is/entity/01M8PT9RM2MB9XJHDD16FXFMJR>;
+        martialis:wasTaughtBy          <https://martial.is/entity/01M8RNGM4H9M4R5SSGTB29Q6DZ> .
+
+<https://martial.is/entity/01M8S03H3FXE01FWH208Y139XR>
+        rdf:type                  martialis:TeacherAssertion;
+        martialis:assertedStyle   <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9J>;
+        martialis:hasConfidence   <https://martial.is/entity/01M8S03H3FXE01FWH208Y139XR/hasConfidence>;
+        martialis:hasInteraction  <https://martial.is/entity/01M8S03H3FXE01FWH208Y139XR/hasInteraction/0>;
+        martialis:role            <https://w3id.org/martialis/vocab/teacher-role/student>;
+        martialis:teacher         <https://martial.is/entity/01KYQB8J2NN336ZJWGQW3YH95E> .
 
 <https://martial.is/entity/01M3YH7N5GD14V0WM7SQF9584E>
         rdf:type                 martialis:RankAssertion;
@@ -23731,6 +23867,10 @@ void:classPartition  rdf:type  owl:ObjectProperty .
         martialis:informationType  infotype:secondary;
         martialis:quotation        "Son nom figure parmi la liste des hauts gradés du judo comme 6e Dan dont il sera honoré le 14 septembre 1975 à titre posthume.";
         martialis:supports         true .
+
+<https://martial.is/entity/01M8RR11NQQY6E5R2F238FE17A/publisher>
+        rdf:type     martialis:Publisher;
+        schema:name  "ge (Globo)" .
 
 <https://martial.is/entity/01KXTSQXW6P83R31HCRY2PRTAD>
         rdf:type                        martialis:Source;
@@ -24967,6 +25107,17 @@ void:classPartition  rdf:type  owl:ObjectProperty .
         martialis:confidenceLevel      conflevel:probable;
         martialis:confidenceRationale  "Wikipedia states Kim was named Black Belt Magazine's Karate Sensei of the Year in 1967" .
 
+<https://martial.is/entity/01M8S03H3FXK4B8X1HHGQQT5H7/hasInteraction/0>
+        rdf:type                     martialis:TeacherInteraction;
+        prov:wasDerivedFrom          <https://martial.is/entity/01M8RR11NQC2M74SBV0PY4XS75>;
+        prov:wasDerivedFrom          <https://martial.is/entity/01M8RR11NQ5F1T8ZYAEH5RBDX8>;
+        prov:wasDerivedFrom          <https://martial.is/entity/01M8RR11NQV9NCT26BJKV5EMD5>;
+        martialis:hasEvidence        <https://martial.is/entity/01M8S03H3FXK4B8X1HHGQQT5H7/hasInteraction/0/hasEvidence/1>;
+        martialis:hasEvidence        <https://martial.is/entity/01M8S03H3FXK4B8X1HHGQQT5H7/hasInteraction/0/hasEvidence/0>;
+        martialis:hasEvidence        <https://martial.is/entity/01M8S03H3FXK4B8X1HHGQQT5H7/hasInteraction/0/hasEvidence/3>;
+        martialis:hasEvidence        <https://martial.is/entity/01M8S03H3FXK4B8X1HHGQQT5H7/hasInteraction/0/hasEvidence/2>;
+        martialis:interactionPeriod  <https://martial.is/entity/01M8S03H3FXK4B8X1HHGQQT5H7/hasInteraction/0/interactionPeriod> .
+
 <https://martial.is/entity/01M7DRBMCWXV8RFAVY7VGHXPV8>
         rdf:type                        martialis:Source;
         schema:archivedAt               <https://web.archive.org/web/20251210183844/https://katorishintoryu.de/katori_wordpress/deutsches-dojo-sugino-dojo-doitsu-shibu/>;
@@ -25839,6 +25990,14 @@ void:classPartition  rdf:type  owl:ObjectProperty .
         martialis:hasEvidence   <https://martial.is/entity/01KZEGKG6QDXQZ3VR0JQ9ZFH26/deathEvent/hasEvidence/0>;
         martialis:latestYear    2002 .
 
+<https://martial.is/entity/01M8S03H3FTJBTJHHQYAK1B6WJ/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8RR11NQV9NCT26BJKV5EMD5>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "He was promoted to the ranking by Matt Serra and Renzo Gracie after a training session this Wednesday.";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M3YH7N5FT05EBFV3W7RJHHQE/hasInteraction/0>
         rdf:type                     martialis:TeacherInteraction;
         prov:wasDerivedFrom          <https://martial.is/entity/01KZXXSB7NXHBH79ZMKH7Z1BT0>;
@@ -26118,6 +26277,13 @@ void:classPartition  rdf:type  owl:ObjectProperty .
         martialis:assessedBy           <https://martial.is/agent/FSM>;
         martialis:confidenceLevel      conflevel:possible;
         martialis:confidenceRationale  "Membership and mokuroku under the 21st headmaster are stated; that Kato taught him is implied by the ryu's one-teacher structure, not stated." .
+
+<https://martial.is/entity/01M8S03H3FBAAS7NPZNZ60GWHW/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:confirmed;
+        martialis:confidenceRationale  "Nogueira says he trained on the ground with dos Santos (Sherdog 2011); Snowden calls dos Santos his student." .
 
 <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1SC/hasEvidence/1>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -27516,6 +27682,14 @@ void:classPartition  rdf:type  owl:ObjectProperty .
         martialis:peerReview            <https://w3id.org/martialis/vocab/peer-review/not_peer_reviewed>;
         martialis:sourceClassification  srcclass:authored;
         martialis:sourceType            "webpage" .
+
+<https://martial.is/entity/01M8RR11NQR54VJ5Y35NVKVGPR/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8RR11NQ1R4NA41XH50BPYJJ>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "UFC champion Junior Cigano was promoted to black belt by his instructor Yuri Carlton this Saturday.";
+        martialis:supports         true .
 
 <https://martial.is/entity/01M69Z4SFXMVX10YJPFJMNGKDN>
         rdf:type                  martialis:TeacherAssertion;
@@ -31213,6 +31387,12 @@ void:classPartition  rdf:type  owl:ObjectProperty .
         martialis:confidenceLevel      conflevel:doubtful;
         martialis:confidenceRationale  "Lineage tradition places Leung Yee-tai as a student of Leung Lan-kwai, but the early Red Boat Opera lineage is semi-legendary with no contemporary documentation" .
 
+<https://martial.is/entity/01M8RR11NQC5YCQP75V93ZQPJN/image/imageAttribution>
+        rdf:type                   martialis:Attribution;
+        schema:citation            "Sherdog";
+        schema:url                 <https://www.sherdog.com/fighter/Roan-Carneiro-2886>;
+        martialis:informationType  infotype:secondary .
+
 <https://martial.is/entity/01M5JCH27MKCNHEWTBJVVPR0PQ/hasEvidence/0>
         rdf:type                      martialis:SourceAssertionRelation;
         martialis:basedOnSource       <https://martial.is/entity/01M5G930MNMCTZWM3RM7X4VCPV>;
@@ -32833,6 +33013,16 @@ void:classPartition  rdf:type  owl:ObjectProperty .
         martialis:sourceLocatorLabel  "page";
         martialis:supports            true .
 
+<https://martial.is/entity/01M8S03H3FBAAS7NPZNZ60GWHW/hasInteraction/0/hasEvidence/2>
+        rdf:type                      martialis:SourceAssertionRelation;
+        martialis:basedOnSource       <https://martial.is/entity/01M6C13E8N9XJPMGPK31D6W0CX>;
+        martialis:evidenceType        <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType     infotype:secondary;
+        martialis:quotation           "He trains with Nogueira.";
+        martialis:sourceLocation      "92";
+        martialis:sourceLocatorLabel  "page";
+        martialis:supports            true .
+
 <https://martial.is/entity/01M5H57MAGKD29TFETCHSG1C8W>
         rdf:type                  martialis:TraditionOnlyAssertion;
         rdf:type                  martialis:TeacherAssertion;
@@ -33206,6 +33396,14 @@ void:classPartition  rdf:type  owl:ObjectProperty .
         martialis:earliestYear  1889;
         martialis:hasEvidence   <https://martial.is/entity/01KZSFXNDD04FZNKXQ70QT129H/foundedEvent/hasEvidence/0>;
         martialis:latestYear    1889 .
+
+<https://martial.is/entity/01M8RR11NQWT38R1BWSA6QJNY1/birthEvent/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8RR11NQK3GFYK67DD4FCKHY>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Cacador, Santa Catarina";
+        martialis:supports         true .
 
 <https://martial.is/entity/01M6ERSPBW67HZR2V8W0YRC3S3/image>
         rdf:type                    martialis:Photo;
@@ -34813,6 +35011,26 @@ void:classPartition  rdf:type  owl:ObjectProperty .
         martialis:quotation        "the renowned Saimura Gorō (1887-1969) and Mochida Moriji (1885-1974)";
         martialis:supports         true .
 
+<https://martial.is/entity/01M8RR11NQRV8H9SZCTY6ARYRX>
+        rdf:type                        martialis:Source;
+        schema:archivedAt               <https://web.archive.org/web/20250709093938/https://bleacherreport.com/articles/1207476-anderson-silva-is-his-jiu-jitsu-overrated>;
+        schema:datePublished            "2012-06-04";
+        schema:description              "Opinion piece on Anderson Silva's BJJ credentials, naming the Nogueira brothers as the source of his black belt."@en;
+        schema:inLanguage               "en";
+        schema:keywords                 "bjj";
+        schema:keywords                 "mma";
+        schema:name                     "Anderson Silva: Is His Jiu-Jitsu Overrated?";
+        schema:publisher                <https://martial.is/entity/01M8RR11NQRV8H9SZCTY6ARYRX/publisher>;
+        schema:url                      <https://bleacherreport.com/articles/1207476-anderson-silva-is-his-jiu-jitsu-overrated>;
+        martialis:accessed              "2026-12-01";
+        martialis:archiveDate           "2025-07-09";
+        martialis:earliestYear          2012;
+        martialis:hasContributor        <https://martial.is/entity/01M8RR11NQRV8H9SZCTY6ARYRX/hasContributor/0>;
+        martialis:latestYear            2012;
+        martialis:sourceClassification  srcclass:authored;
+        martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/news>;
+        martialis:sourceType            "article" .
+
 <https://martial.is/entity/01M7PYA3HB4E75G0MJ9R6RX4MX>
         rdf:type                        martialis:Source;
         schema:description              "IJF member page for the United States: the national federation, its continental union, address and officers."@en;
@@ -35164,6 +35382,17 @@ void:classPartition  rdf:type  owl:ObjectProperty .
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/CHN>;
         schema:name            "Shanghai";
         schema:sameAs          <http://www.wikidata.org/entity/Q8686> .
+
+<https://martial.is/entity/01M5H6E6RGRH22C35VGZBG23D7/image>
+        rdf:type                    martialis:Photo;
+        schema:contentUrl           <https://odia.ig.com.br/_midias/jpg/2024/06/04/385x420/1_foto_1-33032461.jpg>;
+        martialis:imageAttribution  <https://martial.is/entity/01M5H6E6RGRH22C35VGZBG23D7/image/imageAttribution> .
+
+<https://martial.is/entity/01M8RR11NQ6NMCQ1YPDJ6EF5BS/birthEvent/birthPlace>
+        rdf:type               martialis:GeoRef;
+        schema:addressCountry  <http://publications.europa.eu/resource/authority/country/BRA>;
+        schema:name            "São Paulo";
+        schema:sameAs          <http://www.wikidata.org/entity/Q174> .
 
 <https://martial.is/entity/01M3YH7N5G9AX54C5ZQ400TXP5/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -38314,6 +38543,10 @@ void:classPartition  rdf:type  owl:ObjectProperty .
         martialis:quotation        "The first sensei (instructor) was Mr. Yokoyama, Yodan (4th degree black belt) from Japan.";
         martialis:supports         true .
 
+<https://martial.is/entity/01M8RR11NQ5F1T8ZYAEH5RBDX8/publisher>
+        rdf:type     martialis:Publisher;
+        schema:name  "BJJ Eastern Europe (BJJEE)" .
+
 <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9E/foundedEvent>
         rdf:type                martialis:FoundingEvent;
         schema:location         <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9E/foundedEvent/location>;
@@ -39416,6 +39649,28 @@ dcat:downloadURL  rdf:type  owl:ObjectProperty .
         martialis:informationType  infotype:secondary;
         martialis:quotation        "3月24日に剣道二段に合格。";
         martialis:supports         true .
+
+<https://martial.is/entity/01M8RR11NQWT38R1BWSA6QJNY1>
+        rdf:type                       martialis:Person;
+        schema:alternateName           "Junior Cigano"@pt;
+        schema:alternateName           "Cigano"@en;
+        schema:birthDate               "1984-01-30";
+        schema:birthPlace              <https://martial.is/entity/01M8RR11NQWT38R1BWSA6QJNY1/birthEvent/birthPlace>;
+        schema:description             "Brazilian mixed martial artist, UFC heavyweight champion from 2011 to 2012."@en;
+        schema:keywords                "bjj";
+        schema:keywords                "boxing";
+        schema:keywords                "mma";
+        schema:name                    "Junior dos Santos"@pt;
+        schema:nationality             <https://martial.is/entity/01M8RR11NQWT38R1BWSA6QJNY1/nationality/0>;
+        schema:sameAs                  <http://www.wikidata.org/entity/Q437577>;
+        martialis:birthEvent           <https://martial.is/entity/01M8RR11NQWT38R1BWSA6QJNY1/birthEvent>;
+        martialis:hasEvidence          <https://martial.is/entity/01M8RR11NQWT38R1BWSA6QJNY1/hasEvidence/0>;
+        martialis:hasRankAssertion     <https://martial.is/entity/01M8S03H3F1WZV8M882H2E4GZX>;
+        martialis:hasTeacherAssertion  <https://martial.is/entity/01M8S03H3F4STSXSD99APM8F34>;
+        martialis:hasTeacherAssertion  <https://martial.is/entity/01M8S03H3FBAAS7NPZNZ60GWHW>;
+        martialis:primaryImage         <https://martial.is/entity/01M8RR11NQWT38R1BWSA6QJNY1/image>;
+        martialis:wasTaughtBy          <https://martial.is/entity/01M8RR11NQR54VJ5Y35NVKVGPR>;
+        martialis:wasTaughtBy          <https://martial.is/entity/01M8PT9RM2MB9XJHDD16FXFMJR> .
 
 <https://martial.is/entity/01KYHQNWJF0CZFH1SXM9J40XEJ/foundedEvent>
         rdf:type               martialis:FoundingEvent;
@@ -42439,6 +42694,11 @@ dcat:downloadURL  rdf:type  owl:ObjectProperty .
         rdf:type               martialis:NationalityEntry;
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/USA>;
         schema:sameAs          <http://www.wikidata.org/entity/Q30> .
+
+<https://martial.is/entity/01M8RR11NQC5YCQP75V93ZQPJN/image>
+        rdf:type                    martialis:Photo;
+        schema:contentUrl           <https://www.sherdog.com/image_crop/200/300/_images/fighter/20141005101734_827Q0228.JPG>;
+        martialis:imageAttribution  <https://martial.is/entity/01M8RR11NQC5YCQP75V93ZQPJN/image/imageAttribution> .
 
 <https://martial.is/entity/01M3YH7N5G25EVPTGB4BQ6VWFW/hasConfidence>
         rdf:type                       martialis:Confidence;
@@ -45530,6 +45790,11 @@ dcat:downloadURL  rdf:type  owl:ObjectProperty .
         martialis:informationType  infotype:primary;
         martialis:supports         true .
 
+<https://martial.is/entity/01M8RR11NQW34T1ERQ1WS73RR4/hasContributor/0>
+        rdf:type                   martialis:Contributor;
+        schema:name                "Sherdog";
+        martialis:contributorRole  "author" .
+
 <https://martial.is/entity/01M3YH7N5G1FK5GVQMB2A63DA6/hasEvidence/0>
         rdf:type                      martialis:SourceAssertionRelation;
         martialis:basedOnSource       <https://martial.is/entity/01KZ9TQS3VGPBASF3Z1Q0AVHJF>;
@@ -47635,6 +47900,20 @@ void:Dataset  rdf:type  owl:Class .
         martialis:confidenceLevel      conflevel:probable;
         martialis:confidenceRationale  "Wikipedia explicitly states Renzo Gracie awarded GSP his BJJ brown belt on July 21, 2006" .
 
+<https://martial.is/entity/01M8S03H3F5BAYRS0QBW4RK2DS>
+        rdf:type                 martialis:RankAssertion;
+        prov:wasDerivedFrom      <https://martial.is/entity/01M8RR11NQVNKRYTY8SH5YXZ7X>;
+        martialis:dateConferred  "2014";
+        martialis:earliestYear   2014;
+        martialis:grantedBy      <https://martial.is/entity/01M8PT9RM2MB9XJHDD16FXFMJR>;
+        martialis:hasConfidence  <https://martial.is/entity/01M8S03H3F5BAYRS0QBW4RK2DS/hasConfidence>;
+        martialis:hasEvidence    <https://martial.is/entity/01M8S03H3F5BAYRS0QBW4RK2DS/hasEvidence/0>;
+        martialis:latestYear     2014;
+        martialis:rankGrade      <https://w3id.org/martialis/vocab/rank-grade/bjj_black>;
+        martialis:rankOrdinal    3;
+        martialis:rankStyle      <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9J>;
+        martialis:rankSystem     <https://martial.is/entity/01M11YJ1XMX79NAEPJ09NWKC1S> .
+
 <https://martial.is/entity/01M8P9WFFMAYZKD44NRBNDAPV1/hasConfidence>
         rdf:type                       martialis:Confidence;
         prov:wasAttributedTo           <https://martial.is/agent/FSM>;
@@ -48103,6 +48382,14 @@ void:Dataset  rdf:type  owl:Class .
         martialis:hasInteraction  <https://martial.is/entity/01M3YH7N5G568QJW8JRY3TEX3Q/hasInteraction/0>;
         martialis:role            <https://w3id.org/martialis/vocab/teacher-role/student>;
         martialis:teacher         <https://martial.is/entity/01M1KRZF6SHNNSXWJV9HFNC6J4> .
+
+<https://martial.is/entity/01M8S03H3FXK4B8X1HHGQQT5H7/hasInteraction/0/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8RR11NQ5F1T8ZYAEH5RBDX8>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/indirect>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "He has been training BJJ since 2008.";
+        martialis:supports         true .
 
 <https://martial.is/entity/01M0SP452BKR35VRZPBV25KRV5>
         rdf:type                        martialis:Source;
@@ -52092,6 +52379,12 @@ dcat:landingPage  rdf:type  owl:ObjectProperty .
         martialis:informationType  infotype:secondary;
         martialis:supports         true .
 
+<https://martial.is/entity/01M8RR11NQ6NMCQ1YPDJ6EF5BS/image/imageAttribution>
+        rdf:type                   martialis:Attribution;
+        schema:citation            "Ninjasp, CC BY-SA 3.0, Wikimedia Commons";
+        schema:url                 <https://commons.wikimedia.org/wiki/File:Anderson_Silva.jpg>;
+        martialis:informationType  infotype:secondary .
+
 <https://martial.is/entity/01M3YH7N5FR43A46X1E64EVFWQ/hasInteraction/0/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01KZ1DTWBB6YXP2M58CBV0K0EA>;
@@ -52805,6 +53098,16 @@ dcat:landingPage  rdf:type  owl:ObjectProperty .
         martialis:relatedStyle       <https://martial.is/entity/01KYJ39BQPQ7JTTDQ3B36PZQQN>;
         martialis:styleRelationType  stylerel:variant_of .
 
+<https://martial.is/entity/01M8S03H3F421HKJ4T0R1AHYX3>
+        rdf:type                 martialis:RankAssertion;
+        prov:wasDerivedFrom      <https://martial.is/entity/01M8RR11NQ6DQ1TCQFZNEY40DH>;
+        martialis:hasConfidence  <https://martial.is/entity/01M8S03H3F421HKJ4T0R1AHYX3/hasConfidence>;
+        martialis:hasEvidence    <https://martial.is/entity/01M8S03H3F421HKJ4T0R1AHYX3/hasEvidence/0>;
+        martialis:rankGrade      <https://w3id.org/martialis/vocab/rank-grade/bjj_black>;
+        martialis:rankOrdinal    5;
+        martialis:rankStyle      <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9J>;
+        martialis:rankSystem     <https://martial.is/entity/01M11YJ1XMX79NAEPJ09NWKC1S> .
+
 <https://martial.is/entity/01M5HP2J2CKNS4V30VCYG5JGP2/hasConfidence>
         rdf:type                       martialis:Confidence;
         prov:wasAttributedTo           <https://martial.is/agent/FSM>;
@@ -53152,6 +53455,20 @@ void:triples  rdf:type  owl:DatatypeProperty .
 <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1SV/deathEvent/deathPlace>
         rdf:type               martialis:GeoRef;
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/USA> .
+
+<https://martial.is/entity/01M8S03H3F1WZV8M882H2E4GZX>
+        rdf:type                 martialis:RankAssertion;
+        prov:wasDerivedFrom      <https://martial.is/entity/01M8RR11NQ1R4NA41XH50BPYJJ>;
+        martialis:dateConferred  "2012-12-08";
+        martialis:earliestYear   2012;
+        martialis:grantedBy      <https://martial.is/entity/01M8RR11NQR54VJ5Y35NVKVGPR>;
+        martialis:hasConfidence  <https://martial.is/entity/01M8S03H3F1WZV8M882H2E4GZX/hasConfidence>;
+        martialis:hasEvidence    <https://martial.is/entity/01M8S03H3F1WZV8M882H2E4GZX/hasEvidence/0>;
+        martialis:hasEvidence    <https://martial.is/entity/01M8S03H3F1WZV8M882H2E4GZX/hasEvidence/1>;
+        martialis:latestYear     2012;
+        martialis:rankGrade      <https://w3id.org/martialis/vocab/rank-grade/bjj_black>;
+        martialis:rankStyle      <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9J>;
+        martialis:rankSystem     <https://martial.is/entity/01M11YJ1XMX79NAEPJ09NWKC1S> .
 
 <https://martial.is/entity/01M6BGKGNVPB1RVDH2M5Q4E0E3/hasConfidence>
         rdf:type                       martialis:Confidence;
@@ -53805,6 +54122,11 @@ void:triples  rdf:type  owl:DatatypeProperty .
         martialis:quotation        "Died November 3, 2018 [...] Tokyo, Japan";
         martialis:supports         true .
 
+<https://martial.is/entity/01M8RR11NQ2Q84Z616X1STS4F3/hasContributor/0>
+        rdf:type                   martialis:Contributor;
+        schema:name                "Sherdog";
+        martialis:contributorRole  "author" .
+
 <https://martial.is/entity/01M6EFJQBDSWF9RGXVJ8ZR0N1T>
         rdf:type                 martialis:RankAssertion;
         prov:wasDerivedFrom      <https://martial.is/entity/01M6EF6KKA5D6Q2JYWWB39JHQ9>;
@@ -53874,6 +54196,10 @@ void:triples  rdf:type  owl:DatatypeProperty .
         martialis:hasInteraction  <https://martial.is/entity/01M3YH7N5GN4D17M4ED0Y9YMAX/hasInteraction/0>;
         martialis:role            <https://w3id.org/martialis/vocab/teacher-role/student>;
         martialis:teacher         <https://martial.is/entity/01KZC4PN01Y3PH3HRWWJPAH82A> .
+
+<https://martial.is/entity/01M8RR11NQK3GFYK67DD4FCKHY/publisher>
+        rdf:type     martialis:Publisher;
+        schema:name  "Sherdog" .
 
 <https://martial.is/entity/01M5JEC1RVK3CD3FXN3VWJ9TDS>
         rdf:type                  martialis:TraditionOnlyAssertion;
@@ -55065,6 +55391,14 @@ void:triples  rdf:type  owl:DatatypeProperty .
         martialis:quotation        "The successful appointment of Prince Komatsu-no-Miya Akihito on May 28, 1895, as superintendent of the organization gave it the powerful legitimacy of imperial benefaction.";
         martialis:supports         true .
 
+<https://martial.is/entity/01M8S03H3F4PR2DA8XYEB581EZ/hasInteraction/0/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8RR11NQ6DQ1TCQFZNEY40DH>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:primary;
+        martialis:quotation        "Yuri began training in 1995 in Salvador, Bahia, under the legendary Roan Jucão.";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M61REWPV37BV0N898VHXFZXD/hasInteraction/0/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01M61REWPVWQ8ER2V591AHV4A6>;
@@ -55422,6 +55756,14 @@ void:triples  rdf:type  owl:DatatypeProperty .
         martialis:teaches              <https://martial.is/entity/01KYF39J6HSNDTTW9532CVQX6T>;
         martialis:wasTaughtBy          <https://martial.is/entity/01M6C5JZZGF497JRQVEXBY4CAZ> .
 
+<https://martial.is/entity/01M8RR11NQTRYGY7ZGZBK29FV4/hasInteraction/0/hasEvidence/2>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8RR11NQQY6E5R2F238FE17A>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/indirect>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Em 2001 ele decidiu ir para a Chute Boxe e ficou responsável por ajudar os atletas a aprimorarem suas performances na arte suave. Entre os grandes com quem dividiu o tatame, o ex-lutador comenta que Anderson Silva era um artista marcial diferenciado.";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M39T3H2E0206MCVGGVGAYY3T/nationality/0>
         rdf:type               martialis:NationalityEntry;
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/FRA> .
@@ -55759,6 +56101,12 @@ void:entities  rdf:type  owl:DatatypeProperty .
         martialis:informationType  infotype:secondary;
         martialis:quotation        "昭和４２年、沖縄空手道連盟が結成されるとともに副会長に推され、同連盟より範士十段の称号を授与。";
         martialis:supports         true .
+
+<https://martial.is/entity/01M8S03H3FVGG90HWZDRKSQ03Y/hasInteraction/0>
+        rdf:type               martialis:TeacherInteraction;
+        prov:hadPrimarySource  <https://martial.is/entity/01M8RR11NQJ38WAFCSHH47KGXJ>;
+        prov:wasDerivedFrom    <https://martial.is/entity/01M8RR11NQJ38WAFCSHH47KGXJ>;
+        martialis:hasEvidence  <https://martial.is/entity/01M8S03H3FVGG90HWZDRKSQ03Y/hasInteraction/0/hasEvidence/0> .
 
 <https://martial.is/entity/01M7TEQ5WT7AYWWF1MGZB35CN5/hasSite/0/location>
         rdf:type               martialis:GeoRef;
@@ -56287,6 +56635,12 @@ void:entities  rdf:type  owl:DatatypeProperty .
         rdf:type               martialis:TeacherInteraction;
         prov:wasDerivedFrom    <https://martial.is/entity/01KYFPRMG33NHZZT0V83NSMNSY>;
         martialis:hasEvidence  <https://martial.is/entity/01M3YH7N5GCP9DPNBFZMDRA0ZN/hasInteraction/0/hasEvidence/0> .
+
+<https://martial.is/entity/01M8RR11NQC5YCQP75V93ZQPJN/birthEvent/birthPlace>
+        rdf:type               martialis:GeoRef;
+        schema:addressCountry  <http://publications.europa.eu/resource/authority/country/BRA>;
+        schema:name            "Rio de Janeiro";
+        schema:sameAs          <http://www.wikidata.org/entity/Q8678> .
 
 <https://martial.is/entity/01M3YH7N5G38X6KR4EK3BEAMDX>
         rdf:type                     martialis:StyleRelationAssertion;
@@ -59259,6 +59613,14 @@ void:entities  rdf:type  owl:DatatypeProperty .
         martialis:quotation        "date of birth 25 November 1900";
         martialis:supports         true .
 
+<https://martial.is/entity/01M8RR11NQG1KAX58WP35GTD58/birthEvent/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8RR11NQW34T1ERQ1WS73RR4>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Baldwin, New York";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M64QW2FNNK7QDSABA187EH2H/image>
         rdf:type                    martialis:Photo;
         schema:contentUrl           <https://www.judo.or.jp/cms/wp-content/themes/judo-wp/images/common/logo.svg>;
@@ -60633,6 +60995,16 @@ void:entities  rdf:type  owl:DatatypeProperty .
         martialis:sourceLocatorLabel  "page";
         martialis:supports            false .
 
+<https://martial.is/entity/01M8RR11NQC5YCQP75V93ZQPJN/hasEvidence/0>
+        rdf:type                      martialis:SourceAssertionRelation;
+        martialis:basedOnSource       <https://martial.is/entity/01M8RR11NQJ38WAFCSHH47KGXJ>;
+        martialis:evidenceType        <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType     infotype:primary;
+        martialis:quotation           "I took my yellow, orange, green, purple, brown and black belt";
+        martialis:sourceLocation      "6:27";
+        martialis:sourceLocatorLabel  "timestamp";
+        martialis:supports            true .
+
 <https://martial.is/entity/01M6ERQDQVDPB42844ET6J31PW>
         rdf:type                        martialis:Source;
         schema:description              "Mixed martial arts and combat sports magazine and news site."@en;
@@ -60686,6 +61058,20 @@ void:entities  rdf:type  owl:DatatypeProperty .
         martialis:confidenceLevel      conflevel:confirmed;
         martialis:confidenceRationale  "Independent sources state it." .
 
+<https://martial.is/entity/01M8RR11NQ6DQ1TCQFZNEY40DH>
+        rdf:type                        martialis:Source;
+        schema:description              "About page of Ninety5 Jiu Jitsu in Suwanee, Georgia, with the biographies of founder Yuri Carlton and his son Norman."@en;
+        schema:inLanguage               "en";
+        schema:keywords                 "bjj";
+        schema:name                     "Ninety5 Jiu Jitsu | The Best Brazilian Jiu-Jitsu in Suwanee, GA";
+        schema:publisher                <https://martial.is/entity/01M8RR11NQ6DQ1TCQFZNEY40DH/publisher>;
+        schema:url                      <https://ninety5jj.com/sobre>;
+        martialis:accessed              "2026-12-01";
+        martialis:hasContributor        <https://martial.is/entity/01M8RR11NQ6DQ1TCQFZNEY40DH/hasContributor/0>;
+        martialis:sourceClassification  srcclass:authored;
+        martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/promotional>;
+        martialis:sourceType            "webpage" .
+
 <https://martial.is/entity/01M7DRBMCWKZH7E8SY9VYS9JJK>
         rdf:type                 martialis:RankAssertion;
         prov:wasDerivedFrom      <https://martial.is/entity/01M7DRBMCWD8W5Z9HGYRRR3Z6W>;
@@ -60712,6 +61098,25 @@ void:entities  rdf:type  owl:DatatypeProperty .
         martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
         martialis:informationType  infotype:secondary;
         martialis:supports         true .
+
+<https://martial.is/entity/01M8RR11NQG1KAX58WP35GTD58>
+        rdf:type                       martialis:Person;
+        schema:alternateName           "The All-American"@en;
+        schema:birthDate               "1984-06-17";
+        schema:birthPlace              <https://martial.is/entity/01M8RR11NQG1KAX58WP35GTD58/birthEvent/birthPlace>;
+        schema:description             "American mixed martial artist and former NCAA Division I wrestler, UFC middleweight champion from 2013 to 2015."@en;
+        schema:keywords                "bjj";
+        schema:keywords                "wrestling";
+        schema:keywords                "mma";
+        schema:name                    "Chris Weidman"@en;
+        schema:nationality             <https://martial.is/entity/01M8RR11NQG1KAX58WP35GTD58/nationality/0>;
+        schema:sameAs                  <http://www.wikidata.org/entity/Q565237>;
+        martialis:birthEvent           <https://martial.is/entity/01M8RR11NQG1KAX58WP35GTD58/birthEvent>;
+        martialis:hasEvidence          <https://martial.is/entity/01M8RR11NQG1KAX58WP35GTD58/hasEvidence/0>;
+        martialis:hasRankAssertion     <https://martial.is/entity/01M8S03H3FTJBTJHHQYAK1B6WJ>;
+        martialis:hasTeacherAssertion  <https://martial.is/entity/01M8S03H3FXK4B8X1HHGQQT5H7>;
+        martialis:primaryImage         <https://martial.is/entity/01M8RR11NQG1KAX58WP35GTD58/image>;
+        martialis:wasTaughtBy          <https://martial.is/entity/01M6C1R0051SHWDNBK2HK0Y893> .
 
 <https://martial.is/entity/01M3YH7N5G2MD6NAWTKCJEZV4D/hasConfidence>
         rdf:type                       martialis:Confidence;
@@ -60974,6 +61379,13 @@ void:entities  rdf:type  owl:DatatypeProperty .
 <https://martial.is/entity/01M0NTD84XCD4EY76QXD0D2KTX/nationality/0>
         rdf:type               martialis:NationalityEntry;
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/ESP> .
+
+<https://martial.is/entity/01M8S03H3F4PR2DA8XYEB581EZ/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:probable;
+        martialis:confidenceRationale  "Carlton's own academy page states it." .
 
 <https://martial.is/entity/01KZ9TQS3VJAGB2K76GHG8FWSX/hasSite/0/location>
         rdf:type               martialis:GeoRef;
@@ -62530,6 +62942,14 @@ dcat:mediaType  rdf:type  owl:ObjectProperty .
         martialis:quotation        "(Korean: 박정태; Hanja: 朴炡泰; c. 1943 – 11 April 2002)";
         martialis:supports         true .
 
+<https://martial.is/entity/01M8RR11NQX9JM5KR4RQNN28W9/hasInteraction/0>
+        rdf:type                    martialis:TeacherInteraction;
+        prov:wasDerivedFrom         <https://martial.is/entity/01M8RR11NQKK24ZKG089D0Q9SN>;
+        prov:wasDerivedFrom         <https://martial.is/entity/01M8PT9RM2PB2ZG0NBT68C6J94>;
+        martialis:hasEvidence       <https://martial.is/entity/01M8RR11NQX9JM5KR4RQNN28W9/hasInteraction/0/hasEvidence/1>;
+        martialis:hasEvidence       <https://martial.is/entity/01M8RR11NQX9JM5KR4RQNN28W9/hasInteraction/0/hasEvidence/0>;
+        martialis:interactionPlace  <https://martial.is/entity/01M6C1R0053W95F0Y687M3EP9Z> .
+
 <https://martial.is/entity/01M61T316BD3QTG0BQ5V83R4P5/hasEvidence/1>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01M61T316B67DNZ6BNH5C24NHC>;
@@ -63898,6 +64318,25 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:sourceLocation      "138";
         martialis:sourceLocatorLabel  "page";
         martialis:supports            true .
+
+<https://martial.is/entity/01M8S03H3FTJBTJHHQYAK1B6WJ>
+        rdf:type                 martialis:RankAssertion;
+        prov:wasDerivedFrom      <https://martial.is/entity/01M8RR11NQC2M74SBV0PY4XS75>;
+        prov:wasDerivedFrom      <https://martial.is/entity/01M8RR11NQ5F1T8ZYAEH5RBDX8>;
+        prov:wasDerivedFrom      <https://martial.is/entity/01M8RR11NQV9NCT26BJKV5EMD5>;
+        martialis:dateConferred  "2015-05";
+        martialis:earliestYear   2015;
+        martialis:grantedBy      <https://martial.is/entity/01KYSNKBSAAS27TBVHR0EBZ059>;
+        martialis:grantedBy      <https://martial.is/entity/01M6C1R0051SHWDNBK2HK0Y893>;
+        martialis:hasConfidence  <https://martial.is/entity/01M8S03H3FTJBTJHHQYAK1B6WJ/hasConfidence>;
+        martialis:hasEvidence    <https://martial.is/entity/01M8S03H3FTJBTJHHQYAK1B6WJ/hasEvidence/0>;
+        martialis:hasEvidence    <https://martial.is/entity/01M8S03H3FTJBTJHHQYAK1B6WJ/hasEvidence/1>;
+        martialis:hasEvidence    <https://martial.is/entity/01M8S03H3FTJBTJHHQYAK1B6WJ/hasEvidence/2>;
+        martialis:hasEvidence    <https://martial.is/entity/01M8S03H3FTJBTJHHQYAK1B6WJ/hasEvidence/3>;
+        martialis:latestYear     2015;
+        martialis:rankGrade      <https://w3id.org/martialis/vocab/rank-grade/bjj_black>;
+        martialis:rankStyle      <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9J>;
+        martialis:rankSystem     <https://martial.is/entity/01M11YJ1XMX79NAEPJ09NWKC1S> .
 
 <https://martial.is/entity/01M5HN1CX5K1PAERW177K52ZXS>
         rdf:type                       martialis:Person;
@@ -67852,6 +68291,10 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:sourceLocatorLabel  "page";
         martialis:supports            true .
 
+<https://martial.is/entity/01M8RR11NQVNKRYTY8SH5YXZ7X/publisher>
+        rdf:type     martialis:Publisher;
+        schema:name  "BJJ Eastern Europe (BJJEE)" .
+
 <https://martial.is/entity/01M3YH7N5GHSV67PGXD70GK6N9>
         rdf:type                 martialis:RankAssertion;
         prov:wasDerivedFrom      <https://martial.is/entity/01KZXKNZTBWZZNH06HZMSX1C90>;
@@ -68798,6 +69241,10 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:hasEvidence   <https://martial.is/entity/01M6EHHZQ6NZ47G908FJT6Q63D/birthEvent/hasEvidence/1>;
         martialis:hasEvidence   <https://martial.is/entity/01M6EHHZQ6NZ47G908FJT6Q63D/birthEvent/hasEvidence/0>;
         martialis:latestYear    1991 .
+
+<https://martial.is/entity/01M8RR11NQV9NCT26BJKV5EMD5/publisher>
+        rdf:type     martialis:Publisher;
+        schema:name  "Graciemag" .
 
 <https://martial.is/entity/01M61T316BJ6T55XABTR3GGJT2>
         rdf:type                  martialis:TeacherAssertion;
@@ -72013,6 +72460,17 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         rdf:type         martialis:Site;
         schema:location  <https://martial.is/entity/01M39T3RX269W8NSPBZHDY3BW0/hasSite/0/location> .
 
+<https://martial.is/entity/01M8RR11NQ6NMCQ1YPDJ6EF5BS/birthEvent>
+        rdf:type                martialis:BirthEvent;
+        prov:wasDerivedFrom     <https://martial.is/entity/01M8RR11NQJBPQ6WYKRZ9EN3RE>;
+        prov:wasDerivedFrom     <https://martial.is/entity/01M6C13E8N9XJPMGPK31D6W0CX>;
+        schema:location         <https://martial.is/entity/01M8RR11NQ6NMCQ1YPDJ6EF5BS/birthEvent/birthPlace>;
+        schema:startDate        "1975-04-14";
+        martialis:earliestYear  1975;
+        martialis:hasEvidence   <https://martial.is/entity/01M8RR11NQ6NMCQ1YPDJ6EF5BS/birthEvent/hasEvidence/0>;
+        martialis:hasEvidence   <https://martial.is/entity/01M8RR11NQ6NMCQ1YPDJ6EF5BS/birthEvent/hasEvidence/1>;
+        martialis:latestYear    1975 .
+
 <https://martial.is/entity/01M3YH7N5GTFV0MPADGZYS2N69/hasInteraction/0/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01KZXKNZTBN99ZBMVBQ3N51704>;
@@ -72687,6 +73145,13 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:peerReview            <https://w3id.org/martialis/vocab/peer-review/not_peer_reviewed>;
         martialis:sourceClassification  srcclass:authored;
         martialis:sourceType            "entry-encyclopedia" .
+
+<https://martial.is/entity/01M8RR11NQTRYGY7ZGZBK29FV4/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:probable;
+        martialis:confidenceRationale  "All three sources give Marcello's own account of coaching Silva at Chute Boxe; nothing from Silva's side." .
 
 <https://martial.is/entity/01KZBTY2K41VVEV8RMRMRF0MT5/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -75125,6 +75590,11 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/interview>;
         martialis:sourceType            "interview" .
 
+<https://martial.is/entity/01M8RR11NQG1KAX58WP35GTD58/nationality/0>
+        rdf:type               martialis:NationalityEntry;
+        schema:addressCountry  <http://publications.europa.eu/resource/authority/country/USA>;
+        schema:sameAs          <http://www.wikidata.org/entity/Q30> .
+
 <https://martial.is/entity/01M69Z4SFD1DJBCEXPT7GBHWVM/deathEvent>
         rdf:type                martialis:DeathEvent;
         prov:wasDerivedFrom     <https://martial.is/entity/01M69VJBQCHMMFMBTHKD733P9H>;
@@ -75839,6 +76309,11 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:sourceLocation      "209";
         martialis:sourceLocatorLabel  "page";
         martialis:supports            true .
+
+<https://martial.is/entity/01M8RR11NQR54VJ5Y35NVKVGPR/image>
+        rdf:type                    martialis:Photo;
+        schema:contentUrl           <https://ninety5jj.com/images/yuri.webp>;
+        martialis:imageAttribution  <https://martial.is/entity/01M8RR11NQR54VJ5Y35NVKVGPR/image/imageAttribution> .
 
 <https://martial.is/entity/01KYND6715HFZV8WHQ6W7PATNX/nationality/0>
         rdf:type               martialis:NationalityEntry;
@@ -78992,6 +79467,14 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:confidenceLevel      conflevel:possible;
         martialis:confidenceRationale  "Rank disputed. Seagal claims 7th dan shihan per Wikipedia; Aikido Journal Encyclopedia records him at 6th dan ('rapidly promoted to 5th dan in consideration of his position as chief instructor of the dojo and was eventually awarded 6th dan')." .
 
+<https://martial.is/entity/01M8RR11NQ46BC8979DRFSZ58X/hasInteraction/0/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8PT9RM2PB2ZG0NBT68C6J94>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:primary;
+        martialis:quotation        "“Ricardo De La Riva is the best in Jiu-Jitsu when it comes to the guard, in addition to being the master of my teachers. (Rodrigo Minotauro and Rogério Nogueira).";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M3YH7N5GXM5HPB137V56B526>
         rdf:type                 martialis:RankAssertion;
         prov:wasDerivedFrom      <https://martial.is/entity/01KZC8XAP80ED79DZFFZXWFXGD>;
@@ -80546,6 +81029,16 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:hasEvidence        <https://martial.is/entity/01M5HMYWG7VJGKZ3C9ME0Q0MJG/hasEvidence/0>;
         martialis:relatedStyle       <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9C>;
         martialis:styleRelationType  stylerel:derived_from .
+
+<https://martial.is/entity/01M8S03H3FBAAS7NPZNZ60GWHW/hasInteraction/0/hasEvidence/1>
+        rdf:type                      martialis:SourceAssertionRelation;
+        martialis:basedOnSource       <https://martial.is/entity/01M6C13E8N9XJPMGPK31D6W0CX>;
+        martialis:evidenceType        <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType     infotype:secondary;
+        martialis:quotation           "A student of Antonio Rodrigo Nogueira, dos Santos is alleged to have outstanding skills on the ground.";
+        martialis:sourceLocation      "92";
+        martialis:sourceLocatorLabel  "page";
+        martialis:supports            true .
 
 <https://martial.is/entity/01KYD74HFGEBZYJ17SBVPGNKZ7>
         rdf:type                       martialis:Person;
@@ -83535,6 +84028,14 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:hasEvidence  <https://martial.is/entity/01M5JG4Y252Z15JBFA9P48V0GQ/hasInteraction/0/hasEvidence/3>;
         martialis:hasEvidence  <https://martial.is/entity/01M5JG4Y252Z15JBFA9P48V0GQ/hasInteraction/0/hasEvidence/2> .
 
+<https://martial.is/entity/01M8S03H3F421HKJ4T0R1AHYX3/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8RR11NQ6DQ1TCQFZNEY40DH>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:primary;
+        martialis:quotation        "Now a 5th-degree black belt with three decades on the mat";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M7PYA3HBNR19WHH0AHNJB5EW/publisher>
         rdf:type                martialis:Publisher;
         schema:name             "International Judo Federation";
@@ -83897,6 +84398,14 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:role            <https://w3id.org/martialis/vocab/teacher-role/student>;
         martialis:teacher         <https://martial.is/entity/01KZC4PN03JMN9C9YQTKMEQE3A> .
 
+<https://martial.is/entity/01M8RR11NQWT38R1BWSA6QJNY1/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8RR11NQ1R4NA41XH50BPYJJ>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "The current holder of the UFC heavyweight belt was promoted to the rank of black belt in Jiu-Jitsu this Saturday.";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M84GS838B3BCPZ6JGVF86ZVX/publisher>
         rdf:type     martialis:Publisher;
         schema:name  "Aïkido Montarnaud" .
@@ -84012,6 +84521,14 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
         martialis:informationType  infotype:secondary;
         martialis:quotation        "4e dan de kendo, 3e dan de judo, 3e dan d'iaidō, 2e dan d'aïkido";
+        martialis:supports         true .
+
+<https://martial.is/entity/01M8S03H3F1WZV8M882H2E4GZX/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8RR11NQ1R4NA41XH50BPYJJ>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:primary;
+        martialis:quotation        "I feel honored to receive the black belt today";
         martialis:supports         true .
 
 <https://martial.is/entity/01M3YH7N5F82NWXF4WDGXXT7NA>
@@ -85744,6 +86261,11 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:confidenceLevel      conflevel:probable;
         martialis:confidenceRationale  "Rott's own account (Budo Japan 2022) and his students' club page; no record from the Sugino Dojo, so probable." .
 
+<https://martial.is/entity/01M8PCJ05FERP2VPGE00XHJG8H/image>
+        rdf:type                    martialis:Photo;
+        schema:contentUrl           <https://www.sherdog.com/image_crop/200/300/_images/fighter/20140204111332_cristiano_marcelo.JPG>;
+        martialis:imageAttribution  <https://martial.is/entity/01M8PCJ05FERP2VPGE00XHJG8H/image/imageAttribution> .
+
 <https://martial.is/entity/01M6BJ6H8FX3W9BJ85350SZ1AX/hasEvidence/0>
         rdf:type                      martialis:SourceAssertionRelation;
         martialis:basedOnSource       <https://martial.is/entity/01M6BEFR8F54EAE9EDZHFEC7EF>;
@@ -85761,6 +86283,14 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:informationType  infotype:secondary;
         martialis:quotation        "A total of ten techniques were eventually adapted for the kenjutsu kata from the Jikishin Kage-ryū, Kurama-ryū, Hozan-ryū, Tatsumi-ryū, Hokushin Ittō-ryū, Asayama Ichiden-ryū, Jigen-ryū, Shintō Munen-ryū, Yagyū-ryū, and Kyōshin Meichi-ryū.";
         martialis:supports         true .
+
+<https://martial.is/entity/01M8S03H3F4STSXSD99APM8F34>
+        rdf:type                  martialis:TeacherAssertion;
+        martialis:assertedStyle   <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9J>;
+        martialis:hasConfidence   <https://martial.is/entity/01M8S03H3F4STSXSD99APM8F34/hasConfidence>;
+        martialis:hasInteraction  <https://martial.is/entity/01M8S03H3F4STSXSD99APM8F34/hasInteraction/0>;
+        martialis:role            <https://w3id.org/martialis/vocab/teacher-role/student>;
+        martialis:teacher         <https://martial.is/entity/01M8RR11NQR54VJ5Y35NVKVGPR> .
 
 <https://martial.is/entity/01M0SP452B3B8K3TY6V8K5FM9Q/nationality/0>
         rdf:type               martialis:NationalityEntry;
@@ -86176,6 +86706,12 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:sourceLocation      "86";
         martialis:sourceLocatorLabel  "page";
         martialis:supports            true .
+
+<https://martial.is/entity/01M8S03H3FXE01FWH208Y139XR/hasInteraction/0>
+        rdf:type               martialis:TeacherInteraction;
+        prov:hadPrimarySource  <https://martial.is/entity/01M8RR11NQJ38WAFCSHH47KGXJ>;
+        prov:wasDerivedFrom    <https://martial.is/entity/01M8RR11NQJ38WAFCSHH47KGXJ>;
+        martialis:hasEvidence  <https://martial.is/entity/01M8S03H3FXE01FWH208Y139XR/hasInteraction/0/hasEvidence/0> .
 
 <https://martial.is/entity/01M0R2X2ACQV39MDYRBGXZX3TY/deathEvent/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -87272,6 +87808,26 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:confidenceLevel      conflevel:possible;
         martialis:confidenceRationale  "One source, and \"some time\" at the academy may not mean training under Bimba himself." .
 
+<https://martial.is/entity/01M8RR11NQC2M74SBV0PY4XS75>
+        rdf:type                        martialis:Source;
+        schema:archivedAt               <https://web.archive.org/web/20260812181631/https://www.lowkickmma.com/chris-weidman-earns-bjj-black-belt-heading-into-bout-with-belfort/>;
+        schema:datePublished            "2015-05-06";
+        schema:description              "News of Chris Weidman's BJJ black belt, embedding his tweet and the Serra BJJ academy's tweet on the promotion."@en;
+        schema:inLanguage               "en";
+        schema:keywords                 "bjj";
+        schema:keywords                 "mma";
+        schema:name                     "Chris Weidman Earns BJJ Black Belt Heading Into UFC 187";
+        schema:publisher                <https://martial.is/entity/01M8RR11NQC2M74SBV0PY4XS75/publisher>;
+        schema:url                      <https://www.lowkickmma.com/chris-weidman-earns-bjj-black-belt-heading-into-bout-with-belfort/>;
+        martialis:accessed              "2026-12-01";
+        martialis:archiveDate           "2026-08-12";
+        martialis:earliestYear          2015;
+        martialis:hasContributor        <https://martial.is/entity/01M8RR11NQC2M74SBV0PY4XS75/hasContributor/0>;
+        martialis:latestYear            2015;
+        martialis:sourceClassification  srcclass:authored;
+        martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/news>;
+        martialis:sourceType            "article" .
+
 <https://martial.is/entity/01M5H3PSF42YBES8BT8EG78JT4/hasInteraction/0>
         rdf:type                     martialis:TeacherInteraction;
         prov:wasDerivedFrom          <https://martial.is/entity/01M5G930MN1VM84DEZNGEZP48E>;
@@ -88088,6 +88644,19 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         schema:url                 <https://polired.upm.es/index.php/materiales_historia_deporte>;
         martialis:informationType  infotype:primary .
 
+<https://martial.is/entity/01M8RR11NQR54VJ5Y35NVKVGPR>
+        rdf:type                       martialis:Person;
+        schema:description             "Brazilian jiu-jitsu black belt from Salvador, Bahia. Founder of Ninety5 Jiu Jitsu."@en;
+        schema:keywords                "bjj";
+        schema:name                    "Yuri Carlton"@pt;
+        schema:nationality             <https://martial.is/entity/01M8RR11NQR54VJ5Y35NVKVGPR/nationality/0>;
+        martialis:hasEvidence          <https://martial.is/entity/01M8RR11NQR54VJ5Y35NVKVGPR/hasEvidence/0>;
+        martialis:hasRankAssertion     <https://martial.is/entity/01M8S03H3F421HKJ4T0R1AHYX3>;
+        martialis:hasTeacherAssertion  <https://martial.is/entity/01M8S03H3F4PR2DA8XYEB581EZ>;
+        martialis:primaryImage         <https://martial.is/entity/01M8RR11NQR54VJ5Y35NVKVGPR/image>;
+        martialis:teaches              <https://martial.is/entity/01M8RR11NQWT38R1BWSA6QJNY1>;
+        martialis:wasTaughtBy          <https://martial.is/entity/01M8RR11NQC5YCQP75V93ZQPJN> .
+
 <https://martial.is/entity/01M5JG4Y2535KRAE4MN4E44YQD/deathEvent>
         rdf:type                martialis:DeathEvent;
         prov:wasDerivedFrom     <https://martial.is/entity/01M5G930MN1VM84DEZNGEZP48E>;
@@ -88462,6 +89031,9 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:hasTeacherAssertion  <https://martial.is/entity/01M8PT9RM2TCKJAHDAZJZVV3VM>;
         martialis:hasTeacherAssertion  <https://martial.is/entity/01M8RNGM4H7XMY06ZK4R9E2WVT>;
         martialis:primaryImage         <https://martial.is/entity/01M8PT9RM2MB9XJHDD16FXFMJR/image>;
+        martialis:taughtAt             <https://martial.is/entity/01M6C1R0053W95F0Y687M3EP9Z>;
+        martialis:teaches              <https://martial.is/entity/01M8RR11NQ6NMCQ1YPDJ6EF5BS>;
+        martialis:teaches              <https://martial.is/entity/01M8RR11NQWT38R1BWSA6QJNY1>;
         martialis:trainedAt            <https://martial.is/entity/01M6C1R0053W95F0Y687M3EP9Z>;
         martialis:wasTaughtBy          <https://martial.is/entity/01M8PT9RM2J3P7PZ897KQAKX5T> .
 
@@ -91398,6 +91970,13 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:quotation        "la presencia de Jean de Herdt (, cinta negra cuarto dan, campeón de Europa y ocho veces titular de Francia";
         martialis:supports         true .
 
+<https://martial.is/entity/01M8S03H3FXE01FWH208Y139XR/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:probable;
+        martialis:confidenceRationale  "His own account in a 2010 video." .
+
 <https://martial.is/entity/01M5HPEDHZ97VBASBJQNB18NKG/hasInteraction/0>
         rdf:type                     martialis:TeacherInteraction;
         prov:wasDerivedFrom          <https://martial.is/entity/01M5G930MN7DVCGK42EP9G1XK9>;
@@ -91756,6 +92335,10 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
         martialis:informationType  infotype:secondary;
         martialis:supports         true .
+
+<https://martial.is/entity/01M8RR11NQ6DQ1TCQFZNEY40DH/publisher>
+        rdf:type     martialis:Publisher;
+        schema:name  "Ninety5 Jiu Jitsu" .
 
 <https://martial.is/entity/01M7DSJ2Y158AZDNKTTKZ970ZX/hasInteraction/0/hasEvidence/1>
         rdf:type                      martialis:SourceAssertionRelation;
@@ -92128,6 +92711,10 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:sourceLocation      "197";
         martialis:sourceLocatorLabel  "page";
         martialis:supports            true .
+
+<https://martial.is/entity/01M8RR11NQDN45Q9197EB3T3SY/publisher>
+        rdf:type     martialis:Publisher;
+        schema:name  "Sherdog" .
 
 <https://martial.is/entity/01M3YH7N5GCMDW1RP9B3TD441D>
         rdf:type                 martialis:HonorAssertion;
@@ -93103,6 +93690,12 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:sourceLocatorLabel  "section";
         martialis:supports            true .
 
+<https://martial.is/entity/01M8RR11NQG1KAX58WP35GTD58/birthEvent/birthPlace>
+        rdf:type               martialis:GeoRef;
+        schema:addressCountry  <http://publications.europa.eu/resource/authority/country/USA>;
+        schema:name            "Baldwin, New York";
+        schema:sameAs          <http://www.wikidata.org/entity/Q607108> .
+
 <https://martial.is/entity/01M3YH7N5GM503C7PD2MEGK4P4/hasConfidence>
         rdf:type                       martialis:Confidence;
         prov:wasAttributedTo           <https://martial.is/agent/FSM>;
@@ -94076,6 +94669,14 @@ void:dataDump  rdf:type  owl:ObjectProperty .
         martialis:confidenceLevel      conflevel:confirmed;
         martialis:confidenceRationale  "The Legacy site gives the 1968 start; the BJA and Guardian obituaries confirm the role. No source dates its end, when he left for the London Judo Society. Judo (December 1977, September 1983) still has him teaching there." .
 
+<https://martial.is/entity/01M8S03H3FTJBTJHHQYAK1B6WJ/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8RR11NQC2M74SBV0PY4XS75>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:primary;
+        martialis:quotation        "Got my BB from @RenzoGracieBJJ n @MattSerraUFC So honored and blessed to have these guys by my side!";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M6BFF6ZQRPZAPEACCS653K67/foundedEvent/location>
         rdf:type               martialis:GeoRef;
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/JPN>;
@@ -94823,6 +95424,27 @@ void:dataDump  rdf:type  owl:ObjectProperty .
         martialis:quotation        "Sakakibara then entered the tutelage of another Jikishin Kage-ryū master, Ōtani Seiichirō Nobutomo (1798-1864), who awarded him a teaching license in the tradition in 1856.";
         martialis:supports         true .
 
+<https://martial.is/entity/01M8RR11NQJBPQ6WYKRZ9EN3RE>
+        rdf:type                        martialis:Source;
+        schema:archivedAt               <https://web.archive.org/web/20260616030230/https://fightersonly.com/article/ext/43030/>;
+        schema:datePublished            "2009-11";
+        schema:description              "Magazine profile of Anderson Silva (issue 56): childhood, first taekwondo and Muay Thai teachers, and career."@en;
+        schema:inLanguage               "en";
+        schema:keywords                 "muay-thai";
+        schema:keywords                 "mma";
+        schema:name                     "Anderson Silva: The greatest fighter of all time?";
+        schema:publisher                <https://martial.is/entity/01M8RR11NQJBPQ6WYKRZ9EN3RE/publisher>;
+        schema:url                      <https://fightersonly.com/article/ext/43030>;
+        martialis:accessed              "2026-12-01";
+        martialis:archiveDate           "2026-06-16";
+        martialis:earliestYear          2009;
+        martialis:latestYear            2009;
+        martialis:partOf                <https://martial.is/entity/01M6ERQDQVDPB42844ET6J31PW>;
+        martialis:peerReview            <https://w3id.org/martialis/vocab/peer-review/not_peer_reviewed>;
+        martialis:sourceClassification  srcclass:authored;
+        martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/biography>;
+        martialis:sourceType            "article" .
+
 <https://martial.is/entity/01KZBTY2K41VVEV8RMRMRF0MT5>
         rdf:type                        martialis:Person;
         schema:alternateName            "謝宗祥"@zh;
@@ -95480,6 +96102,12 @@ void:dataDump  rdf:type  owl:ObjectProperty .
         martialis:teaches              <https://martial.is/entity/01KJJAWN29MA64W22606R3WD7P>;
         martialis:trainedAt            <https://martial.is/entity/01KJJAWN29MA64W22606R3WD97>;
         martialis:wasTaughtBy          <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1VB> .
+
+<https://martial.is/entity/01M8S03H3F4PR2DA8XYEB581EZ/hasInteraction/0>
+        rdf:type                     martialis:TeacherInteraction;
+        prov:wasDerivedFrom          <https://martial.is/entity/01M8RR11NQ6DQ1TCQFZNEY40DH>;
+        martialis:hasEvidence        <https://martial.is/entity/01M8S03H3F4PR2DA8XYEB581EZ/hasInteraction/0/hasEvidence/0>;
+        martialis:interactionPeriod  <https://martial.is/entity/01M8S03H3F4PR2DA8XYEB581EZ/hasInteraction/0/interactionPeriod> .
 
 <https://martial.is/entity/01M3YH7N5GQKTRMGTK7ZHQNPHN/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -97536,6 +98164,14 @@ void:dataDump  rdf:type  owl:ObjectProperty .
         martialis:informationType  infotype:secondary;
         martialis:supports         true .
 
+<https://martial.is/entity/01M8RR11NQ46BC8979DRFSZ58X/hasInteraction/0/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8RR11NQKK24ZKG089D0Q9SN>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:primary;
+        martialis:quotation        "He came to train with us at Brazilian Top Team and picked up the necessary skills on the ground, working with me, Rogerio and Feijao.";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M7Q2SSTB3A8HE7DJHKF0BJQ7/hasConfidence>
         rdf:type                       martialis:Confidence;
         prov:wasAttributedTo           <https://martial.is/agent/FSM>;
@@ -98058,6 +98694,24 @@ void:dataDump  rdf:type  owl:ObjectProperty .
         martialis:assessedBy           <https://martial.is/agent/FSM>;
         martialis:confidenceLevel      conflevel:probable;
         martialis:confidenceRationale  "One authored chronology." .
+
+<https://martial.is/entity/01M8RR11NQGAPTVP7EB938C82N>
+        rdf:type                 martialis:RankAssertion;
+        prov:wasDerivedFrom      <https://martial.is/entity/01M8RR11NQRV8H9SZCTY6ARYRX>;
+        prov:wasDerivedFrom      <https://martial.is/entity/01M8RR11NQ62AGW7BKDKJ2W1G7>;
+        prov:wasDerivedFrom      <https://martial.is/entity/01M8RR11NQVNKRYTY8SH5YXZ7X>;
+        martialis:dateConferred  "[2005,2006]";
+        martialis:earliestYear   2005;
+        martialis:grantedBy      <https://martial.is/entity/01M8PT9RM2MB9XJHDD16FXFMJR>;
+        martialis:grantedBy      <https://martial.is/entity/01M8RNGM4H9M4R5SSGTB29Q6DZ>;
+        martialis:hasConfidence  <https://martial.is/entity/01M8RR11NQGAPTVP7EB938C82N/hasConfidence>;
+        martialis:hasEvidence    <https://martial.is/entity/01M8RR11NQGAPTVP7EB938C82N/hasEvidence/2>;
+        martialis:hasEvidence    <https://martial.is/entity/01M8RR11NQGAPTVP7EB938C82N/hasEvidence/0>;
+        martialis:hasEvidence    <https://martial.is/entity/01M8RR11NQGAPTVP7EB938C82N/hasEvidence/1>;
+        martialis:latestYear     2006;
+        martialis:rankGrade      <https://w3id.org/martialis/vocab/rank-grade/bjj_black>;
+        martialis:rankStyle      <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9J>;
+        martialis:rankSystem     <https://martial.is/entity/01M11YJ1XMX79NAEPJ09NWKC1S> .
 
 <https://martial.is/entity/01M3YH7N5GGZNK3CCX4ZAGBBMG>
         rdf:type                  martialis:TeacherAssertion;
@@ -102368,6 +103022,14 @@ void:dataDump  rdf:type  owl:ObjectProperty .
         martialis:hasSite       <https://martial.is/entity/01M5JTMYPEJCNM816X0EQ4ZH2D/hasSite/0>;
         martialis:orgType       <https://w3id.org/martialis/vocab/org-classification/other> .
 
+<https://martial.is/entity/01M8S03H3FVGG90HWZDRKSQ03Y>
+        rdf:type                  martialis:TeacherAssertion;
+        martialis:assertedStyle   <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9J>;
+        martialis:hasConfidence   <https://martial.is/entity/01M8S03H3FVGG90HWZDRKSQ03Y/hasConfidence>;
+        martialis:hasInteraction  <https://martial.is/entity/01M8S03H3FVGG90HWZDRKSQ03Y/hasInteraction/0>;
+        martialis:role            <https://w3id.org/martialis/vocab/teacher-role/student>;
+        martialis:teacher         <https://martial.is/entity/01M5H6E6RGRH22C35VGZBG23D7> .
+
 <https://martial.is/entity/01KYQM3M5C2M9KJ36E6Q1JEWN3/foundedEvent/hasEvidence/1>
         rdf:type                      martialis:SourceAssertionRelation;
         martialis:basedOnSource       <https://martial.is/entity/01M6BQSYG5G95JWRDX3V4BBGJ4>;
@@ -102968,6 +103630,14 @@ void:dataDump  rdf:type  owl:ObjectProperty .
         martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
         martialis:informationType  infotype:secondary;
         martialis:quotation        "In January 1989, Nakamura went to the United States and became a student of Dan Inosanto";
+        martialis:supports         true .
+
+<https://martial.is/entity/01M8S03H3FXK4B8X1HHGQQT5H7/hasInteraction/0/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8RR11NQ5F1T8ZYAEH5RBDX8>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Weidman met Gabriel \"Monsta\" Toribio while attending Hofstra who invited Weidman to come to Matt and Nick Serra’s BJJ Academy to help some of the fighters with their wrestling. Weidman also took some jiu-jitsu classes";
         martialis:supports         true .
 
 <https://martial.is/entity/01KYHRZE60P1GBRPFW8VZXG7GR/photos/0>
@@ -104830,6 +105500,16 @@ void:dataDump  rdf:type  owl:ObjectProperty .
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/JPN>;
         schema:sameAs          <http://www.wikidata.org/entity/Q17> .
 
+<https://martial.is/entity/01M8S03H3FVGG90HWZDRKSQ03Y/hasInteraction/0/hasEvidence/0>
+        rdf:type                      martialis:SourceAssertionRelation;
+        martialis:basedOnSource       <https://martial.is/entity/01M8RR11NQJ38WAFCSHH47KGXJ>;
+        martialis:evidenceType        <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType     infotype:primary;
+        martialis:quotation           "my black belt come from Murilo Bustamante, former UFC champion";
+        martialis:sourceLocation      "9:29";
+        martialis:sourceLocatorLabel  "timestamp";
+        martialis:supports            true .
+
 <https://martial.is/entity/01M84FERQJABSARGTBXEP6WH97/hasContributor/0>
         rdf:type                   martialis:Contributor;
         schema:familyName          "Shishida";
@@ -105821,7 +106501,7 @@ void:dataDump  rdf:type  owl:ObjectProperty .
 
 <https://martial.is/data.ttl#dataset/class/Person>
         void:class     martialis:Person;
-        void:entities  1083 .
+        void:entities  1088 .
 
 <https://martial.is/entity/01M5HMRGB7WN9HHYCGJYQZPTAB/hasEvidence/1>
         rdf:type                      martialis:SourceAssertionRelation;
@@ -106446,6 +107126,11 @@ void:dataDump  rdf:type  owl:ObjectProperty .
         martialis:hasEvidence        <https://martial.is/entity/01M3YH7N5GP0N6130MAM071SC3/hasInteraction/0/hasEvidence/0>;
         martialis:interactionPeriod  <https://martial.is/entity/01M3YH7N5GP0N6130MAM071SC3/hasInteraction/0/interactionPeriod>;
         martialis:interactionPlace   <https://martial.is/entity/01KJJAWN29MA64W22606R3WD84> .
+
+<https://martial.is/entity/01M8RR11NQ5F1T8ZYAEH5RBDX8/hasContributor/0>
+        rdf:type                   martialis:Contributor;
+        schema:name                "BJJEE";
+        martialis:contributorRole  "author" .
 
 <https://martial.is/entity/01M5JG4Y25WZEYTQ2DBFQFW26C/image>
         rdf:type                    martialis:Photo;
@@ -107320,6 +108005,28 @@ void:dataDump  rdf:type  owl:ObjectProperty .
         martialis:deathEvent   <https://martial.is/entity/01M8EWHQFPSPX0X81QY91VZK3Q/deathEvent>;
         martialis:hasEvidence  <https://martial.is/entity/01M8EWHQFPSPX0X81QY91VZK3Q/hasEvidence/0>;
         martialis:teaches      <https://martial.is/entity/01M8CRJFWS10SYJFMZ8PHX9RAH> .
+
+<https://martial.is/entity/01M8RR11NQDN45Q9197EB3T3SY>
+        rdf:type                        martialis:Source;
+        schema:archivedAt               <https://web.archive.org/web/20170403140449/https://www.sherdog.com/news/articles/Rise-of-Dos-Santos-No-Surprise-for-Minotauro-32226>;
+        schema:datePublished            "2011-06-04";
+        schema:description              "Antônio Rodrigo Nogueira on Junior dos Santos's start in MMA and his training with Yuri Carlton."@en;
+        schema:inLanguage               "en";
+        schema:keywords                 "bjj";
+        schema:keywords                 "mma";
+        schema:name                     "Rise of Dos Santos No Surprise for ‘Minotauro’";
+        schema:publisher                <https://martial.is/entity/01M8RR11NQDN45Q9197EB3T3SY/publisher>;
+        schema:url                      <https://www.sherdog.com/news/articles/Rise-of-Dos-Santos-No-Surprise-for-Minotauro-32226>;
+        martialis:accessed              "2026-12-01";
+        martialis:archiveDate           "2017-04-03";
+        martialis:earliestYear          2011;
+        martialis:hasContributor        <https://martial.is/entity/01M8RR11NQDN45Q9197EB3T3SY/hasContributor/0>;
+        martialis:latestYear            2011;
+        martialis:partOf                <https://martial.is/entity/01M6EHHZQ675FXET28EK19H4A8>;
+        martialis:peerReview            <https://w3id.org/martialis/vocab/peer-review/not_peer_reviewed>;
+        martialis:sourceClassification  srcclass:authored;
+        martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/news>;
+        martialis:sourceType            "article" .
 
 <https://martial.is/entity/01M3YH7N5GHAGCQGPVRMKX89C9/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -108964,6 +109671,16 @@ dcat:Dataset  rdf:type  owl:Class .
         martialis:quotation        "In about 1947 while I was still with Chow, I got together with 4 other black belts to train and develop a style of our own.";
         martialis:supports         true .
 
+<https://martial.is/entity/01M8RR11NQ46BC8979DRFSZ58X/hasInteraction/0>
+        rdf:type                    martialis:TeacherInteraction;
+        prov:wasDerivedFrom         <https://martial.is/entity/01M8RR11NQKK24ZKG089D0Q9SN>;
+        prov:wasDerivedFrom         <https://martial.is/entity/01M8RR11NQVNKRYTY8SH5YXZ7X>;
+        prov:wasDerivedFrom         <https://martial.is/entity/01M8PT9RM2PB2ZG0NBT68C6J94>;
+        martialis:hasEvidence       <https://martial.is/entity/01M8RR11NQ46BC8979DRFSZ58X/hasInteraction/0/hasEvidence/0>;
+        martialis:hasEvidence       <https://martial.is/entity/01M8RR11NQ46BC8979DRFSZ58X/hasInteraction/0/hasEvidence/1>;
+        martialis:hasEvidence       <https://martial.is/entity/01M8RR11NQ46BC8979DRFSZ58X/hasInteraction/0/hasEvidence/2>;
+        martialis:interactionPlace  <https://martial.is/entity/01M6C1R0053W95F0Y687M3EP9Z> .
+
 <https://martial.is/entity/01M5JRHX021DGZJFJVXKVQHKRG>
         rdf:type                        martialis:Source;
         schema:archivedAt               <https://wiktenauer.com/index.php?title=Hans_D%C3%B6bringer&oldid=152644>;
@@ -109368,6 +110085,22 @@ dcat:Dataset  rdf:type  owl:Class .
         martialis:hasInteraction  <https://martial.is/entity/01M5HP49HKA8FRXZFEPRKFZ80P/hasInteraction/0>;
         martialis:role            <https://w3id.org/martialis/vocab/teacher-role/student>;
         martialis:teacher         <https://martial.is/entity/01M5HP49HKKVGECJ8YFKRJH8XF> .
+
+<https://martial.is/entity/01M8RR11NQBFQN24FW9ZN1VHMZ>
+        rdf:type                        martialis:Source;
+        schema:alternateName            "Cristiano Marcello: biografia e histórias";
+        schema:description              "Biography of Cristiano Marcello compiled from his own interviews: his teachers, black belt from Royler Gracie, and nine years at Chute Boxe."@en;
+        schema:inLanguage               "pt";
+        schema:keywords                 "bjj";
+        schema:keywords                 "mma";
+        schema:name                     "Cristiano Marcello: biografia e histórias";
+        schema:publisher                <https://martial.is/entity/01M8RR11NQBFQN24FW9ZN1VHMZ/publisher>;
+        schema:url                      <https://historiadojiujitsu.com/atletas/cristiano-marcello>;
+        martialis:accessed              "2026-12-01";
+        martialis:hasContributor        <https://martial.is/entity/01M8RR11NQBFQN24FW9ZN1VHMZ/hasContributor/0>;
+        martialis:sourceClassification  srcclass:authored;
+        martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/biography>;
+        martialis:sourceType            "webpage" .
 
 <https://martial.is/entity/01KJJAWN29MA64W22606R3WD6H/hasEvidence/10>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -109930,6 +110663,10 @@ dcat:Dataset  rdf:type  owl:Class .
         martialis:peerReview            <https://w3id.org/martialis/vocab/peer-review/not_peer_reviewed>;
         martialis:sourceClassification  srcclass:authored;
         martialis:sourceType            "entry-encyclopedia" .
+
+<https://martial.is/entity/01M8S03H3FXK4B8X1HHGQQT5H7/hasInteraction/0/interactionPeriod>
+        rdf:type             martialis:TimeInterval;
+        martialis:startYear  2008 .
 
 <https://martial.is/entity/01M1KR4J6ETN5GNKW3WWE04F4X/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -110877,6 +111614,13 @@ dcat:Dataset  rdf:type  owl:Class .
         martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
         martialis:informationType  infotype:secondary;
         martialis:supports         true .
+
+<https://martial.is/entity/01M8RR11NQX9JM5KR4RQNN28W9/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:confirmed;
+        martialis:confidenceRationale  "Silva calls Rogério Nogueira one of his teachers (BJJEE 2016); Rodrigo Nogueira names Rogério among those who worked with Silva at Brazilian Top Team (Sherdog 2011)." .
 
 <https://martial.is/entity/01M5JTMYPE76X7QK3282MM2XH8>
         rdf:type               martialis:Person;
@@ -112665,6 +113409,14 @@ dcat:Dataset  rdf:type  owl:Class .
         martialis:hasEvidence   <https://martial.is/entity/01KZW2JNB8J3NP7H88X0NKCXK5/birthEvent/hasEvidence/0>;
         martialis:latestYear    1944 .
 
+<https://martial.is/entity/01M8RR11NQTRYGY7ZGZBK29FV4>
+        rdf:type                  martialis:TeacherAssertion;
+        martialis:assertedStyle   <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9J>;
+        martialis:hasConfidence   <https://martial.is/entity/01M8RR11NQTRYGY7ZGZBK29FV4/hasConfidence>;
+        martialis:hasInteraction  <https://martial.is/entity/01M8RR11NQTRYGY7ZGZBK29FV4/hasInteraction/0>;
+        martialis:role            <https://w3id.org/martialis/vocab/teacher-role/student>;
+        martialis:teacher         <https://martial.is/entity/01M8PCJ05FERP2VPGE00XHJG8H> .
+
 <https://martial.is/entity/01M4R9845WDM9V3B8DKATP572J/hasConfidence>
         rdf:type                       martialis:Confidence;
         prov:wasAttributedTo           <https://martial.is/agent/FSM>;
@@ -113702,6 +114454,11 @@ dcat:Dataset  rdf:type  owl:Class .
         martialis:assessedBy           <https://martial.is/agent/FSM>;
         martialis:confidenceLevel      conflevel:confirmed;
         martialis:confidenceRationale  "The CNK history and an independent article agree. The end year is the last attested: the 2023 article has him still at the head of the club." .
+
+<https://martial.is/entity/01M8RR11NQK3GFYK67DD4FCKHY/hasContributor/0>
+        rdf:type                   martialis:Contributor;
+        schema:name                "Sherdog";
+        martialis:contributorRole  "author" .
 
 <https://martial.is/entity/01M3YH7N5GFRHR8RPHAHQ7814D/hasInteraction/0>
         rdf:type                     martialis:TeacherInteraction;
@@ -114867,6 +115624,10 @@ dcat:Dataset  rdf:type  owl:Class .
         schema:name            "Naha";
         schema:sameAs          <http://www.wikidata.org/entity/Q181966> .
 
+<https://martial.is/entity/01M8RR11NQW34T1ERQ1WS73RR4/publisher>
+        rdf:type     martialis:Publisher;
+        schema:name  "Sherdog" .
+
 <https://martial.is/entity/01M0TFB9H0282Q7MTM1KKTHNZY/publisher>
         rdf:type     martialis:Publisher;
         schema:name  "Penske Media Corporation" .
@@ -114952,6 +115713,7 @@ dcat:Dataset  rdf:type  owl:Class .
         martialis:teaches              <https://martial.is/entity/01M5H6E6RGGWSYGN4TSG88HHJE>;
         martialis:teaches              <https://martial.is/entity/01M8PT9RM2J3P7PZ897KQAKX5T>;
         martialis:teaches              <https://martial.is/entity/01M5H6JAFSHCCB2TN41S5RKB8Z>;
+        martialis:teaches              <https://martial.is/entity/01M8RR11NQC5YCQP75V93ZQPJN>;
         martialis:teaches              <https://martial.is/entity/01KYQB8J2N5752Q7E1JM7PNQPG>;
         martialis:teaches              <https://martial.is/entity/01M5H6E6RGYYTBADV357HGF5SV>;
         martialis:wasTaughtBy          <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1S5>;
@@ -117472,6 +118234,10 @@ dcat:Dataset  rdf:type  owl:Class .
         martialis:endYear    2023;
         martialis:startYear  2020 .
 
+<https://martial.is/entity/01M8S03H3F4PR2DA8XYEB581EZ/hasInteraction/0/interactionPeriod>
+        rdf:type             martialis:TimeInterval;
+        martialis:startYear  1995 .
+
 dcat:version  rdf:type  owl:DatatypeProperty .
 
 <https://martial.is/entity/01M3YH7N5GMHZB14MX5W1K411E/hasEvidence/1>
@@ -117540,6 +118306,14 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
         martialis:informationType  infotype:secondary;
         martialis:supports         true .
+
+<https://martial.is/entity/01M8S03H3F4STSXSD99APM8F34/hasInteraction/0>
+        rdf:type               martialis:TeacherInteraction;
+        prov:wasDerivedFrom    <https://martial.is/entity/01M8RR11NQDN45Q9197EB3T3SY>;
+        prov:wasDerivedFrom    <https://martial.is/entity/01M8RR11NQ1R4NA41XH50BPYJJ>;
+        martialis:hasEvidence  <https://martial.is/entity/01M8S03H3F4STSXSD99APM8F34/hasInteraction/0/hasEvidence/0>;
+        martialis:hasEvidence  <https://martial.is/entity/01M8S03H3F4STSXSD99APM8F34/hasInteraction/0/hasEvidence/1>;
+        martialis:hasEvidence  <https://martial.is/entity/01M8S03H3F4STSXSD99APM8F34/hasInteraction/0/hasEvidence/2> .
 
 <https://martial.is/entity/01M2WGWA1YB5K4N6YHVVE8TG9E/nationality/0>
         rdf:type               martialis:NationalityEntry;
@@ -118315,6 +119089,11 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         schema:givenName             "Noriaki";
         martialis:contributorPerson  <https://martial.is/entity/01M764AMRBDMPEDAS51ZYX4X0R>;
         martialis:contributorRole    "guest" .
+
+<https://martial.is/entity/01M8RR11NQ6DQ1TCQFZNEY40DH/hasContributor/0>
+        rdf:type                   martialis:Contributor;
+        schema:name                "Ninety5 Jiu Jitsu";
+        martialis:contributorRole  "author" .
 
 <https://martial.is/entity/01M7Q9PPT7NYGXQV587BAM8Z2K/hasInteraction/0/hasEvidence/2>
         rdf:type                      martialis:SourceAssertionRelation;
@@ -121333,6 +122112,16 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         martialis:rankSystem     <https://martial.is/entity/01M11K25NF0E7HG8HWVWM2P3FG>;
         martialis:rankType       <https://w3id.org/martialis/vocab/rank-type/dan> .
 
+<https://martial.is/entity/01M8RR11NQ6NMCQ1YPDJ6EF5BS/birthEvent/hasEvidence/0>
+        rdf:type                      martialis:SourceAssertionRelation;
+        martialis:basedOnSource       <https://martial.is/entity/01M6C13E8N9XJPMGPK31D6W0CX>;
+        martialis:evidenceType        <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType     infotype:secondary;
+        martialis:quotation           "Born: 4/14/75";
+        martialis:sourceLocation      "415";
+        martialis:sourceLocatorLabel  "page";
+        martialis:supports            true .
+
 <https://martial.is/entity/01M5HNGWYJYNGTY7GZN16PBW5V/hasInteraction/0>
         rdf:type               martialis:TeacherInteraction;
         prov:wasDerivedFrom    <https://martial.is/entity/01M5G930MN1VM84DEZNGEZP48E>;
@@ -122559,6 +123348,13 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         martialis:sourceLocatorLabel  "page";
         martialis:supports            false .
 
+<https://martial.is/entity/01M8S03H3FKW5BF1A2SGVZKF3D/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:probable;
+        martialis:confidenceRationale  "His own account in a 2010 video." .
+
 <https://martial.is/entity/01M8CRJFWS10SYJFMZ8PHX9RAH/image>
         rdf:type                    martialis:Photo;
         schema:contentUrl           <https://images.ctfassets.net/v8zaoys2pgzt/6us1UVIx7upBLdNBAeEZMw/6ed7d4bca7fad39285abbcfb6ffb0c48/Neil_Adams_-_hero.jpg>;
@@ -122740,6 +123536,13 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         schema:familyName          "Jeffries";
         schema:givenName           "Andy";
         martialis:contributorRole  "author" .
+
+<https://martial.is/entity/01M8S03H3FTJBTJHHQYAK1B6WJ/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:confirmed;
+        martialis:confidenceRationale  "Weidman's own tweet names Renzo Gracie and Serra; Serra's academy tweets the promotion (both in LowKick 2015). Graciemag 2015 reports it the same way." .
 
 <https://martial.is/entity/01M0TFF0X8V9B107JVWEGQZC7D>
         rdf:type                        martialis:Source;
@@ -123580,6 +124383,8 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         martialis:hasTeacherAssertion  <https://martial.is/entity/01M8RNGM4HAA7VVVPB4Q2KHYCE>;
         martialis:hasTeacherAssertion  <https://martial.is/entity/01M8RNGM4H0HXD7RXZZFMBJ3EC>;
         martialis:primaryImage         <https://martial.is/entity/01M8RNGM4H9M4R5SSGTB29Q6DZ/image>;
+        martialis:taughtAt             <https://martial.is/entity/01M6C1R0053W95F0Y687M3EP9Z>;
+        martialis:teaches              <https://martial.is/entity/01M8RR11NQ6NMCQ1YPDJ6EF5BS>;
         martialis:trainedAt            <https://martial.is/entity/01M6C1R0053W95F0Y687M3EP9Z>;
         martialis:wasTaughtBy          <https://martial.is/entity/01M8PT9RM2J3P7PZ897KQAKX5T> .
 
@@ -124734,6 +125539,13 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         martialis:instructor          <https://martial.is/entity/01KYZ31HT3D978KY5GPZAGKV5G>;
         martialis:instructorCapacity  <https://w3id.org/martialis/vocab/instructor-capacity/instructor> .
 
+<https://martial.is/entity/01M8S03H3FXK4B8X1HHGQQT5H7/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:confirmed;
+        martialis:confidenceRationale  "Weidman names Serra as one of the two who gave him his black belt, and Serra's academy marks the promotion too. BJJEE 2015 has him start BJJ at the Serras' academy in 2008." .
+
 <https://martial.is/entity/01KYD5XMNM4DH8KAWBC1TE9BDJ/birthEvent/birthPlace>
         rdf:type               martialis:GeoRef;
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/CHN>;
@@ -125535,6 +126347,14 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         rdf:type                     martialis:TeacherInteraction;
         martialis:hasEvidence        <https://martial.is/entity/01M3YH7N5GF09NTD5J26DDD9P7/hasInteraction/0/hasEvidence/0>;
         martialis:interactionPeriod  <https://martial.is/entity/01M3YH7N5GF09NTD5J26DDD9P7/hasInteraction/0/interactionPeriod> .
+
+<https://martial.is/entity/01M8S03H3FBAAS7NPZNZ60GWHW/hasInteraction/0/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8RR11NQDN45Q9197EB3T3SY>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:primary;
+        martialis:quotation        "I was training on the ground with him and told Yuri [Carlton] to ‘train the boy a bit more’ because he wasn’t ready.";
+        martialis:supports         true .
 
 <https://martial.is/entity/01M1BVV4WYG9J8ASAJ39CVBXQ2>
         rdf:type                       martialis:Person;
@@ -127728,6 +128548,8 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         schema:sameAs                  <http://www.wikidata.org/entity/Q2703737>;
         martialis:hasEvidence          <https://martial.is/entity/01M5H6E6RGRH22C35VGZBG23D7/hasEvidence/0>;
         martialis:hasTeacherAssertion  <https://martial.is/entity/01M5H6E6RGFWYW8Z9Q97XS55K0>;
+        martialis:primaryImage         <https://martial.is/entity/01M5H6E6RGRH22C35VGZBG23D7/image>;
+        martialis:teaches              <https://martial.is/entity/01M8RR11NQC5YCQP75V93ZQPJN>;
         martialis:wasTaughtBy          <https://martial.is/entity/01KYQB8J2NN336ZJWGQW3YH95E> .
 
 <https://martial.is/entity/01M5JRHX02XNYM8X3CPVXH73RJ/image/imageAttribution>
@@ -129931,6 +130753,12 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
         martialis:informationType  infotype:secondary;
         martialis:supports         true .
+
+<https://martial.is/entity/01M8RR11NQBFQN24FW9ZN1VHMZ/hasContributor/0>
+        rdf:type                   martialis:Contributor;
+        schema:familyName          "Guimarães";
+        schema:givenName           "Gabriel";
+        martialis:contributorRole  "author" .
 
 <https://martial.is/entity/01M8H54JG97H465YK781PHTXJZ>
         rdf:type                    martialis:Event;
@@ -134717,6 +135545,14 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         martialis:sourceLocatorLabel  "page";
         martialis:supports            true .
 
+<https://martial.is/entity/01M8RR11NQG1KAX58WP35GTD58/birthEvent/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8RR11NQW34T1ERQ1WS73RR4>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Jun 17, 1984";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M5CHSP0GMG18KNYB852904M9>
         rdf:type                        martialis:Source;
         schema:archivedAt               <https://en.wikipedia.org/w/index.php?title=Kukkiwon&oldid=1374664292>;
@@ -139060,7 +139896,7 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
 
 <https://martial.is/data.ttl#dataset/class/Source>
         void:class     martialis:Source;
-        void:entities  1647 .
+        void:entities  1664 .
 
 <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1SC/nationality/0>
         rdf:type               martialis:NationalityEntry;
@@ -139304,6 +140140,14 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:hasEvidence        <https://martial.is/entity/01M3YH7N5GT9V9PB9J5WZA3W1E/hasInteraction/0/hasEvidence/0>;
         martialis:hasEvidence        <https://martial.is/entity/01M3YH7N5GT9V9PB9J5WZA3W1E/hasInteraction/0/hasEvidence/3>;
         martialis:interactionPeriod  <https://martial.is/entity/01M3YH7N5GT9V9PB9J5WZA3W1E/hasInteraction/0/interactionPeriod> .
+
+<https://martial.is/entity/01M8S03H3F4STSXSD99APM8F34/hasInteraction/0/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8RR11NQ1R4NA41XH50BPYJJ>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Yuri Carlton, his first gentle-art instructor, was the one who delivered the honor.";
+        martialis:supports         true .
 
 <https://martial.is/entity/01KJJAWN29MA64W22606R3WD84/hasSite/6>
         rdf:type               martialis:Site;
@@ -140995,6 +141839,12 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:quotation        "江戸伝に連なる後藤柳生斎の次代となる大島一学正照は、江戸末期から明治にかけて同流を教授したが、江戸期の伝承は関西方面（兵庫）と江戸（小伝場町近辺）でそれぞれその伝承が確認される。[...]星野の修行時代とほぼ同時期、のちの講道館柔道創立者である嘉納治五郎が、大島の元でわずかな期間、棒術の手ほどきを受けたことが嘉納自身の手記によって明らかとなっている。";
         martialis:supports         true .
 
+<https://martial.is/entity/01M8RR11NQWT38R1BWSA6QJNY1/birthEvent/birthPlace>
+        rdf:type               martialis:GeoRef;
+        schema:addressCountry  <http://publications.europa.eu/resource/authority/country/BRA>;
+        schema:name            "Caçador, Santa Catarina";
+        schema:sameAs          <http://www.wikidata.org/entity/Q986540> .
+
 <https://martial.is/entity/01KYEWRMWERM1HW12W53HE9G4A/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
         schema:citation            "Catch wrestling (Wikipedia EN)";
@@ -141198,6 +142048,12 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:assessedBy           <https://martial.is/agent/FSM>;
         martialis:confidenceLevel      conflevel:probable;
         martialis:confidenceRationale  "Wikipedia only." .
+
+<https://martial.is/entity/01M8RR11NQ6NMCQ1YPDJ6EF5BS/image>
+        rdf:type                    martialis:Photo;
+        schema:contentUrl           <https://upload.wikimedia.org/wikipedia/commons/e/e7/Anderson_Silva.jpg>;
+        martialis:imageAttribution  <https://martial.is/entity/01M8RR11NQ6NMCQ1YPDJ6EF5BS/image/imageAttribution>;
+        martialis:mediaRights       <https://w3id.org/martialis/vocab/media-rights/cc-by-sa-3.0> .
 
 <https://martial.is/entity/01KYHQNWJFK4AWV782SEB1AAFK/foundedEvent/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -142289,6 +143145,11 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         schema:contentUrl           <https://commons.wikimedia.org/static/images/icons/commonswiki.svg>;
         martialis:imageAttribution  <https://martial.is/entity/01M0DBKBQ501AAXB1E3FV1MWQA/image/imageAttribution> .
 
+<https://martial.is/entity/01M8RR11NQC5YCQP75V93ZQPJN/nationality/0>
+        rdf:type               martialis:NationalityEntry;
+        schema:addressCountry  <http://publications.europa.eu/resource/authority/country/BRA>;
+        schema:sameAs          <http://www.wikidata.org/entity/Q155> .
+
 <https://martial.is/entity/01M3YH7N5G5J56YP58YRPN9186/hasInteraction/0>
         rdf:type               martialis:TeacherInteraction;
         prov:wasDerivedFrom    <https://martial.is/entity/01KYZFG5QVZQ022FB8M70P2ZNR>;
@@ -142317,6 +143178,27 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:instructorCapacity  <https://w3id.org/martialis/vocab/instructor-capacity/instructor>;
         martialis:instructorPeriod    <https://martial.is/entity/01M7T8V5TQXK4DYPJATBBNHTKP/instructorPeriod>;
         martialis:instructorStyle     <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9B> .
+
+<https://martial.is/entity/01M8RR11NQ1R4NA41XH50BPYJJ>
+        rdf:type                        martialis:Source;
+        schema:archivedAt               <https://web.archive.org/web/20250313004412/https://www.graciemag.com/junior-cigano-promoted-to-black-belt-in-jiu-jitsu/>;
+        schema:datePublished            "2012-12-09";
+        schema:description              "News of Junior dos Santos's promotion to BJJ black belt by Yuri Carlton, quoting his thanks."@en;
+        schema:inLanguage               "en";
+        schema:keywords                 "bjj";
+        schema:keywords                 "mma";
+        schema:name                     "UFC---Junior Cigano Promoted to Black Belt in Jiu-Jitsu";
+        schema:publisher                <https://martial.is/entity/01M8RR11NQ1R4NA41XH50BPYJJ/publisher>;
+        schema:url                      <https://www.graciemag.com/junior-cigano-promoted-to-black-belt-in-jiu-jitsu/>;
+        martialis:accessed              "2026-12-01";
+        martialis:archiveDate           "2025-03-13";
+        martialis:earliestYear          2012;
+        martialis:latestYear            2012;
+        martialis:partOf                <https://martial.is/entity/01M64QW2FNSAZHFMQE4X94FC9H>;
+        martialis:peerReview            <https://w3id.org/martialis/vocab/peer-review/not_peer_reviewed>;
+        martialis:sourceClassification  srcclass:authored;
+        martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/news>;
+        martialis:sourceType            "article" .
 
 <https://martial.is/entity/01M3YH7N5FCC6W712D6DS6Z4AF/hasInteraction/0>
         rdf:type               martialis:TeacherInteraction;
@@ -142898,6 +143780,12 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:assessedBy           <https://martial.is/agent/FSM>;
         martialis:confidenceLevel      conflevel:probable;
         martialis:confidenceRationale  "Single source." .
+
+<https://martial.is/entity/01M5H6E6RGRH22C35VGZBG23D7/image/imageAttribution>
+        rdf:type                   martialis:Attribution;
+        schema:citation            "Divulgação, O Dia";
+        schema:url                 <https://odia.ig.com.br/esporte/lutas/2024/06/6858083-murilo-bustamante-sera-um-dos-homenageados-no-premio-melhores-do-ano-nas-artes-marciais-2024.html>;
+        martialis:informationType  infotype:secondary .
 
 <https://martial.is/entity/01KJJAWN29MA64W22606R3WD65/nationality/0>
         rdf:type               martialis:NationalityEntry;
@@ -144249,6 +145137,12 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:quotation        "Katsuhiko Shinzato is the head of the Okinawan Karate-Do Shorin-Ryu Kishaba Juku. He was a student of Tsunetaka Shimabukuro, Shoshin Nagamine, Seigi Nakamura, Chokei Kishaba and Chogi Kishaba (Yamani-Ryu Bojutsu).";
         martialis:supports         true .
 
+<https://martial.is/entity/01M8RR11NQWT38R1BWSA6QJNY1/image>
+        rdf:type                    martialis:Photo;
+        schema:contentUrl           <https://upload.wikimedia.org/wikipedia/commons/d/db/Junior_dos_Santos.jpg>;
+        martialis:imageAttribution  <https://martial.is/entity/01M8RR11NQWT38R1BWSA6QJNY1/image/imageAttribution>;
+        martialis:mediaRights       <https://w3id.org/martialis/vocab/media-rights/cc-by-2.0> .
+
 <https://martial.is/entity/01M08HGZGHR6SZDSZ1QB731B7V/hasContributor/1>
         rdf:type                   martialis:Contributor;
         schema:name                "Journal of Asian Martial Arts";
@@ -144777,6 +145671,28 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:sourceLocation      "Tenjin Shinyo-ryu Jujutsu Today";
         martialis:sourceLocatorLabel  "section";
         martialis:supports            true .
+
+<https://martial.is/entity/01M8RR11NQKK24ZKG089D0Q9SN>
+        rdf:type                        martialis:Source;
+        schema:archivedAt               <https://web.archive.org/web/20230928204017/https://www.sherdog.com/news/news/Nogueira-Anderson-Silva-Nearly-Retired-Before-Entering-UFC-32234>;
+        schema:datePublished            "2011-05-18";
+        schema:description              "Antônio Rodrigo Nogueira on Anderson Silva's move to Brazilian Top Team, where the Nogueira twins worked on his ground game."@en;
+        schema:inLanguage               "en";
+        schema:keywords                 "bjj";
+        schema:keywords                 "mma";
+        schema:name                     "Nogueira: Anderson Silva Nearly Retired Before Entering UFC";
+        schema:publisher                <https://martial.is/entity/01M8RR11NQKK24ZKG089D0Q9SN/publisher>;
+        schema:url                      <https://www.sherdog.com/news/news/Nogueira-Anderson-Silva-Nearly-Retired-Before-Entering-UFC-32234>;
+        martialis:accessed              "2026-12-01";
+        martialis:archiveDate           "2023-09-28";
+        martialis:earliestYear          2011;
+        martialis:hasContributor        <https://martial.is/entity/01M8RR11NQKK24ZKG089D0Q9SN/hasContributor/0>;
+        martialis:latestYear            2011;
+        martialis:partOf                <https://martial.is/entity/01M6EHHZQ675FXET28EK19H4A8>;
+        martialis:peerReview            <https://w3id.org/martialis/vocab/peer-review/not_peer_reviewed>;
+        martialis:sourceClassification  srcclass:authored;
+        martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/news>;
+        martialis:sourceType            "article" .
 
 <https://martial.is/entity/01M4N551FQ11S1AJBBW2JR69V1/hasContributor/0>
         rdf:type                     martialis:Contributor;
@@ -145664,6 +146580,10 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:quotation        "The Migliarese Brothers are the founders of Balance Studios";
         martialis:supports         true .
 
+<https://martial.is/entity/01M8RR11NQRV8H9SZCTY6ARYRX/publisher>
+        rdf:type     martialis:Publisher;
+        schema:name  "Bleacher Report" .
+
 <https://martial.is/entity/01M00414V96M7XZTQJZRZM76S1/publisher>
         rdf:type     martialis:Publisher;
         schema:name  "The Japan Journal of Sport History (スポーツ史研究)" .
@@ -145707,6 +146627,34 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:rankGrade      <https://w3id.org/martialis/vocab/rank-grade/bjj_black>;
         martialis:rankStyle      <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9J>;
         martialis:rankSystem     <https://martial.is/entity/01M11YJ1XMX79NAEPJ09NWKC1S> .
+
+<https://martial.is/entity/01M8RR11NQ6NMCQ1YPDJ6EF5BS/hasEvidence/0>
+        rdf:type                      martialis:SourceAssertionRelation;
+        martialis:basedOnSource       <https://martial.is/entity/01M6C13E8N9XJPMGPK31D6W0CX>;
+        martialis:evidenceType        <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType     infotype:secondary;
+        martialis:quotation           "Silva, a Brazilian Jiu-jitsu black belt himself";
+        martialis:sourceLocation      "417";
+        martialis:sourceLocatorLabel  "page";
+        martialis:supports            true .
+
+<https://martial.is/entity/01M8RR11NQ2Q84Z616X1STS4F3>
+        rdf:type                        martialis:Source;
+        schema:archivedAt               <https://web.archive.org/web/20260827002259/https://www.sherdog.com/fighter/Roan-Carneiro-2886>;
+        schema:description              "Sherdog fighter page of Roan Carneiro: birth date and place, and fight record."@en;
+        schema:inLanguage               "en";
+        schema:keywords                 "mma";
+        schema:name                     "Roan \"Jucao\" Carneiro MMA Stats, Pictures, News, Videos, Biography";
+        schema:publisher                <https://martial.is/entity/01M8RR11NQ2Q84Z616X1STS4F3/publisher>;
+        schema:url                      <https://www.sherdog.com/fighter/Roan-Carneiro-2886>;
+        martialis:accessed              "2026-12-01";
+        martialis:archiveDate           "2026-08-27";
+        martialis:hasContributor        <https://martial.is/entity/01M8RR11NQ2Q84Z616X1STS4F3/hasContributor/0>;
+        martialis:partOf                <https://martial.is/entity/01M6EHHZQ675FXET28EK19H4A8>;
+        martialis:peerReview            <https://w3id.org/martialis/vocab/peer-review/not_peer_reviewed>;
+        martialis:sourceClassification  srcclass:authored;
+        martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/biography>;
+        martialis:sourceType            "webpage" .
 
 <https://martial.is/entity/01M5HVRQ0HTPTKR8BN9CDB6DCG/hasInteraction/0/hasEvidence/0>
         rdf:type                      martialis:SourceAssertionRelation;
@@ -147402,6 +148350,14 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:confidenceLevel      conflevel:probable;
         martialis:confidenceRationale  "Wikipedia only." .
 
+<https://martial.is/entity/01M8RR11NQC5YCQP75V93ZQPJN/birthEvent/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8RR11NQ2Q84Z616X1STS4F3>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Jun 2, 1978";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M5JPY6FNG2MRE0K9T5SBKT6K/birthEvent>
         rdf:type                martialis:BirthEvent;
         prov:wasDerivedFrom     <https://martial.is/entity/01M5JPY6FN89A5A0153DP35GAT>;
@@ -148041,6 +148997,14 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         rdf:type     martialis:Publisher;
         schema:name  "Aiki Kai Australia (aikido.org.au)" .
 
+<https://martial.is/entity/01M8RR11NQ46BC8979DRFSZ58X>
+        rdf:type                  martialis:TeacherAssertion;
+        martialis:assertedStyle   <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9J>;
+        martialis:hasConfidence   <https://martial.is/entity/01M8RR11NQ46BC8979DRFSZ58X/hasConfidence>;
+        martialis:hasInteraction  <https://martial.is/entity/01M8RR11NQ46BC8979DRFSZ58X/hasInteraction/0>;
+        martialis:role            <https://w3id.org/martialis/vocab/teacher-role/student>;
+        martialis:teacher         <https://martial.is/entity/01M8PT9RM2MB9XJHDD16FXFMJR> .
+
 <https://martial.is/entity/01M8PM9NP8VTRHP2C5VE62PFHW>
         rdf:type                        martialis:Source;
         schema:archivedAt               <https://web.archive.org/web/20261019181038/https://www.sherdog.com/news/articles/1/Universal-Soldiers-59577>;
@@ -148422,6 +149386,14 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         rdf:type             martialis:TimeInterval;
         martialis:endYear    2009;
         martialis:startYear  2006 .
+
+<https://martial.is/entity/01M8S03H3FTJBTJHHQYAK1B6WJ/hasEvidence/2>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8RR11NQC2M74SBV0PY4XS75>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:primary;
+        martialis:quotation        "Huge congrats to @ufc champ & now BJJ black belt !!!@ChrisWeidmanUFC @MattSerraUFC @RenzoGracieBJJ @serrabjj";
+        martialis:supports         true .
 
 <https://martial.is/entity/01M1MCD2PCBHZAH9Z97BDFG7J0/publisher>
         rdf:type     martialis:Publisher;
@@ -149291,6 +150263,11 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:hasEvidence        <https://martial.is/entity/01M3YH7N5GW8KE6QYH1CK0V9XH/hasInteraction/0/hasEvidence/0>;
         martialis:interactionPeriod  <https://martial.is/entity/01M3YH7N5GW8KE6QYH1CK0V9XH/hasInteraction/0/interactionPeriod> .
 
+<https://martial.is/entity/01M8RR11NQR54VJ5Y35NVKVGPR/nationality/0>
+        rdf:type               martialis:NationalityEntry;
+        schema:addressCountry  <http://publications.europa.eu/resource/authority/country/BRA>;
+        schema:sameAs          <http://www.wikidata.org/entity/Q155> .
+
 <https://martial.is/entity/01M7GB0SCSAQ63YJ2MAZA359GF/hasInteraction/0>
         rdf:type               martialis:TeacherInteraction;
         prov:wasDerivedFrom    <https://martial.is/entity/01M7GB0SCSQD0YS9SES8HZ04J9>;
@@ -149760,6 +150737,10 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:sourceLocation      "Tenjin Shinyo-ryu Jujutsu Today";
         martialis:sourceLocatorLabel  "section";
         martialis:supports            true .
+
+<https://martial.is/entity/01M8RR11NQBFQN24FW9ZN1VHMZ/publisher>
+        rdf:type     martialis:Publisher;
+        schema:name  "História do Jiu-Jitsu" .
 
 <https://martial.is/entity/01KY4XTGWDFZB108B7ZN44GSDS>
         rdf:type                        martialis:Source;
@@ -153017,6 +153998,13 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:assessedBy           <https://martial.is/agent/FSM>;
         martialis:confidenceLevel      conflevel:probable;
         martialis:confidenceRationale  "The Guardian obituary by his daughter and the Legacy site, both family accounts. Awarding body not named." .
+
+<https://martial.is/entity/01M8RR11NQGAPTVP7EB938C82N/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:confirmed;
+        martialis:confidenceRationale  "Graciemag 2012 and Bleacher Report 2012 independently name the Nogueira brothers as the awarders. The year differs: BJJEE 2014 says 2005, the Graciemag photo is dated 2006." .
 
 <https://martial.is/entity/01M5JCH27M493X0NRQJRRG5QN0/hasConfidence>
         rdf:type                       martialis:Confidence;
@@ -157107,6 +158095,24 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:confidenceLevel      conflevel:probable;
         martialis:confidenceRationale  "Wikipedia only." .
 
+<https://martial.is/entity/01M8RR11NQW34T1ERQ1WS73RR4>
+        rdf:type                        martialis:Source;
+        schema:archivedAt               <https://web.archive.org/web/20260408053843/https://www.sherdog.com/fighter/Chris-Weidman-42804>;
+        schema:description              "Sherdog fighter page of Chris Weidman: birth date and place, and fight record."@en;
+        schema:inLanguage               "en";
+        schema:keywords                 "mma";
+        schema:name                     "Chris \"The All-American\" Weidman MMA Stats, Pictures, News, Videos, Biography";
+        schema:publisher                <https://martial.is/entity/01M8RR11NQW34T1ERQ1WS73RR4/publisher>;
+        schema:url                      <https://www.sherdog.com/fighter/Chris-Weidman-42804>;
+        martialis:accessed              "2026-12-01";
+        martialis:archiveDate           "2026-04-08";
+        martialis:hasContributor        <https://martial.is/entity/01M8RR11NQW34T1ERQ1WS73RR4/hasContributor/0>;
+        martialis:partOf                <https://martial.is/entity/01M6EHHZQ675FXET28EK19H4A8>;
+        martialis:peerReview            <https://w3id.org/martialis/vocab/peer-review/not_peer_reviewed>;
+        martialis:sourceClassification  srcclass:authored;
+        martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/biography>;
+        martialis:sourceType            "webpage" .
+
 <https://martial.is/entity/01M3YH7N5GAKZCQAAH4EYBNZ52/hasConfidence>
         rdf:type                       martialis:Confidence;
         prov:wasAttributedTo           <https://martial.is/agent/FSM>;
@@ -158288,6 +159294,13 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:quotation        "Sakakibara then entered the tutelage of another Jikishin Kage-ryū master, Ōtani Seiichirō Nobutomo (1798-1864), who awarded him a teaching license in the tradition in 1856.";
         martialis:supports         true .
 
+<https://martial.is/entity/01M8S03H3FVGG90HWZDRKSQ03Y/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:probable;
+        martialis:confidenceRationale  "His own account of his black belt from Bustamante in a 2010 video." .
+
 <https://martial.is/entity/01M3YH7N5G7WDZM1CZ5MDDQ0DP/hasInteraction/0/hasEvidence/1>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01KZ7CTR70Z9KCQW8CPMAE2F1A>;
@@ -158487,6 +159500,14 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
         martialis:informationType  infotype:secondary;
         martialis:quotation        "The oldest of eight children (three boys and four girls), Takashi Nonaka was born on Big Island of Hawaii on May 8, 1925.";
+        martialis:supports         true .
+
+<https://martial.is/entity/01M8RR11NQGAPTVP7EB938C82N/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8RR11NQ62AGW7BKDKJ2W1G7>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Anderson Silva stacks on the pressure to pass guard during training at Black House in Rio de Janeiro on the day he was promoted to black belt by the Nogueira brothers. Photo by Gustavo Aragão/2006.";
         martialis:supports         true .
 
 <https://martial.is/entity/01M3YH7N5GGTCPDHJQ81TTZ9B3/hasInteraction/0/hasEvidence/3>
@@ -159095,6 +160116,16 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         rdf:type     martialis:Publisher;
         schema:name  "Trafford Publishing" .
 
+<https://martial.is/entity/01M8RR11NQG1KAX58WP35GTD58/birthEvent>
+        rdf:type                martialis:BirthEvent;
+        prov:wasDerivedFrom     <https://martial.is/entity/01M8RR11NQW34T1ERQ1WS73RR4>;
+        schema:location         <https://martial.is/entity/01M8RR11NQG1KAX58WP35GTD58/birthEvent/birthPlace>;
+        schema:startDate        "1984-06-17";
+        martialis:earliestYear  1984;
+        martialis:hasEvidence   <https://martial.is/entity/01M8RR11NQG1KAX58WP35GTD58/birthEvent/hasEvidence/1>;
+        martialis:hasEvidence   <https://martial.is/entity/01M8RR11NQG1KAX58WP35GTD58/birthEvent/hasEvidence/0>;
+        martialis:latestYear    1984 .
+
 <https://martial.is/entity/01M5G930MN1VM84DEZNGEZP48E/image/imageAttribution>
         rdf:type         martialis:Attribution;
         schema:citation  "Bloomsbury";
@@ -159158,6 +160189,14 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:sourceClassification  srcclass:authored;
         martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/news>;
         martialis:sourceType            "article" .
+
+<https://martial.is/entity/01M8S03H3F4STSXSD99APM8F34/hasInteraction/0/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8RR11NQ1R4NA41XH50BPYJJ>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:primary;
+        martialis:quotation        "“Thanks goes out to the man who discovered me and my who is my master, Yuri Carlton, for always being by my side on this journey.";
+        martialis:supports         true .
 
 <https://martial.is/entity/01M41JZ0GP8RNWJFJGREP6HXYA/hasConfidence>
         rdf:type                       martialis:Confidence;
@@ -160073,6 +161112,11 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:informationType  infotype:secondary;
         martialis:quotation        "Je passai le 5e dan tout naturellement en juin 1956 sous la direction de M. Kawaishi. Il m'appela un jour pour me dire que j'étais nommé.";
         martialis:supports         true .
+
+<https://martial.is/entity/01M8RR11NQ6NMCQ1YPDJ6EF5BS/nationality/0>
+        rdf:type               martialis:NationalityEntry;
+        schema:addressCountry  <http://publications.europa.eu/resource/authority/country/BRA>;
+        schema:sameAs          <http://www.wikidata.org/entity/Q155> .
 
 <https://martial.is/entity/01KYSNKBSAAS27TBVHR0EBZ059>
         rdf:type                       martialis:Person;
@@ -162432,6 +163476,13 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:quotation        "2007 Nanka Hall of Fame inductee";
         martialis:supports         true .
 
+<https://martial.is/entity/01M8S03H3F421HKJ4T0R1AHYX3/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:probable;
+        martialis:confidenceRationale  "His academy page states it, no date or awarder." .
+
 <https://martial.is/entity/01M3YH7N5G9K40KR96MTJET6KK>
         rdf:type                 martialis:RankAssertion;
         prov:wasDerivedFrom      <https://martial.is/entity/01M3S8C80TZCGF3H64Z1WKZ31Q>;
@@ -164337,6 +165388,14 @@ dcat:Distribution  rdf:type  owl:Class .
         martialis:quotation        "at age 11 he began training with Ryuko Aragaki who was a Tomari-te expert.";
         martialis:supports         true .
 
+<https://martial.is/entity/01M8RR11NQTRYGY7ZGZBK29FV4/hasInteraction/0/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8PCJ05FJN924E1YM5949FFP>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:primary;
+        martialis:quotation        "I devoted myself to training technical fighters like Wanderlei Silva, Mauricio Shogun, Cris Santos, Anderson Silva, among others.";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M7DRBMCWZCP0JZZ02HTAWTJG>
         rdf:type                 martialis:OfficerRole;
         prov:wasDerivedFrom      <https://martial.is/entity/01M7DMYF5P17JD7RP2KFPFM8J1>;
@@ -165294,6 +166353,14 @@ dcat:Distribution  rdf:type  owl:Class .
         martialis:quotation        "le 30 Juin 1947, le Collège des ceintures noires (CCN) naissait officiellement (Jean Andrivet premier président)";
         martialis:supports         true .
 
+<https://martial.is/entity/01M8S03H3F5BAYRS0QBW4RK2DS/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8RR11NQVNKRYTY8SH5YXZ7X>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "the former UFC middleweight champion Anderson Silva recently received the third degree on his black belt from his Jiu-Jitsu master Rodrigo Minotauro Nogueira.";
+        martialis:supports         true .
+
 <https://martial.is/entity/01KZBXVRR5RPNVM6SREDJRC72K/foundedEvent/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01KZBXVRR5A1F8X0FQPFX8SKK2>;
@@ -165478,6 +166545,16 @@ dcat:Distribution  rdf:type  owl:Class .
         martialis:sourceLocation      "131";
         martialis:sourceLocatorLabel  "page";
         martialis:supports            true .
+
+<https://martial.is/entity/01M8RR11NQWT38R1BWSA6QJNY1/birthEvent>
+        rdf:type                martialis:BirthEvent;
+        prov:wasDerivedFrom     <https://martial.is/entity/01M8RR11NQK3GFYK67DD4FCKHY>;
+        schema:location         <https://martial.is/entity/01M8RR11NQWT38R1BWSA6QJNY1/birthEvent/birthPlace>;
+        schema:startDate        "1984-01-30";
+        martialis:earliestYear  1984;
+        martialis:hasEvidence   <https://martial.is/entity/01M8RR11NQWT38R1BWSA6QJNY1/birthEvent/hasEvidence/1>;
+        martialis:hasEvidence   <https://martial.is/entity/01M8RR11NQWT38R1BWSA6QJNY1/birthEvent/hasEvidence/0>;
+        martialis:latestYear    1984 .
 
 <https://martial.is/entity/01KYFXCETRD92QSRTMDFPK7VTG/nationality/0>
         rdf:type               martialis:NationalityEntry;
@@ -166866,6 +167943,14 @@ dcat:Distribution  rdf:type  owl:Class .
         martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
         martialis:informationType  infotype:secondary;
         martialis:supports         true .
+
+<https://martial.is/entity/01M8S03H3FBAAS7NPZNZ60GWHW/hasInteraction/0>
+        rdf:type               martialis:TeacherInteraction;
+        prov:wasDerivedFrom    <https://martial.is/entity/01M8RR11NQDN45Q9197EB3T3SY>;
+        prov:wasDerivedFrom    <https://martial.is/entity/01M6C13E8N9XJPMGPK31D6W0CX>;
+        martialis:hasEvidence  <https://martial.is/entity/01M8S03H3FBAAS7NPZNZ60GWHW/hasInteraction/0/hasEvidence/2>;
+        martialis:hasEvidence  <https://martial.is/entity/01M8S03H3FBAAS7NPZNZ60GWHW/hasInteraction/0/hasEvidence/1>;
+        martialis:hasEvidence  <https://martial.is/entity/01M8S03H3FBAAS7NPZNZ60GWHW/hasInteraction/0/hasEvidence/0> .
 
 <https://martial.is/entity/01M5JPY6FN49J1XJAF7QWV26G9/hasInteraction/0/hasEvidence/1>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -168601,6 +169686,12 @@ dcat:Distribution  rdf:type  owl:Class .
         schema:givenName           "John";
         martialis:contributorRole  "author" .
 
+<https://martial.is/entity/01M8RR11NQKK24ZKG089D0Q9SN/hasContributor/0>
+        rdf:type                   martialis:Contributor;
+        schema:familyName          "Alonso";
+        schema:givenName           "Marcelo";
+        martialis:contributorRole  "author" .
+
 <https://martial.is/entity/01M3YH7N5G22TZQG77X6NWFKZ2/hasInteraction/0>
         rdf:type                     martialis:TeacherInteraction;
         prov:wasDerivedFrom          <https://martial.is/entity/01M07HCGJGDPR24S4J0JWFFH68>;
@@ -169619,6 +170710,13 @@ dcat:Distribution  rdf:type  owl:Class .
         schema:startDate        "1954-10-18";
         martialis:earliestYear  1954;
         martialis:latestYear    1954 .
+
+<https://martial.is/entity/01M8RR11NQ46BC8979DRFSZ58X/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:confirmed;
+        martialis:confidenceRationale  "Silva calls Rodrigo Nogueira one of his teachers (BJJEE 2016); Nogueira says Silva came to Brazilian Top Team to work on the ground with him (Sherdog 2011)." .
 
 <https://martial.is/entity/01M3YH7N5GZ8BRV27M9FYP2AP8>
         rdf:type                 martialis:RankAssertion;
@@ -170795,6 +171893,14 @@ dcat:Distribution  rdf:type  owl:Class .
         martialis:sourceLocatorLabel  "section";
         martialis:supports            true .
 
+<https://martial.is/entity/01M8RR11NQX9JM5KR4RQNN28W9/hasInteraction/0/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8RR11NQKK24ZKG089D0Q9SN>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "He came to train with us at Brazilian Top Team and picked up the necessary skills on the ground, working with me, Rogerio and Feijao.";
+        martialis:supports         true .
+
 <https://martial.is/entity/01KYEY02EH5KGV2GG43VGE0VFV/hasContributor/0>
         rdf:type                   martialis:Contributor;
         schema:name                "Wikipedia contributors";
@@ -171477,6 +172583,14 @@ dcat:Distribution  rdf:type  owl:Class .
         rdf:type         martialis:Site;
         schema:address   "Av. Bombeiros Voluntários de Algés nº34/36, 1495-020 Algés";
         schema:location  <https://martial.is/entity/01KZ4CF8P1Z2J7MW1VN5MHW4W2/hasSite/0/location> .
+
+<https://martial.is/entity/01M8S03H3FXK4B8X1HHGQQT5H7/hasInteraction/0/hasEvidence/3>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8RR11NQV9NCT26BJKV5EMD5>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/indirect>;
+        martialis:informationType  infotype:primary;
+        martialis:quotation        "I’m trully blessed to have Matt and Renzo close to me";
+        martialis:supports         true .
 
 <https://martial.is/entity/01M3YH7N5GGM3S1FD81G4ST1T2/hasConfidence>
         rdf:type                       martialis:Confidence;
@@ -172362,6 +173476,12 @@ dcat:Distribution  rdf:type  owl:Class .
         martialis:informationType  infotype:secondary;
         martialis:quotation        "He first started karate training in 1935 under Seiichi Iju (a former student of Shinpan Shiroma) at Minato ward, Sakai City, Osaka, staying with him until 1940.";
         martialis:supports         true .
+
+<https://martial.is/entity/01M8RR11NQR54VJ5Y35NVKVGPR/image/imageAttribution>
+        rdf:type                   martialis:Attribution;
+        schema:citation            "Ninety5 Jiu Jitsu";
+        schema:url                 <https://ninety5jj.com/sobre>;
+        martialis:informationType  infotype:secondary .
 
 <https://martial.is/entity/01M3YH7N5GTG7FW1YHMZY0241V/hasInteraction/0>
         rdf:type                     martialis:TeacherInteraction;
@@ -173325,6 +174445,14 @@ dcat:Distribution  rdf:type  owl:Class .
         martialis:endYear    1956;
         martialis:startYear  1948 .
 
+<https://martial.is/entity/01M8RR11NQ46BC8979DRFSZ58X/hasInteraction/0/hasEvidence/2>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8RR11NQVNKRYTY8SH5YXZ7X>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Nogueira improved Anderson’s ground game and promoted him to BJJ black belt in 2005.";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M5JRHX02NJ4KX48ZB24H9PPJ>
         rdf:type               martialis:Person;
         schema:alternateName   "Martein Hunczfeld"@en;
@@ -173347,6 +174475,14 @@ dcat:Distribution  rdf:type  owl:Class .
 <https://martial.is/entity/01KZ19PZ65HFE14H8RACBPAJM2/publisher>
         rdf:type     martialis:Publisher;
         schema:name  "Wikimedia Foundation" .
+
+<https://martial.is/entity/01M8S03H3FBAAS7NPZNZ60GWHW>
+        rdf:type                  martialis:TeacherAssertion;
+        martialis:assertedStyle   <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9J>;
+        martialis:hasConfidence   <https://martial.is/entity/01M8S03H3FBAAS7NPZNZ60GWHW/hasConfidence>;
+        martialis:hasInteraction  <https://martial.is/entity/01M8S03H3FBAAS7NPZNZ60GWHW/hasInteraction/0>;
+        martialis:role            <https://w3id.org/martialis/vocab/teacher-role/student>;
+        martialis:teacher         <https://martial.is/entity/01M8PT9RM2MB9XJHDD16FXFMJR> .
 
 <https://martial.is/entity/01M3FKHGK5REMKSAWEHCX96TTG>
         rdf:type                        martialis:Source;
@@ -175702,6 +176838,12 @@ dcat:Distribution  rdf:type  owl:Class .
         martialis:hasTeacherAssertion  <https://martial.is/entity/01M61REWPV8B1XBFCAWDJ1JBT1>;
         martialis:wasTaughtBy          <https://martial.is/entity/01M5JRHX02K4F9MSBBAJP97WJB> .
 
+<https://martial.is/entity/01M8RR11NQWT38R1BWSA6QJNY1/image/imageAttribution>
+        rdf:type                   martialis:Attribution;
+        schema:citation            "Peter Gordon, CC BY 2.0, Wikimedia Commons";
+        schema:url                 <https://commons.wikimedia.org/wiki/File:Junior_dos_Santos.jpg>;
+        martialis:informationType  infotype:secondary .
+
 <https://martial.is/entity/01M5JPY6FN1HDAJNS8760MZ75M>
         rdf:type                 martialis:HonorAssertion;
         prov:wasDerivedFrom      <https://martial.is/entity/01M5G930MN1VM84DEZNGEZP48E>;
@@ -176055,6 +177197,12 @@ dcat:Distribution  rdf:type  owl:Class .
         schema:name            "Tokyo";
         schema:sameAs          <http://www.wikidata.org/entity/Q1490> .
 
+<https://martial.is/entity/01M8PCJ05FERP2VPGE00XHJG8H/image/imageAttribution>
+        rdf:type                   martialis:Attribution;
+        schema:citation            "Sherdog";
+        schema:url                 <https://www.sherdog.com/fighter/Cristiano-Marcello-3530>;
+        martialis:informationType  infotype:secondary .
+
 <https://martial.is/entity/01M3YH7N5G9CXR2GRAXP0RV35V/hasConfidence>
         rdf:type                       martialis:Confidence;
         prov:wasAttributedTo           <https://martial.is/agent/FSM>;
@@ -176224,6 +177372,28 @@ dcat:Distribution  rdf:type  owl:Class .
         martialis:informationType  infotype:secondary;
         martialis:quotation        "Mayer, born in Battersea, south of London in October 1896, was a British actor, playwright and theatrical entrepreneur.";
         martialis:supports         true .
+
+<https://martial.is/entity/01M8RR11NQ5F1T8ZYAEH5RBDX8>
+        rdf:type                        martialis:Source;
+        schema:archivedAt               <https://web.archive.org/web/20260413075038/https://www.bjjee.com/bjj-news/renzo-gracie-weidmans-jiu-jitsu-is-beautiful/>;
+        schema:datePublished            "2015-05-10";
+        schema:description              "Report of Chris Weidman's black belt from Renzo Gracie and Matt Serra, with how he started BJJ at the Serras' academy in 2008."@en;
+        schema:inLanguage               "en";
+        schema:keywords                 "bjj";
+        schema:keywords                 "mma";
+        schema:name                     "Renzo Gracie: ‘Weidman’s Jiu-Jitsu is Beautiful’";
+        schema:publisher                <https://martial.is/entity/01M8RR11NQ5F1T8ZYAEH5RBDX8/publisher>;
+        schema:url                      <https://www.bjjee.com/bjj-news/renzo-gracie-weidmans-jiu-jitsu-is-beautiful/>;
+        martialis:accessed              "2026-12-01";
+        martialis:archiveDate           "2026-04-13";
+        martialis:earliestYear          2015;
+        martialis:hasContributor        <https://martial.is/entity/01M8RR11NQ5F1T8ZYAEH5RBDX8/hasContributor/0>;
+        martialis:latestYear            2015;
+        martialis:partOf                <https://martial.is/entity/01M0DCY9PEG8YC4B135Z5JRZ9B>;
+        martialis:peerReview            <https://w3id.org/martialis/vocab/peer-review/not_peer_reviewed>;
+        martialis:sourceClassification  srcclass:authored;
+        martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/news>;
+        martialis:sourceType            "article" .
 
 <https://martial.is/entity/01M5H6E6RGYYTBADV357HGF5SV/birthEvent>
         rdf:type                martialis:BirthEvent;
@@ -176559,6 +177729,10 @@ dcat:Distribution  rdf:type  owl:Class .
         martialis:lineageTradition      false;
         martialis:sourceClassification  srcclass:original;
         martialis:sourceType            "personal_communication" .
+
+<https://martial.is/entity/01M8RR11NQ62AGW7BKDKJ2W1G7/publisher>
+        rdf:type     martialis:Publisher;
+        schema:name  "Graciemag" .
 
 <https://martial.is/entity/01M377JZDNHAZZ4GJ8YCB6B8WH>
         rdf:type                martialis:Place;
@@ -178669,6 +179843,16 @@ dcterms:RightsStatement
         martialis:endYear    2007;
         martialis:startYear  2006 .
 
+<https://martial.is/entity/01M8RR11NQC5YCQP75V93ZQPJN/birthEvent>
+        rdf:type                martialis:BirthEvent;
+        prov:wasDerivedFrom     <https://martial.is/entity/01M8RR11NQ2Q84Z616X1STS4F3>;
+        schema:location         <https://martial.is/entity/01M8RR11NQC5YCQP75V93ZQPJN/birthEvent/birthPlace>;
+        schema:startDate        "1978-06-02";
+        martialis:earliestYear  1978;
+        martialis:hasEvidence   <https://martial.is/entity/01M8RR11NQC5YCQP75V93ZQPJN/birthEvent/hasEvidence/1>;
+        martialis:hasEvidence   <https://martial.is/entity/01M8RR11NQC5YCQP75V93ZQPJN/birthEvent/hasEvidence/0>;
+        martialis:latestYear    1978 .
+
 <https://martial.is/entity/01M0QCH9A486Y0EP2962ACKDAM/foundedEvent/location>
         rdf:type               martialis:GeoRef;
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/CHN>;
@@ -178711,6 +179895,14 @@ dcterms:RightsStatement
         martialis:assessedBy           <https://martial.is/agent/FSM>;
         martialis:confidenceLevel      conflevel:probable;
         martialis:confidenceRationale  "One journal article." .
+
+<https://martial.is/entity/01M8RR11NQX9JM5KR4RQNN28W9>
+        rdf:type                  martialis:TeacherAssertion;
+        martialis:assertedStyle   <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9J>;
+        martialis:hasConfidence   <https://martial.is/entity/01M8RR11NQX9JM5KR4RQNN28W9/hasConfidence>;
+        martialis:hasInteraction  <https://martial.is/entity/01M8RR11NQX9JM5KR4RQNN28W9/hasInteraction/0>;
+        martialis:role            <https://w3id.org/martialis/vocab/teacher-role/student>;
+        martialis:teacher         <https://martial.is/entity/01M8RNGM4H9M4R5SSGTB29Q6DZ> .
 
 <https://martial.is/entity/01KYT2PETX8NG5243D55DYB4JC/publisher>
         rdf:type     martialis:Publisher;
@@ -179209,6 +180401,27 @@ dcterms:RightsStatement
         martialis:informationType  infotype:secondary;
         martialis:quotation        "Il atteignit le 5e dan de son vivant et fut honoré du 6e à titre posthume, le 14 septembre 1975.";
         martialis:supports         true .
+
+<https://martial.is/entity/01M8RR11NQC5YCQP75V93ZQPJN>
+        rdf:type                       martialis:Person;
+        schema:alternateName           "Roan Jucão"@pt;
+        schema:birthDate               "1978-06-02";
+        schema:birthPlace              <https://martial.is/entity/01M8RR11NQC5YCQP75V93ZQPJN/birthEvent/birthPlace>;
+        schema:description             "Brazilian jiu-jitsu black belt and mixed martial artist who fought in the UFC."@en;
+        schema:keywords                "bjj";
+        schema:keywords                "mma";
+        schema:name                    "Roan Carneiro"@pt;
+        schema:nationality             <https://martial.is/entity/01M8RR11NQC5YCQP75V93ZQPJN/nationality/0>;
+        schema:sameAs                  <http://www.wikidata.org/entity/Q7339742>;
+        martialis:birthEvent           <https://martial.is/entity/01M8RR11NQC5YCQP75V93ZQPJN/birthEvent>;
+        martialis:hasEvidence          <https://martial.is/entity/01M8RR11NQC5YCQP75V93ZQPJN/hasEvidence/0>;
+        martialis:hasRankAssertion     <https://martial.is/entity/01M8S03H3FKW5BF1A2SGVZKF3D>;
+        martialis:hasTeacherAssertion  <https://martial.is/entity/01M8S03H3FXE01FWH208Y139XR>;
+        martialis:hasTeacherAssertion  <https://martial.is/entity/01M8S03H3FVGG90HWZDRKSQ03Y>;
+        martialis:primaryImage         <https://martial.is/entity/01M8RR11NQC5YCQP75V93ZQPJN/image>;
+        martialis:teaches              <https://martial.is/entity/01M8RR11NQR54VJ5Y35NVKVGPR>;
+        martialis:wasTaughtBy          <https://martial.is/entity/01KYQB8J2NN336ZJWGQW3YH95E>;
+        martialis:wasTaughtBy          <https://martial.is/entity/01M5H6E6RGRH22C35VGZBG23D7> .
 
 <https://martial.is/entity/01M5H3WJ4FVEPVVFAF75MGMTZT/nationality/0>
         rdf:type               martialis:NationalityEntry;
@@ -181667,6 +182880,14 @@ dcterms:RightsStatement
         schema:url                 <https://commons.wikimedia.org/wiki/File:Gogen_and_Goshi.jpg>;
         martialis:informationType  infotype:secondary .
 
+<https://martial.is/entity/01M8S03H3FXK4B8X1HHGQQT5H7/hasInteraction/0/hasEvidence/2>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8RR11NQC2M74SBV0PY4XS75>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:primary;
+        martialis:quotation        "Got my BB from @RenzoGracieBJJ n @MattSerraUFC So honored and blessed to have these guys by my side!";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M3YH7N5G36VYXBQ0ER9Z4VZQ/hasConfidence>
         rdf:type                       martialis:Confidence;
         prov:wasAttributedTo           <https://martial.is/agent/FSM>;
@@ -182825,6 +184046,12 @@ dcterms:RightsStatement
         martialis:hasSite         <https://martial.is/entity/01KZY6FCNSB6FF9YTPN01452TZ/hasSite/0>;
         martialis:orgType         <https://w3id.org/martialis/vocab/org-classification/federation> .
 
+<https://martial.is/entity/01M8RR11NQG1KAX58WP35GTD58/image/imageAttribution>
+        rdf:type                   martialis:Attribution;
+        schema:citation            "Sherdog";
+        schema:url                 <https://www.sherdog.com/fighter/Chris-Weidman-42804>;
+        martialis:informationType  infotype:secondary .
+
 <https://martial.is/entity/01M0R2X2ACQV39MDYRBGXZX3TY/hasEvidence/5>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01M0R7XFQ37N9VKSYF27WKCG1V>;
@@ -183087,6 +184314,12 @@ dcterms:RightsStatement
         martialis:assessedBy           <https://martial.is/agent/FSM>;
         martialis:confidenceLevel      conflevel:probable;
         martialis:confidenceRationale  "Sayama trained under Antonio Inoki at New Japan Pro-Wrestling from 1976; extensively documented in wrestling history" .
+
+<https://martial.is/entity/01M8RR11NQRV8H9SZCTY6ARYRX/hasContributor/0>
+        rdf:type                   martialis:Contributor;
+        schema:familyName          "Obi";
+        schema:givenName           "Nedu";
+        martialis:contributorRole  "author" .
 
 <https://martial.is/entity/01M6C18DS7E779TRSJQM6Y7QN6>
         rdf:type                  martialis:TeacherAssertion;
@@ -184498,6 +185731,14 @@ dcterms:RightsStatement
         rdf:type                   martialis:Contributor;
         schema:name                "Wikipedia contributors";
         martialis:contributorRole  "contributor" .
+
+<https://martial.is/entity/01M8RR11NQGAPTVP7EB938C82N/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8RR11NQRV8H9SZCTY6ARYRX>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "the Nogueira brothers, Antonio Rodrigo and Antonio Rogério, who handed Silva his black belt.";
+        martialis:supports         true .
 
 <https://martial.is/entity/01M6BFF6ZQNYH2ZPVNHSBMJ5AZ/hasEvidence/0>
         rdf:type                      martialis:SourceAssertionRelation;
@@ -187045,6 +188286,12 @@ dcterms:RightsStatement
         martialis:role            <https://w3id.org/martialis/vocab/teacher-role/student>;
         martialis:teacher         <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1SZ> .
 
+<https://martial.is/entity/01M8RR11NQC2M74SBV0PY4XS75/hasContributor/0>
+        rdf:type                   martialis:Contributor;
+        schema:familyName          "Drahota";
+        schema:givenName           "Mike";
+        martialis:contributorRole  "author" .
+
 <https://martial.is/entity/01M84FERQJEKKA4ZC5SNKDSG8M/hasInteraction/0/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01M1PEBA9ECCE2DVAQ973P3CV4>;
@@ -187806,6 +189053,27 @@ dcterms:RightsStatement
         schema:sameAs          <http://www.wikidata.org/entity/Q11500555>;
         martialis:hasEvidence  <https://martial.is/entity/01M1KSJ12QZY8PEM9BMYZSDRFZ/hasEvidence/0>;
         martialis:teaches      <https://martial.is/entity/01M1BVV4WY6PPJN89RGFSJNA23> .
+
+<https://martial.is/entity/01M8RR11NQ62AGW7BKDKJ2W1G7>
+        rdf:type                        martialis:Source;
+        schema:archivedAt               <https://web.archive.org/web/20260614223955/https://www.graciemag.com/insider-look-hows-anderson-silvas-ufc-focused-jiu-jitsu/>;
+        schema:datePublished            "2012-10-05";
+        schema:description              "Article on Anderson Silva's jiu-jitsu, with a 2006 photo from the day the Nogueira brothers promoted him to black belt."@en;
+        schema:inLanguage               "en";
+        schema:keywords                 "bjj";
+        schema:keywords                 "mma";
+        schema:name                     "Insider angle: How’s Anderson Silva’s UFC-focused Jiu-Jitsu?";
+        schema:publisher                <https://martial.is/entity/01M8RR11NQ62AGW7BKDKJ2W1G7/publisher>;
+        schema:url                      <https://www.graciemag.com/insider-look-hows-anderson-silvas-ufc-focused-jiu-jitsu/>;
+        martialis:accessed              "2026-12-01";
+        martialis:archiveDate           "2026-06-14";
+        martialis:earliestYear          2012;
+        martialis:latestYear            2012;
+        martialis:partOf                <https://martial.is/entity/01M64QW2FNSAZHFMQE4X94FC9H>;
+        martialis:peerReview            <https://w3id.org/martialis/vocab/peer-review/not_peer_reviewed>;
+        martialis:sourceClassification  srcclass:authored;
+        martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/news>;
+        martialis:sourceType            "article" .
 
 <https://martial.is/entity/01M3YH7N5GQ8YMTN7TBW2Y9J6Y/hasInteraction/1/hasEvidence/1>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -199184,6 +200452,17 @@ dcterms:RightsStatement
         martialis:confidenceLevel      conflevel:confirmed;
         martialis:confidenceRationale  "The peer-reviewed Svinth article cites Tetsuhiro Hokama stating Yabu's teacher was Sokon Matsumura; corroborated by Beisho and the Martial Arts Academy of Marin lineage" .
 
+<https://martial.is/entity/01M8S03H3FKW5BF1A2SGVZKF3D>
+        rdf:type                 martialis:RankAssertion;
+        prov:hadPrimarySource    <https://martial.is/entity/01M8RR11NQJ38WAFCSHH47KGXJ>;
+        prov:wasDerivedFrom      <https://martial.is/entity/01M8RR11NQJ38WAFCSHH47KGXJ>;
+        martialis:grantedBy      <https://martial.is/entity/01M5H6E6RGRH22C35VGZBG23D7>;
+        martialis:hasConfidence  <https://martial.is/entity/01M8S03H3FKW5BF1A2SGVZKF3D/hasConfidence>;
+        martialis:hasEvidence    <https://martial.is/entity/01M8S03H3FKW5BF1A2SGVZKF3D/hasEvidence/0>;
+        martialis:rankGrade      <https://w3id.org/martialis/vocab/rank-grade/bjj_black>;
+        martialis:rankStyle      <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9J>;
+        martialis:rankSystem     <https://martial.is/entity/01M11YJ1XMX79NAEPJ09NWKC1S> .
+
 <https://martial.is/entity/01M5HNGWYJQW8P27RZ6YPS6T9F/hasInteraction/0/hasEvidence/0>
         rdf:type                      martialis:SourceAssertionRelation;
         martialis:basedOnSource       <https://martial.is/entity/01M5G930MN1VM84DEZNGEZP48E>;
@@ -200176,6 +201455,16 @@ dcterms:RightsStatement
         martialis:quotation           "Unfortunately, the Charlemont clan was opposed to changing the academic style into a modern sport (which was the reason why no regular championship matches were currently taking place).";
         martialis:sourceLocation      "258";
         martialis:sourceLocatorLabel  "page";
+        martialis:supports            true .
+
+<https://martial.is/entity/01M8S03H3FXE01FWH208Y139XR/hasInteraction/0/hasEvidence/0>
+        rdf:type                      martialis:SourceAssertionRelation;
+        martialis:basedOnSource       <https://martial.is/entity/01M8RR11NQJ38WAFCSHH47KGXJ>;
+        martialis:evidenceType        <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType     infotype:primary;
+        martialis:quotation           "later I moved to train with Carlson Gracie";
+        martialis:sourceLocation      "9:00";
+        martialis:sourceLocatorLabel  "timestamp";
         martialis:supports            true .
 
 <https://martial.is/entity/01M3YH7N5GZSYJTM8Z1S5C0Y0S/hasConfidence>
@@ -202674,6 +203963,28 @@ dcterms:RightsStatement
         martialis:teaches              <https://martial.is/entity/01M6A2VG2VT9KN6923M9E64QJR>;
         martialis:wasTaughtBy          <https://martial.is/entity/01M6A2VG2TTHVB6A02THGP674T> .
 
+<https://martial.is/entity/01M8RR11NQVNKRYTY8SH5YXZ7X>
+        rdf:type                        martialis:Source;
+        schema:archivedAt               <https://web.archive.org/web/20241127133421/https://www.bjjee.com/featured/anderson-silva-receives-3rd-degree-on-black-belt-from-rodrigo-minotauro/>;
+        schema:datePublished            "2014-12-15";
+        schema:description              "News of Anderson Silva's third degree on his BJJ black belt from Rodrigo Nogueira, with the year of his black belt."@en;
+        schema:inLanguage               "en";
+        schema:keywords                 "bjj";
+        schema:keywords                 "mma";
+        schema:name                     "Anderson Silva Receives 3rd Degree on Black Belt from Rodrigo Minotauro";
+        schema:publisher                <https://martial.is/entity/01M8RR11NQVNKRYTY8SH5YXZ7X/publisher>;
+        schema:url                      <https://www.bjjee.com/featured/anderson-silva-receives-3rd-degree-on-black-belt-from-rodrigo-minotauro/>;
+        martialis:accessed              "2026-12-01";
+        martialis:archiveDate           "2024-11-27";
+        martialis:earliestYear          2014;
+        martialis:hasContributor        <https://martial.is/entity/01M8RR11NQVNKRYTY8SH5YXZ7X/hasContributor/0>;
+        martialis:latestYear            2014;
+        martialis:partOf                <https://martial.is/entity/01M0DCY9PEG8YC4B135Z5JRZ9B>;
+        martialis:peerReview            <https://w3id.org/martialis/vocab/peer-review/not_peer_reviewed>;
+        martialis:sourceClassification  srcclass:authored;
+        martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/news>;
+        martialis:sourceType            "article" .
+
 <https://martial.is/entity/01KZM8EFMV5N9FCW279X0RPCXB/publisher>
         rdf:type     martialis:Publisher;
         schema:name  "United States Ju-Jitsu Federation (USJJF)" .
@@ -203393,6 +204704,10 @@ dcterms:RightsStatement
         rdf:type               martialis:NationalityEntry;
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/JPN>;
         schema:sameAs          <http://www.wikidata.org/entity/Q17> .
+
+<https://martial.is/entity/01M8RR11NQC2M74SBV0PY4XS75/publisher>
+        rdf:type     martialis:Publisher;
+        schema:name  "LowKick MMA" .
 
 <https://martial.is/entity/01M5JPY6FNK75DDR885FN07C61/hasEvidence/0>
         rdf:type                      martialis:SourceAssertionRelation;
@@ -205539,6 +206854,25 @@ dcterms:RightsStatement
         martialis:confidenceLevel      conflevel:probable;
         martialis:confidenceRationale  "Single source." .
 
+<https://martial.is/entity/01M8RR11NQJ38WAFCSHH47KGXJ>
+        rdf:type                        martialis:Source;
+        schema:datePublished            "2010-10-12";
+        schema:description              "Training-camp video of Roan Carneiro at American Top Team, with his own account of how he started jiu-jitsu, his teachers and his black belt."@en;
+        schema:inLanguage               "en";
+        schema:keywords                 "bjj";
+        schema:keywords                 "video";
+        schema:keywords                 "mma";
+        schema:name                     "Insider Training Camp - Episode 2 - Roan \"Jucao\" Carneiro (By Genghis Con)";
+        schema:publisher                <https://martial.is/entity/01M8RR11NQJ38WAFCSHH47KGXJ/publisher>;
+        schema:url                      <https://www.youtube.com/watch?v=s8MXIO_BVcw>;
+        martialis:accessed              "2026-12-01";
+        martialis:earliestYear          2010;
+        martialis:hasContributor        <https://martial.is/entity/01M8RR11NQJ38WAFCSHH47KGXJ/hasContributor/0>;
+        martialis:latestYear            2010;
+        martialis:sourceClassification  srcclass:original;
+        martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/interview>;
+        martialis:sourceType            "broadcast" .
+
 <https://martial.is/entity/01KYMWJH24H4HBJ1RYE2GZ0KNT/hasEvidence/1>
         rdf:type                   martialis:SourceAssertionRelation;
         schema:citation            "Caltech Karate Club - Tsutomu Ohshima";
@@ -206106,6 +207440,14 @@ dcterms:RightsStatement
 <https://martial.is/entity/01M69YCGDEJ9AN7XH58JWCN90B/hasInteraction/0/interactionPeriod>
         rdf:type           martialis:TimeInterval;
         martialis:endYear  1972 .
+
+<https://martial.is/entity/01M8S03H3F4STSXSD99APM8F34/hasInteraction/0/hasEvidence/2>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8RR11NQDN45Q9197EB3T3SY>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "I was training on the ground with him and told Yuri [Carlton] to ‘train the boy a bit more’ because he wasn’t ready. The guy trained for more than a year and a half before Yuri sent";
+        martialis:supports         true .
 
 <https://martial.is/entity/01M5H542JFMSRWHNK5P636E9BM>
         rdf:type                       martialis:Person;
@@ -207431,6 +208773,13 @@ dcterms:RightsStatement
         martialis:assessedBy           <https://martial.is/agent/FSM>;
         martialis:confidenceLevel      conflevel:confirmed;
         martialis:confidenceRationale  "Two independent histories state it." .
+
+<https://martial.is/entity/01M8RR11NQJ38WAFCSHH47KGXJ/hasContributor/0>
+        rdf:type                     martialis:Contributor;
+        schema:familyName            "Carneiro";
+        schema:givenName             "Roan";
+        martialis:contributorPerson  <https://martial.is/entity/01M8RR11NQC5YCQP75V93ZQPJN>;
+        martialis:contributorRole    "guest" .
 
 <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1V9/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -210725,6 +212074,14 @@ dcterms:RightsStatement
 <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9R/foundedEvent/location>
         rdf:type               martialis:GeoRef;
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/JPN> .
+
+<https://martial.is/entity/01M8RR11NQWT38R1BWSA6QJNY1/birthEvent/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8RR11NQK3GFYK67DD4FCKHY>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Jan 30, 1984";
+        martialis:supports         true .
 
 <https://martial.is/entity/01KZEEFP0KQQFY5WYCQ4TCJ0CZ/hasEvidence/1>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -214358,6 +215715,11 @@ dcterms:RightsStatement
         martialis:hasEvidence  <https://martial.is/entity/01M84FERQJBJ58CPH821MA1GWE/hasInteraction/0/hasEvidence/1>;
         martialis:hasEvidence  <https://martial.is/entity/01M84FERQJBJ58CPH821MA1GWE/hasInteraction/0/hasEvidence/2> .
 
+<https://martial.is/entity/01M8RR11NQG1KAX58WP35GTD58/image>
+        rdf:type                    martialis:Photo;
+        schema:contentUrl           <https://www.sherdog.com/image_crop/200/300/_images/fighter/1601326487Chris_Weidman.jpg>;
+        martialis:imageAttribution  <https://martial.is/entity/01M8RR11NQG1KAX58WP35GTD58/image/imageAttribution> .
+
 <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1TA>
         rdf:type                       martialis:Person;
         schema:birthPlace              <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1TA/birthEvent/birthPlace>;
@@ -215357,6 +216719,23 @@ dcterms:RightsStatement
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/JPN>;
         schema:name            "Naha";
         schema:sameAs          <http://www.wikidata.org/entity/Q181966> .
+
+<https://martial.is/entity/01M8S03H3FKW5BF1A2SGVZKF3D/hasEvidence/0>
+        rdf:type                      martialis:SourceAssertionRelation;
+        martialis:basedOnSource       <https://martial.is/entity/01M8RR11NQJ38WAFCSHH47KGXJ>;
+        martialis:evidenceType        <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType     infotype:primary;
+        martialis:quotation           "my black belt come from Murilo Bustamante, former UFC champion";
+        martialis:sourceLocation      "9:29";
+        martialis:sourceLocatorLabel  "timestamp";
+        martialis:supports            true .
+
+<https://martial.is/entity/01M8S03H3F5BAYRS0QBW4RK2DS/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:probable;
+        martialis:confidenceRationale  "Only BJJEE 2014 reports it, as \"recently\" in December 2014." .
 
 <https://martial.is/entity/01M7QBSXNAS5SXPYQ83WXC2ARE>
         rdf:type                 martialis:RankAssertion;
@@ -216639,6 +218018,10 @@ dcterms:RightsStatement
         martialis:assessedBy           <https://martial.is/agent/FSM>;
         martialis:confidenceLevel      conflevel:probable;
         martialis:confidenceRationale  "Single source." .
+
+<https://martial.is/entity/01M8RR11NQ1R4NA41XH50BPYJJ/publisher>
+        rdf:type     martialis:Publisher;
+        schema:name  "Graciemag" .
 
 <https://martial.is/entity/01M5JPY6FNH86HHJBNZCHZJKA1/image/imageAttribution>
         rdf:type                   martialis:Attribution;
@@ -217993,6 +219376,14 @@ dcterms:RightsStatement
         martialis:quotation        "In October 1973, All Japan Pro Wrestling owner Giant Baba recruited Anton Geesink, sending him to Amarillo, TX, to train under Dory Funk Jr. and Terry Funk for a month.";
         martialis:supports         true .
 
+<https://martial.is/entity/01M8RR11NQX9JM5KR4RQNN28W9/hasInteraction/0/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8PT9RM2PB2ZG0NBT68C6J94>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:primary;
+        martialis:quotation        "“Ricardo De La Riva is the best in Jiu-Jitsu when it comes to the guard, in addition to being the master of my teachers. (Rodrigo Minotauro and Rogério Nogueira).";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M5JGQAC7RJVF6N7MT7EYWBN5>
         rdf:type                  martialis:TeacherAssertion;
         martialis:assertedStyle   <https://martial.is/entity/01M5JGQAC7V7W1GTRS53NMNXYY>;
@@ -218784,6 +220175,10 @@ dcterms:RightsStatement
         martialis:primaryImage         <https://martial.is/entity/01M5JWHXPXQRNFBC3QKWPAKPMG/image>;
         martialis:wasTaughtBy          <https://martial.is/entity/01M5FJCW4HWXDDF4MJ0EEM0FDV>;
         martialis:wasTaughtBy          <https://martial.is/entity/01M5JWHXPX015Y1A48MFFCVK75> .
+
+<https://martial.is/entity/01M8RR11NQJ38WAFCSHH47KGXJ/publisher>
+        rdf:type     martialis:Publisher;
+        schema:name  "YouTube (GenghisConFilms)" .
 
 <https://martial.is/entity/01M5JPY6FNEBNSJN5X4GTQ06V5/nationality/0>
         rdf:type               martialis:NationalityEntry;
@@ -220550,6 +221945,27 @@ dcterms:RightsStatement
         martialis:quotation        "Josh Koscheck (born November 30, 1977)";
         martialis:supports         true .
 
+<https://martial.is/entity/01M8RR11NQV9NCT26BJKV5EMD5>
+        rdf:type                        martialis:Source;
+        schema:archivedAt               <https://web.archive.org/web/20250714222909/https://www.graciemag.com/renzo-gracie-matt-serra-surprise-chris-weidman-with-promotion-to-black-belt/>;
+        schema:datePublished            "2015-05-06";
+        schema:description              "News of Chris Weidman's promotion to BJJ black belt by Matt Serra and Renzo Gracie, quoting Weidman."@en;
+        schema:inLanguage               "en";
+        schema:keywords                 "bjj";
+        schema:keywords                 "mma";
+        schema:name                     "Renzo Gracie, Matt Serra surprise Chris Weidman with promotion to black belt";
+        schema:publisher                <https://martial.is/entity/01M8RR11NQV9NCT26BJKV5EMD5/publisher>;
+        schema:url                      <https://www.graciemag.com/renzo-gracie-matt-serra-surprise-chris-weidman-with-promotion-to-black-belt/>;
+        martialis:accessed              "2026-12-01";
+        martialis:archiveDate           "2025-07-14";
+        martialis:earliestYear          2015;
+        martialis:latestYear            2015;
+        martialis:partOf                <https://martial.is/entity/01M64QW2FNSAZHFMQE4X94FC9H>;
+        martialis:peerReview            <https://w3id.org/martialis/vocab/peer-review/not_peer_reviewed>;
+        martialis:sourceClassification  srcclass:authored;
+        martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/news>;
+        martialis:sourceType            "article" .
+
 <https://martial.is/entity/01M3FGQR1PD79HX22QSHSCEW6Z>
         rdf:type                        martialis:Source;
         schema:datePublished            "2026";
@@ -221630,6 +223046,24 @@ dcterms:RightsStatement
         martialis:informationType  infotype:secondary;
         martialis:quotation        "Dove-Willcox was born in Bedminster, Bristol in 1875.";
         martialis:supports         true .
+
+<https://martial.is/entity/01M8RR11NQK3GFYK67DD4FCKHY>
+        rdf:type                        martialis:Source;
+        schema:archivedAt               <https://web.archive.org/web/20260921163732/https://www.sherdog.com/fighter/Junior-dos-Santos-17272>;
+        schema:description              "Sherdog fighter page of Junior dos Santos: birth date and place, and fight record."@en;
+        schema:inLanguage               "en";
+        schema:keywords                 "mma";
+        schema:name                     "Junior \"Cigano\" dos Santos MMA Stats, Pictures, News, Videos, Biography";
+        schema:publisher                <https://martial.is/entity/01M8RR11NQK3GFYK67DD4FCKHY/publisher>;
+        schema:url                      <https://www.sherdog.com/fighter/Junior-dos-Santos-17272>;
+        martialis:accessed              "2026-12-01";
+        martialis:archiveDate           "2026-09-21";
+        martialis:hasContributor        <https://martial.is/entity/01M8RR11NQK3GFYK67DD4FCKHY/hasContributor/0>;
+        martialis:partOf                <https://martial.is/entity/01M6EHHZQ675FXET28EK19H4A8>;
+        martialis:peerReview            <https://w3id.org/martialis/vocab/peer-review/not_peer_reviewed>;
+        martialis:sourceClassification  srcclass:authored;
+        martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/biography>;
+        martialis:sourceType            "webpage" .
 
 <https://martial.is/entity/01M69ZB9CVV27TS8PJBNCGCF0G/hasConfidence>
         rdf:type                       martialis:Confidence;
@@ -223321,6 +224755,10 @@ dcterms:RightsStatement
         martialis:primaryImage       <https://martial.is/entity/01M5JPY6FNG2MRE0K9T5SBKT6K/image>;
         martialis:teaches            <https://martial.is/entity/01M5JPY6FNA9MDXPS6WGQQ4FTC> .
 
+<https://martial.is/entity/01M8RR11NQKK24ZKG089D0Q9SN/publisher>
+        rdf:type     martialis:Publisher;
+        schema:name  "Sherdog" .
+
 <https://martial.is/entity/01M5HMYWG7CNDTBQNBPKEZTXPY>
         rdf:type                       martialis:Person;
         schema:alternateName           "Nakano Michiomi"@ja-Latn;
@@ -224868,6 +226306,14 @@ void:vocabulary  rdf:type  owl:ObjectProperty .
         martialis:teaches              <https://martial.is/entity/01M5JGQAC7PJ9VKAVJ5PXQ7TD0>;
         martialis:wasTaughtBy          <https://martial.is/entity/01M5JGQAC7CYFWR75P18PT4FD4> .
 
+<https://martial.is/entity/01M8RR11NQTRYGY7ZGZBK29FV4/hasInteraction/0/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8RR11NQBFQN24FW9ZN1VHMZ>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Na Chute Boxe ele treinou o jiu-jitsu de Wanderlei Silva, Shogun e Anderson Silva e levou Cris Cyborg até a roxa.";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M3YH7N5GY2858BC9F4D0BHGN/hasConfidence>
         rdf:type                       martialis:Confidence;
         prov:wasAttributedTo           <https://martial.is/agent/FSM>;
@@ -225246,6 +226692,7 @@ void:vocabulary  rdf:type  owl:ObjectProperty .
         martialis:hasEvidence          <https://martial.is/entity/01M6C1R0051SHWDNBK2HK0Y893/hasEvidence/0>;
         martialis:hasTeacherAssertion  <https://martial.is/entity/01M6C1R00544AGT9R4VEHP95E0>;
         martialis:primaryImage         <https://martial.is/entity/01M6C1R0051SHWDNBK2HK0Y893/image>;
+        martialis:teaches              <https://martial.is/entity/01M8RR11NQG1KAX58WP35GTD58>;
         martialis:wasTaughtBy          <https://martial.is/entity/01KYSNKBSAAS27TBVHR0EBZ059> .
 
 <https://martial.is/entity/01M3YH7N5GCMBV573AHQXPJ97E/hasInteraction/0>
@@ -225969,6 +227416,14 @@ void:vocabulary  rdf:type  owl:ObjectProperty .
         martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
         martialis:informationType  infotype:secondary;
         martialis:quotation        "At some point later, probably in the late 1890’s, he joined the Kodokan and would become peers of Mitsuyo Maeda. The two judoka trained together under Sakujiro Yokoyama, who was known as one of the Four Guardians of the Kodokan";
+        martialis:supports         true .
+
+<https://martial.is/entity/01M8RR11NQ6NMCQ1YPDJ6EF5BS/birthEvent/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8RR11NQJBPQ6WYKRZ9EN3RE>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Anderson Silva was born into a poor family in the largest city in the country, Sao Paulo.";
         martialis:supports         true .
 
 <https://martial.is/entity/01M3YH7N5G1SDRKGE3PKWWBH97/hasInteraction/0/interactionPeriod>
@@ -230099,6 +231554,14 @@ dcterms:identifier  rdf:type  owl:AnnotationProperty .
         martialis:informationType  infotype:primary;
         martialis:supports         true .
 
+<https://martial.is/entity/01M8RR11NQG1KAX58WP35GTD58/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8RR11NQ5F1T8ZYAEH5RBDX8>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "20 days before his UFC bout with Vitor Belfort, UFC middleweight champion Chris Weidman was promoted to BJJ black belt by Renzo Gracie and Matt Serra.";
+        martialis:supports         true .
+
 <https://martial.is/entity/01KYQB8J2NBYW60FB1QW1CZZ88>
         rdf:type                       martialis:Person;
         schema:alternateName           "Joseph James Rogan"@en;
@@ -230481,6 +231944,11 @@ dcterms:identifier  rdf:type  owl:AnnotationProperty .
         martialis:assessedBy           <https://martial.is/agent/FSM>;
         martialis:confidenceLevel      conflevel:probable;
         martialis:confidenceRationale  "Wikipedia states Saotome was a direct disciple of Morihei Ueshiba, became uchi-deshi at Hombu Dojo in April 1959 and remained so until the founder's death in April 1969." .
+
+<https://martial.is/entity/01M8RR11NQVNKRYTY8SH5YXZ7X/hasContributor/0>
+        rdf:type                   martialis:Contributor;
+        schema:name                "BJJEE";
+        martialis:contributorRole  "author" .
 
 <https://martial.is/entity/01M5JPY6FN5Q5HRT5634RDGA4G>
         rdf:type                  martialis:TeacherAssertion;
@@ -231361,6 +232829,14 @@ dcterms:identifier  rdf:type  owl:AnnotationProperty .
         martialis:sourceLocation      "1:47:03-1:47:30";
         martialis:sourceLocatorLabel  "timestamp";
         martialis:supports            true .
+
+<https://martial.is/entity/01M8S03H3FTJBTJHHQYAK1B6WJ/hasEvidence/3>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8RR11NQ5F1T8ZYAEH5RBDX8>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "UFC middleweight champion Chris Weidman was promoted to BJJ black belt by Renzo Gracie and Matt Serra.";
+        martialis:supports         true .
 
 <https://martial.is/entity/01M4X6GT6AHJ4SX0QFGANTSB7J/hasSite/0/location>
         rdf:type               martialis:GeoRef;
