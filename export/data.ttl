@@ -6006,6 +6006,14 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         martialis:sourceLocatorLabel  "page";
         martialis:supports            true .
 
+<https://martial.is/entity/01M8S72E7Y78EYKNCYNAQPKA19/hasInteraction/0/hasEvidence/3>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8S72E7Y6DFKNTKWGWWDKJ2X>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Hughes’ longtime trainer, Pat Miletich, had helped put the 170-pound division on the map";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M5HPEDHZ8SQP6ZSM7V2T82EJ/hasInteraction/0/hasEvidence/0>
         rdf:type                      martialis:SourceAssertionRelation;
         martialis:basedOnSource       <https://martial.is/entity/01M5G930MN7DVCGK42EP9G1XK9>;
@@ -7357,6 +7365,24 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         rdf:type                   martialis:Contributor;
         schema:name                "Wikipedia contributors";
         martialis:contributorRole  "contributor" .
+
+<https://martial.is/entity/01M8S72E7YAV9XX2S6TTDS6KTS>
+        rdf:type                        martialis:Source;
+        schema:datePublished            "2010-11-20";
+        schema:description              "Interview with Pat Miletich on Matt Hughes's fights with B.J. Penn, from his place in Hughes's corner."@en;
+        schema:inLanguage               "en";
+        schema:keywords                 "mma";
+        schema:name                     "Exclusive With Strikeforce’s Pat Miletich: The View From Cageside for Hughes-Penn";
+        schema:publisher                <https://martial.is/entity/01M8S72E7YAV9XX2S6TTDS6KTS/publisher>;
+        schema:url                      <https://bloodyelbow.com/2010/11/20/exclusive-with-strikeforces-pat-miletich-the-view-from-cageside-for>;
+        martialis:accessed              "2026-12-01";
+        martialis:earliestYear          2010;
+        martialis:hasContributor        <https://martial.is/entity/01M8S72E7YAV9XX2S6TTDS6KTS/hasContributor/1>;
+        martialis:hasContributor        <https://martial.is/entity/01M8S72E7YAV9XX2S6TTDS6KTS/hasContributor/0>;
+        martialis:latestYear            2010;
+        martialis:sourceClassification  srcclass:original;
+        martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/interview>;
+        martialis:sourceType            "interview" .
 
 <https://martial.is/entity/01M3YH7N5GXZBEDAHMKY71DH7T/hasInteraction/0/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -10206,8 +10232,8 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         void:classPartition   <https://martial.is/data.ttl#dataset/class/Organization>;
         void:classPartition   <https://martial.is/data.ttl#dataset/class/Event>;
         void:dataDump         <https://martial.is/data.ttl>;
-        void:entities         3221;
-        void:triples          178887;
+        void:entities         3229;
+        void:triples          179248;
         void:uriSpace         "https://martial.is/entity/";
         void:vocabulary       <http://purl.org/ontology/bibo/>;
         void:vocabulary       prov:;
@@ -20038,6 +20064,14 @@ void:class  rdf:type  owl:ObjectProperty .
         martialis:role            <https://w3id.org/martialis/vocab/teacher-role/student>;
         martialis:teacher         <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1SD> .
 
+<https://martial.is/entity/01M8S72E7Y2WV6YBEDQMVBF9VV/birthEvent/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8S73DXVD2Y6XMPWJ192HGYF>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Hillsboro, Illinois";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M8NP2TCVRTRZE7TEB150RK3V/publisher>
         rdf:type     martialis:Publisher;
         schema:name  "Martial Arts & Action Entertainment" .
@@ -24749,6 +24783,10 @@ void:classPartition  rdf:type  owl:ObjectProperty .
         martialis:informationType  infotype:primary;
         martialis:supports         true .
 
+<https://martial.is/entity/01M8S72E7YAV9XX2S6TTDS6KTS/publisher>
+        rdf:type     martialis:Publisher;
+        schema:name  "Bloody Elbow" .
+
 <https://martial.is/entity/01M6BFF6ZQ4ACZP37D3137QJZJ/hasConfidence>
         rdf:type                       martialis:Confidence;
         prov:wasAttributedTo           <https://martial.is/agent/FSM>;
@@ -27833,6 +27871,12 @@ void:classPartition  rdf:type  owl:ObjectProperty .
         martialis:informationType  infotype:secondary;
         martialis:supports         true .
 
+<https://martial.is/entity/01M8S72E7Y2WV6YBEDQMVBF9VV/image/imageAttribution>
+        rdf:type                   martialis:Attribution;
+        schema:citation            "Sherdog";
+        schema:url                 <https://www.sherdog.com/fighter/Matt-Hughes-232>;
+        martialis:informationType  infotype:secondary .
+
 <https://martial.is/entity/01KZ1TRSW0VJJTMCJ7NK8WWRF0>
         rdf:type                       martialis:Person;
         schema:birthDate               "1952-01-10";
@@ -29855,6 +29899,25 @@ void:classPartition  rdf:type  owl:ObjectProperty .
         martialis:informationType  infotype:secondary;
         martialis:quotation        "After graduation in March 1928, he began to study martial arts full-time, moving to Shuri and training under Zenryo Shimabukuro (島袋善良) and Ankichi Arakaki.";
         martialis:supports         true .
+
+<https://martial.is/entity/01M8S72E7YT87FGJV346ZFE62S>
+        rdf:type                       martialis:Person;
+        schema:alternateName           "The Croatian Sensation"@en;
+        schema:birthDate               "1968-03-09";
+        schema:description             "American mixed martial artist, the first UFC welterweight champion (1998), and founder of the Miletich Fighting Systems team in Bettendorf, Iowa."@en;
+        schema:keywords                "bjj";
+        schema:keywords                "mma";
+        schema:keywords                "karate";
+        schema:name                    "Pat Miletich"@en;
+        schema:nationality             <https://martial.is/entity/01M8S72E7YT87FGJV346ZFE62S/nationality/0>;
+        schema:sameAs                  <http://www.wikidata.org/entity/Q2703880>;
+        martialis:birthEvent           <https://martial.is/entity/01M8S72E7YT87FGJV346ZFE62S/birthEvent>;
+        martialis:hasEvidence          <https://martial.is/entity/01M8S72E7YT87FGJV346ZFE62S/hasEvidence/0>;
+        martialis:hasRankAssertion     <https://martial.is/entity/01M8S72E7YMXMEWWSZNCMSE07K>;
+        martialis:hasTeacherAssertion  <https://martial.is/entity/01M8S72E7YY2W91QQSX09PR9WS>;
+        martialis:primaryImage         <https://martial.is/entity/01M8S72E7YT87FGJV346ZFE62S/image>;
+        martialis:teaches              <https://martial.is/entity/01M8S72E7Y2WV6YBEDQMVBF9VV>;
+        martialis:wasTaughtBy          <https://martial.is/entity/01KYZFG5QVSHJ51P4SB023SZS3> .
 
 <https://martial.is/entity/01M3YH7N5GAR8Q00QW5ENSHZQB/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -45254,6 +45317,16 @@ dcat:downloadURL  rdf:type  owl:ObjectProperty .
         martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/biography>;
         martialis:sourceType            "entry-encyclopedia" .
 
+<https://martial.is/entity/01M8S72E7YMXMEWWSZNCMSE07K>
+        rdf:type                 martialis:RankAssertion;
+        prov:wasDerivedFrom      <https://martial.is/entity/01M8S72E7Y3R1G212WSJZ55T31>;
+        martialis:grantedBy      <https://martial.is/entity/01KYZFG5QVSHJ51P4SB023SZS3>;
+        martialis:hasConfidence  <https://martial.is/entity/01M8S72E7YMXMEWWSZNCMSE07K/hasConfidence>;
+        martialis:hasEvidence    <https://martial.is/entity/01M8S72E7YMXMEWWSZNCMSE07K/hasEvidence/0>;
+        martialis:rankGrade      <https://w3id.org/martialis/vocab/rank-grade/bjj_black>;
+        martialis:rankStyle      <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9J>;
+        martialis:rankSystem     <https://martial.is/entity/01M11YJ1XMX79NAEPJ09NWKC1S> .
+
 <https://martial.is/entity/01M3YH7N5GZ0K8268C2SC90BQ4/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01KZ4TQWK8XDXC6N76CJN3CYQW>;
@@ -53394,6 +53467,14 @@ dcat:landingPage  rdf:type  owl:ObjectProperty .
         rdf:type         martialis:Site;
         schema:location  <https://martial.is/entity/01M377JZDNCYZTPPRZKCJVXG28/hasSite/0/location> .
 
+<https://martial.is/entity/01M8S72E7Y78EYKNCYNAQPKA19/hasInteraction/0/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8S72E7YWR8ASDYDQZ134NPB>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:primary;
+        martialis:quotation        "Pat (Pat Miletich), definitely. He’s who I do most of my training with. He is the guy with the most knowledge and whatever he says goes.";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M3YH7N5GFAT3S6GJ9TYBBYDR/hasConfidence>
         rdf:type                       martialis:Confidence;
         prov:wasAttributedTo           <https://martial.is/agent/FSM>;
@@ -56467,6 +56548,14 @@ void:entities  rdf:type  owl:DatatypeProperty .
         rdf:type     martialis:Publisher;
         schema:name  "Wikimedia Foundation" .
 
+<https://martial.is/entity/01M8S72E7YMXMEWWSZNCMSE07K/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8S72E7Y3R1G212WSJZ55T31>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "holds a third degree black belt in Shuri-ryu karate and was awarded a Brazilian jiu-jitsu (BJJ) black belt by Oswaldo Alves.";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M5HMRGB79K2Q9D99YPYH8PTV/hasEvidence/0>
         rdf:type                      martialis:SourceAssertionRelation;
         martialis:basedOnSource       <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9Y>;
@@ -57710,6 +57799,10 @@ void:entities  rdf:type  owl:DatatypeProperty .
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/IRL>;
         schema:sameAs          <http://www.wikidata.org/entity/Q27> .
 
+<https://martial.is/entity/01M8S72E7Y78EYKNCYNAQPKA19/hasInteraction/0/interactionPeriod>
+        rdf:type             martialis:TimeInterval;
+        martialis:startYear  1998 .
+
 <https://martial.is/data.ttl#dataset/class/RankingSystem>
         void:class     martialis:RankingSystem;
         void:entities  6 .
@@ -58437,6 +58530,12 @@ void:entities  rdf:type  owl:DatatypeProperty .
         martialis:hasInteraction  <https://martial.is/entity/01M3YH7N5G8RKNH1JRA4WSD8JJ/hasInteraction/0>;
         martialis:role            <https://w3id.org/martialis/vocab/teacher-role/student>;
         martialis:teacher         <https://martial.is/entity/01KZBXACW0REMTPYNSM6B5QQAQ> .
+
+<https://martial.is/entity/01M8S72E7Y2WV6YBEDQMVBF9VV/birthEvent/birthPlace>
+        rdf:type               martialis:GeoRef;
+        schema:addressCountry  <http://publications.europa.eu/resource/authority/country/USA>;
+        schema:name            "Hillsboro, Illinois";
+        schema:sameAs          <http://www.wikidata.org/entity/Q575417> .
 
 <https://martial.is/entity/01KZBJ73N3HV8FDN2D0T08TM5Q/publisher>
         rdf:type     martialis:Publisher;
@@ -63907,6 +64006,13 @@ dcat:mediaType  rdf:type  owl:ObjectProperty .
         martialis:hasEvidence   <https://martial.is/entity/01M7TEQ5WTJJGJJG7SJ0W3WT6J/birthEvent/hasEvidence/0>;
         martialis:latestYear    1937 .
 
+<https://martial.is/entity/01M8S72E7YY2W91QQSX09PR9WS/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:confirmed;
+        martialis:confidenceRationale  "Alves names Miletich among the fighters he taught and says he gave him private classes (OnTheMat 2004). Strikeforce release says Alves gave him his black belt." .
+
 <https://martial.is/entity/01M3YH7N5GSAF3BSPSYZ7HVVMG/hasInteraction/0>
         rdf:type                     martialis:TeacherInteraction;
         martialis:hasEvidence        <https://martial.is/entity/01M3YH7N5GSAF3BSPSYZ7HVVMG/hasInteraction/0/hasEvidence/0>;
@@ -64817,6 +64923,14 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         prov:hadPrimarySource  <https://martial.is/entity/01M8PF17EMWB5HD0562223TJEH>;
         prov:wasDerivedFrom    <https://martial.is/entity/01M8PF17EMWB5HD0562223TJEH>;
         martialis:hasEvidence  <https://martial.is/entity/01M8PF17EMFTWQ86ABRRWD1NJB/hasInteraction/0/hasEvidence/0> .
+
+<https://martial.is/entity/01M8S72E7Y78EYKNCYNAQPKA19/hasInteraction/0/hasEvidence/2>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8S72E7YQYFHCWBFS73BZNFZ>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Hughes began training with a friend, Pat Miletich, in the Quad Cities";
+        martialis:supports         true .
 
 <https://martial.is/entity/01M3YH7N5G2199PTMTQDRR9BC2/hasEvidence/1>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -67376,6 +67490,10 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/JPN>;
         schema:name            "Taira, Fukushima";
         schema:sameAs          <http://www.wikidata.org/entity/Q95975956> .
+
+<https://martial.is/entity/01M8S72E7YWR8ASDYDQZ134NPB/publisher>
+        rdf:type     martialis:Publisher;
+        schema:name  "Fighters Only" .
 
 <https://martial.is/entity/01KZKN9Y3XGW1XRESECHXFN4NH/birthEvent/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -77432,6 +77550,27 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/GBR>;
         schema:sameAs          <http://www.wikidata.org/entity/Q145> .
 
+<https://martial.is/entity/01M8S72E7Y3R1G212WSJZ55T31>
+        rdf:type                        martialis:Source;
+        schema:archivedAt               <https://web.archive.org/web/20220612215339/https://www.sherdog.com/news/pressreleases/MMA-LEGEND-PAT-MILETICH-ADDED-TO-STRIKEFORCE-CHALLENGERS-ANNOUNCE-TEAM-17352>;
+        schema:datePublished            "2009-05-06";
+        schema:description              "Strikeforce press release naming Pat Miletich to its broadcast team, with his karate and BJJ ranks and the founding of Miletich Fighting Systems."@en;
+        schema:inLanguage               "en";
+        schema:keywords                 "bjj";
+        schema:keywords                 "mma";
+        schema:name                     "MMA LEGEND PAT MILETICH ADDED TO STRIKEFORCE CHALLENGERS ANNOUNCE TEAM";
+        schema:publisher                <https://martial.is/entity/01M8S72E7Y3R1G212WSJZ55T31/publisher>;
+        schema:url                      <https://www.sherdog.com/news/pressreleases/MMA-LEGEND-PAT-MILETICH-ADDED-TO-STRIKEFORCE-CHALLENGERS-ANNOUNCE-TEAM-17352>;
+        martialis:accessed              "2026-12-01";
+        martialis:archiveDate           "2022-06-12";
+        martialis:earliestYear          2009;
+        martialis:latestYear            2009;
+        martialis:partOf                <https://martial.is/entity/01M6EHHZQ675FXET28EK19H4A8>;
+        martialis:peerReview            <https://w3id.org/martialis/vocab/peer-review/not_peer_reviewed>;
+        martialis:sourceClassification  srcclass:authored;
+        martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/promotional>;
+        martialis:sourceType            "article" .
+
 <https://martial.is/entity/01M015RCSFP4E7JD59QDNX014T>
         rdf:type                        martialis:Source;
         schema:archivedAt               <https://en.wikipedia.org/w/index.php?title=Jon_Bluming&oldid=1363686343>;
@@ -84589,6 +84728,12 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:sourceLocatorLabel  "page";
         martialis:supports            true .
 
+<https://martial.is/entity/01M8S72E7YQYFHCWBFS73BZNFZ/hasContributor/0>
+        rdf:type                   martialis:Contributor;
+        schema:familyName          "Renick";
+        schema:givenName           "Dan";
+        martialis:contributorRole  "author" .
+
 <https://martial.is/entity/01M1PEBA9EM0NC5597D2M6YHC1>
         rdf:type                       martialis:Person;
         schema:description             "Judo instructor active in France and England who visited Norway annually from 1954 to 1964, grading numerous Norwegians to black belt. Lundh described him as \"hovedinstruktør i Frankrike\" (head instructor in France); other sources identify him as English. He trained according to Kawaishi's system and was the central figure in early Norwegian judo grading, though he was reportedly in conflict with Kodokan and Abe."@en;
@@ -86153,6 +86298,24 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         rdf:type               martialis:NationalityEntry;
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/FRA>;
         schema:sameAs          <http://www.wikidata.org/entity/Q142> .
+
+<https://martial.is/entity/01M8S72E7YQYFHCWBFS73BZNFZ>
+        rdf:type                        martialis:Source;
+        schema:datePublished            "2005-11-09";
+        schema:description              "Student-newspaper profile of Matt Hughes, Eastern Illinois University wrestler turned UFC champion, and his start in MMA with Pat Miletich."@en;
+        schema:inLanguage               "en";
+        schema:keywords                 "wrestling";
+        schema:keywords                 "mma";
+        schema:name                     "Eastern’s own champion";
+        schema:publisher                <https://martial.is/entity/01M8S72E7YQYFHCWBFS73BZNFZ/publisher>;
+        schema:url                      <https://www.dailyeasternnews.com/2005/11/09/easterns-own-champion/>;
+        martialis:accessed              "2026-12-01";
+        martialis:earliestYear          2005;
+        martialis:hasContributor        <https://martial.is/entity/01M8S72E7YQYFHCWBFS73BZNFZ/hasContributor/0>;
+        martialis:latestYear            2005;
+        martialis:sourceClassification  srcclass:authored;
+        martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/news>;
+        martialis:sourceType            "article" .
 
 <https://martial.is/entity/01M61V7JC24VTPBB8ZBS63XCFG/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -100475,6 +100638,10 @@ void:dataDump  rdf:type  owl:ObjectProperty .
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/CHN>;
         schema:sameAs          <http://www.wikidata.org/entity/Q148> .
 
+<https://martial.is/entity/01M8S73DXVD2Y6XMPWJ192HGYF/publisher>
+        rdf:type     martialis:Publisher;
+        schema:name  "Sherdog" .
+
 <https://martial.is/entity/01M8PCJ05FQFXNX0MDSXD80ZP9/hasConfidence>
         rdf:type                       martialis:Confidence;
         prov:wasAttributedTo           <https://martial.is/agent/FSM>;
@@ -102976,6 +103143,13 @@ void:dataDump  rdf:type  owl:ObjectProperty .
         martialis:assessedBy           <https://martial.is/agent/FSM>;
         martialis:confidenceLevel      conflevel:probable;
         martialis:confidenceRationale  "Wikipedia explicitly records that Ricardo received his black belt from Relson Gracie in December 2005" .
+
+<https://martial.is/entity/01M8S72E7YMXMEWWSZNCMSE07K/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:probable;
+        martialis:confidenceRationale  "Strikeforce release names Alves as the awarder.No date or place." .
 
 <https://martial.is/entity/01M3YH7N5GN3PNJ02DEF48ZN2P>
         rdf:type                 martialis:RankAssertion;
@@ -106501,7 +106675,7 @@ void:dataDump  rdf:type  owl:ObjectProperty .
 
 <https://martial.is/data.ttl#dataset/class/Person>
         void:class     martialis:Person;
-        void:entities  1088 .
+        void:entities  1090 .
 
 <https://martial.is/entity/01M5HMRGB7WN9HHYCGJYQZPTAB/hasEvidence/1>
         rdf:type                      martialis:SourceAssertionRelation;
@@ -107191,6 +107365,10 @@ void:dataDump  rdf:type  owl:ObjectProperty .
         martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
         martialis:informationType  infotype:secondary;
         martialis:supports         true .
+
+<https://martial.is/entity/01M8S72E7YQYFHCWBFS73BZNFZ/publisher>
+        rdf:type     martialis:Publisher;
+        schema:name  "The Daily Eastern News" .
 
 <https://martial.is/entity/01M3YH7N5GMJBQFD72A4NS5JYV/hasInteraction/0/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -114916,6 +115094,11 @@ dcat:Dataset  rdf:type  owl:Class .
         martialis:confidenceLevel      conflevel:probable;
         martialis:confidenceRationale  "His own account only." .
 
+<https://martial.is/entity/01M8S72E7YT87FGJV346ZFE62S/image>
+        rdf:type                    martialis:Photo;
+        schema:contentUrl           <https://www.sherdog.com/image_crop/200/300/_images/fighter/20090112014937_patmiletich.JPG>;
+        martialis:imageAttribution  <https://martial.is/entity/01M8S72E7YT87FGJV346ZFE62S/image/imageAttribution> .
+
 <https://martial.is/entity/01M0DAPE2TRR4PSK6ZDQSAJ09G/image>
         rdf:type                    martialis:Photo;
         schema:contentUrl           <https://ja.wikipedia.org/static/images/icons/wikipedia.png>;
@@ -115257,6 +115440,14 @@ dcat:Dataset  rdf:type  owl:Class .
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/GBR>;
         schema:name            "London";
         schema:sameAs          <http://www.wikidata.org/entity/Q84> .
+
+<https://martial.is/entity/01M8S72E7Y78EYKNCYNAQPKA19>
+        rdf:type                  martialis:TeacherAssertion;
+        martialis:assertedStyle   <https://martial.is/entity/01KYSS3B587WR241FHHW19X24T>;
+        martialis:hasConfidence   <https://martial.is/entity/01M8S72E7Y78EYKNCYNAQPKA19/hasConfidence>;
+        martialis:hasInteraction  <https://martial.is/entity/01M8S72E7Y78EYKNCYNAQPKA19/hasInteraction/0>;
+        martialis:role            <https://w3id.org/martialis/vocab/teacher-role/student>;
+        martialis:teacher         <https://martial.is/entity/01M8S72E7YT87FGJV346ZFE62S> .
 
 <https://martial.is/entity/01M5JWHXPXCW03E2N034C9A9JN>
         rdf:type                     martialis:Person;
@@ -117217,6 +117408,13 @@ dcat:Dataset  rdf:type  owl:Class .
         martialis:role            <https://w3id.org/martialis/vocab/teacher-role/student>;
         martialis:teacher         <https://martial.is/entity/01M6BGKGNV4GHPM6CFYCTJG9ED> .
 
+<https://martial.is/entity/01M8S72E7YAV9XX2S6TTDS6KTS/hasContributor/1>
+        rdf:type                     martialis:Contributor;
+        schema:familyName            "Miletich";
+        schema:givenName             "Pat";
+        martialis:contributorPerson  <https://martial.is/entity/01M8S72E7YT87FGJV346ZFE62S>;
+        martialis:contributorRole    "guest" .
+
 <https://martial.is/entity/01M69YKDGXRT8E0QA9VKH6K11C/hasInteraction/0/hasEvidence/0>
         rdf:type                      martialis:SourceAssertionRelation;
         martialis:basedOnSource       <https://martial.is/entity/01M69VJBQCHMMFMBTHKD733P9H>;
@@ -119090,6 +119288,16 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         martialis:contributorPerson  <https://martial.is/entity/01M764AMRBDMPEDAS51ZYX4X0R>;
         martialis:contributorRole    "guest" .
 
+<https://martial.is/entity/01M8S72E7Y78EYKNCYNAQPKA19/hasInteraction/0/hasEvidence/1>
+        rdf:type                      martialis:SourceAssertionRelation;
+        martialis:basedOnSource       <https://martial.is/entity/01M6C13E8N9XJPMGPK31D6W0CX>;
+        martialis:evidenceType        <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType     infotype:secondary;
+        martialis:quotation           "with the help of great coaches like Jeremy Horn and Pat Miletich, he was able to develop an adequate submission and striking game as well.";
+        martialis:sourceLocation      "183";
+        martialis:sourceLocatorLabel  "page";
+        martialis:supports            true .
+
 <https://martial.is/entity/01M8RR11NQ6DQ1TCQFZNEY40DH/hasContributor/0>
         rdf:type                   martialis:Contributor;
         schema:name                "Ninety5 Jiu Jitsu";
@@ -119280,6 +119488,10 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         martialis:hasInteraction  <https://martial.is/entity/01M6EF8Y2KH217V5NS8E5CQZX9/hasInteraction/0>;
         martialis:role            <https://w3id.org/martialis/vocab/teacher-role/student>;
         martialis:teacher         <https://martial.is/entity/01KJJAWN29MA64W22606R3WD6H> .
+
+<https://martial.is/entity/01M8S72E7Y3R1G212WSJZ55T31/publisher>
+        rdf:type     martialis:Publisher;
+        schema:name  "Sherdog" .
 
 <https://martial.is/entity/01M3YH7N5GZCSF0272RCR5AYRY/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -123865,6 +124077,15 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         martialis:confidenceLevel      conflevel:probable;
         martialis:confidenceRationale  "Isshin-ryu is a named school of karate founded by Tatsuo Shimabuku; its practitioners are karate practitioners and roll up into Karate" .
 
+<https://martial.is/entity/01M8S72E7YY2W91QQSX09PR9WS/hasInteraction/0>
+        rdf:type               martialis:TeacherInteraction;
+        prov:hadPrimarySource  <https://martial.is/entity/01KYZFG5QV3KVA94WEJ35NZAE7>;
+        prov:wasDerivedFrom    <https://martial.is/entity/01M8S72E7Y3R1G212WSJZ55T31>;
+        prov:wasDerivedFrom    <https://martial.is/entity/01KYZFG5QV3KVA94WEJ35NZAE7>;
+        martialis:hasEvidence  <https://martial.is/entity/01M8S72E7YY2W91QQSX09PR9WS/hasInteraction/0/hasEvidence/0>;
+        martialis:hasEvidence  <https://martial.is/entity/01M8S72E7YY2W91QQSX09PR9WS/hasInteraction/0/hasEvidence/2>;
+        martialis:hasEvidence  <https://martial.is/entity/01M8S72E7YY2W91QQSX09PR9WS/hasInteraction/0/hasEvidence/1> .
+
 <https://martial.is/entity/01M69YCY5PCBJ2S3JE360SQSEA/hasInteraction/0/interactionPeriod>
         rdf:type             martialis:TimeInterval;
         martialis:endYear    1908;
@@ -124730,6 +124951,27 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         martialis:hasRankAssertion     <https://martial.is/entity/01M3YH7N5G0F31GR11JAPJWGNR>;
         martialis:hasTeacherAssertion  <https://martial.is/entity/01M3YH7N5GFAT3S6GJ9TYBBYDR>;
         martialis:wasTaughtBy          <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1TV> .
+
+<https://martial.is/entity/01M8S72E7Y6DFKNTKWGWWDKJ2X>
+        rdf:type                        martialis:Source;
+        schema:archivedAt               <https://web.archive.org/web/20210806022601/https://www.sherdog.com/news/articles/Matt-Hughes-A-Sherdog-Retrospective-49709>;
+        schema:datePublished            "2013-02-09";
+        schema:description              "Career retrospective of Matt Hughes on his retirement, with his years as Pat Miletich's fighter."@en;
+        schema:inLanguage               "en";
+        schema:keywords                 "mma";
+        schema:name                     "Matt Hughes: A Sherdog Retrospective";
+        schema:publisher                <https://martial.is/entity/01M8S72E7Y6DFKNTKWGWWDKJ2X/publisher>;
+        schema:url                      <https://www.sherdog.com/news/articles/Matt-Hughes-A-Sherdog-Retrospective-49709>;
+        martialis:accessed              "2026-12-01";
+        martialis:archiveDate           "2021-08-06";
+        martialis:earliestYear          2013;
+        martialis:hasContributor        <https://martial.is/entity/01M8S72E7Y6DFKNTKWGWWDKJ2X/hasContributor/0>;
+        martialis:latestYear            2013;
+        martialis:partOf                <https://martial.is/entity/01M6EHHZQ675FXET28EK19H4A8>;
+        martialis:peerReview            <https://w3id.org/martialis/vocab/peer-review/not_peer_reviewed>;
+        martialis:sourceClassification  srcclass:authored;
+        martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/biography>;
+        martialis:sourceType            "article" .
 
 <https://martial.is/entity/01M5JGQAC7B7GNYRTJ8XFDJYRF/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -126926,6 +127168,16 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         martialis:assessedBy           <https://martial.is/agent/FSM>;
         martialis:confidenceLevel      conflevel:probable;
         martialis:confidenceRationale  "21wushu.com's official biography states this title; the BSU memorial reproduces the same biography, so not independent." .
+
+<https://martial.is/entity/01M8S72E7YT87FGJV346ZFE62S/birthEvent/hasEvidence/0>
+        rdf:type                      martialis:SourceAssertionRelation;
+        martialis:basedOnSource       <https://martial.is/entity/01M6C13E8N9XJPMGPK31D6W0CX>;
+        martialis:evidenceType        <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType     infotype:secondary;
+        martialis:quotation           "Born: 3/9/68";
+        martialis:sourceLocation      "284";
+        martialis:sourceLocatorLabel  "page";
+        martialis:supports            true .
 
 <https://martial.is/entity/01M5JPY6FN99N65M7A5XV64SSV>
         rdf:type                       martialis:Person;
@@ -137068,6 +137320,12 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:wasTaughtBy          <https://martial.is/entity/01KZKN9Y3XTRN2S6YMMW4DS8TR>;
         martialis:wasTaughtBy          <https://martial.is/entity/01KZC4PN03JMN9C9YQTKMEQE3A> .
 
+<https://martial.is/entity/01M8S72E7YT87FGJV346ZFE62S/image/imageAttribution>
+        rdf:type                   martialis:Attribution;
+        schema:citation            "Sherdog";
+        schema:url                 <https://www.sherdog.com/fighter/Pat-Miletich-188>;
+        martialis:informationType  infotype:secondary .
+
 <https://martial.is/entity/01M0TVMGJVP7A46XX9P8WFSBTQ/hasEvidence/1>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01M0TVMGJVP7A46XX9P8WFSBTY>;
@@ -139896,7 +140154,7 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
 
 <https://martial.is/data.ttl#dataset/class/Source>
         void:class     martialis:Source;
-        void:entities  1664 .
+        void:entities  1670 .
 
 <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1SC/nationality/0>
         rdf:type               martialis:NationalityEntry;
@@ -144807,6 +145065,14 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         prov:wasDerivedFrom    <https://martial.is/entity/01KZ14VST7480QQ2RE29TWBMT0>;
         martialis:hasEvidence  <https://martial.is/entity/01KZ14WPRSHCHK4EJKNSP7S0CM/foundedEvent/hasEvidence/0> .
 
+<https://martial.is/entity/01M8S72E7YT87FGJV346ZFE62S/birthEvent>
+        rdf:type                martialis:BirthEvent;
+        prov:wasDerivedFrom     <https://martial.is/entity/01M6C13E8N9XJPMGPK31D6W0CX>;
+        schema:startDate        "1968-03-09";
+        martialis:earliestYear  1968;
+        martialis:hasEvidence   <https://martial.is/entity/01M8S72E7YT87FGJV346ZFE62S/birthEvent/hasEvidence/0>;
+        martialis:latestYear    1968 .
+
 <https://martial.is/entity/01M8RNGM4HAA7VVVPB4Q2KHYCE/hasInteraction/0/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01M8RNGM4HNEEC47W1H5HEECYE>;
@@ -148240,6 +148506,10 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:endYear    1969;
         martialis:startYear  1943 .
 
+<https://martial.is/entity/01M8S72E7Y6DFKNTKWGWWDKJ2X/publisher>
+        rdf:type     martialis:Publisher;
+        schema:name  "Sherdog" .
+
 <https://martial.is/entity/01M61REWPVTNKDZWRBPPYDFG2W/nationality/0>
         rdf:type               martialis:NationalityEntry;
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/CAN>;
@@ -151242,6 +151512,14 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:primaryImage          <https://martial.is/entity/01M64QW2FN3KSM23VN2QXEQ8KG/image>;
         martialis:sourceClassification  srcclass:authored;
         martialis:sourceType            "website" .
+
+<https://martial.is/entity/01M8S72E7YY2W91QQSX09PR9WS/hasInteraction/0/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01KYZFG5QV3KVA94WEJ35NZAE7>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:primary;
+        martialis:quotation        "The first time that I went to USA. Miletich was very young and he came to ask me if he could watch my seminar. After that, I also gave him some private classes and we have become good friends.";
+        martialis:supports         true .
 
 <https://martial.is/entity/01M36JTZZM9SE0B8DK654EYHG5/hasContributor/0>
         rdf:type                   martialis:Contributor;
@@ -154836,6 +155114,16 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:informationType  infotype:secondary;
         martialis:quotation        "Stevens also holds a black belt in Brazilian jiu-jitsu under John Danaher and Renzo Gracie, which Danaher awarded on November 19, 2013.";
         martialis:supports         true .
+
+<https://martial.is/entity/01M8S72E7Y2WV6YBEDQMVBF9VV/birthEvent/hasEvidence/0>
+        rdf:type                      martialis:SourceAssertionRelation;
+        martialis:basedOnSource       <https://martial.is/entity/01M6C13E8N9XJPMGPK31D6W0CX>;
+        martialis:evidenceType        <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType     infotype:secondary;
+        martialis:quotation           "Born: 10/13/73";
+        martialis:sourceLocation      "182";
+        martialis:sourceLocatorLabel  "page";
+        martialis:supports            true .
 
 <https://martial.is/entity/01M5JRHX027FBCM4VSDNT8746M>
         rdf:type                 martialis:Membership;
@@ -159113,6 +159401,24 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:rankStyle      <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9J>;
         martialis:rankSystem     <https://martial.is/entity/01M11YJ1XMX79NAEPJ09NWKC1S> .
 
+<https://martial.is/entity/01M8S72E7YWR8ASDYDQZ134NPB>
+        rdf:type                        martialis:Source;
+        schema:datePublished            "2005-06";
+        schema:description              "Question-and-answer profile of Matt Hughes (issue 4): his start with Pat Miletich and training at Miletich Fighting Systems."@en;
+        schema:inLanguage               "en";
+        schema:keywords                 "mma";
+        schema:name                     "Fighter Profile: Matt Hughes";
+        schema:publisher                <https://martial.is/entity/01M8S72E7YWR8ASDYDQZ134NPB/publisher>;
+        schema:url                      <https://fightersonly.com/article/ext/45467/UFC/1>;
+        martialis:accessed              "2026-12-01";
+        martialis:earliestYear          2005;
+        martialis:latestYear            2005;
+        martialis:partOf                <https://martial.is/entity/01M6ERQDQVDPB42844ET6J31PW>;
+        martialis:peerReview            <https://w3id.org/martialis/vocab/peer-review/not_peer_reviewed>;
+        martialis:sourceClassification  srcclass:authored;
+        martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/interview>;
+        martialis:sourceType            "article" .
+
 <https://martial.is/entity/01KZC8XAP8845R63MX3AMHQ3YX>
         rdf:type                        martialis:Source;
         schema:archivedAt               <https://en.wikipedia.org/w/index.php?title=K%C5%8Dsaku_Matsumora&oldid=1243163887>;
@@ -162870,6 +163176,13 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:instructorCapacity  <https://w3id.org/martialis/vocab/instructor-capacity/head_instructor>;
         martialis:instructorPeriod    <https://martial.is/entity/01M4R9845W5DP6VA07YQPZVGB5/instructorPeriod> .
 
+<https://martial.is/entity/01M8S72E7Y78EYKNCYNAQPKA19/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:confirmed;
+        martialis:confidenceRationale  "Hughes names Miletich as the man he trains with most (Fighters Only 2005); Snowden, the Daily Eastern News and Sherdog independently call Miletich his coach. Miletich speaks as his cornerman (Bloody Elbow 2010)." .
+
 <https://martial.is/entity/01M55KQ4EAWQZE8EKJP4RWMB6N/hasContributor/0>
         rdf:type                   martialis:Contributor;
         schema:familyName          "Mol";
@@ -165086,6 +165399,11 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:sourceLocation      "60";
         martialis:sourceLocatorLabel  "page";
         martialis:supports            true .
+
+<https://martial.is/entity/01M8S72E7Y2WV6YBEDQMVBF9VV/nationality/0>
+        rdf:type               martialis:NationalityEntry;
+        schema:addressCountry  <http://publications.europa.eu/resource/authority/country/USA>;
+        schema:sameAs          <http://www.wikidata.org/entity/Q30> .
 
 <https://martial.is/entity/01M3YH7N5GP8028W4TAXMY21FY/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -172654,6 +172972,12 @@ dcat:Distribution  rdf:type  owl:Class .
         martialis:informationType  infotype:secondary;
         martialis:supports         true .
 
+<https://martial.is/entity/01M8S72E7YAV9XX2S6TTDS6KTS/hasContributor/0>
+        rdf:type                   martialis:Contributor;
+        schema:familyName          "Snowden";
+        schema:givenName           "Jonathan";
+        martialis:contributorRole  "author" .
+
 <https://martial.is/entity/01KZBS9WCMQ58J7VRHTDQJN9HE/hasEvidence/2>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01KZGNJXBNZKD61YR0E2PJTZXK>;
@@ -173250,6 +173574,16 @@ dcat:Distribution  rdf:type  owl:Class .
         martialis:informationType  infotype:secondary;
         martialis:quotation        "Little is certain about his early life before 1714, by which time he was a student of the defence instructor Timothy Buck of Clare Market.";
         martialis:supports         true .
+
+<https://martial.is/entity/01M8S72E7Y78EYKNCYNAQPKA19/hasInteraction/0/hasEvidence/5>
+        rdf:type                      martialis:SourceAssertionRelation;
+        martialis:basedOnSource       <https://martial.is/entity/01M6C13E8N9XJPMGPK31D6W0CX>;
+        martialis:evidenceType        <https://w3id.org/martialis/vocab/evidence-type/indirect>;
+        martialis:informationType     infotype:secondary;
+        martialis:quotation           "Debut: JKD Challenge (1/1/98)";
+        martialis:sourceLocation      "182";
+        martialis:sourceLocatorLabel  "page";
+        martialis:supports            true .
 
 <https://martial.is/entity/01M3YH7N5FD2Z3292QW7G0EFNX/hasInteraction/0/interactionPeriod>
         rdf:type             martialis:TimeInterval;
@@ -176317,6 +176651,17 @@ dcat:Distribution  rdf:type  owl:Class .
         martialis:informationType  infotype:secondary;
         martialis:quotation        "Shin began his study of martial arts in 1948, joining the Seoul Moo Duk Kwan Central Gym under Grandmaster Hwang Kee";
         martialis:supports         true .
+
+<https://martial.is/entity/01M8S72E7Y2WV6YBEDQMVBF9VV/birthEvent>
+        rdf:type                martialis:BirthEvent;
+        prov:wasDerivedFrom     <https://martial.is/entity/01M6C13E8N9XJPMGPK31D6W0CX>;
+        prov:wasDerivedFrom     <https://martial.is/entity/01M8S73DXVD2Y6XMPWJ192HGYF>;
+        schema:location         <https://martial.is/entity/01M8S72E7Y2WV6YBEDQMVBF9VV/birthEvent/birthPlace>;
+        schema:startDate        "1973-10-13";
+        martialis:earliestYear  1973;
+        martialis:hasEvidence   <https://martial.is/entity/01M8S72E7Y2WV6YBEDQMVBF9VV/birthEvent/hasEvidence/1>;
+        martialis:hasEvidence   <https://martial.is/entity/01M8S72E7Y2WV6YBEDQMVBF9VV/birthEvent/hasEvidence/0>;
+        martialis:latestYear    1973 .
 
 <https://martial.is/entity/01M6ENVCFAW2EXTX9DTCRDYARG/hasConfidence>
         rdf:type                       martialis:Confidence;
@@ -183966,6 +184311,14 @@ dcterms:RightsStatement
         martialis:quotation        "1949年に設置され、1978年に廃止された。";
         martialis:supports         true .
 
+<https://martial.is/entity/01M8S72E7YY2W91QQSX09PR9WS/hasInteraction/0/hasEvidence/2>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8S72E7Y3R1G212WSJZ55T31>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "was awarded a Brazilian jiu-jitsu (BJJ) black belt by Oswaldo Alves.";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M3YH7N5GTWNWDQPFS3SSKCE8>
         rdf:type                 martialis:RankAssertion;
         prov:wasDerivedFrom      <https://martial.is/entity/01M2WGNYAWZ0GGG708F53XC4PD>;
@@ -184014,6 +184367,14 @@ dcterms:RightsStatement
         martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
         martialis:informationType  infotype:secondary;
         martialis:quotation        "En París fue alumno del sensei Jean de Herdt [...] quien a su vez era discípulo de Mikinosuke Kawaishi [...] fundador del judo europeo.";
+        martialis:supports         true .
+
+<https://martial.is/entity/01M8S72E7Y78EYKNCYNAQPKA19/hasInteraction/0/hasEvidence/4>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8S72E7YAV9XX2S6TTDS6KTS>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "only one man was in the UFC legend’s corner for both fights. Strikeforce announcer Pat Miletich, himself a former UFC champion, helped Hughes prepare for both amazing bouts.";
         martialis:supports         true .
 
 <https://martial.is/entity/01M3YH7N5GAWKKW7N2Q20J635F/hasConfidence>
@@ -184091,6 +184452,21 @@ dcterms:RightsStatement
         martialis:rankOrdinal    9;
         martialis:rankStyle      <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9J>;
         martialis:rankSystem     <https://martial.is/entity/01M11YJ1XMX79NAEPJ09NWKC1S> .
+
+<https://martial.is/entity/01M8S72E7Y78EYKNCYNAQPKA19/hasInteraction/0>
+        rdf:type                     martialis:TeacherInteraction;
+        prov:wasDerivedFrom          <https://martial.is/entity/01M8S72E7YAV9XX2S6TTDS6KTS>;
+        prov:wasDerivedFrom          <https://martial.is/entity/01M8S72E7YQYFHCWBFS73BZNFZ>;
+        prov:wasDerivedFrom          <https://martial.is/entity/01M6C13E8N9XJPMGPK31D6W0CX>;
+        prov:wasDerivedFrom          <https://martial.is/entity/01M8S72E7Y6DFKNTKWGWWDKJ2X>;
+        prov:wasDerivedFrom          <https://martial.is/entity/01M8S72E7YWR8ASDYDQZ134NPB>;
+        martialis:hasEvidence        <https://martial.is/entity/01M8S72E7Y78EYKNCYNAQPKA19/hasInteraction/0/hasEvidence/3>;
+        martialis:hasEvidence        <https://martial.is/entity/01M8S72E7Y78EYKNCYNAQPKA19/hasInteraction/0/hasEvidence/0>;
+        martialis:hasEvidence        <https://martial.is/entity/01M8S72E7Y78EYKNCYNAQPKA19/hasInteraction/0/hasEvidence/2>;
+        martialis:hasEvidence        <https://martial.is/entity/01M8S72E7Y78EYKNCYNAQPKA19/hasInteraction/0/hasEvidence/1>;
+        martialis:hasEvidence        <https://martial.is/entity/01M8S72E7Y78EYKNCYNAQPKA19/hasInteraction/0/hasEvidence/5>;
+        martialis:hasEvidence        <https://martial.is/entity/01M8S72E7Y78EYKNCYNAQPKA19/hasInteraction/0/hasEvidence/4>;
+        martialis:interactionPeriod  <https://martial.is/entity/01M8S72E7Y78EYKNCYNAQPKA19/hasInteraction/0/interactionPeriod> .
 
 <https://martial.is/entity/01M69SBF1KW7RHZC5ZWTD06X1G/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -185154,6 +185530,14 @@ dcterms:RightsStatement
         martialis:hasEvidence  <https://martial.is/entity/01M6BGKGNV2M9TAZPGCNHD2AY1/hasInteraction/0/hasEvidence/0>;
         martialis:hasEvidence  <https://martial.is/entity/01M6BGKGNV2M9TAZPGCNHD2AY1/hasInteraction/0/hasEvidence/1> .
 
+<https://martial.is/entity/01M8S72E7YY2W91QQSX09PR9WS>
+        rdf:type                  martialis:TeacherAssertion;
+        martialis:assertedStyle   <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9J>;
+        martialis:hasConfidence   <https://martial.is/entity/01M8S72E7YY2W91QQSX09PR9WS/hasConfidence>;
+        martialis:hasInteraction  <https://martial.is/entity/01M8S72E7YY2W91QQSX09PR9WS/hasInteraction/0>;
+        martialis:role            <https://w3id.org/martialis/vocab/teacher-role/student>;
+        martialis:teacher         <https://martial.is/entity/01KYZFG5QVSHJ51P4SB023SZS3> .
+
 <https://martial.is/entity/01KZ42N27YCESZF00RVZKQWPP2/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01KZ42N27YT1A0KBWK09WJ3FSG>;
@@ -185307,6 +185691,7 @@ dcterms:RightsStatement
         martialis:hasTeacherAssertion  <https://martial.is/entity/01M3YH7N5FK1V8T738CN22J2SD>;
         martialis:primaryImage         <https://martial.is/entity/01KYZFG5QVSHJ51P4SB023SZS3/image>;
         martialis:teaches              <https://martial.is/entity/01M5H6E6RG3ZKKD0TYFBHECNJ6>;
+        martialis:teaches              <https://martial.is/entity/01M8S72E7YT87FGJV346ZFE62S>;
         martialis:teaches              <https://martial.is/entity/01KYZ31HT3D978KY5GPZAGKV5G>;
         martialis:wasTaughtBy          <https://martial.is/entity/01KYZFG5QVZEAAZGT4947RHWEX>;
         martialis:wasTaughtBy          <https://martial.is/entity/01KYZFG5QVJD0573TSS37AH5ZK>;
@@ -187489,6 +187874,11 @@ dcterms:RightsStatement
         martialis:hasSite            <https://martial.is/entity/006G01NTX69KM1Y9K5D9DFKTVG/hasSite/0>;
         martialis:placeType          <https://w3id.org/martialis/vocab/place-classification/club> .
 
+<https://martial.is/entity/01M8S73DXVD2Y6XMPWJ192HGYF/hasContributor/0>
+        rdf:type                   martialis:Contributor;
+        schema:name                "Sherdog";
+        martialis:contributorRole  "author" .
+
 <https://martial.is/entity/01KZQ7BS7KEK0VTFM54EWE64TQ/nationality/0>
         rdf:type               martialis:NationalityEntry;
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/USA>;
@@ -187998,6 +188388,24 @@ dcterms:RightsStatement
         martialis:hasEvidence   <https://martial.is/entity/01M31VKGQF6DEE20PS7GXE8GET/birthEvent/hasEvidence/1>;
         martialis:latestYear    1830 .
 
+<https://martial.is/entity/01M8S73DXVD2Y6XMPWJ192HGYF>
+        rdf:type                        martialis:Source;
+        schema:archivedAt               <https://web.archive.org/web/20260614080402/https://www.sherdog.com/fighter/Matt-Hughes-232>;
+        schema:description              "Sherdog fighter page of Matt Hughes: birth date and place, and fight record."@en;
+        schema:inLanguage               "en";
+        schema:keywords                 "mma";
+        schema:name                     "Matt Hughes MMA Stats, Pictures, News, Videos, Biography";
+        schema:publisher                <https://martial.is/entity/01M8S73DXVD2Y6XMPWJ192HGYF/publisher>;
+        schema:url                      <https://www.sherdog.com/fighter/Matt-Hughes-232>;
+        martialis:accessed              "2026-12-01";
+        martialis:archiveDate           "2026-06-14";
+        martialis:hasContributor        <https://martial.is/entity/01M8S73DXVD2Y6XMPWJ192HGYF/hasContributor/0>;
+        martialis:partOf                <https://martial.is/entity/01M6EHHZQ675FXET28EK19H4A8>;
+        martialis:peerReview            <https://w3id.org/martialis/vocab/peer-review/not_peer_reviewed>;
+        martialis:sourceClassification  srcclass:authored;
+        martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/biography>;
+        martialis:sourceType            "webpage" .
+
 <https://martial.is/entity/01M1KR4J6EAW6HM6DHQC6MMW41/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01KZ7330AK37C9BFBPZ95ASM9E>;
@@ -188209,6 +188617,14 @@ dcterms:RightsStatement
         martialis:hasEvidence          <https://martial.is/entity/01M3YH7N5FY9DFK8BZMZVDBW21/hasEvidence/0>;
         martialis:relatedOrganization  <https://martial.is/entity/01KYYVEV2MPD8XJNM8H15SY06H>;
         martialis:validDuring          <https://martial.is/entity/01M3YH7N5FY9DFK8BZMZVDBW21/validDuring> .
+
+<https://martial.is/entity/01M8S72E7YT87FGJV346ZFE62S/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8S72E7Y3R1G212WSJZ55T31>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Miletich, who was the first UFC lightweight champion, has a career MMA record of 29-7-2";
+        martialis:supports         true .
 
 <https://martial.is/entity/01M3YH7N5G76Y98XVWZDG2RRNX/hasConfidence>
         rdf:type                       martialis:Confidence;
@@ -200513,6 +200929,11 @@ dcterms:RightsStatement
         martialis:sourceLocation      "54";
         martialis:sourceLocatorLabel  "page";
         martialis:supports            true .
+
+<https://martial.is/entity/01M8S72E7Y6DFKNTKWGWWDKJ2X/hasContributor/0>
+        rdf:type                   martialis:Contributor;
+        schema:name                "Sherdog";
+        martialis:contributorRole  "author" .
 
 <https://martial.is/entity/01KZR1M7T49C1DKVC1DWZH0M3G/hasContributor/0>
         rdf:type                   martialis:Contributor;
@@ -213465,6 +213886,16 @@ dcterms:RightsStatement
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/GBR>;
         schema:sameAs          <http://www.wikidata.org/entity/Q145> .
 
+<https://martial.is/entity/01M8S72E7Y2WV6YBEDQMVBF9VV/hasEvidence/0>
+        rdf:type                      martialis:SourceAssertionRelation;
+        martialis:basedOnSource       <https://martial.is/entity/01M6C13E8N9XJPMGPK31D6W0CX>;
+        martialis:evidenceType        <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType     infotype:secondary;
+        martialis:quotation           "Conquests included Carlos Newton, Frank Trigg, Sean Sherk, B.J. Penn, Royce Gracie, and Georges St. Pierre.";
+        martialis:sourceLocation      "183";
+        martialis:sourceLocatorLabel  "page";
+        martialis:supports            true .
+
 <https://martial.is/entity/01M3YH7N5GGTCPDHJQ81TTZ9B3>
         rdf:type                  martialis:TeacherAssertion;
         martialis:assertedStyle   <https://martial.is/entity/01KZC8S2GE3X9V7N27WXMQEPQA>;
@@ -217975,6 +218406,11 @@ dcterms:RightsStatement
         rdf:type               martialis:TeacherInteraction;
         martialis:hasEvidence  <https://martial.is/entity/01M3YH7N5GZQY473FV82YVAAHB/hasInteraction/0/hasEvidence/0> .
 
+<https://martial.is/entity/01M8S72E7YT87FGJV346ZFE62S/nationality/0>
+        rdf:type               martialis:NationalityEntry;
+        schema:addressCountry  <http://publications.europa.eu/resource/authority/country/USA>;
+        schema:sameAs          <http://www.wikidata.org/entity/Q30> .
+
 <https://martial.is/entity/01M5CHRWWQEJ7WD0X9VAWMRA8W/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01M1AGGVACJ45A2TEH909RKE84>;
@@ -220175,6 +220611,14 @@ dcterms:RightsStatement
         martialis:primaryImage         <https://martial.is/entity/01M5JWHXPXQRNFBC3QKWPAKPMG/image>;
         martialis:wasTaughtBy          <https://martial.is/entity/01M5FJCW4HWXDDF4MJ0EEM0FDV>;
         martialis:wasTaughtBy          <https://martial.is/entity/01M5JWHXPX015Y1A48MFFCVK75> .
+
+<https://martial.is/entity/01M8S72E7YY2W91QQSX09PR9WS/hasInteraction/0/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01KYZFG5QV3KVA94WEJ35NZAE7>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/indirect>;
+        martialis:informationType  infotype:primary;
+        martialis:quotation        "Pat Miletich, and others. I have more than 300 black belts.";
+        martialis:supports         true .
 
 <https://martial.is/entity/01M8RR11NQJ38WAFCSHH47KGXJ/publisher>
         rdf:type     martialis:Publisher;
@@ -226876,6 +227320,11 @@ void:vocabulary  rdf:type  owl:ObjectProperty .
         rdf:type     martialis:Publisher;
         schema:name  "Wikimedia Foundation" .
 
+<https://martial.is/entity/01M8S72E7Y2WV6YBEDQMVBF9VV/image>
+        rdf:type                    martialis:Photo;
+        schema:contentUrl           <https://www.sherdog.com/image_crop/200/300/_images/fighter/20140921091827_1MG_9033.JPG>;
+        martialis:imageAttribution  <https://martial.is/entity/01M8S72E7Y2WV6YBEDQMVBF9VV/image/imageAttribution> .
+
 <https://martial.is/entity/01M0NW4JRD9353A3ATHD1BRRM8/nationality/1>
         rdf:type               martialis:NationalityEntry;
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/USA>;
@@ -227488,6 +227937,22 @@ void:vocabulary  rdf:type  owl:ObjectProperty .
         martialis:hasInteraction  <https://martial.is/entity/01M3YH7N5GJA3VQQFV84FA2PKF/hasInteraction/0>;
         martialis:role            <https://w3id.org/martialis/vocab/teacher-role/student>;
         martialis:teacher         <https://martial.is/entity/01M0QZ9H4W5FQD8EGQG7V4HYJR> .
+
+<https://martial.is/entity/01M8S72E7Y2WV6YBEDQMVBF9VV>
+        rdf:type                       martialis:Person;
+        schema:birthDate               "1973-10-13";
+        schema:birthPlace              <https://martial.is/entity/01M8S72E7Y2WV6YBEDQMVBF9VV/birthEvent/birthPlace>;
+        schema:description             "American mixed martial artist and former NCAA Division I wrestler at Eastern Illinois, twice UFC welterweight champion."@en;
+        schema:keywords                "wrestling";
+        schema:keywords                "mma";
+        schema:name                    "Matt Hughes"@en;
+        schema:nationality             <https://martial.is/entity/01M8S72E7Y2WV6YBEDQMVBF9VV/nationality/0>;
+        schema:sameAs                  <http://www.wikidata.org/entity/Q455763>;
+        martialis:birthEvent           <https://martial.is/entity/01M8S72E7Y2WV6YBEDQMVBF9VV/birthEvent>;
+        martialis:hasEvidence          <https://martial.is/entity/01M8S72E7Y2WV6YBEDQMVBF9VV/hasEvidence/0>;
+        martialis:hasTeacherAssertion  <https://martial.is/entity/01M8S72E7Y78EYKNCYNAQPKA19>;
+        martialis:primaryImage         <https://martial.is/entity/01M8S72E7Y2WV6YBEDQMVBF9VV/image>;
+        martialis:wasTaughtBy          <https://martial.is/entity/01M8S72E7YT87FGJV346ZFE62S> .
 
 <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1SV/birthEvent>
         rdf:type                martialis:BirthEvent;
