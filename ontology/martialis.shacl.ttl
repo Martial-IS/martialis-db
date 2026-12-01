@@ -1613,14 +1613,14 @@ martialis:RankAssertionShape
 
 <https://w3id.org/martialis/ontology#RankAssertionShape/rankOrdinal>
         sh:datatype     xsd:integer;
-        sh:description  "The grade number within a numbered RankingSystem (e.g. 6 for 6th dan). Mutually exclusive with martialis:rankGrade.";
+        sh:description  "The grade number in the RankingSystem's own count: the dan or kyu number in a numbered system (6 for 6th dan); with a rankGrade, the degree the source states on that grade (6 for a 6th-degree BJJ black belt, 8 for an 8th-degree coral belt).";
         sh:maxCount     1;
         sh:nodeKind     sh:Literal;
         sh:order        2;
         sh:path         martialis:rankOrdinal .
 
 <https://w3id.org/martialis/ontology#RankAssertionShape/rankGrade>
-        sh:description  "The specific grade within an enumerated RankingSystem's scheme (e.g. Menkyo Kaiden). Mutually exclusive with martialis:rankOrdinal/rankType.";
+        sh:description  "The specific grade within an enumerated RankingSystem's scheme (e.g. Menkyo Kaiden). Not combined with rankType, which is for numbered systems only; a degree on the grade is rankOrdinal.";
         sh:in           <https://w3id.org/martialis/ontology#RankAssertionShape/rankGrade/in>;
         sh:maxCount     1;
         sh:order        3;

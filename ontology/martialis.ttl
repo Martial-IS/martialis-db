@@ -1635,7 +1635,7 @@ martialis:publisherOrg rdf:type owl:ObjectProperty ;
 martialis:rankGrade rdf:type owl:ObjectProperty ;
                     rdfs:domain martialis:RankAssertion ;
                     rdfs:range skos:Concept ;
-                    rdfs:comment "The specific grade within an enumerated RankingSystem's scheme (e.g. Menkyo Kaiden). Mutually exclusive with martialis:rankOrdinal/rankType."@en ;
+                    rdfs:comment "The specific grade within an enumerated RankingSystem's scheme (e.g. Menkyo Kaiden). Not combined with rankType, which is for numbered systems only; a degree on the grade is rankOrdinal."@en ;
                     rdfs:isDefinedBy <https://w3id.org/martialis/ontology> ;
                     rdfs:label "Graduierungsstufe"@de ,
                                "grade"@fr ,
@@ -2690,7 +2690,7 @@ martialis:quotation rdf:type owl:DatatypeProperty ;
 martialis:rankOrdinal rdf:type owl:DatatypeProperty ;
                       rdfs:domain martialis:RankAssertion ;
                       rdfs:range xsd:integer ;
-                      rdfs:comment "The grade number within a numbered RankingSystem (e.g. 6 for 6th dan). Mutually exclusive with martialis:rankGrade."@en ;
+                      rdfs:comment "The grade number in the RankingSystem's own count: the dan or kyu number in a numbered system (6 for 6th dan); with a rankGrade, the degree the source states on that grade (6 for a 6th-degree BJJ black belt, 8 for an 8th-degree coral belt)."@en ;
                       rdfs:isDefinedBy <https://w3id.org/martialis/ontology> ;
                       rdfs:label "Graduierungsnummer"@de ,
                                  "numéro de grade"@fr ,

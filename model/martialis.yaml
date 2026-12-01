@@ -1371,15 +1371,17 @@ slots:
   rankOrdinal:
     slot_uri: martialis:rankOrdinal
     description: >-
-      The grade number within a numbered RankingSystem (e.g. 6 for 6th dan). Mutually exclusive
-      with martialis:rankGrade.
+      The grade number in the RankingSystem's own count: the dan or kyu number in a numbered
+      system (6 for 6th dan); with a rankGrade, the degree the source states on that grade (e.g. 6
+      for a Judo rokudan black belt, 8 for a hachidan belt).
     range: integer
 
   rankGrade:
     slot_uri: martialis:rankGrade
     description: >-
-      The specific grade within an enumerated RankingSystem's scheme (e.g. Menkyo Kaiden).
-      Mutually exclusive with martialis:rankOrdinal/rankType.
+      The specific grade within an enumerated RankingSystem's scheme (e.g. Menkyo Kaiden). Not
+      combined with rankType, which is for numbered systems only; a degree on the grade is
+      rankOrdinal.
     range: RankGrade
 
   conferredBy:
