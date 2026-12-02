@@ -10368,7 +10368,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         void:classPartition   <https://martial.is/data.ttl#dataset/class/Event>;
         void:dataDump         <https://martial.is/data.ttl>;
         void:entities         3285;
-        void:triples          182004;
+        void:triples          182013;
         void:uriSpace         "https://martial.is/entity/";
         void:vocabulary       <http://purl.org/ontology/bibo/>;
         void:vocabulary       prov:;
@@ -10685,6 +10685,12 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         martialis:hasInteraction  <https://martial.is/entity/01M6EFJQBD96HP20RYR4JXDK67/hasInteraction/0>;
         martialis:role            <https://w3id.org/martialis/vocab/teacher-role/student>;
         martialis:teacher         <https://martial.is/entity/01KZ6XT5DSD1RN1NG4PJKJWXAH> .
+
+<https://martial.is/entity/01M8V43DYW8973W2WC7X5XXR4T/logo/imageAttribution>
+        rdf:type                   martialis:Attribution;
+        schema:citation            "UFC logo - Wikimedia Commons";
+        schema:url                 <https://commons.wikimedia.org/wiki/File:UFC_Logo.svg>;
+        martialis:informationType  infotype:secondary .
 
 <https://martial.is/entity/01M7G99YYC35AG314NBG27CW87/hasConfidence>
         rdf:type                       martialis:Confidence;
@@ -87998,10 +88004,11 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
 <https://martial.is/entity/01M8V43DYW8973W2WC7X5XXR4T>
         rdf:type                martialis:Organization;
         schema:alternateName    "UFC"@en;
-        schema:description      "American mixed martial arts promotion. Rorion Gracie and the advertising executive Art Davie took the idea of a contest between martial arts styles to Semaphore Entertainment Group, which staged the first event in November 1993."@en;
+        schema:description      "American mixed martial arts promotion company. Rorion Gracie and the advertising executive Art Davie took the idea of a contest between martial arts styles to Semaphore Entertainment Group, which staged the first event in November 1993. The initial purpose of the UFC was to put different martial arts against each other, something that with time dissipated as rules changed and fighters adopted techniques from different martial arts, giving rise to modern mixed-martial arts."@en;
         schema:foundingDate     "1993";
         schema:keywords         "ufc";
         schema:keywords         "mma";
+        schema:logo             <https://martial.is/entity/01M8V43DYW8973W2WC7X5XXR4T/logo>;
         schema:name             "Ultimate Fighting Championship"@en;
         schema:sameAs           <http://www.wikidata.org/entity/Q186471>;
         schema:url              <https://www.ufc.com/>;
@@ -168208,6 +168215,12 @@ dcat:Distribution  rdf:type  owl:Class .
         martialis:informationType  infotype:secondary;
         martialis:quotation        "at age 11 he began training with Ryuko Aragaki who was a Tomari-te expert.";
         martialis:supports         true .
+
+<https://martial.is/entity/01M8V43DYW8973W2WC7X5XXR4T/logo>
+        rdf:type                    martialis:Photo;
+        schema:contentUrl           <https://upload.wikimedia.org/wikipedia/commons/9/92/UFC_Logo.svg>;
+        martialis:imageAttribution  <https://martial.is/entity/01M8V43DYW8973W2WC7X5XXR4T/logo/imageAttribution>;
+        martialis:mediaRights       <https://w3id.org/martialis/vocab/media-rights/public_domain_mark> .
 
 <https://martial.is/entity/01M8RR11NQTRYGY7ZGZBK29FV4/hasInteraction/0/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
