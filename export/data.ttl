@@ -1434,6 +1434,16 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         martialis:role            <https://w3id.org/martialis/vocab/teacher-role/student>;
         martialis:teacher         <https://martial.is/entity/01KZC7XZB2M6VP6RJBC3ZE3B2T> .
 
+<https://martial.is/entity/01M8W6J445FEZC04PK0Q5V02BX>
+        rdf:type                     martialis:Participation;
+        prov:wasDerivedFrom          <https://martial.is/entity/01M8W6J4456MJVV51QKYS5Z7G9>;
+        prov:wasDerivedFrom          <https://martial.is/entity/01M6C13E8N9XJPMGPK31D6W0CX>;
+        martialis:hasConfidence      <https://martial.is/entity/01M8W6J445FEZC04PK0Q5V02BX/hasConfidence>;
+        martialis:hasEvidence        <https://martial.is/entity/01M8W6J445FEZC04PK0Q5V02BX/hasEvidence/0>;
+        martialis:hasEvidence        <https://martial.is/entity/01M8W6J445FEZC04PK0Q5V02BX/hasEvidence/1>;
+        martialis:participant        <https://martial.is/entity/01M8PM9NP8GPPAGFC52R5BNKHC>;
+        martialis:participationRole  <https://w3id.org/martialis/vocab/event-role/competitor> .
+
 <https://martial.is/entity/01M6BGKGNV4FRVM551GTSNN470>
         rdf:type                       martialis:Person;
         schema:birthDate               "1944-06-20";
@@ -9432,6 +9442,14 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         martialis:sourceClassification  srcclass:authored;
         martialis:sourceType            "entry-encyclopedia" .
 
+<https://martial.is/entity/01M8W6J445P45QVW26R8T587CH/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8W6J445KPRNVGY2CNCKWBX6>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "UFC 2 - No Way Out Ultimate Fighting Championship (UFC) Mar 11, 1994 Fillmore Auditorium, Denver, Colorado, United States";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M5HMYWG7Y61ZJWHMZTCKZKYY/foundedEvent>
         rdf:type                martialis:FoundingEvent;
         prov:wasDerivedFrom     <https://martial.is/entity/01M5G930MN1VM84DEZNGEZP48E>;
@@ -10397,8 +10415,8 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         void:classPartition   <https://martial.is/data.ttl#dataset/class/Organization>;
         void:classPartition   <https://martial.is/data.ttl#dataset/class/Event>;
         void:dataDump         <https://martial.is/data.ttl>;
-        void:entities         3306;
-        void:triples          183542;
+        void:entities         3314;
+        void:triples          184175;
         void:uriSpace         "https://martial.is/entity/";
         void:vocabulary       <http://purl.org/ontology/bibo/>;
         void:vocabulary       prov:;
@@ -11051,6 +11069,20 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         martialis:informationType  infotype:secondary;
         martialis:quotation        "段位は八段（没後追贈）";
         martialis:supports         true .
+
+<https://martial.is/entity/01M8W6J445W1HRFWXQRZ1TBTWB>
+        rdf:type                     martialis:Participation;
+        prov:wasDerivedFrom          <https://martial.is/entity/01M8W6J4456MJVV51QKYS5Z7G9>;
+        prov:wasDerivedFrom          <https://martial.is/entity/01M6C13E8N9XJPMGPK31D6W0CX>;
+        martialis:hasConfidence      <https://martial.is/entity/01M8W6J445W1HRFWXQRZ1TBTWB/hasConfidence>;
+        martialis:hasEvidence        <https://martial.is/entity/01M8W6J445W1HRFWXQRZ1TBTWB/hasEvidence/0>;
+        martialis:hasEvidence        <https://martial.is/entity/01M8W6J445W1HRFWXQRZ1TBTWB/hasEvidence/1>;
+        martialis:participant        <https://martial.is/entity/01M6C1FR4AVBJHXKZRTXM8HZA5>;
+        martialis:participationRole  <https://w3id.org/martialis/vocab/event-role/competitor> .
+
+<https://martial.is/entity/01M8W633AEGXQ2NKK3YM62EX91/publisher>
+        rdf:type     martialis:Publisher;
+        schema:name  "Sherdog" .
 
 <https://martial.is/entity/01M3YH7N5GXBPJQ5RR1JY91Q5V>
         rdf:type                  martialis:TeacherAssertion;
@@ -12108,6 +12140,16 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         schema:citation            "Judo ilustrado Kyu & Dan (Minerva, Coimbra)";
         schema:url                 <https://bibliografia.bnportugal.gov.pt/bnp/bnp.exe/registo?1890114>;
         martialis:informationType  infotype:secondary .
+
+<https://martial.is/entity/01M8W6J445PKXR9Z0YPKZ7CXVM/hasEvidence/0>
+        rdf:type                      martialis:SourceAssertionRelation;
+        martialis:basedOnSource       <https://martial.is/entity/01M6C13E8N9XJPMGPK31D6W0CX>;
+        martialis:evidenceType        <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType     infotype:secondary;
+        martialis:quotation           "UFC 15.5: Ultimate Japan 12/21/97 Yokohama Arena (Yokohama, Japan) Main Event: Randy Couture defeated Maurice Smith (decision, won UFC Heavyweight Championship)";
+        martialis:sourceLocation      "528";
+        martialis:sourceLocatorLabel  "page";
+        martialis:supports            true .
 
 <https://martial.is/entity/01KYJDMKWDWBJBK07YVKCAQKMW/publisher>
         rdf:type     martialis:Publisher;
@@ -13205,6 +13247,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         prov:hadPrimarySource    <https://martial.is/entity/01M8W58ZTY4DE5HE02E0GXAD9Y>;
         prov:wasDerivedFrom      <https://martial.is/entity/01M6C13E8N9XJPMGPK31D6W0CX>;
         prov:wasDerivedFrom      <https://martial.is/entity/01M8W58ZTY4DE5HE02E0GXAD9Y>;
+        martialis:atEvent        <https://martial.is/entity/01M8W633AE2RWXP9P4VGDC4NVT>;
         martialis:conferredBy    <https://martial.is/entity/01M8V43DYW8973W2WC7X5XXR4T>;
         martialis:dateConferred  "1993-11-12";
         martialis:earliestYear   1993;
@@ -13300,6 +13343,14 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         martialis:sourceClassification  srcclass:authored;
         martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/history>;
         martialis:sourceType            "webpage" .
+
+<https://martial.is/entity/01M8W633AEE7Z6PDB7KX8FAX4Z/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8W633AEGXQ2NKK3YM62EX91>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Ken Shamrock win Patrick Smith loss";
+        martialis:supports         true .
 
 <https://martial.is/entity/01M3YH7N5GRHDPH9VBPD12MHBZ/hasConfidence>
         rdf:type                       martialis:Confidence;
@@ -14432,6 +14483,14 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         martialis:sourceLocation      "42";
         martialis:sourceLocatorLabel  "page";
         martialis:supports            true .
+
+<https://martial.is/entity/01M8W6J445QQ4SM4STQ646TXY0/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8W6J445X60HSFREHACJHQEX>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Guy Mezger win John Dowdy loss TKO (Punches) John McCarthy";
+        martialis:supports         true .
 
 <https://martial.is/entity/01KZ4T6J7DQMFQPAAXEJS51YQ5/publisher>
         rdf:type     martialis:Publisher;
@@ -18561,6 +18620,16 @@ void:class  rdf:type  owl:ObjectProperty .
         rdf:type             martialis:TimeInterval;
         martialis:startYear  2000 .
 
+<https://martial.is/entity/01M8W6J4457GZ05EJA2F1CRBGG/hasEvidence/0>
+        rdf:type                      martialis:SourceAssertionRelation;
+        martialis:basedOnSource       <https://martial.is/entity/01M6C13E8N9XJPMGPK31D6W0CX>;
+        martialis:evidenceType        <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType     infotype:secondary;
+        martialis:quotation           "Kazushi Sakuraba defeated Marcus Silveira (arm bar, won Ultimate Japan Heavyweight Tournament)";
+        martialis:sourceLocation      "528";
+        martialis:sourceLocatorLabel  "page";
+        martialis:supports            true .
+
 <https://martial.is/entity/01M3YH7N5G2B6BT0R4SYGHE7TC/hasInteraction/0/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
         schema:citation            "Master Tsunetane Oda - JudoInfo";
@@ -18789,6 +18858,12 @@ void:class  rdf:type  owl:ObjectProperty .
         martialis:assessedBy           <https://martial.is/agent/FSM>;
         martialis:confidenceLevel      conflevel:probable;
         martialis:confidenceRationale  "Suenaka's official biography lists Goju-ryu karate training under Eiichi Miyazato, 1967-1972" .
+
+<https://martial.is/entity/01M8W6J445P45QVW26R8T587CH/location>
+        rdf:type               martialis:GeoRef;
+        schema:addressCountry  <http://publications.europa.eu/resource/authority/country/USA>;
+        schema:name            "Denver";
+        schema:sameAs          <http://www.wikidata.org/entity/Q16554> .
 
 <https://martial.is/entity/01M5JPY6FNWFEV6TVW8N3FT1GE>
         rdf:type                        martialis:Source;
@@ -28193,6 +28268,14 @@ void:classPartition  rdf:type  owl:ObjectProperty .
         schema:contentUrl           <https://shuriway.com/images/iskks-logo.png>;
         martialis:imageAttribution  <https://martial.is/entity/01M0DCY9PESKPM2VG324DV6DG3/image/imageAttribution> .
 
+<https://martial.is/entity/01M8W6J445JDSG0FN09F7B161P/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8W6J445X60HSFREHACJHQEX>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Ken Shamrock draw TITLE FIGHT Royce Gracie draw Draw (Time Limit) John McCarthy";
+        martialis:supports         true .
+
 <https://martial.is/entity/01KJJAWN29MA64W22606R3WD8T/hasSite/0>
         rdf:type         martialis:Site;
         schema:location  <https://martial.is/entity/01KJJAWN29MA64W22606R3WD8T/hasSite/0/location> .
@@ -31721,6 +31804,14 @@ void:classPartition  rdf:type  owl:ObjectProperty .
         martialis:assessedBy           <https://martial.is/agent/FSM>;
         martialis:confidenceLevel      conflevel:probable;
         martialis:confidenceRationale  "1st dan rank awarded on August 14, 1968, documented in Federação Nacional de Karate historical records listing early Portuguese karate practitioners" .
+
+<https://martial.is/entity/01M8W6J445T9Y0JTZWSJMB4422/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8W6J4456MJVV51QKYS5Z7G9>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "UFC 15.5 - Ultimate Japan 1 Ultimate Fighting Championship (UFC) Dec 21, 1997 Yokohama Arena, Yokohama, Japan, Japan";
+        martialis:supports         true .
 
 <https://martial.is/entity/01M6A2A5Z6F8864V7TEDJ3B2RY/hasEvidence/0>
         rdf:type                      martialis:SourceAssertionRelation;
@@ -44173,6 +44264,16 @@ dcat:downloadURL  rdf:type  owl:ObjectProperty .
         martialis:wasTaughtBy          <https://martial.is/entity/01M1KR4J6EZVMM88TQ2R5GKSX4>;
         martialis:wasTaughtBy          <https://martial.is/entity/01M1KR4J6EK092RFA4GHH22CEB> .
 
+<https://martial.is/entity/01M8W6J445W1HRFWXQRZ1TBTWB/hasEvidence/0>
+        rdf:type                      martialis:SourceAssertionRelation;
+        martialis:basedOnSource       <https://martial.is/entity/01M6C13E8N9XJPMGPK31D6W0CX>;
+        martialis:evidenceType        <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType     infotype:secondary;
+        martialis:quotation           "Frank Shamrock defeated Kevin Jackson (arm bar, won UFC Middleweight Championship)";
+        martialis:sourceLocation      "528";
+        martialis:sourceLocatorLabel  "page";
+        martialis:supports            true .
+
 <https://martial.is/entity/01M4R9845WAX13DH3AY7FWB3S7/instructorPeriod>
         rdf:type             martialis:TimeInterval;
         martialis:endYear    2011;
@@ -48183,6 +48284,13 @@ void:Dataset  rdf:type  owl:Class .
         martialis:rankStyle      <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9B>;
         martialis:rankSystem     <https://martial.is/entity/01M11K25NF0E7HG8HWVWM2P3FG>;
         martialis:rankType       <https://w3id.org/martialis/vocab/rank-type/dan> .
+
+<https://martial.is/entity/01M8W6J445W1HRFWXQRZ1TBTWB/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:confirmed;
+        martialis:confidenceRationale  "Snowden and Sherdog agree." .
 
 <https://martial.is/entity/01M4R9845WB5BX45YGWQMJBHPH/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -53390,6 +53498,24 @@ dcat:landingPage  rdf:type  owl:ObjectProperty .
         martialis:informationType  infotype:secondary;
         martialis:quotation        "講道館流側の参加者は、横山作次郎、西郷四郎、山下義韶、竿代文蔵、岩波静弥、小田勝太郎、そして宗像氏。その他数名いたが覚えていないという";
         martialis:supports         true .
+
+<https://martial.is/entity/01M8W6J4456MJVV51QKYS5Z7G9>
+        rdf:type                        martialis:Source;
+        schema:archivedAt               <https://web.archive.org/web/20250420041832/https://www.sherdog.com/events/UFC-155-Ultimate-Japan-1-24>;
+        schema:description              "Sherdog event page for UFC Ultimate Japan (UFC 15.5): date, venue and the fight card with results and referees."@en;
+        schema:inLanguage               "en";
+        schema:keywords                 "ufc";
+        schema:keywords                 "mma";
+        schema:name                     "UFC 15.5 - Ultimate Japan 1";
+        schema:publisher                <https://martial.is/entity/01M8W6J4456MJVV51QKYS5Z7G9/publisher>;
+        schema:url                      <https://www.sherdog.com/events/UFC-155-Ultimate-Japan-1-24>;
+        martialis:accessed              "2026-12-02";
+        martialis:archiveDate           "2025-04-20";
+        martialis:partOf                <https://martial.is/entity/01M6EHHZQ675FXET28EK19H4A8>;
+        martialis:peerReview            <https://w3id.org/martialis/vocab/peer-review/not_peer_reviewed>;
+        martialis:sourceClassification  srcclass:authored;
+        martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/other>;
+        martialis:sourceType            "webpage" .
 
 <https://martial.is/entity/01M3YH7N5G79XZ22GRJG99MM8P/hasConfidence>
         rdf:type                       martialis:Confidence;
@@ -58606,6 +58732,24 @@ void:entities  rdf:type  owl:DatatypeProperty .
         martialis:interactionPeriod  <https://martial.is/entity/01M82HJ8PF47KYB1PV0AXTEM9J/hasInteraction/0/interactionPeriod>;
         martialis:interactionPlace   <https://martial.is/entity/01KJJAWN29MA64W22606R3WD86> .
 
+<https://martial.is/entity/01M8W6J445KPRNVGY2CNCKWBX6>
+        rdf:type                        martialis:Source;
+        schema:archivedAt               <https://web.archive.org/web/20260919180850/https://www.sherdog.com/events/UFC-2-No-Way-Out-8>;
+        schema:description              "Sherdog event page for UFC 2: date, venue and the fight card with results and referees."@en;
+        schema:inLanguage               "en";
+        schema:keywords                 "ufc";
+        schema:keywords                 "mma";
+        schema:name                     "UFC 2 - No Way Out";
+        schema:publisher                <https://martial.is/entity/01M8W6J445KPRNVGY2CNCKWBX6/publisher>;
+        schema:url                      <https://www.sherdog.com/events/UFC-2-No-Way-Out-8>;
+        martialis:accessed              "2026-12-02";
+        martialis:archiveDate           "2026-09-19";
+        martialis:partOf                <https://martial.is/entity/01M6EHHZQ675FXET28EK19H4A8>;
+        martialis:peerReview            <https://w3id.org/martialis/vocab/peer-review/not_peer_reviewed>;
+        martialis:sourceClassification  srcclass:authored;
+        martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/other>;
+        martialis:sourceType            "webpage" .
+
 <https://martial.is/entity/01M36JNPJ2RXNA0E43YWWNZ37X/hasSite/0>
         rdf:type         martialis:Site;
         schema:location  <https://martial.is/entity/01M36JNPJ2RXNA0E43YWWNZ37X/hasSite/0/location> .
@@ -61914,6 +62058,16 @@ void:entities  rdf:type  owl:DatatypeProperty .
         schema:url                 <https://commons.wikimedia.org/wiki/File:JoshKoscheck.png>;
         martialis:informationType  infotype:secondary .
 
+<https://martial.is/entity/01M8W633AEE7Z6PDB7KX8FAX4Z/hasEvidence/0>
+        rdf:type                      martialis:SourceAssertionRelation;
+        martialis:basedOnSource       <https://martial.is/entity/01M6C13E8N9XJPMGPK31D6W0CX>;
+        martialis:evidenceType        <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType     infotype:secondary;
+        martialis:quotation           "Royce Gracie defeated Ken Shamrock (gi choke) [...] Ken Shamrock defeated Pat Smith (heel hook)";
+        martialis:sourceLocation      "525";
+        martialis:sourceLocatorLabel  "page";
+        martialis:supports            true .
+
 <https://martial.is/entity/01M5HP66GEED4494MJXWMYAJKA/foundedEvent/hasEvidence/0>
         rdf:type                      martialis:SourceAssertionRelation;
         martialis:basedOnSource       <https://martial.is/entity/01M5G930MN7DVCGK42EP9G1XK9>;
@@ -64859,6 +65013,13 @@ dcat:mediaType  rdf:type  owl:ObjectProperty .
         martialis:quotation        "Dave Camarillo is a Judo and Brazilian Jiu-Jitsu (BJJ) black belt under Ralph Gracie";
         martialis:supports         true .
 
+<https://martial.is/entity/01M8W6J445KGQWVABMK14C84D7/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:confirmed;
+        martialis:confidenceRationale  "Snowden and Sherdog agree." .
+
 <https://martial.is/entity/01M6BS81741HWX3MDRGPGY3CDC/hasConfidence>
         rdf:type                       martialis:Confidence;
         prov:wasAttributedTo           <https://martial.is/agent/FSM>;
@@ -67771,6 +67932,16 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:hasEvidence   <https://martial.is/entity/01M7Q2SSTB6XWX5ZP41RRKRGY0/foundedEvent/hasEvidence/1>;
         martialis:hasEvidence   <https://martial.is/entity/01M7Q2SSTB6XWX5ZP41RRKRGY0/foundedEvent/hasEvidence/0>;
         martialis:latestYear    1956 .
+
+<https://martial.is/entity/01M8W633AEGCJA6GZVW7S21R1G/hasEvidence/0>
+        rdf:type                      martialis:SourceAssertionRelation;
+        martialis:basedOnSource       <https://martial.is/entity/01M6C13E8N9XJPMGPK31D6W0CX>;
+        martialis:evidenceType        <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType     infotype:secondary;
+        martialis:quotation           "UFC 1 11/12/93 McNichols Sports Arena (Denver, Colorado) Main Event: Royce Gracie defeated Gerard Gordeau (rear naked choke, won UFC 1 Tournament)";
+        martialis:sourceLocation      "525";
+        martialis:sourceLocatorLabel  "page";
+        martialis:supports            true .
 
 <https://martial.is/entity/01M3YH7N5GC97R6C26GVP8EV8X>
         rdf:type                 martialis:RankAssertion;
@@ -75441,6 +75612,16 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:quotation        "The 2nd Kodokan director Jiro Nango [...] Term as head 1938 to 1946";
         martialis:supports         true .
 
+<https://martial.is/entity/01M8W6J445JDSG0FN09F7B161P>
+        rdf:type                     martialis:Participation;
+        prov:wasDerivedFrom          <https://martial.is/entity/01M8W6J445X60HSFREHACJHQEX>;
+        prov:wasDerivedFrom          <https://martial.is/entity/01M6C13E8N9XJPMGPK31D6W0CX>;
+        martialis:hasConfidence      <https://martial.is/entity/01M8W6J445JDSG0FN09F7B161P/hasConfidence>;
+        martialis:hasEvidence        <https://martial.is/entity/01M8W6J445JDSG0FN09F7B161P/hasEvidence/1>;
+        martialis:hasEvidence        <https://martial.is/entity/01M8W6J445JDSG0FN09F7B161P/hasEvidence/0>;
+        martialis:participant        <https://martial.is/entity/01M5MFWQ6HB26CQ1Y65ARQ372N>;
+        martialis:participationRole  <https://w3id.org/martialis/vocab/event-role/competitor> .
+
 <https://martial.is/entity/01M6EFJQBDT3GE9T00N5HQV49K>
         rdf:type                  martialis:TeacherAssertion;
         martialis:assertedStyle   <https://martial.is/entity/01KZ6XT5DS0JHX51MN07878ERB>;
@@ -76501,6 +76682,16 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
 <https://martial.is/entity/01M5H3ESYGGHENNGVJ7CQHD6FD/hasInteraction/0/interactionPeriod>
         rdf:type             martialis:TimeInterval;
         martialis:startYear  1884 .
+
+<https://martial.is/entity/01M8W6J445JDSG0FN09F7B161P/hasEvidence/0>
+        rdf:type                      martialis:SourceAssertionRelation;
+        martialis:basedOnSource       <https://martial.is/entity/01M6C13E8N9XJPMGPK31D6W0CX>;
+        martialis:evidenceType        <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType     infotype:secondary;
+        martialis:quotation           "UFC 5 4/7/95 Independence Arena (Charlotte, North Carolina) [...] Royce Gracie vs. Ken Shamrock (draw)";
+        martialis:sourceLocation      "526";
+        martialis:sourceLocatorLabel  "page";
+        martialis:supports            true .
 
 <https://martial.is/entity/01M3YH7N5G7V9VGJ19H5JX86RA>
         rdf:type                  martialis:TeacherAssertion;
@@ -79251,6 +79442,14 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
         martialis:informationType  infotype:secondary;
         martialis:quotation        "On Saturday, October 17, 1903 Yamashita and Kawaguchi gave a judo exhibition at the Seattle Theatre.";
+        martialis:supports         true .
+
+<https://martial.is/entity/01M8W6J4458YJJ1X2BB6Y4RT7N/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8W6J445X60HSFREHACJHQEX>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Ken Shamrock draw TITLE FIGHT Royce Gracie draw Draw (Time Limit) John McCarthy";
         martialis:supports         true .
 
 <https://martial.is/entity/01M3YH7N5F6M06891GMTB06MQ6/hasConfidence>
@@ -85324,6 +85523,13 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
         martialis:informationType  infotype:secondary .
 
+<https://martial.is/entity/01M8W6J445R6B7MCHWZFEP930C/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:confirmed;
+        martialis:confidenceRationale  "Snowden and Sherdog agree." .
+
 <https://martial.is/entity/01M69YKDGHR4JMPZF1MF1P08XJ/image/imageAttribution>
         rdf:type                   martialis:Attribution;
         schema:citation            "Gunnar945, Wikimedia Commons";
@@ -89293,6 +89499,16 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:role            <https://w3id.org/martialis/vocab/teacher-role/student>;
         martialis:teacher         <https://martial.is/entity/01KZBS9WCMQ58J7VRHTDQJN9HE> .
 
+<https://martial.is/entity/01M8W6J445R6WBT2SG7D0K668H>
+        rdf:type                     martialis:Participation;
+        prov:wasDerivedFrom          <https://martial.is/entity/01M8W6J445X60HSFREHACJHQEX>;
+        prov:wasDerivedFrom          <https://martial.is/entity/01M6C13E8N9XJPMGPK31D6W0CX>;
+        martialis:hasConfidence      <https://martial.is/entity/01M8W6J445R6WBT2SG7D0K668H/hasConfidence>;
+        martialis:hasEvidence        <https://martial.is/entity/01M8W6J445R6WBT2SG7D0K668H/hasEvidence/1>;
+        martialis:hasEvidence        <https://martial.is/entity/01M8W6J445R6WBT2SG7D0K668H/hasEvidence/0>;
+        martialis:participant        <https://martial.is/entity/01M6C18DS7MFJMMJ2GXSZJ19SX>;
+        martialis:participationRole  <https://w3id.org/martialis/vocab/event-role/competitor> .
+
 <https://martial.is/entity/01KZQ7BS7KNPWQ10BYV9FFKFMD/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01KZQ7BS7KHV0DE5N9HDXTC5TZ>;
@@ -89664,6 +89880,10 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:quotation        "Tomari-te (泊手; Okinawan: Tumai-dii) refers to a tradition of martial arts originating from the village of Tomari, Okinawa.";
         martialis:supports         true .
 
+<https://martial.is/entity/01M8W6J445X60HSFREHACJHQEX/publisher>
+        rdf:type     martialis:Publisher;
+        schema:name  "Sherdog" .
+
 <https://martial.is/entity/01M3YH7N5GS2FW7E4AE5YWMK2J/hasInteraction/0/interactionPeriod>
         rdf:type             martialis:TimeInterval;
         martialis:endYear    1968;
@@ -89682,6 +89902,16 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         rdf:type         martialis:Attribution;
         schema:citation  "Good Aikido, YouTube";
         schema:url       <https://www.youtube.com/watch?v=cynkiERCHNY> .
+
+<https://martial.is/entity/01M8W633AEQSG0QE8D575PHFAK/hasEvidence/0>
+        rdf:type                      martialis:SourceAssertionRelation;
+        martialis:basedOnSource       <https://martial.is/entity/01M6C13E8N9XJPMGPK31D6W0CX>;
+        martialis:evidenceType        <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType     infotype:secondary;
+        martialis:quotation           "The Ultimate Fighting Championship was born. For Gracie, the goal never changed. The ufc, like his other projects, was just a way to bring Gracie Jiu-jitsu to the world. On November 12, 1993, the world of martial arts was forever changed.";
+        martialis:sourceLocation      "151";
+        martialis:sourceLocatorLabel  "page";
+        martialis:supports            true .
 
 <https://martial.is/entity/01M0SP452BC39YXQXP4515YNFW/deathEvent/deathPlace>
         rdf:type               martialis:GeoRef;
@@ -91784,6 +92014,16 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         prov:wasDerivedFrom    <https://martial.is/entity/01KZQ5XKW31J9J520BFK4XZT2H>;
         martialis:hasEvidence  <https://martial.is/entity/01M3YH7N5GJVBV6ACKFQZ9CS2F/hasInteraction/0/hasEvidence/0> .
 
+<https://martial.is/entity/01M8W6J445T9Y0JTZWSJMB4422/hasEvidence/0>
+        rdf:type                      martialis:SourceAssertionRelation;
+        martialis:basedOnSource       <https://martial.is/entity/01M6C13E8N9XJPMGPK31D6W0CX>;
+        martialis:evidenceType        <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType     infotype:secondary;
+        martialis:quotation           "UFC 15.5: Ultimate Japan 12/21/97 Yokohama Arena (Yokohama, Japan)";
+        martialis:sourceLocation      "528";
+        martialis:sourceLocatorLabel  "page";
+        martialis:supports            true .
+
 <https://martial.is/entity/01M3YH7N5G46MT3J71JVDJS6J0>
         rdf:type                 martialis:RankAssertion;
         prov:wasDerivedFrom      <https://martial.is/entity/01M34Y5WSXHMQPHMKGAK44Y2ST>;
@@ -93287,6 +93527,24 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:informationType  infotype:primary;
         martialis:quotation        "After graduation in March, 1928, I started a full-scale practice, becoming the disciple of Mr. Taro Shimabokuro of Shuri City, who was senior of me by one year.";
         martialis:supports         true .
+
+<https://martial.is/entity/01M8W6J445X60HSFREHACJHQEX>
+        rdf:type                        martialis:Source;
+        schema:archivedAt               <https://web.archive.org/web/20260824202303/https://www.sherdog.com/events/UFC-5-The-Return-of-the-Beast-11>;
+        schema:description              "Sherdog event page for UFC 5: date, venue and the fight card with results and referees."@en;
+        schema:inLanguage               "en";
+        schema:keywords                 "ufc";
+        schema:keywords                 "mma";
+        schema:name                     "UFC 5 - The Return of the Beast";
+        schema:publisher                <https://martial.is/entity/01M8W6J445X60HSFREHACJHQEX/publisher>;
+        schema:url                      <https://www.sherdog.com/events/UFC-5-The-Return-of-the-Beast-11>;
+        martialis:accessed              "2026-12-02";
+        martialis:archiveDate           "2026-08-24";
+        martialis:partOf                <https://martial.is/entity/01M6EHHZQ675FXET28EK19H4A8>;
+        martialis:peerReview            <https://w3id.org/martialis/vocab/peer-review/not_peer_reviewed>;
+        martialis:sourceClassification  srcclass:authored;
+        martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/other>;
+        martialis:sourceType            "webpage" .
 
 <https://martial.is/entity/01M3YH7N5G208AGRFGNZDQT5C6/hasInteraction/0/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -97003,6 +97261,13 @@ void:dataDump  rdf:type  owl:ObjectProperty .
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/PRT>;
         schema:sameAs          <http://www.wikidata.org/entity/Q45> .
 
+<https://martial.is/entity/01M8W6J4457GZ05EJA2F1CRBGG/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:confirmed;
+        martialis:confidenceRationale  "Snowden and Sherdog agree." .
+
 <https://martial.is/entity/01KYFXCETR9R1BNFD5T82H1G8P/photos/0>
         rdf:type                    martialis:Photo;
         schema:contentUrl           <https://upload.wikimedia.org/wikipedia/commons/c/c5/White_Belt_Tang_Soo_Do_Punch.jpg>;
@@ -97503,6 +97768,14 @@ void:dataDump  rdf:type  owl:ObjectProperty .
 <https://martial.is/entity/01M3YH7N5FB39QE3110ZPJNEYD/validDuring>
         rdf:type             martialis:TimeInterval;
         martialis:startYear  1990 .
+
+<https://martial.is/entity/01M8W6J445R6WBT2SG7D0K668H/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8W6J445X60HSFREHACJHQEX>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Ken Shamrock draw TITLE FIGHT Royce Gracie draw Draw (Time Limit) John McCarthy";
+        martialis:supports         true .
 
 <https://martial.is/entity/01M3YH7N5GVSSCCD20DKE2EPCJ>
         rdf:type                  martialis:TeacherAssertion;
@@ -98598,6 +98871,13 @@ void:dataDump  rdf:type  owl:ObjectProperty .
         martialis:hasInteraction  <https://martial.is/entity/01M3YH7N5FFZVPEWME680KY5Q8/hasInteraction/0>;
         martialis:role            <https://w3id.org/martialis/vocab/teacher-role/student>;
         martialis:teacher         <https://martial.is/entity/01KJJAWN29MA64W22606R3WD6E> .
+
+<https://martial.is/entity/01M8W6J445R6WBT2SG7D0K668H/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:confirmed;
+        martialis:confidenceRationale  "Snowden and Sherdog agree." .
 
 <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1VG/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -104194,6 +104474,16 @@ void:dataDump  rdf:type  owl:ObjectProperty .
         martialis:confidenceLevel      conflevel:probable;
         martialis:confidenceRationale  "Promoted by Gichin Funakoshi himself, documented in Wikipedia and SKA history" .
 
+<https://martial.is/entity/01M8W633AEE7Z6PDB7KX8FAX4Z>
+        rdf:type                     martialis:Participation;
+        prov:wasDerivedFrom          <https://martial.is/entity/01M6C13E8N9XJPMGPK31D6W0CX>;
+        prov:wasDerivedFrom          <https://martial.is/entity/01M8W633AEGXQ2NKK3YM62EX91>;
+        martialis:hasConfidence      <https://martial.is/entity/01M8W633AEE7Z6PDB7KX8FAX4Z/hasConfidence>;
+        martialis:hasEvidence        <https://martial.is/entity/01M8W633AEE7Z6PDB7KX8FAX4Z/hasEvidence/1>;
+        martialis:hasEvidence        <https://martial.is/entity/01M8W633AEE7Z6PDB7KX8FAX4Z/hasEvidence/0>;
+        martialis:participant        <https://martial.is/entity/01M6C18DS7MFJMMJ2GXSZJ19SX>;
+        martialis:participationRole  <https://w3id.org/martialis/vocab/event-role/competitor> .
+
 <https://martial.is/entity/01M2Z6TY1PG95TPPYKB2BX69AJ/hasEvidence/1>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01M2Z6TY1P25CQ9YJJM432S4DN>;
@@ -107483,6 +107773,12 @@ void:dataDump  rdf:type  owl:ObjectProperty .
         schema:url                 <https://commons.wikimedia.org/wiki/File:Charles_Lecour.jpg>;
         martialis:informationType  infotype:secondary .
 
+<https://martial.is/entity/01M8W6J445EY1D2CCNKYMSH2K3/location>
+        rdf:type               martialis:GeoRef;
+        schema:addressCountry  <http://publications.europa.eu/resource/authority/country/USA>;
+        schema:name            "Charlotte";
+        schema:sameAs          <http://www.wikidata.org/entity/Q16565> .
+
 <https://martial.is/entity/01M8EW1KJAHW7Q8AGHYPS3N6JB/hasConfidence>
         rdf:type                       martialis:Confidence;
         prov:wasAttributedTo           <https://martial.is/agent/FSM>;
@@ -108961,6 +109257,14 @@ void:dataDump  rdf:type  owl:ObjectProperty .
         rdf:type               martialis:NationalityEntry;
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/GBR>;
         schema:sameAs          <http://www.wikidata.org/entity/Q145> .
+
+<https://martial.is/entity/01M8W633AEQSG0QE8D575PHFAK>
+        rdf:type                     martialis:Participation;
+        prov:wasDerivedFrom          <https://martial.is/entity/01M6C13E8N9XJPMGPK31D6W0CX>;
+        martialis:hasConfidence      <https://martial.is/entity/01M8W633AEQSG0QE8D575PHFAK/hasConfidence>;
+        martialis:hasEvidence        <https://martial.is/entity/01M8W633AEQSG0QE8D575PHFAK/hasEvidence/0>;
+        martialis:participant        <https://martial.is/entity/01KZ1TRSW0VJJTMCJ7NK8WWRF0>;
+        martialis:participationRole  <https://w3id.org/martialis/vocab/event-role/organizer> .
 
 <https://martial.is/entity/01M4R9845WAXTWA3CQACRJ9EWZ/hasEvidence/1>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -110677,6 +110981,16 @@ void:dataDump  rdf:type  owl:ObjectProperty .
         martialis:informationType  infotype:secondary;
         martialis:quotation        "師承冠縣查拳名師張金堂、馬老為";
         martialis:supports         true .
+
+<https://martial.is/entity/01M8W6J445P45QVW26R8T587CH/hasEvidence/0>
+        rdf:type                      martialis:SourceAssertionRelation;
+        martialis:basedOnSource       <https://martial.is/entity/01M6C13E8N9XJPMGPK31D6W0CX>;
+        martialis:evidenceType        <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType     infotype:secondary;
+        martialis:quotation           "UFC 2 3/11/94 Mammoth Gardens (Denver, Colorado)";
+        martialis:sourceLocation      "525";
+        martialis:sourceLocatorLabel  "page";
+        martialis:supports            true .
 
 <https://martial.is/entity/01M7DSJ2Y12FM440R0K96HMB9T/hasContributor/4>
         rdf:type                     martialis:Contributor;
@@ -113880,6 +114194,14 @@ dcat:Dataset  rdf:type  owl:Class .
         martialis:role            <https://w3id.org/martialis/vocab/teacher-role/student>;
         martialis:teacher         <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1VH> .
 
+<https://martial.is/entity/01M8W6J445458R0QNCH1A9M5RN/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8W6J4456MJVV51QKYS5Z7G9>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Kazushi Sakuraba win TITLE FIGHT Marcus Silveira loss Submission (Armbar) John McCarthy";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M3S8C80TZCGF3H64Z1WKZ31Q>
         rdf:type                        martialis:Source;
         schema:archivedAt               <https://web.archive.org/web/20260616152004/https://www.eju.net/8th-dan-attributed-to-vladimir-putin/>;
@@ -115730,6 +116052,14 @@ dcat:Dataset  rdf:type  owl:Class .
         martialis:endYear    1955;
         martialis:startYear  1949 .
 
+<https://martial.is/entity/01M8W6J445KGQWVABMK14C84D7/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8W6J4456MJVV51QKYS5Z7G9>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Vitor Belfort win Joe Charles loss Submission (Armbar) John McCarthy";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M3YH7N5F842B30HV9KNKRTGZ/hasInteraction/0>
         rdf:type                     martialis:TeacherInteraction;
         prov:wasDerivedFrom          <https://martial.is/entity/01KZXXSB7NXHBH79ZMKH7Z1BT0>;
@@ -117332,6 +117662,13 @@ dcat:Dataset  rdf:type  owl:Class .
         martialis:informationType  infotype:secondary;
         martialis:quotation        "久 琢磨（ひさ たくま、1895年11月3日 - 1980年10月31日）[...]";
         martialis:supports         true .
+
+<https://martial.is/entity/01M8W6J445458R0QNCH1A9M5RN/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:confirmed;
+        martialis:confidenceRationale  "Sherdog and Snowden agree." .
 
 <https://martial.is/entity/01M3YH7N5GWBGAV2ED3384W5EF>
         rdf:type                  martialis:TeacherAssertion;
@@ -120351,6 +120688,16 @@ dcat:Dataset  rdf:type  owl:Class .
         martialis:sourceLocatorLabel  "section";
         martialis:supports            true .
 
+<https://martial.is/entity/01M8W6J445FEZC04PK0Q5V02BX/hasEvidence/0>
+        rdf:type                      martialis:SourceAssertionRelation;
+        martialis:basedOnSource       <https://martial.is/entity/01M6C13E8N9XJPMGPK31D6W0CX>;
+        martialis:evidenceType        <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType     infotype:secondary;
+        martialis:quotation           "UFC 15.5: Ultimate Japan 12/21/97 Yokohama Arena (Yokohama, Japan) Main Event: Randy Couture defeated Maurice Smith (decision, won UFC Heavyweight Championship)";
+        martialis:sourceLocation      "528";
+        martialis:sourceLocatorLabel  "page";
+        martialis:supports            true .
+
 <https://martial.is/entity/01M5JEC1RVFJJX7FKBDWCEZSSK/hasEvidence/0>
         rdf:type                      martialis:SourceAssertionRelation;
         martialis:basedOnSource       <https://martial.is/entity/01M5G930MN7DVCGK42EP9G1XK9>;
@@ -120432,6 +120779,14 @@ dcat:Dataset  rdf:type  owl:Class .
 <https://martial.is/entity/01M3YH7N5GNTZMYCAG1Y00W54W/hasInteraction/0/interactionPeriod>
         rdf:type             martialis:TimeInterval;
         martialis:startYear  1934 .
+
+<https://martial.is/entity/01M8W6J445C5A779RBVXHFQJG4/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8SC6JRFTA9WYJJNHFV6YKSV>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/indirect>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "John McCarthy is perhaps the most iconic referee in all of combat sports, but after officiating his first UFC event in March of 1994, he had already had enough.";
+        martialis:supports         true .
 
 <https://martial.is/entity/01M3YH7N5GZSYJTM8Z1S5C0Y0S/hasInteraction/0/hasEvidence/2>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -122946,6 +123301,14 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         martialis:styleType    <https://w3id.org/martialis/vocab/style-classification/traditional>;
         martialis:variantOf    <https://martial.is/entity/01KYHNJKQDTEJ1A5MQ5JYPHDTB> .
 
+<https://martial.is/entity/01M8W6J4457GZ05EJA2F1CRBGG/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8W6J4456MJVV51QKYS5Z7G9>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Kazushi Sakuraba win TITLE FIGHT Marcus Silveira loss Submission (Armbar) John McCarthy";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M6A2A5ZB1N3HS2EFDQE98JHA/birthEvent>
         rdf:type                martialis:BirthEvent;
         prov:wasDerivedFrom     <https://martial.is/entity/01M6ACM2JZ3DZ6W2T825RFPXDD>;
@@ -124089,6 +124452,16 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/USA>;
         schema:sameAs          <http://www.wikidata.org/entity/Q30> .
 
+<https://martial.is/entity/01M8W6J445QQ4SM4STQ646TXY0>
+        rdf:type                     martialis:Participation;
+        prov:wasDerivedFrom          <https://martial.is/entity/01M8W6J445X60HSFREHACJHQEX>;
+        prov:wasDerivedFrom          <https://martial.is/entity/01M6C13E8N9XJPMGPK31D6W0CX>;
+        martialis:hasConfidence      <https://martial.is/entity/01M8W6J445QQ4SM4STQ646TXY0/hasConfidence>;
+        martialis:hasEvidence        <https://martial.is/entity/01M8W6J445QQ4SM4STQ646TXY0/hasEvidence/1>;
+        martialis:hasEvidence        <https://martial.is/entity/01M8W6J445QQ4SM4STQ646TXY0/hasEvidence/0>;
+        martialis:participant        <https://martial.is/entity/01M6C1FR4A27WCH1YTX7PEKVYV>;
+        martialis:participationRole  <https://w3id.org/martialis/vocab/event-role/competitor> .
+
 <https://martial.is/entity/01M69YKDGSC9A8AC8R4V1YGS3T/birthEvent/hasEvidence/0>
         rdf:type                      martialis:SourceAssertionRelation;
         martialis:basedOnSource       <https://martial.is/entity/01M69VJBQCHMMFMBTHKD733P9H>;
@@ -124308,6 +124681,12 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         martialis:hasTeacherAssertion  <https://martial.is/entity/01M5JTMYPESMM2T7EXFCZDV47J>;
         martialis:primaryImage         <https://martial.is/entity/01M5JTMYPE2BCFZQCTX7XSHGMB/image>;
         martialis:wasTaughtBy          <https://martial.is/entity/01M5JTMYPEZBXV9VNZGSHZNMTK> .
+
+<https://martial.is/entity/01M8W6J445T9Y0JTZWSJMB4422/location>
+        rdf:type               martialis:GeoRef;
+        schema:addressCountry  <http://publications.europa.eu/resource/authority/country/JPN>;
+        schema:name            "Yokohama";
+        schema:sameAs          <http://www.wikidata.org/entity/Q38283> .
 
 <https://martial.is/entity/01M5H5YNY2WTSWZT7T01BFRRZN/hasConfidence>
         rdf:type                       martialis:Confidence;
@@ -130540,6 +130919,16 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/CHN>;
         schema:sameAs          <http://www.wikidata.org/entity/Q148> .
 
+<https://martial.is/entity/01M8W6J445R6B7MCHWZFEP930C>
+        rdf:type                     martialis:Participation;
+        prov:wasDerivedFrom          <https://martial.is/entity/01M8W6J4456MJVV51QKYS5Z7G9>;
+        prov:wasDerivedFrom          <https://martial.is/entity/01M6C13E8N9XJPMGPK31D6W0CX>;
+        martialis:hasConfidence      <https://martial.is/entity/01M8W6J445R6B7MCHWZFEP930C/hasConfidence>;
+        martialis:hasEvidence        <https://martial.is/entity/01M8W6J445R6B7MCHWZFEP930C/hasEvidence/0>;
+        martialis:hasEvidence        <https://martial.is/entity/01M8W6J445R6B7MCHWZFEP930C/hasEvidence/1>;
+        martialis:participant        <https://martial.is/entity/01M8MKSK6Z2PB4Y27NCNGGC0V1>;
+        martialis:participationRole  <https://w3id.org/martialis/vocab/event-role/competitor> .
+
 <https://martial.is/entity/01KXTSQXW6P83R31HCRY2PRTAH>
         rdf:type                        martialis:Source;
         schema:archivedAt               <http://web.archive.org/web/20251022052937/https://de.wikipedia.org/wiki/Erich_Rahn>;
@@ -130704,6 +131093,16 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         martialis:earliestYear  1982;
         martialis:hasEvidence   <https://martial.is/entity/01M36JNPJ2RXNA0E43YWWNZ37X/foundedEvent/hasEvidence/0>;
         martialis:latestYear    1982 .
+
+<https://martial.is/entity/01M8W6J4457GZ05EJA2F1CRBGG>
+        rdf:type                     martialis:Participation;
+        prov:wasDerivedFrom          <https://martial.is/entity/01M8W6J4456MJVV51QKYS5Z7G9>;
+        prov:wasDerivedFrom          <https://martial.is/entity/01M6C13E8N9XJPMGPK31D6W0CX>;
+        martialis:hasConfidence      <https://martial.is/entity/01M8W6J4457GZ05EJA2F1CRBGG/hasConfidence>;
+        martialis:hasEvidence        <https://martial.is/entity/01M8W6J4457GZ05EJA2F1CRBGG/hasEvidence/0>;
+        martialis:hasEvidence        <https://martial.is/entity/01M8W6J4457GZ05EJA2F1CRBGG/hasEvidence/1>;
+        martialis:participant        <https://martial.is/entity/01M6C1R005KP4PTAMTHXAGQT0P>;
+        martialis:participationRole  <https://w3id.org/martialis/vocab/event-role/competitor> .
 
 <https://martial.is/entity/01M7PYA3HB6V0G10ZFA4Q9JG0Z>
         rdf:type                        martialis:Source;
@@ -131347,6 +131746,14 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         martialis:assessedBy           <https://martial.is/agent/FSM>;
         martialis:confidenceLevel      conflevel:confirmed;
         martialis:confidenceRationale  "Portuguese Judo Federation annual report lists 7th dan award in 2019" .
+
+<https://martial.is/entity/01M8W633AEGCJA6GZVW7S21R1G/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8W633AEGXQ2NKK3YM62EX91>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Royce Gracie win Ken Shamrock loss Submission (Lapel Choke)";
+        martialis:supports         true .
 
 <https://martial.is/entity/01M5H6E6RGQCWM1H5NV53AZM6H/hasInteraction/0/interactionPeriod>
         rdf:type             martialis:TimeInterval;
@@ -137851,6 +138258,14 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         martialis:quotation        "Ueda Heitarō [...] Qualification: Taisho 8th Year";
         martialis:supports         true .
 
+<https://martial.is/entity/01M8W6J445W1HRFWXQRZ1TBTWB/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8W6J4456MJVV51QKYS5Z7G9>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Frank Shamrock win TITLE FIGHT Kevin Jackson loss Submission (Armbar) John McCarthy";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M3YH7N5GNHNH5QE1QZFG99AJ/hasInteraction/0>
         rdf:type                     martialis:TeacherInteraction;
         prov:hadPrimarySource        <https://martial.is/entity/01KZH9CVME98TN7Z21Q83X7MRC>;
@@ -138307,6 +138722,14 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         rdf:type                     martialis:TeacherInteraction;
         martialis:hasEvidence        <https://martial.is/entity/01M3YH7N5GDCP0BJYXX4C3SE0N/hasInteraction/0/hasEvidence/0>;
         martialis:interactionPeriod  <https://martial.is/entity/01M3YH7N5GDCP0BJYXX4C3SE0N/hasInteraction/0/interactionPeriod> .
+
+<https://martial.is/entity/01M8W6J4458YJJ1X2BB6Y4RT7N>
+        rdf:type                     martialis:Participation;
+        prov:wasDerivedFrom          <https://martial.is/entity/01M8W6J445X60HSFREHACJHQEX>;
+        martialis:hasConfidence      <https://martial.is/entity/01M8W6J4458YJJ1X2BB6Y4RT7N/hasConfidence>;
+        martialis:hasEvidence        <https://martial.is/entity/01M8W6J4458YJJ1X2BB6Y4RT7N/hasEvidence/0>;
+        martialis:participant        <https://martial.is/entity/01M8SC6JRFAZHZDCKEB4BBMCZ0>;
+        martialis:participationRole  <https://w3id.org/martialis/vocab/event-role/official> .
 
 <https://martial.is/entity/01M3YH7N5GDFPEH0RPKSJ5EJT7/hasInteraction/0>
         rdf:type               martialis:TeacherInteraction;
@@ -139437,6 +139860,24 @@ dcat:version  rdf:type  owl:DatatypeProperty .
 <https://martial.is/entity/01M6EFJQBDP2JAD5GHHB23C6JC/hasInteraction/0/interactionPeriod>
         rdf:type             martialis:TimeInterval;
         martialis:startYear  1895 .
+
+<https://martial.is/entity/01M8W6J445P45QVW26R8T587CH>
+        rdf:type                    martialis:Event;
+        schema:alternateName        "UFC 2 - No Way Out"@en;
+        schema:description          "Second UFC card, a sixteen-man tournament in Denver. Royce Gracie won it, beating Patrick Smith in the final. John McCarthy refereed every bout."@en;
+        schema:keywords             "ufc";
+        schema:keywords             "mma";
+        schema:location             <https://martial.is/entity/01M8W6J445P45QVW26R8T587CH/location>;
+        schema:name                 "UFC 2"@en;
+        schema:organizer            <https://martial.is/entity/01M8V43DYW8973W2WC7X5XXR4T>;
+        schema:startDate            "1994-03-11";
+        martialis:earliestYear      1994;
+        martialis:eventType         <https://w3id.org/martialis/vocab/event-classification/tournament>;
+        martialis:hasEvidence       <https://martial.is/entity/01M8W6J445P45QVW26R8T587CH/hasEvidence/1>;
+        martialis:hasEvidence       <https://martial.is/entity/01M8W6J445P45QVW26R8T587CH/hasEvidence/0>;
+        martialis:hasParticipation  <https://martial.is/entity/01M8W6J445C5A779RBVXHFQJG4>;
+        martialis:hasParticipation  <https://martial.is/entity/01M8W6J44568J0SAZ6MWN7K8GR>;
+        martialis:latestYear        1994 .
 
 <https://martial.is/entity/01M3YH7N5GV5PMVFFZA9M9T4TF/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -142132,6 +142573,13 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         schema:name                "Royce Gracie Lifestyle";
         martialis:contributorRole  "author" .
 
+<https://martial.is/entity/01M8W6J445JDSG0FN09F7B161P/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:confirmed;
+        martialis:confidenceRationale  "Snowden and Sherdog agree." .
+
 <https://martial.is/entity/01M6EFVT2V20R1DE9PHM3EXJ13/hasInteraction/0/hasEvidence/1>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01M6EF6KKA6C1PENQY8MCK6TN1>;
@@ -143310,7 +143758,7 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
 
 <https://martial.is/data.ttl#dataset/class/Source>
         void:class     martialis:Source;
-        void:entities  1734 .
+        void:entities  1738 .
 
 <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1SC/nationality/0>
         rdf:type               martialis:NationalityEntry;
@@ -143622,6 +144070,16 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:assessedBy           <https://martial.is/agent/FSM>;
         martialis:confidenceLevel      conflevel:confirmed;
         martialis:confidenceRationale  "EN Wikipedia states Arakaki later became a student of Choshin Chibana, founder of Kobayashi Shorin-ryu; corroborated by the Gaudion essay, the Shorin-Ryu Romania history and the Shima Karate biography" .
+
+<https://martial.is/entity/01M8W6J445C5A779RBVXHFQJG4>
+        rdf:type                     martialis:Participation;
+        prov:wasDerivedFrom          <https://martial.is/entity/01M8W6J445KPRNVGY2CNCKWBX6>;
+        prov:wasDerivedFrom          <https://martial.is/entity/01M8SC6JRFTA9WYJJNHFV6YKSV>;
+        martialis:hasConfidence      <https://martial.is/entity/01M8W6J445C5A779RBVXHFQJG4/hasConfidence>;
+        martialis:hasEvidence        <https://martial.is/entity/01M8W6J445C5A779RBVXHFQJG4/hasEvidence/1>;
+        martialis:hasEvidence        <https://martial.is/entity/01M8W6J445C5A779RBVXHFQJG4/hasEvidence/0>;
+        martialis:participant        <https://martial.is/entity/01M8SC6JRFAZHZDCKEB4BBMCZ0>;
+        martialis:participationRole  <https://w3id.org/martialis/vocab/event-role/official> .
 
 <https://martial.is/entity/01M3YH7N5GNHJ4HEMDRDJ5GFQ4>
         rdf:type                     martialis:StyleRelationAssertion;
@@ -145941,6 +146399,26 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:hasEvidence   <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9R/foundedEvent/hasEvidence/0>;
         martialis:latestYear    1925 .
 
+<https://martial.is/entity/01M8W6J445EY1D2CCNKYMSH2K3>
+        rdf:type                    martialis:Event;
+        schema:alternateName        "UFC 5 - The Return of the Beast"@en;
+        schema:description          "Fifth UFC card, in Charlotte: an eight-man tournament won by Dan Severn over Dave Beneteau, and the first UFC Superfight, Royce Gracie against Ken Shamrock, a draw after 36 minutes. Guy Mezger won an alternate bout."@en;
+        schema:keywords             "ufc";
+        schema:keywords             "mma";
+        schema:location             <https://martial.is/entity/01M8W6J445EY1D2CCNKYMSH2K3/location>;
+        schema:name                 "UFC 5"@en;
+        schema:organizer            <https://martial.is/entity/01M8V43DYW8973W2WC7X5XXR4T>;
+        schema:startDate            "1995-04-07";
+        martialis:earliestYear      1995;
+        martialis:eventType         <https://w3id.org/martialis/vocab/event-classification/tournament>;
+        martialis:hasEvidence       <https://martial.is/entity/01M8W6J445EY1D2CCNKYMSH2K3/hasEvidence/1>;
+        martialis:hasEvidence       <https://martial.is/entity/01M8W6J445EY1D2CCNKYMSH2K3/hasEvidence/0>;
+        martialis:hasParticipation  <https://martial.is/entity/01M8W6J445JDSG0FN09F7B161P>;
+        martialis:hasParticipation  <https://martial.is/entity/01M8W6J445R6WBT2SG7D0K668H>;
+        martialis:hasParticipation  <https://martial.is/entity/01M8W6J445QQ4SM4STQ646TXY0>;
+        martialis:hasParticipation  <https://martial.is/entity/01M8W6J4458YJJ1X2BB6Y4RT7N>;
+        martialis:latestYear        1995 .
+
 <https://martial.is/entity/01M8RNGM4H9M4R5SSGTB29Q6DZ/image>
         rdf:type                    martialis:Photo;
         schema:contentUrl           <https://www.sherdog.com/image_crop/200/300/_images/fighter/20141225120843_IMG_0559.JPG>;
@@ -146840,6 +147318,13 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:hasEvidence   <https://martial.is/entity/01KZ6D9E8QBFBAMY0SCWFM1FYJ/foundedEvent/hasEvidence/0>;
         martialis:latestYear    1978 .
 
+<https://martial.is/entity/01M8W6J4458YJJ1X2BB6Y4RT7N/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:probable;
+        martialis:confidenceRationale  "Sherdog only; it names him as referee of every bout." .
+
 <https://martial.is/entity/01M764AMRBBC9Y4YZENFBC6G72/publisher>
         rdf:type     martialis:Publisher;
         schema:name  "Aikido Journal" .
@@ -147377,6 +147862,16 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:hasEvidence        <https://martial.is/entity/01M5JGQAC7XKWJYYSNX2C4WBBN/hasEvidence/0>;
         martialis:relatedStyle       <https://martial.is/entity/01KYJ39BQPQ7JTTDQ3B36PZQQN>;
         martialis:styleRelationType  stylerel:derived_from .
+
+<https://martial.is/entity/01M8W6J445R6B7MCHWZFEP930C/hasEvidence/0>
+        rdf:type                      martialis:SourceAssertionRelation;
+        martialis:basedOnSource       <https://martial.is/entity/01M6C13E8N9XJPMGPK31D6W0CX>;
+        martialis:evidenceType        <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType     infotype:secondary;
+        martialis:quotation           "Kazushi Sakuraba defeated Marcus Silveira (arm bar, won Ultimate Japan Heavyweight Tournament)";
+        martialis:sourceLocation      "528";
+        martialis:sourceLocatorLabel  "page";
+        martialis:supports            true .
 
 <https://martial.is/entity/01M61PWHY3WZY1SAY79KW2PCK7>
         rdf:type                        martialis:Source;
@@ -149572,6 +150067,13 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         rdf:type               martialis:TeacherInteraction;
         prov:wasDerivedFrom    <https://martial.is/entity/01M5G930MN1VM84DEZNGEZP48E>;
         martialis:hasEvidence  <https://martial.is/entity/01M5HN449V1K3HVHQKB8BA1E52/hasInteraction/0/hasEvidence/0> .
+
+<https://martial.is/entity/01M8W6J445QQ4SM4STQ646TXY0/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:confirmed;
+        martialis:confidenceRationale  "Snowden and Sherdog agree." .
 
 <https://martial.is/entity/01M3YH7N5G1NS5NAJW9WPEC9QC/hasInteraction/0>
         rdf:type                     martialis:TeacherInteraction;
@@ -153832,6 +154334,14 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:earliestYear  2014;
         martialis:latestYear    2014 .
 
+<https://martial.is/entity/01M8W6J44568J0SAZ6MWN7K8GR/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8W6J445KPRNVGY2CNCKWBX6>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Royce Gracie win Remco Pardoel loss Submission (Lapel Choke) John McCarthy";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M8W58ZTYH49BMJZ8KKMVP55A>
         rdf:type                        martialis:Source;
         schema:archivedAt               <https://web.archive.org/web/20241213134730/https://www.sherdog.com/events/UFC-6-Clash-of-the-Titans-12>;
@@ -155240,6 +155750,13 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:hasEvidence   <https://martial.is/entity/01M7SP7A80C885XSN2X0GGT088/foundedEvent/hasEvidence/0>;
         martialis:latestYear    1949 .
 
+<https://martial.is/entity/01M8W6J445PKXR9Z0YPKZ7CXVM/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:confirmed;
+        martialis:confidenceRationale  "Snowden and Sherdog agree." .
+
 <https://martial.is/entity/01M8P9WFFM508XK70Z3Z5WSH17>
         rdf:type                martialis:Style;
         schema:alternateName    "KaJuKenBo"@en;
@@ -155661,6 +156178,13 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:informationType  infotype:secondary;
         martialis:quotation        "Cesar Gracie, the man who gave him his black belt in BJJ";
         martialis:supports         true .
+
+<https://martial.is/entity/01M8W6J445FEZC04PK0Q5V02BX/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:confirmed;
+        martialis:confidenceRationale  "Snowden and Sherdog agree." .
 
 <https://martial.is/entity/01KZ7CTR70Z9KCQW8CPMAE2F1A>
         rdf:type                        martialis:Source;
@@ -157324,6 +157848,16 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         rdf:type                   martialis:Contributor;
         schema:name                "Wikipedia contributors";
         martialis:contributorRole  "contributor" .
+
+<https://martial.is/entity/01M8W6J445458R0QNCH1A9M5RN>
+        rdf:type                     martialis:Participation;
+        prov:wasDerivedFrom          <https://martial.is/entity/01M8W6J4456MJVV51QKYS5Z7G9>;
+        prov:wasDerivedFrom          <https://martial.is/entity/01M6C13E8N9XJPMGPK31D6W0CX>;
+        martialis:hasConfidence      <https://martial.is/entity/01M8W6J445458R0QNCH1A9M5RN/hasConfidence>;
+        martialis:hasEvidence        <https://martial.is/entity/01M8W6J445458R0QNCH1A9M5RN/hasEvidence/0>;
+        martialis:hasEvidence        <https://martial.is/entity/01M8W6J445458R0QNCH1A9M5RN/hasEvidence/1>;
+        martialis:participant        <https://martial.is/entity/01M8SC6JRFAZHZDCKEB4BBMCZ0>;
+        martialis:participationRole  <https://w3id.org/martialis/vocab/event-role/official> .
 
 <https://martial.is/entity/01M5JVVMHMG0DKN4NDRGH2NJ3H/deathEvent>
         rdf:type                martialis:DeathEvent;
@@ -159095,6 +159629,13 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         schema:givenName           "Conor";
         martialis:contributorRole  "author" .
 
+<https://martial.is/entity/01M8W6J445C5A779RBVXHFQJG4/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:confirmed;
+        martialis:confidenceRationale  "Sherdog names him as referee of every bout; UFC.com puts his first UFC event in March 1994." .
+
 <https://martial.is/entity/01M8PCJ05FJZAGMJQQ10WKGKHD/birthEvent/birthPlace>
         rdf:type               martialis:GeoRef;
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/BRA>;
@@ -159975,6 +160516,16 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:sourceLocatorLabel  "page";
         martialis:supports            true .
 
+<https://martial.is/entity/01M8W633AEGCJA6GZVW7S21R1G>
+        rdf:type                     martialis:Participation;
+        prov:wasDerivedFrom          <https://martial.is/entity/01M6C13E8N9XJPMGPK31D6W0CX>;
+        prov:wasDerivedFrom          <https://martial.is/entity/01M8W633AEGXQ2NKK3YM62EX91>;
+        martialis:hasConfidence      <https://martial.is/entity/01M8W633AEGCJA6GZVW7S21R1G/hasConfidence>;
+        martialis:hasEvidence        <https://martial.is/entity/01M8W633AEGCJA6GZVW7S21R1G/hasEvidence/0>;
+        martialis:hasEvidence        <https://martial.is/entity/01M8W633AEGCJA6GZVW7S21R1G/hasEvidence/1>;
+        martialis:participant        <https://martial.is/entity/01M5MFWQ6HB26CQ1Y65ARQ372N>;
+        martialis:participationRole  <https://w3id.org/martialis/vocab/event-role/competitor> .
+
 <https://martial.is/entity/01KXTSQXW6P83R31HCRY2PRTCC/publisher>
         rdf:type     martialis:Publisher;
         schema:name  "Wikimedia Foundation" .
@@ -160489,6 +161040,14 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:endYear    1986;
         martialis:startYear  1979 .
 
+<https://martial.is/entity/01M8W6J445C5A779RBVXHFQJG4/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8W6J445KPRNVGY2CNCKWBX6>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Royce Gracie win Remco Pardoel loss Submission (Lapel Choke) John McCarthy";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M3YH7N5FECYVSAX2JTDP7VSB/hasEvidence/0>
         rdf:type                      martialis:SourceAssertionRelation;
         martialis:basedOnSource       <https://martial.is/entity/01M2WGNYAW6K10EEMQDG8VYGVG>;
@@ -160541,6 +161100,14 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
         martialis:informationType  infotype:secondary;
         martialis:quotation        "The first person believed to have taught karate in Brazil is Yoshihide Shinzato.";
+        martialis:supports         true .
+
+<https://martial.is/entity/01M8W633AE2RWXP9P4VGDC4NVT/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8W633AEGXQ2NKK3YM62EX91>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "UFC 1 - The Beginning Ultimate Fighting Championship (UFC) Nov 12, 1993 McNichols Arena, Denver, Colorado, United States";
         martialis:supports         true .
 
 <https://martial.is/entity/01M7GB0SCSC11GDVXK8WC1HQ43/hasInteraction/0/hasEvidence/0>
@@ -161920,6 +162487,16 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:assessedBy           <https://martial.is/agent/FSM>;
         martialis:confidenceLevel      conflevel:confirmed;
         martialis:confidenceRationale  "UFC.com, the conferring body's own article." .
+
+<https://martial.is/entity/01M8W6J445458R0QNCH1A9M5RN/hasEvidence/1>
+        rdf:type                      martialis:SourceAssertionRelation;
+        martialis:basedOnSource       <https://martial.is/entity/01M6C13E8N9XJPMGPK31D6W0CX>;
+        martialis:evidenceType        <https://w3id.org/martialis/vocab/evidence-type/indirect>;
+        martialis:informationType     infotype:secondary;
+        martialis:quotation           "Did he try to say Kazushi Sakuraba was down and out when he was clearly just looking for a takedown at UFC Japan?";
+        martialis:sourceLocation      "278";
+        martialis:sourceLocatorLabel  "page";
+        martialis:supports            true .
 
 <https://martial.is/entity/01M6C5JZZGMCP4Z6AAK4PRS17B/hasInteraction/0>
         rdf:type                     martialis:TeacherInteraction;
@@ -164378,6 +164955,16 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:sourceClassification  srcclass:authored;
         martialis:sourceType            "entry-encyclopedia" .
 
+<https://martial.is/entity/01M8W6J445KGQWVABMK14C84D7/hasEvidence/0>
+        rdf:type                      martialis:SourceAssertionRelation;
+        martialis:basedOnSource       <https://martial.is/entity/01M6C13E8N9XJPMGPK31D6W0CX>;
+        martialis:evidenceType        <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType     infotype:secondary;
+        martialis:quotation           "Vitor Belfort defeated Joe Charles (arm bar)";
+        martialis:sourceLocation      "528";
+        martialis:sourceLocatorLabel  "page";
+        martialis:supports            true .
+
 <https://martial.is/entity/01M6BHSAXWTF96RWA57T6QHR5E/hasConfidence>
         rdf:type                       martialis:Confidence;
         prov:wasAttributedTo           <https://martial.is/agent/FSM>;
@@ -165923,6 +166510,30 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:quotation        "His search brought him to Yagi Teinosuke, who had been a student of Emon Isomata in the Tenjin Shin'yō-ryū school of jūjutsu. Yagi, in turn, referred Kanō to Fukuda Hachinosuke, a bonesetter who taught Tenjin Shin'yō-ryū in a 10-mat room adjacent to his practice.";
         martialis:supports         true .
 
+<https://martial.is/entity/01M8W6J445T9Y0JTZWSJMB4422>
+        rdf:type                    martialis:Event;
+        schema:alternateName        "UFC Japan: Ultimate Japan"@en;
+        schema:alternateName        "UFC 15.5"@en;
+        schema:description          "UFC card in Yokohama. Randy Couture took the heavyweight title from Maurice Smith; Frank Shamrock beat Kevin Jackson for the first UFC middleweight (199 lb) title; Kazushi Sakuraba won the heavyweight tournament over Marcus Silveira, after their first bout ended in a no contest; Vitor Belfort beat Joe Charles."@en;
+        schema:keywords             "ufc";
+        schema:keywords             "mma";
+        schema:location             <https://martial.is/entity/01M8W6J445T9Y0JTZWSJMB4422/location>;
+        schema:name                 "UFC Ultimate Japan"@en;
+        schema:organizer            <https://martial.is/entity/01M8V43DYW8973W2WC7X5XXR4T>;
+        schema:startDate            "1997-12-21";
+        martialis:earliestYear      1997;
+        martialis:eventType         <https://w3id.org/martialis/vocab/event-classification/tournament>;
+        martialis:hasEvidence       <https://martial.is/entity/01M8W6J445T9Y0JTZWSJMB4422/hasEvidence/1>;
+        martialis:hasEvidence       <https://martial.is/entity/01M8W6J445T9Y0JTZWSJMB4422/hasEvidence/0>;
+        martialis:hasParticipation  <https://martial.is/entity/01M8W6J445FEZC04PK0Q5V02BX>;
+        martialis:hasParticipation  <https://martial.is/entity/01M8W6J445W1HRFWXQRZ1TBTWB>;
+        martialis:hasParticipation  <https://martial.is/entity/01M8W6J445R6B7MCHWZFEP930C>;
+        martialis:hasParticipation  <https://martial.is/entity/01M8W6J4457GZ05EJA2F1CRBGG>;
+        martialis:hasParticipation  <https://martial.is/entity/01M8W6J445458R0QNCH1A9M5RN>;
+        martialis:hasParticipation  <https://martial.is/entity/01M8W6J445KGQWVABMK14C84D7>;
+        martialis:hasParticipation  <https://martial.is/entity/01M8W6J445PKXR9Z0YPKZ7CXVM>;
+        martialis:latestYear        1997 .
+
 <https://martial.is/entity/01KYZ31HT3D978KY5GPZAGKV5G/birthEvent>
         rdf:type                martialis:BirthEvent;
         prov:wasDerivedFrom     <https://martial.is/entity/01KYZ31HT308QY9B28V9ESZFF9>;
@@ -166386,6 +166997,16 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         schema:startDate        "1979-12-25";
         martialis:earliestYear  1979;
         martialis:latestYear    1979 .
+
+<https://martial.is/entity/01M8W6J445KGQWVABMK14C84D7>
+        rdf:type                     martialis:Participation;
+        prov:wasDerivedFrom          <https://martial.is/entity/01M8W6J4456MJVV51QKYS5Z7G9>;
+        prov:wasDerivedFrom          <https://martial.is/entity/01M6C13E8N9XJPMGPK31D6W0CX>;
+        martialis:hasConfidence      <https://martial.is/entity/01M8W6J445KGQWVABMK14C84D7/hasConfidence>;
+        martialis:hasEvidence        <https://martial.is/entity/01M8W6J445KGQWVABMK14C84D7/hasEvidence/1>;
+        martialis:hasEvidence        <https://martial.is/entity/01M8W6J445KGQWVABMK14C84D7/hasEvidence/0>;
+        martialis:participant        <https://martial.is/entity/01KYQB8J2N5752Q7E1JM7PNQPG>;
+        martialis:participationRole  <https://w3id.org/martialis/vocab/event-role/competitor> .
 
 <https://martial.is/entity/01M36K42AMDQY62VYJHY3247DJ/foundedEvent>
         rdf:type               martialis:FoundingEvent;
@@ -167370,6 +167991,25 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
 <https://martial.is/entity/01M1KR4J6E4QZG9NPMMJY4KV6S/nationality/0>
         rdf:type               martialis:NationalityEntry;
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/CUB> .
+
+<https://martial.is/entity/01M8W633AE2RWXP9P4VGDC4NVT>
+        rdf:type                    martialis:Event;
+        schema:alternateName        "UFC 1 - The Beginning"@en;
+        schema:description          "First UFC card: an eight-man, one-night tournament at McNichols Arena, Denver. Royce Gracie won it, beating Art Jimmerson, Ken Shamrock and, in the final, Gerard Gordeau."@en;
+        schema:keywords             "ufc";
+        schema:keywords             "mma";
+        schema:location             <https://martial.is/entity/01M8W633AE2RWXP9P4VGDC4NVT/location>;
+        schema:name                 "UFC 1"@en;
+        schema:organizer            <https://martial.is/entity/01M8V43DYW8973W2WC7X5XXR4T>;
+        schema:startDate            "1993-11-12";
+        martialis:earliestYear      1993;
+        martialis:eventType         <https://w3id.org/martialis/vocab/event-classification/tournament>;
+        martialis:hasEvidence       <https://martial.is/entity/01M8W633AE2RWXP9P4VGDC4NVT/hasEvidence/1>;
+        martialis:hasEvidence       <https://martial.is/entity/01M8W633AE2RWXP9P4VGDC4NVT/hasEvidence/0>;
+        martialis:hasParticipation  <https://martial.is/entity/01M8W633AEE7Z6PDB7KX8FAX4Z>;
+        martialis:hasParticipation  <https://martial.is/entity/01M8W633AEQSG0QE8D575PHFAK>;
+        martialis:hasParticipation  <https://martial.is/entity/01M8W633AEGCJA6GZVW7S21R1G>;
+        martialis:latestYear        1993 .
 
 <https://martial.is/entity/01M5B1JK77RNH0V9HN6YSJ5V4Q/hasContributor/0>
         rdf:type                   martialis:Contributor;
@@ -168632,6 +169272,16 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:quotation        "In 1470, Paulus Kal described him as the wrestling master to the princes of Austria, and included him in the membership of the Fellowship of Liechtenauer.";
         martialis:supports         true .
 
+<https://martial.is/entity/01M8W6J445R6WBT2SG7D0K668H/hasEvidence/0>
+        rdf:type                      martialis:SourceAssertionRelation;
+        martialis:basedOnSource       <https://martial.is/entity/01M6C13E8N9XJPMGPK31D6W0CX>;
+        martialis:evidenceType        <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType     infotype:secondary;
+        martialis:quotation           "UFC 5 4/7/95 Independence Arena (Charlotte, North Carolina) [...] Royce Gracie vs. Ken Shamrock (draw)";
+        martialis:sourceLocation      "526";
+        martialis:sourceLocatorLabel  "page";
+        martialis:supports            true .
+
 <https://martial.is/entity/01M7T8V5TQJACSRCQBJCE9BW41/hasInteraction/0/interactionPeriod>
         rdf:type             martialis:TimeInterval;
         martialis:endYear    1961;
@@ -168664,6 +169314,13 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:hasInteraction  <https://martial.is/entity/01M3YH7N5GRZQCA7P3HCV3ND10/hasInteraction/0>;
         martialis:role            <https://w3id.org/martialis/vocab/teacher-role/student>;
         martialis:teacher         <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1S5> .
+
+<https://martial.is/entity/01M8W633AEGCJA6GZVW7S21R1G/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:confirmed;
+        martialis:confidenceRationale  "Snowden and Sherdog agree." .
 
 <https://martial.is/entity/01KYD74HFGEBZYJ17SBVPGNKZ7/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -173001,6 +173658,14 @@ dcat:Distribution  rdf:type  owl:Class .
         martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
         martialis:informationType  infotype:secondary;
         martialis:quotation        "Judo Hanshi 9 Dan – Kokusai Budoin, IMAF";
+        martialis:supports         true .
+
+<https://martial.is/entity/01M8W6J445PKXR9Z0YPKZ7CXVM/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8W6J4456MJVV51QKYS5Z7G9>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Randy Couture 19-11-0 (Win-Loss-Draw) win MAIN EVENT TITLE FIGHT Maurice Smith 12-14-0 (Win-Loss-Draw) loss";
         martialis:supports         true .
 
 <https://martial.is/entity/01M3YH7N5GHMRFP5BTXE9K20GD/hasEvidence/4>
@@ -180387,6 +181052,7 @@ dcat:Distribution  rdf:type  owl:Class .
         rdf:type                 martialis:HonorAssertion;
         prov:wasDerivedFrom      <https://martial.is/entity/01M8W1D3X59GJCSCZDXD5WQWWJ>;
         prov:wasDerivedFrom      <https://martial.is/entity/01M6C13E8N9XJPMGPK31D6W0CX>;
+        martialis:atEvent        <https://martial.is/entity/01M8W6J445T9Y0JTZWSJMB4422>;
         martialis:conferredBy    <https://martial.is/entity/01M8V43DYW8973W2WC7X5XXR4T>;
         martialis:dateConferred  "1997-12-21";
         martialis:earliestYear   1997;
@@ -181835,6 +182501,14 @@ dcat:Distribution  rdf:type  owl:Class .
         schema:url                 <https://ru.wikipedia.org/wiki/%D0%A0%D0%B0%D1%85%D0%BB%D0%B8%D0%BD,_%D0%90%D0%BD%D0%B0%D1%82%D0%BE%D0%BB%D0%B8%D0%B9_%D0%A1%D0%BE%D0%BB%D0%BE%D0%BC%D0%BE%D0%BD%D0%BE%D0%B2%D0%B8%D1%87>;
         martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
         martialis:informationType  infotype:secondary;
+        martialis:supports         true .
+
+<https://martial.is/entity/01M8W6J445EY1D2CCNKYMSH2K3/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8W6J445X60HSFREHACJHQEX>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "UFC 5 - The Return of the Beast Ultimate Fighting Championship (UFC) Apr 7, 1995 Bojangles' Coliseum, Charlotte, North Carolina, United States";
         martialis:supports         true .
 
 <https://martial.is/entity/01M3YH7N5GSH2GFZ3C90YF8H68/hasInteraction/0/hasEvidence/1>
@@ -188232,7 +188906,7 @@ dcterms:RightsStatement
         prov:wasAttributedTo           <https://martial.is/agent/FSM>;
         martialis:assessedBy           <https://martial.is/agent/FSM>;
         martialis:confidenceLevel      conflevel:confirmed;
-        martialis:confidenceRationale  "Snowden and UFC.com agree; the date is Sherdog's." .
+        martialis:confidenceRationale  "Snowden and UFC.com both independently assert it." .
 
 <https://martial.is/entity/01M5JGQAC7XKWJYYSNX2C4WBBN/hasEvidence/0>
         rdf:type                      martialis:SourceAssertionRelation;
@@ -195325,6 +195999,10 @@ dcterms:RightsStatement
         schema:name                "Judobookman and forum contributors";
         martialis:contributorRole  "author" .
 
+<https://martial.is/entity/01M8W6J445KPRNVGY2CNCKWBX6/publisher>
+        rdf:type     martialis:Publisher;
+        schema:name  "Sherdog" .
+
 <https://martial.is/entity/01M8NP2TCVZ97FWD6BSQPFXKFR/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01M8NP2TCVKCCA4D1DC8S0HMXJ>;
@@ -195897,6 +196575,14 @@ dcterms:RightsStatement
         martialis:sourceLocation      "191";
         martialis:sourceLocatorLabel  "page";
         martialis:supports            true .
+
+<https://martial.is/entity/01M8W6J445R6B7MCHWZFEP930C/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8W6J4456MJVV51QKYS5Z7G9>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Kazushi Sakuraba win TITLE FIGHT Marcus Silveira loss Submission (Armbar) John McCarthy";
+        martialis:supports         true .
 
 <https://martial.is/entity/01M5JPY6FNNVB46F42Z2JBGMVF>
         rdf:type                     martialis:Person;
@@ -196875,6 +197561,16 @@ dcterms:RightsStatement
         martialis:imageAttribution  <https://martial.is/entity/01M69YZDAWK5VCNF22K7MN1RH3/image/imageAttribution>;
         martialis:mediaRights       <https://w3id.org/martialis/vocab/media-rights/public_domain_mark> .
 
+<https://martial.is/entity/01M8W6J445QQ4SM4STQ646TXY0/hasEvidence/0>
+        rdf:type                      martialis:SourceAssertionRelation;
+        martialis:basedOnSource       <https://martial.is/entity/01M6C13E8N9XJPMGPK31D6W0CX>;
+        martialis:evidenceType        <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType     infotype:secondary;
+        martialis:quotation           "UFC 5 4/7/95 Independence Arena (Charlotte, North Carolina) [...] Guy Mezger defeated John Dowdy (TKO)";
+        martialis:sourceLocation      "526";
+        martialis:sourceLocatorLabel  "page";
+        martialis:supports            true .
+
 <https://martial.is/entity/01M06FKBQ1K6KP86BRFQR0JB7G/dissolvedEvent>
         rdf:type               martialis:DissolutionEvent;
         prov:wasDerivedFrom    <https://martial.is/entity/01M06FKBQ1CNG96GF3Q7N5CGT6>;
@@ -197450,6 +198146,7 @@ dcterms:RightsStatement
         rdf:type                 martialis:HonorAssertion;
         prov:wasDerivedFrom      <https://martial.is/entity/01M8MKSK6Z15AKNCM35HKPXBT0>;
         prov:wasDerivedFrom      <https://martial.is/entity/01M6C13E8N9XJPMGPK31D6W0CX>;
+        martialis:atEvent        <https://martial.is/entity/01M8W6J445T9Y0JTZWSJMB4422>;
         martialis:conferredBy    <https://martial.is/entity/01M8V43DYW8973W2WC7X5XXR4T>;
         martialis:dateConferred  "1997-12-21";
         martialis:earliestYear   1997;
@@ -198692,6 +199389,14 @@ dcterms:RightsStatement
 <https://martial.is/entity/01M3YH7N5GE93QFYV6WWKRNQM0/hasInteraction/0>
         rdf:type               martialis:TeacherInteraction;
         martialis:hasEvidence  <https://martial.is/entity/01M3YH7N5GE93QFYV6WWKRNQM0/hasInteraction/0/hasEvidence/0> .
+
+<https://martial.is/entity/01M8W6J445FEZC04PK0Q5V02BX/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8W6J4456MJVV51QKYS5Z7G9>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Randy Couture 19-11-0 (Win-Loss-Draw) win MAIN EVENT TITLE FIGHT Maurice Smith 12-14-0 (Win-Loss-Draw) loss";
+        martialis:supports         true .
 
 <https://martial.is/entity/01M82HJ8PF8ACSJZKN4NH2ZWXN/hasConfidence>
         rdf:type                       martialis:Confidence;
@@ -203554,6 +204259,13 @@ dcterms:RightsStatement
         martialis:quotation        "Kokan Oyadomari was a disciple to two local masters: Kishin Teruya (1804–1864) and Giko Uku (1800–1850) [...] Oyadomari was also a disciple of Ason and of Annan";
         martialis:supports         true .
 
+<https://martial.is/entity/01M8W633AEE7Z6PDB7KX8FAX4Z/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:confirmed;
+        martialis:confidenceRationale  "Snowden and Sherdog agree." .
+
 <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1VF/birthEvent/birthPlace>
         rdf:type               martialis:GeoRef;
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/BRA>;
@@ -204919,6 +205631,13 @@ dcterms:RightsStatement
         martialis:quotation        "1860年（万延元年）より紀州藩で柔術師範をしていた関口氏胤から関口新心流を学んだ。";
         martialis:supports         true .
 
+<https://martial.is/entity/01M8W6J44568J0SAZ6MWN7K8GR/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:confirmed;
+        martialis:confidenceRationale  "Snowden and Sherdog agree." .
+
 <https://martial.is/entity/01M5HP0ECDWXAZK0N2FRMEWMX9/hasEvidence/0>
         rdf:type                      martialis:SourceAssertionRelation;
         martialis:basedOnSource       <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9Y>;
@@ -205220,6 +205939,24 @@ dcterms:RightsStatement
         martialis:assessedBy           <https://martial.is/agent/FSM>;
         martialis:confidenceLevel      conflevel:confirmed;
         martialis:confidenceRationale  "Independent sources state it." .
+
+<https://martial.is/entity/01M8W633AEGXQ2NKK3YM62EX91>
+        rdf:type                        martialis:Source;
+        schema:archivedAt               <https://web.archive.org/web/20260620054541/https://www.sherdog.com/events/UFC-1-The-Beginning-7>;
+        schema:description              "Sherdog event page for UFC 1: date, venue and the fight card with results and referees."@en;
+        schema:inLanguage               "en";
+        schema:keywords                 "ufc";
+        schema:keywords                 "mma";
+        schema:name                     "UFC 1 - The Beginning";
+        schema:publisher                <https://martial.is/entity/01M8W633AEGXQ2NKK3YM62EX91/publisher>;
+        schema:url                      <https://www.sherdog.com/events/UFC-1-The-Beginning-7>;
+        martialis:accessed              "2026-12-02";
+        martialis:archiveDate           "2026-06-20";
+        martialis:partOf                <https://martial.is/entity/01M6EHHZQ675FXET28EK19H4A8>;
+        martialis:peerReview            <https://w3id.org/martialis/vocab/peer-review/not_peer_reviewed>;
+        martialis:sourceClassification  srcclass:authored;
+        martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/other>;
+        martialis:sourceType            "webpage" .
 
 <https://martial.is/entity/01M5HMRGB7WN9HHYCGJYQZPTAB/hasConfidence>
         rdf:type                       martialis:Confidence;
@@ -206726,6 +207463,13 @@ dcterms:RightsStatement
         martialis:informationType  infotype:secondary;
         martialis:quotation        "She was the highest-ranked female judoka in history, holding the rank of 9th dan from the Kodokan (2006), and 10th dan from USA Judo (July 2011) and from the United States Judo Federation (USJF) (September 2011)";
         martialis:supports         true .
+
+<https://martial.is/entity/01M8W633AEQSG0QE8D575PHFAK/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:probable;
+        martialis:confidenceRationale  "Snowden only." .
 
 <https://martial.is/entity/01KYD5XMNMNAG3CPC17GKACPW0/image>
         rdf:type                    martialis:Photo;
@@ -209384,6 +210128,16 @@ dcterms:RightsStatement
         martialis:hasEvidence   <https://martial.is/entity/01KZ19PZ65EPNRY1Q8GQR6NEV1/birthEvent/hasEvidence/1>;
         martialis:latestYear    1866 .
 
+<https://martial.is/entity/01M8W633AE2RWXP9P4VGDC4NVT/hasEvidence/0>
+        rdf:type                      martialis:SourceAssertionRelation;
+        martialis:basedOnSource       <https://martial.is/entity/01M6C13E8N9XJPMGPK31D6W0CX>;
+        martialis:evidenceType        <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType     infotype:secondary;
+        martialis:quotation           "UFC 1 11/12/93 McNichols Sports Arena (Denver, Colorado)";
+        martialis:sourceLocation      "525";
+        martialis:sourceLocatorLabel  "page";
+        martialis:supports            true .
+
 <https://martial.is/entity/01M6EHHZQ63AEK1QNKPXJV0Z7F>
         rdf:type                       martialis:Person;
         schema:birthDate               "1998-04-17";
@@ -210448,6 +211202,12 @@ dcterms:RightsStatement
         martialis:peerReview            <https://w3id.org/martialis/vocab/peer-review/not_peer_reviewed>;
         martialis:sourceClassification  srcclass:authored;
         martialis:sourceType            "entry-encyclopedia" .
+
+<https://martial.is/entity/01M8W633AE2RWXP9P4VGDC4NVT/location>
+        rdf:type               martialis:GeoRef;
+        schema:addressCountry  <http://publications.europa.eu/resource/authority/country/USA>;
+        schema:name            "Denver";
+        schema:sameAs          <http://www.wikidata.org/entity/Q16554> .
 
 <https://martial.is/entity/01M0E9KP2BGMP4PAC4AYTHWFX7/deathEvent/deathPlace>
         rdf:type               martialis:GeoRef;
@@ -219328,6 +220088,10 @@ dcterms:RightsStatement
         martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/biography>;
         martialis:sourceType            "webpage" .
 
+<https://martial.is/entity/01M8W6J4456MJVV51QKYS5Z7G9/publisher>
+        rdf:type     martialis:Publisher;
+        schema:name  "Sherdog" .
+
 <https://martial.is/entity/01M5JWHXPXBP5CZTF8PCBT8MW3/hasConfidence>
         rdf:type                       martialis:Confidence;
         prov:wasAttributedTo           <https://martial.is/agent/FSM>;
@@ -221081,6 +221845,16 @@ dcterms:RightsStatement
         martialis:hasEvidence  <https://martial.is/entity/01M84FERQJBJ58CPH821MA1GWE/hasInteraction/0/hasEvidence/0>;
         martialis:hasEvidence  <https://martial.is/entity/01M84FERQJBJ58CPH821MA1GWE/hasInteraction/0/hasEvidence/1>;
         martialis:hasEvidence  <https://martial.is/entity/01M84FERQJBJ58CPH821MA1GWE/hasInteraction/0/hasEvidence/2> .
+
+<https://martial.is/entity/01M8W6J44568J0SAZ6MWN7K8GR>
+        rdf:type                     martialis:Participation;
+        prov:wasDerivedFrom          <https://martial.is/entity/01M8W6J445KPRNVGY2CNCKWBX6>;
+        prov:wasDerivedFrom          <https://martial.is/entity/01M6C13E8N9XJPMGPK31D6W0CX>;
+        martialis:hasConfidence      <https://martial.is/entity/01M8W6J44568J0SAZ6MWN7K8GR/hasConfidence>;
+        martialis:hasEvidence        <https://martial.is/entity/01M8W6J44568J0SAZ6MWN7K8GR/hasEvidence/1>;
+        martialis:hasEvidence        <https://martial.is/entity/01M8W6J44568J0SAZ6MWN7K8GR/hasEvidence/0>;
+        martialis:participant        <https://martial.is/entity/01M5MFWQ6HB26CQ1Y65ARQ372N>;
+        martialis:participationRole  <https://w3id.org/martialis/vocab/event-role/competitor> .
 
 <https://martial.is/entity/01M8RR11NQG1KAX58WP35GTD58/image>
         rdf:type                    martialis:Photo;
@@ -222904,6 +223678,7 @@ dcterms:RightsStatement
         prov:hadPrimarySource    <https://martial.is/entity/01M8W58ZTY4DE5HE02E0GXAD9Y>;
         prov:wasDerivedFrom      <https://martial.is/entity/01M6C13E8N9XJPMGPK31D6W0CX>;
         prov:wasDerivedFrom      <https://martial.is/entity/01M8W58ZTY4DE5HE02E0GXAD9Y>;
+        martialis:atEvent        <https://martial.is/entity/01M8W6J445P45QVW26R8T587CH>;
         martialis:conferredBy    <https://martial.is/entity/01M8V43DYW8973W2WC7X5XXR4T>;
         martialis:dateConferred  "1994-03-11";
         martialis:earliestYear   1994;
@@ -226007,6 +226782,16 @@ dcterms:RightsStatement
         martialis:instructor          <https://martial.is/entity/01M8FAVMHMS1FK6YPQ6488GS0C>;
         martialis:instructorCapacity  <https://w3id.org/martialis/vocab/instructor-capacity/head_instructor>;
         martialis:instructorPeriod    <https://martial.is/entity/01M8FAVMHMNKJ6284A3DNMR2PE/instructorPeriod> .
+
+<https://martial.is/entity/01M8W6J445PKXR9Z0YPKZ7CXVM>
+        rdf:type                     martialis:Participation;
+        prov:wasDerivedFrom          <https://martial.is/entity/01M8W6J4456MJVV51QKYS5Z7G9>;
+        prov:wasDerivedFrom          <https://martial.is/entity/01M6C13E8N9XJPMGPK31D6W0CX>;
+        martialis:hasConfidence      <https://martial.is/entity/01M8W6J445PKXR9Z0YPKZ7CXVM/hasConfidence>;
+        martialis:hasEvidence        <https://martial.is/entity/01M8W6J445PKXR9Z0YPKZ7CXVM/hasEvidence/0>;
+        martialis:hasEvidence        <https://martial.is/entity/01M8W6J445PKXR9Z0YPKZ7CXVM/hasEvidence/1>;
+        martialis:participant        <https://martial.is/entity/01M8PM9NP8S77H2P947GSG7KS8>;
+        martialis:participationRole  <https://w3id.org/martialis/vocab/event-role/competitor> .
 
 <https://martial.is/entity/01KZEK8ETSJ1SXJ870Q9JPT9N7/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -229952,7 +230737,7 @@ dcterms:RightsStatement
 
 <https://martial.is/data.ttl#dataset/class/Event>
         void:class     martialis:Event;
-        void:entities  32 .
+        void:entities  36 .
 
 <https://martial.is/entity/01M6BQSYG62DDVKJEK49E83Y2K/birthEvent/hasEvidence/0>
         rdf:type                      martialis:SourceAssertionRelation;
@@ -237784,6 +238569,16 @@ dcterms:identifier  rdf:type  owl:AnnotationProperty .
         martialis:rankSystem     <https://martial.is/entity/01M11K25NF0E7HG8HWVWM2P3FG>;
         martialis:rankType       <https://w3id.org/martialis/vocab/rank-type/dan> .
 
+<https://martial.is/entity/01M8W6J445EY1D2CCNKYMSH2K3/hasEvidence/0>
+        rdf:type                      martialis:SourceAssertionRelation;
+        martialis:basedOnSource       <https://martial.is/entity/01M6C13E8N9XJPMGPK31D6W0CX>;
+        martialis:evidenceType        <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType     infotype:secondary;
+        martialis:quotation           "UFC 5 4/7/95 Independence Arena (Charlotte, North Carolina) Main Event: Dan Severn defeated Dave Beneteau (key lock, won UFC 5 Tournament)";
+        martialis:sourceLocation      "526";
+        martialis:sourceLocatorLabel  "page";
+        martialis:supports            true .
+
 <https://martial.is/entity/01KZXH2NSQMBZTRPPYAKKCFR84/birthEvent>
         rdf:type                martialis:BirthEvent;
         prov:wasDerivedFrom     <https://martial.is/entity/01KZXKNZTBWZZNH06HZMSX1C90>;
@@ -238707,6 +239502,16 @@ dcterms:identifier  rdf:type  owl:AnnotationProperty .
         schema:startDate        "1800";
         martialis:earliestYear  1800;
         martialis:latestYear    1800 .
+
+<https://martial.is/entity/01M8W6J44568J0SAZ6MWN7K8GR/hasEvidence/0>
+        rdf:type                      martialis:SourceAssertionRelation;
+        martialis:basedOnSource       <https://martial.is/entity/01M6C13E8N9XJPMGPK31D6W0CX>;
+        martialis:evidenceType        <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType     infotype:secondary;
+        martialis:quotation           "UFC 2 3/11/94 Mammoth Gardens (Denver, Colorado) Main Event: Royce Gracie defeated Patrick Smith (submission to strikes, won UFC 2 Tournament)";
+        martialis:sourceLocation      "525";
+        martialis:sourceLocatorLabel  "page";
+        martialis:supports            true .
 
 <https://martial.is/entity/01M4R9845WF0MJXJS1KDBE8P5K/hasConfidence>
         rdf:type                       martialis:Confidence;
