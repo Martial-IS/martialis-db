@@ -61,14 +61,15 @@ important to briefly describe:
   (student, uchi-deshi, coach, private lessons, seminar, examination, etc).
 - **Transmission from documents.** This models learning from study of a text or recording with no
   living teacher behind it (a densho, a manual, a DVD).
-- **Rank is separate from teaching.** Learning from someone is different from receiving rank from
-  someone: ranks, honors and titles are separate claims, tied to the style, the ranking system and
-  the body (and/or person) that conferred them, which are often not the same as the ones that acted
-  as teachers.
-- **Styles and how they relate.** A style can be a variant of another, derived from it, split from
-  it, influenced by it, or a sibling of it, or a composite system relates to each of its component
-  arts on its own terms: just like we model knowledge transmission between individuals, we also
-  model how martial arts disciplines relate to each other.
+- **Rank is independent of teaching.** Learning from someone is not the same as from receiving rank,
+  and because of that ranks, honors and titles are considered separate claims. They are specific,
+  tied to the style, the ranking system and the body (and/or person, as applicable) that conferred
+  them, which are often _not the same_ as the ones that imparted martial knowledge.
+- **How different martial styles relate to each other.** A style can be a variant of another, can be
+  derived from it, split from it, influenced by it, or even a composite system that relates to each
+  of its component arts in a specific way (composite _koryu_ systems, for example); just like we
+  model knowledge transmission between individuals, we adopted a similar model to describe how
+  martial arts relate to each other.
 - **Organizations and places.** Federations and governing bodies with their own "genealogy" (splits,
   mergers, renamings...), affiliations, officers and members, plus training establishments with
   their sites over time, and who taught and learned there.
@@ -103,17 +104,23 @@ information in it, and how that information bears on a claim.
 We have integrated these into the model, in an adjusted form, including:
 
 - **Sources are mandatory, not optional.** Every claim cites at least one source, and each citation
-  records whether its informant knew the fact first-hand, whether it states the claim or only
-  implies it, and whether it supports or contradicts it. This is fundamental to be able to trace
-  claims.
+  records the weight of it to the assertion being made, if it's first-hand,and whether it supports
+  or contradicts it (which is different from omission ). This is fundamental to be able to trace
+  claims, in the sense of providing the necessary and sufficient information to know how a specific
+  piece of data got to the database. The assessment made by the agent uses this, but with this
+  information everyone is able to determine the veracity of the assertion in their own way.
 - **Quotations are verbatim** and follow standard transcription practice: the source's words, order,
   case and punctuation, with every editorial intervention in square brackets, so a reader can always
   tell the source from the editor.
-- **Lineage tradition is not independent corroboration.** Every account from inside one lineage
-  shares one origin: a school or federation history, a founding story, a genealogy chart or a
-  densho. A claim resting only on such sources is not `confirmed` - and this can be either obvious
-  (for distant lineages and more exotic claims), or seem like an excessive take (for recent
-  publications that come from official organizations).
+- **Lineage tradition is taken into account.** Every account from inside one lineage shares one
+  origin: a school or federation history, a founding story, a genealogy chart or a densho. This is
+  often not only the best sourced claim: often, it is the _only_ source of information. While this
+  is extremely useful, it is also useful to make this clearer: a claim resting only on such sources
+  can be analysed with additional care. This is particularly useful in some more obvious cases of
+  "invented tradition" (for distant lineages and more exotic claims, although it should be noted
+  that such _invented traditions_ - in the Hobsbawm sense - are in themselves extremely important),
+  or seem like an excessive take (for recent publications that come from official organizations,
+  where this "lineage tradition" is _the_ best source).
 - **The assessment is the curator's judgement**, recorded with a rationale on an ordered scale from
   `refuted` to `confirmed`. There are rules, but the curator has some leeway in how to apply them.
 - **Contestedness is not a level.** A contested claim carries its counter-evidence in the open (and
@@ -152,8 +159,8 @@ That creation is not without its peculiarities, and while we tried to keep thing
 possible (namely by making use of existing software whenever possible instead of creating something
 new), the pipeline includes tools and processes to make things work as expected. `make tools`
 downloads the pinned tools once (jq, jv, yq, Apache Jena, ROBOT, lychee), a Java runtime is assumed.
-`make validate` is a blocking CI gate, and the quality report is separate (`make quality`). See
-[docs/PIPELINE.md](docs/PIPELINE.md) for more information on this.
+`make validate` is the blocking CI gate, with the quality report (`make quality`) being separate.
+See [docs/PIPELINE.md](docs/PIPELINE.md) for more information on this.
 
 ## W3C, Semantic Web, Vocabularies.
 
