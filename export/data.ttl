@@ -928,6 +928,13 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         martialis:quotation        "O professor Petrucio seguiu a linha do professor Rudolf Hermanny";
         martialis:supports         true .
 
+<https://martial.is/entity/01M8W06XY0RT2P09YSPBX3TJ0F/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:confirmed;
+        martialis:confidenceRationale  "UFC.com, the conferring body's own list." .
+
 <https://martial.is/entity/01M5JGQAC7XV79MRCH8733JRZ4/hasEvidence/0>
         rdf:type                      martialis:SourceAssertionRelation;
         martialis:basedOnSource       <https://martial.is/entity/01M5G930MN1VM84DEZNGEZP48E>;
@@ -1545,6 +1552,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         schema:sameAs                  <http://www.wikidata.org/entity/Q704832>;
         martialis:birthEvent           <https://martial.is/entity/01M6C18DS7A4JT7XM8JM2ZVVDC/birthEvent>;
         martialis:hasEvidence          <https://martial.is/entity/01M6C18DS7A4JT7XM8JM2ZVVDC/hasEvidence/0>;
+        martialis:hasHonorAssertion    <https://martial.is/entity/01M8W06XY0BJC4FVKYTGB9Q0EQ>;
         martialis:hasTeacherAssertion  <https://martial.is/entity/01M6C18DS72M4CA76GV9RVAT0M>;
         martialis:primaryImage         <https://martial.is/entity/01M6C18DS7A4JT7XM8JM2ZVVDC/image>;
         martialis:wasTaughtBy          <https://martial.is/entity/01M6C18DS7AZS2TNQYDBRBPXKC> .
@@ -2762,6 +2770,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         schema:sameAs                  <http://www.wikidata.org/entity/Q508652>;
         martialis:birthEvent           <https://martial.is/entity/01M6C1ZABVJ5MJ1G4HTGYAVCJ9/birthEvent>;
         martialis:hasEvidence          <https://martial.is/entity/01M6C1ZABVJ5MJ1G4HTGYAVCJ9/hasEvidence/0>;
+        martialis:hasHonorAssertion    <https://martial.is/entity/01M8W06XY015G06DFGC7TG5MP2>;
         martialis:hasTeacherAssertion  <https://martial.is/entity/01M6C1ZABVPD84XFY3WRSK9V75>;
         martialis:primaryImage         <https://martial.is/entity/01M6C1ZABVJ5MJ1G4HTGYAVCJ9/image>;
         martialis:trainedAt            <https://martial.is/entity/01M6C1ZABVAVTS3JGBS3HB64NB>;
@@ -4092,6 +4101,13 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         martialis:peerReview            <https://w3id.org/martialis/vocab/peer-review/not_peer_reviewed>;
         martialis:sourceClassification  srcclass:authored;
         martialis:sourceType            "webpage" .
+
+<https://martial.is/entity/01M8W06XY015G06DFGC7TG5MP2/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:confirmed;
+        martialis:confidenceRationale  "UFC.com, the conferring body's own list." .
 
 <https://martial.is/entity/01M3YH7N5GNH8H4SGKD949ZQFP/hasConfidence>
         rdf:type                       martialis:Confidence;
@@ -7383,6 +7399,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         schema:sameAs                  <http://www.wikidata.org/entity/Q2414305>;
         martialis:birthEvent           <https://martial.is/entity/01M8SC6JRFDJA9JK1GFE9S55DW/birthEvent>;
         martialis:hasEvidence          <https://martial.is/entity/01M8SC6JRFDJA9JK1GFE9S55DW/hasEvidence/0>;
+        martialis:hasHonorAssertion    <https://martial.is/entity/01M8W1D3X5W47R87YXDR88YT4J>;
         martialis:hasTeacherAssertion  <https://martial.is/entity/01M8SC6JRFWQPZ0QG3F01J6T4B>;
         martialis:hasTeacherAssertion  <https://martial.is/entity/01M8SC6JRF4A7ACYBHBYG9C89K>;
         martialis:primaryImage         <https://martial.is/entity/01M8SC6JRFDJA9JK1GFE9S55DW/image>;
@@ -7840,6 +7857,14 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         rdf:type     martialis:Publisher;
         schema:name  "Graciemag" .
 
+<https://martial.is/entity/01M8W06XY008JYQRT4370A1MPA/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8V56RNHHYCAADR28V1G8043>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:primary;
+        martialis:quotation        "Matt Serra (inducted 2018)";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M3YH7N5GY50AZNYZP4XRX3FR/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01KZ1Y9KD1XBW3W20VGE945NZK>;
@@ -8059,6 +8084,11 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         prov:wasDerivedFrom          <https://martial.is/entity/01KZXXSB7NXHBH79ZMKH7Z1BT0>;
         martialis:hasEvidence        <https://martial.is/entity/01M3YH7N5F5D819AZMGREPNJ1Z/hasInteraction/0/hasEvidence/0>;
         martialis:interactionPeriod  <https://martial.is/entity/01M3YH7N5F5D819AZMGREPNJ1Z/hasInteraction/0/interactionPeriod> .
+
+<https://martial.is/entity/01M8W1D3X5SRQA24BMPK15V02Y/publisher>
+        rdf:type                martialis:Publisher;
+        schema:name             "UFC";
+        martialis:publisherOrg  <https://martial.is/entity/01M8V43DYW8973W2WC7X5XXR4T> .
 
 <https://martial.is/entity/01M3YH7N5G469HBDV9SQDYQ00B>
         rdf:type                 martialis:HonorAssertion;
@@ -10367,8 +10397,8 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         void:classPartition   <https://martial.is/data.ttl#dataset/class/Organization>;
         void:classPartition   <https://martial.is/data.ttl#dataset/class/Event>;
         void:dataDump         <https://martial.is/data.ttl>;
-        void:entities         3285;
-        void:triples          182013;
+        void:entities         3299;
+        void:triples          182970;
         void:uriSpace         "https://martial.is/entity/";
         void:vocabulary       <http://purl.org/ontology/bibo/>;
         void:vocabulary       prov:;
@@ -12224,6 +12254,19 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         martialis:primaryImage      <https://martial.is/entity/01KZC19BDCC7XJMQ37YPC8YGPT/image>;
         martialis:teaches           <https://martial.is/entity/01M040GCQ9PBVZ7808T4QP14FJ> .
 
+<https://martial.is/entity/01M8W06XY008JYQRT4370A1MPA>
+        rdf:type                 martialis:HonorAssertion;
+        prov:hadPrimarySource    <https://martial.is/entity/01M8V56RNHHYCAADR28V1G8043>;
+        prov:wasDerivedFrom      <https://martial.is/entity/01M8V56RNHHYCAADR28V1G8043>;
+        martialis:conferredBy    <https://martial.is/entity/01M8V43DYW8973W2WC7X5XXR4T>;
+        martialis:dateConferred  "2018";
+        martialis:earliestYear   2018;
+        martialis:hasConfidence  <https://martial.is/entity/01M8W06XY008JYQRT4370A1MPA/hasConfidence>;
+        martialis:hasEvidence    <https://martial.is/entity/01M8W06XY008JYQRT4370A1MPA/hasEvidence/0>;
+        martialis:honorType      <https://w3id.org/martialis/vocab/honor-type/title>;
+        martialis:honorValue     "UFC Hall of Fame, Pioneer wing";
+        martialis:latestYear     2018 .
+
 <https://martial.is/entity/01KZDXQH2MJE0W8S1H78XE493G/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01KZC8XAP8YT2SH44FGF4WT5PY>;
@@ -13184,6 +13227,12 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         schema:givenName           "WR";
         martialis:contributorRole  "author" .
 
+<https://martial.is/entity/01M8W1D3X59GJCSCZDXD5WQWWJ/hasContributor/0>
+        rdf:type                   martialis:Contributor;
+        schema:familyName          "Gerbasi";
+        schema:givenName           "Thomas";
+        martialis:contributorRole  "author" .
+
 <https://martial.is/entity/01M842EAEMHWN66SC53YYYMN8Y/hasInteraction/0/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01KZ0Y4CF4JETJV2B5VSVY8YHZ>;
@@ -13261,6 +13310,19 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         martialis:earliestYear  1972;
         martialis:hasEvidence   <https://martial.is/entity/01KYD5XMNM4DH8KAWBC1TE9BDJ/deathEvent/hasEvidence/0>;
         martialis:latestYear    1972 .
+
+<https://martial.is/entity/01M8W06XY0RT2P09YSPBX3TJ0F>
+        rdf:type                 martialis:HonorAssertion;
+        prov:hadPrimarySource    <https://martial.is/entity/01M8V56RNHHYCAADR28V1G8043>;
+        prov:wasDerivedFrom      <https://martial.is/entity/01M8V56RNHHYCAADR28V1G8043>;
+        martialis:conferredBy    <https://martial.is/entity/01M8V43DYW8973W2WC7X5XXR4T>;
+        martialis:dateConferred  "2022";
+        martialis:earliestYear   2022;
+        martialis:hasConfidence  <https://martial.is/entity/01M8W06XY0RT2P09YSPBX3TJ0F/hasConfidence>;
+        martialis:hasEvidence    <https://martial.is/entity/01M8W06XY0RT2P09YSPBX3TJ0F/hasEvidence/0>;
+        martialis:honorType      <https://w3id.org/martialis/vocab/honor-type/title>;
+        martialis:honorValue     "UFC Hall of Fame, Modern wing";
+        martialis:latestYear     2022 .
 
 <https://martial.is/entity/01KZ1TRSW0KZNNX4ZW5EN1NYAX/hasContributor/0>
         rdf:type                   martialis:Contributor;
@@ -18022,6 +18084,18 @@ void:class  rdf:type  owl:ObjectProperty .
         schema:name             "International Judo Federation";
         martialis:publisherOrg  <https://martial.is/entity/01KJJAWN29MA64W22606R3WD83> .
 
+<https://martial.is/entity/01M8W1D3X5BD04S0QH4XKQ9D68>
+        rdf:type                 martialis:HonorAssertion;
+        prov:wasDerivedFrom      <https://martial.is/entity/01M8W1D3X59GJCSCZDXD5WQWWJ>;
+        martialis:conferredBy    <https://martial.is/entity/01M8V43DYW8973W2WC7X5XXR4T>;
+        martialis:dateConferred  "2007-03-03";
+        martialis:earliestYear   2007;
+        martialis:hasConfidence  <https://martial.is/entity/01M8W1D3X5BD04S0QH4XKQ9D68/hasConfidence>;
+        martialis:hasEvidence    <https://martial.is/entity/01M8W1D3X5BD04S0QH4XKQ9D68/hasEvidence/0>;
+        martialis:honorType      <https://w3id.org/martialis/vocab/honor-type/title>;
+        martialis:honorValue     "UFC Heavyweight Champion";
+        martialis:latestYear     2007 .
+
 <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1VA/deathEvent>
         rdf:type                martialis:DeathEvent;
         schema:location         <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1VA/deathEvent/deathPlace>;
@@ -22010,6 +22084,11 @@ void:classPartition  rdf:type  owl:ObjectProperty .
         schema:name                "Wikipedia contributors";
         martialis:contributorRole  "contributor" .
 
+<https://martial.is/entity/01M8W06XY020X0QRTXE1RBQ2NR/publisher>
+        rdf:type                martialis:Publisher;
+        schema:name             "UFC";
+        martialis:publisherOrg  <https://martial.is/entity/01M8V43DYW8973W2WC7X5XXR4T> .
+
 <https://martial.is/entity/01M69YKDH4M49MFSRE08A7T88Y/hasInteraction/0>
         rdf:type                     martialis:TeacherInteraction;
         prov:wasDerivedFrom          <https://martial.is/entity/01M69VJBQCHMMFMBTHKD733P9H>;
@@ -23003,6 +23082,7 @@ void:classPartition  rdf:type  owl:ObjectProperty .
         schema:sameAs                  <http://www.wikidata.org/entity/Q356871>;
         martialis:birthEvent           <https://martial.is/entity/01M8RR11NQ6NMCQ1YPDJ6EF5BS/birthEvent>;
         martialis:hasEvidence          <https://martial.is/entity/01M8RR11NQ6NMCQ1YPDJ6EF5BS/hasEvidence/0>;
+        martialis:hasHonorAssertion    <https://martial.is/entity/01M8W06XY0254MWW32RH4WX3GM>;
         martialis:hasRankAssertion     <https://martial.is/entity/01M8S03H3F5BAYRS0QBW4RK2DS>;
         martialis:hasRankAssertion     <https://martial.is/entity/01M8RR11NQGAPTVP7EB938C82N>;
         martialis:hasTeacherAssertion  <https://martial.is/entity/01M8RR11NQTRYGY7ZGZBK29FV4>;
@@ -24119,6 +24199,16 @@ void:classPartition  rdf:type  owl:ObjectProperty .
         martialis:hasParticipation  <https://martial.is/entity/01M8H54JG9ZX6PFECCBAJVKVCP>;
         martialis:latestYear        1935 .
 
+<https://martial.is/entity/01M8W1D3X5C0Y3DJGA1QKFBFDG/hasEvidence/1>
+        rdf:type                      martialis:SourceAssertionRelation;
+        martialis:basedOnSource       <https://martial.is/entity/01M6C13E8N9XJPMGPK31D6W0CX>;
+        martialis:evidenceType        <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType     infotype:secondary;
+        martialis:quotation           "UFC 15.5: Ultimate Japan 12/21/97 Yokohama Arena (Yokohama, Japan) Main Event: Randy Couture defeated Maurice Smith (decision, won UFC Heavyweight Championship)";
+        martialis:sourceLocation      "528";
+        martialis:sourceLocatorLabel  "page";
+        martialis:supports            true .
+
 <https://martial.is/entity/01M3YH7N5GBA6QA8FG4MARAY6M>
         rdf:type                  martialis:TeacherAssertion;
         martialis:assertedStyle   <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9B>;
@@ -25151,6 +25241,11 @@ void:classPartition  rdf:type  owl:ObjectProperty .
 <https://martial.is/entity/01KZ4T6J7D33M7FZWH62WTVNXB/publisher>
         rdf:type     martialis:Publisher;
         schema:name  "Wikimedia Foundation" .
+
+<https://martial.is/entity/01M8W1D3X59GJCSCZDXD5WQWWJ/publisher>
+        rdf:type                martialis:Publisher;
+        schema:name             "UFC";
+        martialis:publisherOrg  <https://martial.is/entity/01M8V43DYW8973W2WC7X5XXR4T> .
 
 <https://martial.is/entity/01M69Z4SFGAF334QJVJ3KV7C9D/deathEvent/hasEvidence/0>
         rdf:type                      martialis:SourceAssertionRelation;
@@ -27675,6 +27770,13 @@ void:classPartition  rdf:type  owl:ObjectProperty .
         martialis:hasInteraction  <https://martial.is/entity/01M5H6E6RGME497HV9RE5DNWDH/hasInteraction/0>;
         martialis:role            <https://w3id.org/martialis/vocab/teacher-role/student>;
         martialis:teacher         <https://martial.is/entity/01KYQB8J2NN336ZJWGQW3YH95E> .
+
+<https://martial.is/entity/01M8W06XY0R91SX66GX5QNX1KS/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:confirmed;
+        martialis:confidenceRationale  "UFC.com, the conferring body's own Hall of Fame page." .
 
 <https://martial.is/entity/01KZ1Y9KD17BV1V0Y0PFC8S70G/videos/0>
         rdf:type                    martialis:Video;
@@ -30312,6 +30414,14 @@ void:classPartition  rdf:type  owl:ObjectProperty .
         martialis:quotation        "After graduation in March 1928, he began to study martial arts full-time, moving to Shuri and training under Zenryo Shimabukuro (島袋善良) and Ankichi Arakaki.";
         martialis:supports         true .
 
+<https://martial.is/entity/01M8W06XY0254MWW32RH4WX3GM/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8W06XY0PGZNNKKB0BGCA88G>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:primary;
+        martialis:quotation        "Pioneer Wing - July 2023";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M8S72E7YT87FGJV346ZFE62S>
         rdf:type                       martialis:Person;
         schema:alternateName           "The Croatian Sensation"@en;
@@ -30325,6 +30435,7 @@ void:classPartition  rdf:type  owl:ObjectProperty .
         schema:sameAs                  <http://www.wikidata.org/entity/Q2703880>;
         martialis:birthEvent           <https://martial.is/entity/01M8S72E7YT87FGJV346ZFE62S/birthEvent>;
         martialis:hasEvidence          <https://martial.is/entity/01M8S72E7YT87FGJV346ZFE62S/hasEvidence/0>;
+        martialis:hasHonorAssertion    <https://martial.is/entity/01M8W06XY0JN4Q5Q9HZEW96K9G>;
         martialis:hasRankAssertion     <https://martial.is/entity/01M8S72E7YMXMEWWSZNCMSE07K>;
         martialis:hasTeacherAssertion  <https://martial.is/entity/01M8S72E7YY2W91QQSX09PR9WS>;
         martialis:primaryImage         <https://martial.is/entity/01M8S72E7YT87FGJV346ZFE62S/image>;
@@ -31861,6 +31972,13 @@ void:classPartition  rdf:type  owl:ObjectProperty .
         martialis:informationType  infotype:secondary;
         martialis:quotation        "After the restoration, Tesshū served as a trusted aide to Emperor Meiji, and taught his brand of unforgiving kenjutsu to the Imperial Guards.";
         martialis:supports         true .
+
+<https://martial.is/entity/01M8W06XY0JE6HAB06VWPHNC07/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:confirmed;
+        martialis:confidenceRationale  "UFC.com, the conferring body's own list." .
 
 <https://martial.is/entity/01M3YH7N5GZHTMYR0GNCGAVXX7/hasConfidence>
         rdf:type                       martialis:Confidence;
@@ -33430,6 +33548,14 @@ void:classPartition  rdf:type  owl:ObjectProperty .
         martialis:basedOnSource    <https://martial.is/entity/01KZM7FWX5NZ9PJDYNDTZPN1P9>;
         martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
         martialis:informationType  infotype:primary;
+        martialis:supports         true .
+
+<https://martial.is/entity/01M8W1D3X5JZDERGA0X9A6TVYV/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8W1D3X50XK5FJP4KXTVX1XB>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:primary;
+        martialis:quotation        "UFC announced on Saturday that world lightweight champion Conor McGregor has vacated his featherweight title [...] Interim featherweight titleholder Jose Aldo has now been elevated to undisputed champion";
         martialis:supports         true .
 
 <https://martial.is/entity/01M5JPY6FN9W2WZ2HSPCX1M9KS/hasEvidence/1>
@@ -35504,6 +35630,26 @@ void:classPartition  rdf:type  owl:ObjectProperty .
         martialis:quotation        "Judo instruction was provided by Kodokan greats Kotani, Otaki, Takagake, Sato, Shinojima, and Yamaguchi.";
         martialis:supports         true .
 
+<https://martial.is/entity/01M8W1D3X59GJCSCZDXD5WQWWJ>
+        rdf:type                        martialis:Source;
+        schema:archivedAt               <https://web.archive.org/web/20261013213133/https://www.ufc.com/news/randy-couture-magnificent-seven-0>;
+        schema:datePublished            "2010-08-13";
+        schema:description              "UFC.com list of seven of Randy Couture's most memorable wins, each with its date and event, including his heavyweight title wins."@en;
+        schema:inLanguage               "en";
+        schema:keywords                 "ufc";
+        schema:keywords                 "mma";
+        schema:name                     "Randy Couture - The Magnificent Seven";
+        schema:publisher                <https://martial.is/entity/01M8W1D3X59GJCSCZDXD5WQWWJ/publisher>;
+        schema:url                      <https://www.ufc.com/news/randy-couture-magnificent-seven-0>;
+        martialis:accessed              "2026-12-02";
+        martialis:archiveDate           "2026-10-13";
+        martialis:earliestYear          2010;
+        martialis:hasContributor        <https://martial.is/entity/01M8W1D3X59GJCSCZDXD5WQWWJ/hasContributor/0>;
+        martialis:latestYear            2010;
+        martialis:sourceClassification  srcclass:authored;
+        martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/news>;
+        martialis:sourceType            "article" .
+
 <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1SD/image>
         rdf:type                    martialis:Photo;
         schema:contentUrl           <https://upload.wikimedia.org/wikipedia/commons/6/61/Kyuzou_Mifune_%28restoration%29.jpg>;
@@ -35610,6 +35756,18 @@ void:classPartition  rdf:type  owl:ObjectProperty .
         martialis:assessedBy           <https://martial.is/agent/FSM>;
         martialis:confidenceLevel      conflevel:confirmed;
         martialis:confidenceRationale  "Pedro says he trained at Adams's club in Coventry from about age 16 and that Adams taught him juji gatame (Lex Fridman Podcast 236, 2021). Adams confirms Pedro came to his club (Legends of Judo, 2024). Both parties, so confirmed. Start year from Pedro's age: 16 in one source, 17 or 18 in the other." .
+
+<https://martial.is/entity/01M8W1D3X5JZDERGA0X9A6TVYV>
+        rdf:type                 martialis:HonorAssertion;
+        prov:wasDerivedFrom      <https://martial.is/entity/01M8W1D3X50XK5FJP4KXTVX1XB>;
+        martialis:conferredBy    <https://martial.is/entity/01M8V43DYW8973W2WC7X5XXR4T>;
+        martialis:dateConferred  "2016-11-26";
+        martialis:earliestYear   2016;
+        martialis:hasConfidence  <https://martial.is/entity/01M8W1D3X5JZDERGA0X9A6TVYV/hasConfidence>;
+        martialis:hasEvidence    <https://martial.is/entity/01M8W1D3X5JZDERGA0X9A6TVYV/hasEvidence/0>;
+        martialis:honorType      <https://w3id.org/martialis/vocab/honor-type/title>;
+        martialis:honorValue     "UFC Featherweight Champion";
+        martialis:latestYear     2016 .
 
 <https://martial.is/entity/01M5HMYWG7CNDTBQNBPKEZTXPY/birthEvent>
         rdf:type                martialis:BirthEvent;
@@ -36580,6 +36738,11 @@ void:classPartition  rdf:type  owl:ObjectProperty .
 <https://martial.is/entity/01KJJAWN29MA64W22606R3WD8Z/hasSite/0>
         rdf:type         martialis:Site;
         schema:location  <https://martial.is/entity/01KJJAWN29MA64W22606R3WD8Z/hasSite/0/location> .
+
+<https://martial.is/entity/01M8W06XY0JS8T8T6YA35SCPG4/publisher>
+        rdf:type                martialis:Publisher;
+        schema:name             "UFC";
+        martialis:publisherOrg  <https://martial.is/entity/01M8V43DYW8973W2WC7X5XXR4T> .
 
 <https://martial.is/entity/01M3YH7N5G5QDBNF5SBKNPWYS5>
         rdf:type                 martialis:RankAssertion;
@@ -41950,6 +42113,14 @@ dcat:downloadURL  rdf:type  owl:ObjectProperty .
         martialis:quotation        "And he was one of only three students Bruce Lee certified as instructors in his system.";
         martialis:supports         true .
 
+<https://martial.is/entity/01M8W06XY06V4411EM2Y9CQWMS/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8V56RNHHYCAADR28V1G8043>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:primary;
+        martialis:quotation        "Matt Hughes (inducted 2010)";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M5JG4Y2582TF9NNYA85CG3DJ/hasEvidence/1>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01M5JG4Y25PWNDPQYVGE1CQJQC>;
@@ -43276,6 +43447,14 @@ dcat:downloadURL  rdf:type  owl:ObjectProperty .
         martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
         martialis:informationType  infotype:secondary;
         martialis:quotation        "Shimabuku studies Naha te from Chojun Miyagi around 1936 [...] This time he stays with Miyagi for three years.";
+        martialis:supports         true .
+
+<https://martial.is/entity/01M8W06XY04TFE4JTSRXNP8PH7/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8W06XY0MGV94J8X2R8ABFSY>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:primary;
+        martialis:quotation        "Pioneer Wing - July 2024";
         martialis:supports         true .
 
 <https://martial.is/entity/01M3YH7N5GZCBNZ2DGPZW8R7BH>
@@ -47787,6 +47966,18 @@ void:Dataset  rdf:type  owl:Class .
         martialis:quotation        "the first judo and kendo tournament was held May 4-5, 1929.";
         martialis:supports         true .
 
+<https://martial.is/entity/01M8W1D3X5TMZ9ST18JQ1Z37E6>
+        rdf:type                 martialis:HonorAssertion;
+        prov:wasDerivedFrom      <https://martial.is/entity/01M8W1D3X545YJNKHPDYPWZ9R4>;
+        martialis:conferredBy    <https://martial.is/entity/01M8V43DYW8973W2WC7X5XXR4T>;
+        martialis:dateConferred  "2004-10-22";
+        martialis:earliestYear   2004;
+        martialis:hasConfidence  <https://martial.is/entity/01M8W1D3X5TMZ9ST18JQ1Z37E6/hasConfidence>;
+        martialis:hasEvidence    <https://martial.is/entity/01M8W1D3X5TMZ9ST18JQ1Z37E6/hasEvidence/0>;
+        martialis:honorType      <https://w3id.org/martialis/vocab/honor-type/title>;
+        martialis:honorValue     "UFC Welterweight Champion";
+        martialis:latestYear     2004 .
+
 <https://martial.is/entity/01KYMEA0X5B2S975DFVQ4WEQSV/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
         schema:citation            "History of the USJA";
@@ -48897,6 +49088,19 @@ void:Dataset  rdf:type  owl:Class .
         martialis:confidenceLevel      conflevel:probable;
         martialis:confidenceRationale  "Wikipedia explicitly confirms GSP earned his BJJ black belt under Bruno Fernandes" .
 
+<https://martial.is/entity/01M8W06XY06V4411EM2Y9CQWMS>
+        rdf:type                 martialis:HonorAssertion;
+        prov:hadPrimarySource    <https://martial.is/entity/01M8V56RNHHYCAADR28V1G8043>;
+        prov:wasDerivedFrom      <https://martial.is/entity/01M8V56RNHHYCAADR28V1G8043>;
+        martialis:conferredBy    <https://martial.is/entity/01M8V43DYW8973W2WC7X5XXR4T>;
+        martialis:dateConferred  "2010";
+        martialis:earliestYear   2010;
+        martialis:hasConfidence  <https://martial.is/entity/01M8W06XY06V4411EM2Y9CQWMS/hasConfidence>;
+        martialis:hasEvidence    <https://martial.is/entity/01M8W06XY06V4411EM2Y9CQWMS/hasEvidence/0>;
+        martialis:honorType      <https://w3id.org/martialis/vocab/honor-type/title>;
+        martialis:honorValue     "UFC Hall of Fame";
+        martialis:latestYear     2010 .
+
 <https://martial.is/entity/01M3YH7N5GK6KX4CSFVS6GZHN8/hasInteraction/0/hasEvidence/2>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01M00NPBTPEC1QP41G4FSVJWK7>;
@@ -49327,6 +49531,14 @@ void:Dataset  rdf:type  owl:Class .
 <https://martial.is/entity/01M00414V96M7XZTQJZRZM76S0/hasSite/0>
         rdf:type         martialis:Site;
         schema:location  <https://martial.is/entity/01M00414V96M7XZTQJZRZM76S0/hasSite/0/location> .
+
+<https://martial.is/entity/01M8W06XY0R91SX66GX5QNX1KS/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8W06XY0JS8T8T6YA35SCPG4>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:primary;
+        martialis:quotation        "Modern Era Wing - June 2024";
+        martialis:supports         true .
 
 <https://martial.is/entity/01KJJAWN29MA64W22606R3WD7T/deathEvent/deathPlace>
         rdf:type               martialis:GeoRef;
@@ -51922,10 +52134,35 @@ dcat:landingPage  rdf:type  owl:ObjectProperty .
         schema:name                "BJJ Heroes";
         martialis:contributorRole  "author" .
 
+<https://martial.is/entity/01M8W1D3X5SRQA24BMPK15V02Y/hasContributor/0>
+        rdf:type                   martialis:Contributor;
+        schema:familyName          "Gerbasi";
+        schema:givenName           "Thomas";
+        martialis:contributorRole  "author" .
+
 <https://martial.is/entity/01KYPR30B0C068BEA1FY08VTE0/image>
         rdf:type                    martialis:Photo;
         schema:contentUrl           <https://archive.org/download/lance_gatling/lance_gatling.png>;
         martialis:imageAttribution  <https://martial.is/entity/01KYPR30B0C068BEA1FY08VTE0/image/imageAttribution> .
+
+<https://martial.is/entity/01M8W06XY020X0QRTXE1RBQ2NR>
+        rdf:type                        martialis:Source;
+        schema:archivedAt               <https://web.archive.org/web/20260831152453/https://www.ufc.com/hof/vitor-belfort-hall-of-fame>;
+        schema:datePublished            "2025-06-26";
+        schema:description              "UFC.com Hall of Fame page for Vitor Belfort: his wing and month of induction, with a career summary."@en;
+        schema:inLanguage               "en";
+        schema:keywords                 "ufc";
+        schema:keywords                 "mma";
+        schema:name                     "Vitor Belfort Hall of Fame";
+        schema:publisher                <https://martial.is/entity/01M8W06XY020X0QRTXE1RBQ2NR/publisher>;
+        schema:url                      <https://www.ufc.com/hof/vitor-belfort-hall-of-fame>;
+        martialis:accessed              "2026-12-02";
+        martialis:archiveDate           "2026-08-31";
+        martialis:earliestYear          2025;
+        martialis:latestYear            2025;
+        martialis:sourceClassification  srcclass:original;
+        martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/biography>;
+        martialis:sourceType            "webpage" .
 
 <https://martial.is/entity/01M3YH7N5G03Q8CKF51SJ9H3J8/hasInteraction/0/hasEvidence/1>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -53706,6 +53943,26 @@ dcat:landingPage  rdf:type  owl:ObjectProperty .
         schema:familyName          "Caile";
         schema:givenName           "Christopher";
         martialis:contributorRole  "author" .
+
+<https://martial.is/entity/01M8W1D3X5J3Y9NWPPXTGMN0BR>
+        rdf:type                        martialis:Source;
+        schema:archivedAt               <https://web.archive.org/web/20260616012744/https://www.ufc.com/news/ten-count-weidman-ends-silvas-reign-ufc-162-main-event-results>;
+        schema:datePublished            "2013-07-06";
+        schema:description              "UFC.com report of the UFC 162 main event, where Chris Weidman took the middleweight title from Anderson Silva."@en;
+        schema:inLanguage               "en";
+        schema:keywords                 "ufc";
+        schema:keywords                 "mma";
+        schema:name                     "Ten Count: Weidman Ends Silva’s Reign - UFC 162 Main Event Results";
+        schema:publisher                <https://martial.is/entity/01M8W1D3X5J3Y9NWPPXTGMN0BR/publisher>;
+        schema:url                      <https://www.ufc.com/news/ten-count-weidman-ends-silvas-reign-ufc-162-main-event-results>;
+        martialis:accessed              "2026-12-02";
+        martialis:archiveDate           "2026-06-16";
+        martialis:earliestYear          2013;
+        martialis:hasContributor        <https://martial.is/entity/01M8W1D3X5J3Y9NWPPXTGMN0BR/hasContributor/0>;
+        martialis:latestYear            2013;
+        martialis:sourceClassification  srcclass:authored;
+        martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/news>;
+        martialis:sourceType            "article" .
 
 <https://martial.is/entity/01M3YH7N5GJJJ8F9FSMYZQTXGT/hasConfidence>
         rdf:type                       martialis:Confidence;
@@ -56341,6 +56598,7 @@ void:triples  rdf:type  owl:DatatypeProperty .
         schema:sameAs                  <http://www.wikidata.org/entity/Q458749>;
         martialis:birthEvent           <https://martial.is/entity/01M8PCJ05FRV8WPP06NG5STW7V/birthEvent>;
         martialis:hasEvidence          <https://martial.is/entity/01M8PCJ05FRV8WPP06NG5STW7V/hasEvidence/0>;
+        martialis:hasHonorAssertion    <https://martial.is/entity/01M8W06XY04TFE4JTSRXNP8PH7>;
         martialis:hasRankAssertion     <https://martial.is/entity/01M8PCJ05FJ2JV665ANNW0B31Q>;
         martialis:hasTeacherAssertion  <https://martial.is/entity/01M8PCJ05FQX6F18A2QGR0CP9B>;
         martialis:primaryImage         <https://martial.is/entity/01M8PCJ05FRV8WPP06NG5STW7V/image>;
@@ -57755,6 +58013,13 @@ void:entities  rdf:type  owl:DatatypeProperty .
         martialis:primaryImage         <https://martial.is/entity/01M8SHPQBH8XVHE20C88QS26WT/image>;
         martialis:teaches              <https://martial.is/entity/01M8SHPQBH1ZCABJBNAPKBPPZQ>;
         martialis:wasTaughtBy          <https://martial.is/entity/01KZR1M7T51S10DM56FKM4N7P2> .
+
+<https://martial.is/entity/01M8W06XY008JYQRT4370A1MPA/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:confirmed;
+        martialis:confidenceRationale  "UFC.com, the conferring body's own list." .
 
 <https://martial.is/entity/01M07J1EESSEPR2TSJWV1FWBG5/birthEvent/birthPlace>
         rdf:type               martialis:GeoRef;
@@ -60122,10 +60387,10 @@ void:entities  rdf:type  owl:DatatypeProperty .
 
 <https://martial.is/entity/01M3YH7N5GW12CNXVBMZ3W55S4/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
-        martialis:basedOnSource    <https://martial.is/entity/01KYSNKBS1JGV5BBCN1GEXZTHV>;
+        martialis:basedOnSource    <https://martial.is/entity/01M8V56RNHHYCAADR28V1G8043>;
         martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
-        martialis:informationType  infotype:secondary;
-        martialis:quotation        "Il mérite sa place au Temple de la renommée du UFC aux côtés notamment de Matt Hughes (46-9-0) et de Dan «The Beast» Severn (70-13-7).";
+        martialis:informationType  infotype:primary;
+        martialis:quotation        "Georges St-Pierre (inducted 2021)";
         martialis:supports         true .
 
 <https://martial.is/entity/01KYPR7TQ39JG7RR54RKVMKNNG/hasContributor/3>
@@ -60366,6 +60631,25 @@ void:entities  rdf:type  owl:DatatypeProperty .
         martialis:sourceLocation      "164";
         martialis:sourceLocatorLabel  "page";
         martialis:supports            true .
+
+<https://martial.is/entity/01M8W06XY01N9HEM46YPBG15JQ>
+        rdf:type                        martialis:Source;
+        schema:archivedAt               <https://web.archive.org/web/20260625052908/https://www.ufc.com/hof/frankie-edgar-hall-of-fame>;
+        schema:datePublished            "2024-01-17";
+        schema:description              "UFC.com Hall of Fame page for Frankie Edgar: his wing and month of induction, with a career summary."@en;
+        schema:inLanguage               "en";
+        schema:keywords                 "ufc";
+        schema:keywords                 "mma";
+        schema:name                     "Frankie Edgar Hall of Fame";
+        schema:publisher                <https://martial.is/entity/01M8W06XY01N9HEM46YPBG15JQ/publisher>;
+        schema:url                      <https://www.ufc.com/hof/frankie-edgar-hall-of-fame>;
+        martialis:accessed              "2026-12-02";
+        martialis:archiveDate           "2026-06-25";
+        martialis:earliestYear          2024;
+        martialis:latestYear            2024;
+        martialis:sourceClassification  srcclass:original;
+        martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/biography>;
+        martialis:sourceType            "webpage" .
 
 <https://martial.is/entity/01M3YH7N5GWZ5F4B88AEF89YDS/hasInteraction/0/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -61157,6 +61441,11 @@ void:entities  rdf:type  owl:DatatypeProperty .
         martialis:assessedBy           <https://martial.is/agent/FSM>;
         martialis:confidenceLevel      conflevel:probable;
         martialis:confidenceRationale  "Gotch trained at Billy Riley's Snake Pit in Wigan, acknowledged as the center of catch wrestling; well-documented in wrestling history" .
+
+<https://martial.is/entity/01M8W1D3X5J3Y9NWPPXTGMN0BR/publisher>
+        rdf:type                martialis:Publisher;
+        schema:name             "UFC";
+        martialis:publisherOrg  <https://martial.is/entity/01M8V43DYW8973W2WC7X5XXR4T> .
 
 <https://martial.is/entity/01M6C18DS72M4CA76GV9RVAT0M/hasInteraction/0>
         rdf:type               martialis:TeacherInteraction;
@@ -62073,6 +62362,8 @@ void:entities  rdf:type  owl:DatatypeProperty .
         schema:sameAs                  <http://www.wikidata.org/entity/Q565237>;
         martialis:birthEvent           <https://martial.is/entity/01M8RR11NQG1KAX58WP35GTD58/birthEvent>;
         martialis:hasEvidence          <https://martial.is/entity/01M8RR11NQG1KAX58WP35GTD58/hasEvidence/0>;
+        martialis:hasHonorAssertion    <https://martial.is/entity/01M8W06XY0TKEDGZVER1MDRAW9>;
+        martialis:hasHonorAssertion    <https://martial.is/entity/01M8W1D3X5BHKY48JNEDP257NH>;
         martialis:hasRankAssertion     <https://martial.is/entity/01M8S03H3FTJBTJHHQYAK1B6WJ>;
         martialis:hasTeacherAssertion  <https://martial.is/entity/01M8S03H3FXK4B8X1HHGQQT5H7>;
         martialis:primaryImage         <https://martial.is/entity/01M8RR11NQG1KAX58WP35GTD58/image>;
@@ -63492,6 +63783,14 @@ dcat:mediaType  rdf:type  owl:ObjectProperty .
         martialis:sourceLocatorLabel  "page";
         martialis:supports            true .
 
+<https://martial.is/entity/01M8W06XY0JN4Q5Q9HZEW96K9G/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8V56RNHHYCAADR28V1G8043>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:primary;
+        martialis:quotation        "Pat Miletich (inducted 2014)";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M4R9845W6K67P09GDD8MEVPV/instructorPeriod>
         rdf:type             martialis:TimeInterval;
         martialis:endYear    2003;
@@ -64798,6 +65097,26 @@ dcat:mediaType  rdf:type  owl:ObjectProperty .
         martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
         martialis:informationType  infotype:secondary;
         martialis:supports         true .
+
+<https://martial.is/entity/01M8W1D3X545YJNKHPDYPWZ9R4>
+        rdf:type                        martialis:Source;
+        schema:archivedAt               <https://web.archive.org/web/20260814211238/https://www.ufc.com/news/defining-matt-hughes>;
+        schema:datePublished            "2010-11-02";
+        schema:description              "UFC.com review of Matt Hughes's defining fights, each with its date and event, including both of his welterweight title wins."@en;
+        schema:inLanguage               "en";
+        schema:keywords                 "ufc";
+        schema:keywords                 "mma";
+        schema:name                     "Defining Matt Hughes";
+        schema:publisher                <https://martial.is/entity/01M8W1D3X545YJNKHPDYPWZ9R4/publisher>;
+        schema:url                      <https://www.ufc.com/news/defining-matt-hughes>;
+        martialis:accessed              "2026-12-02";
+        martialis:archiveDate           "2026-08-14";
+        martialis:earliestYear          2010;
+        martialis:hasContributor        <https://martial.is/entity/01M8W1D3X545YJNKHPDYPWZ9R4/hasContributor/0>;
+        martialis:latestYear            2010;
+        martialis:sourceClassification  srcclass:authored;
+        martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/news>;
+        martialis:sourceType            "article" .
 
 <https://martial.is/entity/01M5H51WJ0DQMNFRKWA9C02VCZ/hasInteraction/0/hasEvidence/0>
         rdf:type                      martialis:SourceAssertionRelation;
@@ -66350,6 +66669,14 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:quotation        "His shichidan rank was frozen after disputes with Kodokan over becoming a professional wrestler, refusal to return the All Japan Judo Championship Flag";
         martialis:supports         true .
 
+<https://martial.is/entity/01M8W1D3X5C0Y3DJGA1QKFBFDG/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8W1D3X59GJCSCZDXD5WQWWJ>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:primary;
+        martialis:quotation        "he earned the UFC heavyweight title by decisioning Maurice Smith";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M3YH7N5G7VJJAXYWDE67XES9/hasInteraction/0/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
         schema:citation            "Judo.ru article - Dashkevich biography";
@@ -66543,6 +66870,13 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:sourceClassification  srcclass:original;
         martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/interview>;
         martialis:sourceType            "interview" .
+
+<https://martial.is/entity/01M8W06XY0JN4Q5Q9HZEW96K9G/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:confirmed;
+        martialis:confidenceRationale  "UFC.com, the conferring body's own list." .
 
 <https://martial.is/entity/01M5WKDYSR3CXAA5Q3XK06TKGQ/hasEvidence/1>
         rdf:type                      martialis:SourceAssertionRelation;
@@ -69258,6 +69592,14 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/FRA>;
         schema:sameAs          <http://www.wikidata.org/entity/Q142> .
 
+<https://martial.is/entity/01M8W1D3X5W47R87YXDR88YT4J/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8W1D3X5JZ6W06KJM4N1DYP0>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:primary;
+        martialis:quotation        "Holly Holm dethroned Ronda Rousey Saturday night with a stirring second-round knockout in the main event of UFC 193 at Etihad Stadium in Melbourne, Australia. [...] Holm, the new UFC women's bantamweight champion, said.";
+        martialis:supports         true .
+
 <https://martial.is/entity/01KZ6KZZG7HW9MSGTTWR1HBMBJ/videos/0>
         rdf:type                    martialis:Video;
         schema:contentUrl           <https://www.youtube.com/watch?v=HmpmvevZSzU>;
@@ -70280,6 +70622,26 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:hasEvidence        <https://martial.is/entity/01M3YH7N5FJEH36Q5003G1T96D/hasEvidence/2>;
         martialis:participant        <https://martial.is/entity/01KJJAWN29MA64W22606R3WD7H>;
         martialis:participationRole  <https://w3id.org/martialis/vocab/event-role/competitor> .
+
+<https://martial.is/entity/01M8W1D3X5V7SPBJ9R4BMPHFHZ>
+        rdf:type                        martialis:Source;
+        schema:archivedAt               <https://web.archive.org/web/20260618043853/https://www.ufc.com/news/on-this-day-legends-make-their-mark-vegas-randy-couture-chuck-liddell-matt-hughes-frank-trigg>;
+        schema:datePublished            "2020-04-16";
+        schema:description              "UFC.com retrospective on UFC 52 (16 April 2005): Liddell's light heavyweight title win over Couture and Hughes's welterweight title defence against Trigg."@en;
+        schema:inLanguage               "en";
+        schema:keywords                 "ufc";
+        schema:keywords                 "mma";
+        schema:name                     "On This Day: Legends Make Their Mark In Vegas";
+        schema:publisher                <https://martial.is/entity/01M8W1D3X5V7SPBJ9R4BMPHFHZ/publisher>;
+        schema:url                      <https://www.ufc.com/news/on-this-day-legends-make-their-mark-vegas-randy-couture-chuck-liddell-matt-hughes-frank-trigg>;
+        martialis:accessed              "2026-12-02";
+        martialis:archiveDate           "2026-06-18";
+        martialis:earliestYear          2020;
+        martialis:hasContributor        <https://martial.is/entity/01M8W1D3X5V7SPBJ9R4BMPHFHZ/hasContributor/0>;
+        martialis:latestYear            2020;
+        martialis:sourceClassification  srcclass:authored;
+        martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/news>;
+        martialis:sourceType            "article" .
 
 <https://martial.is/entity/01M1PBN7GAB2WFTWHXAB3FR8ZZ/logo/imageAttribution>
         rdf:type                   martialis:Attribution;
@@ -73913,6 +74275,14 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
         martialis:informationType  infotype:secondary;
         martialis:quotation        "他培养了李连杰、甄子丹、吴京等一众功夫明星";
+        martialis:supports         true .
+
+<https://martial.is/entity/01M8W06XY0TNW5ZVQVAC6TP3ZN/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8V56RNHHYCAADR28V1G8043>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:primary;
+        martialis:quotation        "Minotauro Nogueira (inducted 2016)";
         martialis:supports         true .
 
 <https://martial.is/entity/01M6BQSYG6M9MZT8K9QHZ96Q6J>
@@ -79179,6 +79549,7 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         schema:sameAs                  <http://www.wikidata.org/entity/Q447881>;
         martialis:birthEvent           <https://martial.is/entity/01M8PCJ05FVZSG5EKMPM3ZFNXN/birthEvent>;
         martialis:hasEvidence          <https://martial.is/entity/01M8PCJ05FVZSG5EKMPM3ZFNXN/hasEvidence/0>;
+        martialis:hasHonorAssertion    <https://martial.is/entity/01M8W06XY0R91SX66GX5QNX1KS>;
         martialis:hasRankAssertion     <https://martial.is/entity/01M8PCJ05F782SEXD5N2YQGVZB>;
         martialis:hasTeacherAssertion  <https://martial.is/entity/01M8PCJ05F98KYWR74ASPAC4NX>;
         martialis:hasTeacherAssertion  <https://martial.is/entity/01M8PCJ05FZFBM1D1N5W8XA2V1>;
@@ -80635,13 +81006,17 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
 
 <https://martial.is/entity/01M3YH7N5GW12CNXVBMZ3W55S4>
         rdf:type                 martialis:HonorAssertion;
+        prov:hadPrimarySource    <https://martial.is/entity/01M8V56RNHHYCAADR28V1G8043>;
         prov:wasDerivedFrom      <https://martial.is/entity/01KYSNKBS1JGV5BBCN1GEXZTHV>;
-        martialis:dateConferred  "2021-09-24";
+        prov:wasDerivedFrom      <https://martial.is/entity/01M8V56RNHHYCAADR28V1G8043>;
+        martialis:conferredBy    <https://martial.is/entity/01M8V43DYW8973W2WC7X5XXR4T>;
+        martialis:dateConferred  "2021";
         martialis:earliestYear   2021;
         martialis:hasConfidence  <https://martial.is/entity/01M3YH7N5GW12CNXVBMZ3W55S4/hasConfidence>;
         martialis:hasEvidence    <https://martial.is/entity/01M3YH7N5GW12CNXVBMZ3W55S4/hasEvidence/0>;
+        martialis:hasEvidence    <https://martial.is/entity/01M3YH7N5GW12CNXVBMZ3W55S4/hasEvidence/1>;
         martialis:honorType      <https://w3id.org/martialis/vocab/honor-type/title>;
-        martialis:honorValue     "UFC Hall of Fame inductee";
+        martialis:honorValue     "UFC Hall of Fame, Modern wing";
         martialis:latestYear     2021 .
 
 <https://martial.is/entity/01M5JPY6FN6D0J6MGWMNWARJNR/deathEvent>
@@ -81635,6 +82010,11 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/JPN>;
         schema:name            "Kyoto";
         schema:sameAs          <http://www.wikidata.org/entity/Q34600> .
+
+<https://martial.is/entity/01M8W06XY0TC2Y8043THH1ETYQ/hasContributor/0>
+        rdf:type                   martialis:Contributor;
+        schema:name                "UFC Staff Report";
+        martialis:contributorRole  "author" .
 
 <https://martial.is/entity/01M5JGQAC7D74DPNQ9EN4PW2JX/photos/0/imageAttribution>
         rdf:type                   martialis:Attribution;
@@ -84101,6 +84481,14 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:confidenceLevel      conflevel:probable;
         martialis:confidenceRationale  "Daito-ryu was originally called Daito-ryu Jujutsu and is a traditional school of jujutsu" .
 
+<https://martial.is/entity/01M8W06XY0PN9F02CFWBETWGN0/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8V56RNHHYCAADR28V1G8043>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:primary;
+        martialis:quotation        "Daniel Cormier (inducted 2022)";
+        martialis:supports         true .
+
 <https://martial.is/entity/01KZBXWS0N6Z9T5YP2TTQSVJV2>
         rdf:type                       martialis:Person;
         schema:alternateName           "Katsuhiko Shinzato"@en;
@@ -84748,6 +85136,19 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         schema:citation            "Gunnar945, Wikimedia Commons";
         schema:url                 <https://commons.wikimedia.org/wiki/File:Wing_Chun_Master_Chu_Shong_Tin,_Hong_Kong.jpg>;
         martialis:informationType  infotype:secondary .
+
+<https://martial.is/entity/01M8W06XY0R91SX66GX5QNX1KS>
+        rdf:type                 martialis:HonorAssertion;
+        prov:hadPrimarySource    <https://martial.is/entity/01M8W06XY0JS8T8T6YA35SCPG4>;
+        prov:wasDerivedFrom      <https://martial.is/entity/01M8W06XY0JS8T8T6YA35SCPG4>;
+        martialis:conferredBy    <https://martial.is/entity/01M8V43DYW8973W2WC7X5XXR4T>;
+        martialis:dateConferred  "2024";
+        martialis:earliestYear   2024;
+        martialis:hasConfidence  <https://martial.is/entity/01M8W06XY0R91SX66GX5QNX1KS/hasConfidence>;
+        martialis:hasEvidence    <https://martial.is/entity/01M8W06XY0R91SX66GX5QNX1KS/hasEvidence/0>;
+        martialis:honorType      <https://w3id.org/martialis/vocab/honor-type/title>;
+        martialis:honorValue     "UFC Hall of Fame, Modern wing";
+        martialis:latestYear     2024 .
 
 <https://martial.is/entity/01M3YH7N5GX7KG52H7J7CXGK6P/hasConfidence>
         rdf:type                       martialis:Confidence;
@@ -85987,6 +86388,13 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:quotation        "4e dan de kendo, 3e dan de judo, 3e dan d'iaidō, 2e dan d'aïkido";
         martialis:supports         true .
 
+<https://martial.is/entity/01M8W06XY04TFE4JTSRXNP8PH7/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:confirmed;
+        martialis:confidenceRationale  "UFC.com, the conferring body's own Hall of Fame page." .
+
 <https://martial.is/entity/01M8S03H3F1WZV8M882H2E4GZX/hasEvidence/1>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01M8RR11NQ1R4NA41XH50BPYJJ>;
@@ -86104,6 +86512,18 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:informationType  infotype:secondary;
         martialis:quotation        "After that, he also studied with Miyagi.";
         martialis:supports         true .
+
+<https://martial.is/entity/01M8W1D3X5XC0ZTHJAXHBPJ9SQ>
+        rdf:type                 martialis:HonorAssertion;
+        prov:wasDerivedFrom      <https://martial.is/entity/01M8W1D3X545YJNKHPDYPWZ9R4>;
+        martialis:conferredBy    <https://martial.is/entity/01M8V43DYW8973W2WC7X5XXR4T>;
+        martialis:dateConferred  "2001-11-02";
+        martialis:earliestYear   2001;
+        martialis:hasConfidence  <https://martial.is/entity/01M8W1D3X5XC0ZTHJAXHBPJ9SQ/hasConfidence>;
+        martialis:hasEvidence    <https://martial.is/entity/01M8W1D3X5XC0ZTHJAXHBPJ9SQ/hasEvidence/0>;
+        martialis:honorType      <https://w3id.org/martialis/vocab/honor-type/title>;
+        martialis:honorValue     "UFC Welterweight Champion";
+        martialis:latestYear     2001 .
 
 <https://martial.is/entity/01M61REWPVY3QAFB3RYC05Z3VH/hasInteraction/0/hasEvidence/0>
         rdf:type                      martialis:SourceAssertionRelation;
@@ -86288,6 +86708,13 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/JPN>;
         schema:name            "Naha";
         schema:sameAs          <http://www.wikidata.org/entity/Q181966> .
+
+<https://martial.is/entity/01M8W1D3X5BHKY48JNEDP257NH/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:confirmed;
+        martialis:confidenceRationale  "UFC.com, the conferring body's own report." .
 
 <https://martial.is/entity/01M69SBF1KCTXQ27Z06X6C3580/hasEvidence/2>
         rdf:type                      martialis:SourceAssertionRelation;
@@ -86594,6 +87021,14 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:sourceClassification  srcclass:authored;
         martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/promotional>;
         martialis:sourceType            "webpage" .
+
+<https://martial.is/entity/01M8W1D3X5BHKY48JNEDP257NH/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8W1D3X5J3Y9NWPPXTGMN0BR>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:primary;
+        martialis:quotation        "LAS VEGAS, July 6 – For over seven years, Anderson Silva was unbeatable. As he defended his UFC middleweight title for the 11th time Saturday night at the MGM Grand Garden Arena [...] Next scene: a new champion, as Weidman took advantage of his opponent’s hubris, stunning Silva with a second round knockout";
+        martialis:supports         true .
 
 <https://martial.is/entity/01M3YH7N5GNK4XN859N2D097V1>
         rdf:type                 martialis:HonorAssertion;
@@ -87089,6 +87524,11 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:hasInteraction  <https://martial.is/entity/01M3YH7N5GTFV0MPADGZYS2N69/hasInteraction/0>;
         martialis:role            <https://w3id.org/martialis/vocab/teacher-role/seminar>;
         martialis:teacher         <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1VE> .
+
+<https://martial.is/entity/01M8W06XY0PGZNNKKB0BGCA88G/publisher>
+        rdf:type                martialis:Publisher;
+        schema:name             "UFC";
+        martialis:publisherOrg  <https://martial.is/entity/01M8V43DYW8973W2WC7X5XXR4T> .
 
 <https://martial.is/entity/01KZSHP5051T42K9VSVQ3ZXTVJ/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -87996,6 +88436,7 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:hasEvidence          <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1T7/hasEvidence/3>;
         martialis:hasEvidence          <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1T7/hasEvidence/0>;
         martialis:hasEvidence          <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1T7/hasEvidence/1>;
+        martialis:hasHonorAssertion    <https://martial.is/entity/01M8W06XY0A9NVMYYYJA9M9VCD>;
         martialis:hasRankAssertion     <https://martial.is/entity/01M3YH7N5G526E8GKA365A5TGY>;
         martialis:hasTeacherAssertion  <https://martial.is/entity/01M3YH7N5G1Q3MF5BZZYSNY0FW>;
         martialis:primaryImage         <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1T7/image>;
@@ -90609,6 +91050,7 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         schema:sameAs                  <http://www.wikidata.org/entity/Q549014>;
         martialis:birthEvent           <https://martial.is/entity/01M8PT9RM2MB9XJHDD16FXFMJR/birthEvent>;
         martialis:hasEvidence          <https://martial.is/entity/01M8PT9RM2MB9XJHDD16FXFMJR/hasEvidence/0>;
+        martialis:hasHonorAssertion    <https://martial.is/entity/01M8W06XY0TNW5ZVQVAC6TP3ZN>;
         martialis:hasRankAssertion     <https://martial.is/entity/01M8PT9RM26CEX5GWD1A3BFPWG>;
         martialis:hasTeacherAssertion  <https://martial.is/entity/01M8PT9RM2TCKJAHDAZJZVV3VM>;
         martialis:hasTeacherAssertion  <https://martial.is/entity/01M8RNGM4H7XMY06ZK4R9E2WVT>;
@@ -92742,6 +93184,18 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:earliestYear  2005;
         martialis:hasEvidence   <https://martial.is/entity/01M0TT32BHEP6PVQB8YQEXMXFP/deathEvent/hasEvidence/0>;
         martialis:latestYear    2005 .
+
+<https://martial.is/entity/01M8W06XY0TKEDGZVER1MDRAW9>
+        rdf:type                 martialis:HonorAssertion;
+        prov:wasDerivedFrom      <https://martial.is/entity/01M8W06XY0TC2Y8043THH1ETYQ>;
+        martialis:conferredBy    <https://martial.is/entity/01M8V43DYW8973W2WC7X5XXR4T>;
+        martialis:dateConferred  "2026";
+        martialis:earliestYear   2026;
+        martialis:hasConfidence  <https://martial.is/entity/01M8W06XY0TKEDGZVER1MDRAW9/hasConfidence>;
+        martialis:hasEvidence    <https://martial.is/entity/01M8W06XY0TKEDGZVER1MDRAW9/hasEvidence/0>;
+        martialis:honorType      <https://w3id.org/martialis/vocab/honor-type/title>;
+        martialis:honorValue     "UFC Hall of Fame, Modern wing";
+        martialis:latestYear     2026 .
 
 <https://martial.is/entity/01M7QBSXNA676CTPDY8WQ75EAB/publisher>
         rdf:type     martialis:Publisher;
@@ -95773,6 +96227,18 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:earliestYear  1839;
         martialis:hasEvidence   <https://martial.is/entity/01KZC7XZB0V0GYM0GAF9KATY8W/birthEvent/hasEvidence/0>;
         martialis:latestYear    1839 .
+
+<https://martial.is/entity/01M8W1D3X5BHKY48JNEDP257NH>
+        rdf:type                 martialis:HonorAssertion;
+        prov:wasDerivedFrom      <https://martial.is/entity/01M8W1D3X5J3Y9NWPPXTGMN0BR>;
+        martialis:conferredBy    <https://martial.is/entity/01M8V43DYW8973W2WC7X5XXR4T>;
+        martialis:dateConferred  "2013-07-06";
+        martialis:earliestYear   2013;
+        martialis:hasConfidence  <https://martial.is/entity/01M8W1D3X5BHKY48JNEDP257NH/hasConfidence>;
+        martialis:hasEvidence    <https://martial.is/entity/01M8W1D3X5BHKY48JNEDP257NH/hasEvidence/0>;
+        martialis:honorType      <https://w3id.org/martialis/vocab/honor-type/title>;
+        martialis:honorValue     "UFC Middleweight Champion";
+        martialis:latestYear     2013 .
 
 <https://martial.is/entity/01M6BQSYG6ZEWK7G6SHYK5TBME/hasInteraction/0/hasEvidence/0>
         rdf:type                      martialis:SourceAssertionRelation;
@@ -98966,6 +99432,13 @@ void:dataDump  rdf:type  owl:ObjectProperty .
         martialis:confidenceLevel      conflevel:probable;
         martialis:confidenceRationale  "USJJF profile states he already held Godan by the time he moved to Texas in 1995" .
 
+<https://martial.is/entity/01M8W06XY0BJC4FVKYTGB9Q0EQ/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:confirmed;
+        martialis:confidenceRationale  "UFC.com, the conferring body's own list." .
+
 <https://martial.is/entity/01M5JVVMHM2S2WCRYFM2D56Q1H/image/imageAttribution>
         rdf:type                   martialis:Attribution;
         schema:citation            "Wikimedia Commons";
@@ -99683,6 +100156,12 @@ void:dataDump  rdf:type  owl:ObjectProperty .
         martialis:informationType  infotype:secondary;
         martialis:quotation        "Pankration, as practiced in historical antiquity, was an athletic event that combined techniques of both boxing (pygmē/pygmachia – πυγμή/πυγμαχία) and wrestling (palē – πάλη), as well as additional elements, such as the use of strikes with the legs, to create a broad fighting sport similar to today's mixed martial arts competitions.";
         martialis:supports         true .
+
+<https://martial.is/entity/01M8W1D3X545YJNKHPDYPWZ9R4/hasContributor/0>
+        rdf:type                   martialis:Contributor;
+        schema:familyName          "Gerbasi";
+        schema:givenName           "Thomas";
+        martialis:contributorRole  "author" .
 
 <https://martial.is/entity/01M5H542JFNJHTKSG93RZFT29K>
         rdf:type                 martialis:OfficerRole;
@@ -100821,8 +101300,8 @@ void:dataDump  rdf:type  owl:ObjectProperty .
         rdf:type                       martialis:Confidence;
         prov:wasAttributedTo           <https://martial.is/agent/FSM>;
         martialis:assessedBy           <https://martial.is/agent/FSM>;
-        martialis:confidenceLevel      conflevel:probable;
-        martialis:confidenceRationale  "Confirmed by GSP official website and UFC announcements" .
+        martialis:confidenceLevel      conflevel:confirmed;
+        martialis:confidenceRationale  "UFC.com, the conferring body's own list." .
 
 <https://martial.is/entity/01M3YH7N5GNAFETGC830XETH3E/hasInteraction/0/hasEvidence/1>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -102514,6 +102993,19 @@ void:dataDump  rdf:type  owl:ObjectProperty .
         martialis:informationType  infotype:secondary;
         martialis:quotation        "Today Eric teaches aikido at the Miliani Hongwanji on Oahu, and he was graded 6-dan in early 2000.";
         martialis:supports         true .
+
+<https://martial.is/entity/01M8W06XY0A9NVMYYYJA9M9VCD>
+        rdf:type                 martialis:HonorAssertion;
+        prov:hadPrimarySource    <https://martial.is/entity/01M8V56RNHHYCAADR28V1G8043>;
+        prov:wasDerivedFrom      <https://martial.is/entity/01M8V56RNHHYCAADR28V1G8043>;
+        martialis:conferredBy    <https://martial.is/entity/01M8V43DYW8973W2WC7X5XXR4T>;
+        martialis:dateConferred  "2018";
+        martialis:earliestYear   2018;
+        martialis:hasConfidence  <https://martial.is/entity/01M8W06XY0A9NVMYYYJA9M9VCD/hasConfidence>;
+        martialis:hasEvidence    <https://martial.is/entity/01M8W06XY0A9NVMYYYJA9M9VCD/hasEvidence/0>;
+        martialis:honorType      <https://w3id.org/martialis/vocab/honor-type/title>;
+        martialis:honorValue     "UFC Hall of Fame, Modern wing";
+        martialis:latestYear     2018 .
 
 <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1V8>
         rdf:type                       martialis:Person;
@@ -104319,6 +104811,13 @@ void:dataDump  rdf:type  owl:ObjectProperty .
         schema:contentUrl           <https://upload.wikimedia.org/wikipedia/commons/9/91/WongKeiYing.jpg>;
         martialis:imageAttribution  <https://martial.is/entity/01M69Z4SF9WKCY6ZHBQDH507GZ/image/imageAttribution>;
         martialis:mediaRights       <https://w3id.org/martialis/vocab/media-rights/cc-by-sa-4.0> .
+
+<https://martial.is/entity/01M8W06XY0PN9F02CFWBETWGN0/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:confirmed;
+        martialis:confidenceRationale  "UFC.com, the conferring body's own list." .
 
 <https://martial.is/entity/01M0A7YYEFMKPM42VNW79WTSWR/nationality/0>
         rdf:type               martialis:NationalityEntry;
@@ -106993,6 +107492,13 @@ void:dataDump  rdf:type  owl:ObjectProperty .
         schema:givenName           "Kimberley";
         martialis:contributorRole  "author" .
 
+<https://martial.is/entity/01M8W1D3X5W47R87YXDR88YT4J/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:confirmed;
+        martialis:confidenceRationale  "UFC.com, the conferring body's own report." .
+
 <https://martial.is/entity/01M3YH7N5GBYWSM81NBAAC6B6Z>
         rdf:type                  martialis:TeacherAssertion;
         martialis:assertedStyle   <https://martial.is/entity/01KZ6XT5DSFQG9TRGDK9AQFZCW>;
@@ -107756,6 +108262,23 @@ void:dataDump  rdf:type  owl:ObjectProperty .
         martialis:endYear    1966;
         martialis:startYear  1935 .
 
+<https://martial.is/entity/01M8W06XY0PGZNNKKB0BGCA88G>
+        rdf:type                        martialis:Source;
+        schema:datePublished            "2023-09-15";
+        schema:description              "UFC.com Hall of Fame page for Anderson Silva: his wing and month of induction, with a career summary."@en;
+        schema:inLanguage               "en";
+        schema:keywords                 "ufc";
+        schema:keywords                 "mma";
+        schema:name                     "Anderson Silva Hall of Fame";
+        schema:publisher                <https://martial.is/entity/01M8W06XY0PGZNNKKB0BGCA88G/publisher>;
+        schema:url                      <https://www.ufc.com/hof/anderson-silva-hall-of-fame>;
+        martialis:accessed              "2026-12-02";
+        martialis:earliestYear          2023;
+        martialis:latestYear            2023;
+        martialis:sourceClassification  srcclass:original;
+        martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/biography>;
+        martialis:sourceType            "webpage" .
+
 <https://martial.is/entity/01M5H42BBDAJAW53YE06B3W1VE/hasInteraction/0/interactionPeriod>
         rdf:type             martialis:TimeInterval;
         martialis:startYear  1967 .
@@ -108240,6 +108763,13 @@ void:dataDump  rdf:type  owl:ObjectProperty .
         rdf:type             martialis:TimeInterval;
         martialis:startYear  1979 .
 
+<https://martial.is/entity/01M8W1D3X5C0Y3DJGA1QKFBFDG/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:confirmed;
+        martialis:confidenceRationale  "UFC.com, the conferring body's own article; Snowden gives the date." .
+
 <https://martial.is/entity/01M5H4AFG2ZHJ3H82H0DPJQJ1V/image>
         rdf:type                    martialis:Photo;
         schema:contentUrl           <https://upload.wikimedia.org/wikipedia/pt/d/d2/Mestre_Bimba.jpg>;
@@ -108681,6 +109211,13 @@ void:dataDump  rdf:type  owl:ObjectProperty .
         martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
         martialis:informationType  infotype:secondary;
         martialis:supports         true .
+
+<https://martial.is/entity/01M8W06XY0HXCAZYMG5SG8S53E/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:confirmed;
+        martialis:confidenceRationale  "UFC.com, the conferring body's own Hall of Fame page." .
 
 <https://martial.is/entity/01M6ENPY5WE2S5FZ1XNWH6VG1Z>
         rdf:type                        martialis:Source;
@@ -110540,6 +111077,14 @@ void:dataDump  rdf:type  owl:ObjectProperty .
         martialis:basedOnSource    <https://martial.is/entity/01M0QZ9H4V6G2YR7JTVVTMX0BN>;
         martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
         martialis:informationType  infotype:secondary;
+        martialis:supports         true .
+
+<https://martial.is/entity/01M8W0ENFQRX6RGMQGXYRS3DB3/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8W1D3X5V7SPBJ9R4BMPHFHZ>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:primary;
+        martialis:quotation        "here’s how we saw it that night on April 16, 2005. [...] “The Iceman” finally got his light heavyweight world championship after a stirring first round knockout of Randy Couture in the main event of UFC 52.";
         martialis:supports         true .
 
 <https://martial.is/entity/01M3YH7N5G5AN65GESNYRHJJEN/hasConfidence>
@@ -113364,6 +113909,19 @@ dcat:Dataset  rdf:type  owl:Class .
         martialis:hasTeacherAssertion  <https://martial.is/entity/01M6BGZPMBNCDHD59AWDZTGF8E>;
         martialis:wasTaughtBy          <https://martial.is/entity/01M6BGZPMBYBFW5Z5B1CM5RR0D> .
 
+<https://martial.is/entity/01M8W06XY0WRZTE12A20GGNZH2>
+        rdf:type                 martialis:HonorAssertion;
+        prov:hadPrimarySource    <https://martial.is/entity/01M8W06XY01N9HEM46YPBG15JQ>;
+        prov:wasDerivedFrom      <https://martial.is/entity/01M8W06XY01N9HEM46YPBG15JQ>;
+        martialis:conferredBy    <https://martial.is/entity/01M8V43DYW8973W2WC7X5XXR4T>;
+        martialis:dateConferred  "2024";
+        martialis:earliestYear   2024;
+        martialis:hasConfidence  <https://martial.is/entity/01M8W06XY0WRZTE12A20GGNZH2/hasConfidence>;
+        martialis:hasEvidence    <https://martial.is/entity/01M8W06XY0WRZTE12A20GGNZH2/hasEvidence/0>;
+        martialis:honorType      <https://w3id.org/martialis/vocab/honor-type/title>;
+        martialis:honorValue     "UFC Hall of Fame, Modern wing";
+        martialis:latestYear     2024 .
+
 <https://martial.is/entity/01M3YH7N5GXGPTG7J3MCBR9GCK/hasInteraction/0/interactionPeriod>
         rdf:type             martialis:TimeInterval;
         martialis:endYear    1952;
@@ -114189,6 +114747,19 @@ dcat:Dataset  rdf:type  owl:Class .
         martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
         martialis:informationType  infotype:secondary;
         martialis:supports         true .
+
+<https://martial.is/entity/01M8W06XY0HXCAZYMG5SG8S53E>
+        rdf:type                 martialis:HonorAssertion;
+        prov:hadPrimarySource    <https://martial.is/entity/01M8W06XY0WSEX21T8AXPK2YBK>;
+        prov:wasDerivedFrom      <https://martial.is/entity/01M8W06XY0WSEX21T8AXPK2YBK>;
+        martialis:conferredBy    <https://martial.is/entity/01M8V43DYW8973W2WC7X5XXR4T>;
+        martialis:dateConferred  "2023";
+        martialis:earliestYear   2023;
+        martialis:hasConfidence  <https://martial.is/entity/01M8W06XY0HXCAZYMG5SG8S53E/hasConfidence>;
+        martialis:hasEvidence    <https://martial.is/entity/01M8W06XY0HXCAZYMG5SG8S53E/hasEvidence/0>;
+        martialis:honorType      <https://w3id.org/martialis/vocab/honor-type/title>;
+        martialis:honorValue     "UFC Hall of Fame, Modern wing";
+        martialis:latestYear     2023 .
 
 <https://martial.is/entity/01M34WBMSCHPTDQ15JPDMTBF7Y/publisher>
         rdf:type     martialis:Publisher;
@@ -115112,6 +115683,11 @@ dcat:Dataset  rdf:type  owl:Class .
         martialis:informationType  infotype:secondary;
         martialis:quotation        "He was a pioneer of prizefighting in his country, fighting under the tutelage of Larry Foley.";
         martialis:supports         true .
+
+<https://martial.is/entity/01M8W1D3X5JZ6W06KJM4N1DYP0/publisher>
+        rdf:type                martialis:Publisher;
+        schema:name             "UFC";
+        martialis:publisherOrg  <https://martial.is/entity/01M8V43DYW8973W2WC7X5XXR4T> .
 
 <https://martial.is/entity/01KZSHP5051T42K9VSVQ3ZXTVJ>
         rdf:type                    martialis:Person;
@@ -117748,6 +118324,11 @@ dcat:Dataset  rdf:type  owl:Class .
         martialis:honorValue     "Most Influential Martial Artist of the 20th Century";
         martialis:latestYear     2000 .
 
+<https://martial.is/entity/01M8W1D3X5V7SPBJ9R4BMPHFHZ/publisher>
+        rdf:type                martialis:Publisher;
+        schema:name             "UFC";
+        martialis:publisherOrg  <https://martial.is/entity/01M8V43DYW8973W2WC7X5XXR4T> .
+
 <https://martial.is/entity/01M5JPY6FNB90T86PJZ87EVMAA>
         rdf:type                        martialis:Source;
         schema:alternateName            "James Figg";
@@ -117766,6 +118347,13 @@ dcat:Dataset  rdf:type  owl:Class .
         martialis:peerReview            <https://w3id.org/martialis/vocab/peer-review/not_peer_reviewed>;
         martialis:sourceClassification  srcclass:authored;
         martialis:sourceType            "entry-encyclopedia" .
+
+<https://martial.is/entity/01M8W1D3X5H3YGHYTBG2HDSJKH/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:confirmed;
+        martialis:confidenceRationale  "UFC.com, the conferring body's own article." .
 
 <https://martial.is/entity/01KZQ7BS7KGB9FYCTZPS6Z5T05/hasSite/0/location>
         rdf:type               martialis:GeoRef;
@@ -118053,6 +118641,14 @@ dcat:Dataset  rdf:type  owl:Class .
         martialis:assessedBy           <https://martial.is/agent/FSM>;
         martialis:confidenceLevel      conflevel:probable;
         martialis:confidenceRationale  "2nd dan from Kiyoshi Mizuno (6th dan, Spanish Technical Adviser) in 1957; cited in Judo en Familia and olimpiaduerme blog." .
+
+<https://martial.is/entity/01M8W1D3X5Y6Q7B5RXTC89TSV9/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8W1D3X5SRQA24BMPK15V02Y>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:primary;
+        martialis:quotation        "Despite losing his UFC featherweight title in 13 seconds to Conor McGregor last December, Jose Aldo proved Saturday night at T-Mobile that he’s still the fighter who went unbeaten for 10 years before that bout, winning a five-round unanimous decision over former lightweight champion Frankie Edgar to secure the interim 145-pound crown.";
+        martialis:supports         true .
 
 <https://martial.is/entity/01KYSNKBS22MA4Z9RRDDTXWQ7H>
         rdf:type                martialis:Style;
@@ -119130,6 +119726,19 @@ dcat:Dataset  rdf:type  owl:Class .
         martialis:quotation        "天真正伝香取神道流";
         martialis:supports         true .
 
+<https://martial.is/entity/01M8W06XY0PN9F02CFWBETWGN0>
+        rdf:type                 martialis:HonorAssertion;
+        prov:hadPrimarySource    <https://martial.is/entity/01M8V56RNHHYCAADR28V1G8043>;
+        prov:wasDerivedFrom      <https://martial.is/entity/01M8V56RNHHYCAADR28V1G8043>;
+        martialis:conferredBy    <https://martial.is/entity/01M8V43DYW8973W2WC7X5XXR4T>;
+        martialis:dateConferred  "2022";
+        martialis:earliestYear   2022;
+        martialis:hasConfidence  <https://martial.is/entity/01M8W06XY0PN9F02CFWBETWGN0/hasConfidence>;
+        martialis:hasEvidence    <https://martial.is/entity/01M8W06XY0PN9F02CFWBETWGN0/hasEvidence/0>;
+        martialis:honorType      <https://w3id.org/martialis/vocab/honor-type/title>;
+        martialis:honorValue     "UFC Hall of Fame, Modern wing";
+        martialis:latestYear     2022 .
+
 <https://martial.is/entity/01M5JRHX02PYT3XK57VCMKR18X/birthEvent/birthPlace>
         rdf:type               martialis:GeoRef;
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/DEU>;
@@ -119194,6 +119803,14 @@ dcat:Dataset  rdf:type  owl:Class .
         martialis:assessedBy           <https://martial.is/agent/FSM>;
         martialis:confidenceLevel      conflevel:confirmed;
         martialis:confidenceRationale  "Student of Wu Bin, founder of modern Wushu, trained at Beijing Wushu Team from 1971 to 1979" .
+
+<https://martial.is/entity/01M8W06XY0A9NVMYYYJA9M9VCD/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8V56RNHHYCAADR28V1G8043>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:primary;
+        martialis:quotation        "Ronda Rousey (inducted 2018)";
+        martialis:supports         true .
 
 <https://martial.is/entity/01M6BGKGNVAQGH6V1PGBF17KTK>
         rdf:type                  martialis:TraditionOnlyAssertion;
@@ -121158,6 +121775,19 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         martialis:quotation        "Rokudan (6th degree black belt) in Matsumura Seito Hakutsuru Shorin Ryu Karatedo & Kobudo, awarded by Hakutsuru Shorin Ryu founder Hokan Soken, in 1972";
         martialis:supports         true .
 
+<https://martial.is/entity/01M8W06XY0BJC4FVKYTGB9Q0EQ>
+        rdf:type                 martialis:HonorAssertion;
+        prov:hadPrimarySource    <https://martial.is/entity/01M8V56RNHHYCAADR28V1G8043>;
+        prov:wasDerivedFrom      <https://martial.is/entity/01M8V56RNHHYCAADR28V1G8043>;
+        martialis:conferredBy    <https://martial.is/entity/01M8V43DYW8973W2WC7X5XXR4T>;
+        martialis:dateConferred  "2015";
+        martialis:earliestYear   2015;
+        martialis:hasConfidence  <https://martial.is/entity/01M8W06XY0BJC4FVKYTGB9Q0EQ/hasConfidence>;
+        martialis:hasEvidence    <https://martial.is/entity/01M8W06XY0BJC4FVKYTGB9Q0EQ/hasEvidence/0>;
+        martialis:honorType      <https://w3id.org/martialis/vocab/honor-type/title>;
+        martialis:honorValue     "UFC Hall of Fame, Pioneer wing";
+        martialis:latestYear     2015 .
+
 <https://martial.is/entity/01M6BQSYG6KTCT7TBAE887MGQZ/foundedEvent>
         rdf:type                martialis:FoundingEvent;
         prov:wasDerivedFrom     <https://martial.is/entity/01M5G930MN1VM84DEZNGEZP48E>;
@@ -121316,6 +121946,25 @@ dcat:version  rdf:type  owl:DatatypeProperty .
 <https://martial.is/entity/01M8S72E7Y3R1G212WSJZ55T31/publisher>
         rdf:type     martialis:Publisher;
         schema:name  "Sherdog" .
+
+<https://martial.is/entity/01M8W06XY0JS8T8T6YA35SCPG4>
+        rdf:type                        martialis:Source;
+        schema:archivedAt               <https://web.archive.org/web/20250821005103/https://www.ufc.com/hof/shogun-rua-hall-of-fame>;
+        schema:datePublished            "2025-03-11";
+        schema:description              "UFC.com Hall of Fame page for Maurício \"Shogun\" Rua: his wing and month of induction, with a career summary."@en;
+        schema:inLanguage               "en";
+        schema:keywords                 "ufc";
+        schema:keywords                 "mma";
+        schema:name                     "Shogun Rua Hall of Fame";
+        schema:publisher                <https://martial.is/entity/01M8W06XY0JS8T8T6YA35SCPG4/publisher>;
+        schema:url                      <https://www.ufc.com/hof/shogun-rua-hall-of-fame>;
+        martialis:accessed              "2026-12-02";
+        martialis:archiveDate           "2025-08-21";
+        martialis:earliestYear          2025;
+        martialis:latestYear            2025;
+        martialis:sourceClassification  srcclass:original;
+        martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/biography>;
+        martialis:sourceType            "webpage" .
 
 <https://martial.is/entity/01M3YH7N5GZCSF0272RCR5AYRY/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -122607,6 +123256,14 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         schema:contentUrl           <https://archive.org/download/yano_20240827/yano.png>;
         martialis:imageAttribution  <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1S8/image/imageAttribution> .
 
+<https://martial.is/entity/01M3YH7N5GW12CNXVBMZ3W55S4/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01KYSNKBS1JGV5BBCN1GEXZTHV>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Il mérite sa place au Temple de la renommée du UFC aux côtés notamment de Matt Hughes (46-9-0) et de Dan «The Beast» Severn (70-13-7).";
+        martialis:supports         true .
+
 <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1VD/birthEvent/birthPlace>
         rdf:type               martialis:GeoRef;
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/JPN>;
@@ -123154,6 +123811,7 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         schema:sameAs                  <http://www.wikidata.org/entity/Q402779>;
         martialis:birthEvent           <https://martial.is/entity/01M6C1R005GP5CPGRV0ZWRDW97/birthEvent>;
         martialis:hasEvidence          <https://martial.is/entity/01M6C1R005GP5CPGRV0ZWRDW97/hasEvidence/0>;
+        martialis:hasHonorAssertion    <https://martial.is/entity/01M8W06XY0JE6HAB06VWPHNC07>;
         martialis:hasTeacherAssertion  <https://martial.is/entity/01M6C1R005WXKZEDS3SRMJJS30>;
         martialis:primaryImage         <https://martial.is/entity/01M6C1R005GP5CPGRV0ZWRDW97/image>;
         martialis:wasTaughtBy          <https://martial.is/entity/01KZQ5XKW34RHMNCH3AB1ZR596> .
@@ -124173,6 +124831,19 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         schema:contentUrl           <https://archive.org/download/sambo-history/Sambo-history.jpeg>;
         martialis:imageAttribution  <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9H/photos/0/imageAttribution> .
 
+<https://martial.is/entity/01M8W06XY0JN4Q5Q9HZEW96K9G>
+        rdf:type                 martialis:HonorAssertion;
+        prov:hadPrimarySource    <https://martial.is/entity/01M8V56RNHHYCAADR28V1G8043>;
+        prov:wasDerivedFrom      <https://martial.is/entity/01M8V56RNHHYCAADR28V1G8043>;
+        martialis:conferredBy    <https://martial.is/entity/01M8V43DYW8973W2WC7X5XXR4T>;
+        martialis:dateConferred  "2014";
+        martialis:earliestYear   2014;
+        martialis:hasConfidence  <https://martial.is/entity/01M8W06XY0JN4Q5Q9HZEW96K9G/hasConfidence>;
+        martialis:hasEvidence    <https://martial.is/entity/01M8W06XY0JN4Q5Q9HZEW96K9G/hasEvidence/0>;
+        martialis:honorType      <https://w3id.org/martialis/vocab/honor-type/title>;
+        martialis:honorValue     "UFC Hall of Fame";
+        martialis:latestYear     2014 .
+
 <https://martial.is/entity/01M5JSGG50SRMBZRBAF9JM6FMR>
         rdf:type                  martialis:TeacherAssertion;
         martialis:assertedStyle   <https://martial.is/entity/01M5JSGG50SFSZ8CE3WR46RWC6>;
@@ -124354,6 +125025,14 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/BRA>;
         schema:name            "Alagoas";
         schema:sameAs          <http://www.wikidata.org/entity/Q40885> .
+
+<https://martial.is/entity/01M8W06XY0BJC4FVKYTGB9Q0EQ/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8V56RNHHYCAADR28V1G8043>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:primary;
+        martialis:quotation        "Bas Rutten (inducted 2015)";
+        martialis:supports         true .
 
 <https://martial.is/entity/01M3YH7N5GB55GJ7V2JGPRRQXZ/hasConfidence>
         rdf:type                       martialis:Confidence;
@@ -128769,6 +129448,14 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         martialis:quotation        "shortly after Rigan Machado became the first-ever Carlos Gracie Junior black belt.";
         martialis:supports         true .
 
+<https://martial.is/entity/01M8W06XY0EGJ5RJPYDHM4JTWP/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8W06XY020X0QRTXE1RBQ2NR>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:primary;
+        martialis:quotation        "Pioneer Wing - June 2025";
+        martialis:supports         true .
+
 <https://martial.is/entity/01KYEZC87AX510ZSYXWYCWEPCJ/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
         schema:citation            "The Snake Pit (Wigan) (Wikipedia EN)";
@@ -132269,6 +132956,14 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         martialis:quotation        "Lundh omtaler ham som hovedinstruktør i Frankrike; andre kilder gjør ham til engelskmann. Begge deler kan stemme. Han besøkte Norge årlig fra 1954 til 1964 og ble den viktigste enkeltpersonen i den tidlige graderingshistorien vår.";
         martialis:supports         true .
 
+<https://martial.is/entity/01M8W1D3X5TMZ9ST18JQ1Z37E6/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8W1D3X545YJNKHPDYPWZ9R4>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:primary;
+        martialis:quotation        "Georges St-Pierre I – October 22, 2004 – UFC 50 [...] That propelled him into a bout for the vacant crown against unbeaten Canadian young gun Georges St-Pierre. [...] Hughes was champion once again";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M3YH7N5GCAEHVTCSHRY0J6XZ/hasInteraction/0>
         rdf:type                     martialis:TeacherInteraction;
         martialis:hasEvidence        <https://martial.is/entity/01M3YH7N5GCAEHVTCSHRY0J6XZ/hasInteraction/0/hasEvidence/0>;
@@ -134730,6 +135425,12 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         martialis:quotation        "Naitō Takaharu, head kendo instructor of the Butokukai, is credited with further refining the ritual of bowing by determining three different objects of respect: “the shinzen, or emperor,” “the instructor,” and “one’s training partners.”";
         martialis:supports         true .
 
+<https://martial.is/entity/01M8W1D3X5J3Y9NWPPXTGMN0BR/hasContributor/0>
+        rdf:type                   martialis:Contributor;
+        schema:familyName          "Gerbasi";
+        schema:givenName           "Thomas";
+        martialis:contributorRole  "author" .
+
 <https://martial.is/entity/01M69YKDH9B3P3MZBTAB5YPM6F/hasInteraction/0/hasEvidence/0>
         rdf:type                      martialis:SourceAssertionRelation;
         martialis:basedOnSource       <https://martial.is/entity/01M69VJBQCHMMFMBTHKD733P9H>;
@@ -135128,6 +135829,18 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         rdf:type               martialis:TeacherInteraction;
         prov:wasDerivedFrom    <https://martial.is/entity/01M69VJBQCHMMFMBTHKD733P9H>;
         martialis:hasEvidence  <https://martial.is/entity/01M69YCGDN2TQSET7XBPSVQNTF/hasInteraction/0/hasEvidence/0> .
+
+<https://martial.is/entity/01M8W1D3X5Y6Q7B5RXTC89TSV9>
+        rdf:type                 martialis:HonorAssertion;
+        prov:wasDerivedFrom      <https://martial.is/entity/01M8W1D3X5SRQA24BMPK15V02Y>;
+        martialis:conferredBy    <https://martial.is/entity/01M8V43DYW8973W2WC7X5XXR4T>;
+        martialis:dateConferred  "2016-07-09";
+        martialis:earliestYear   2016;
+        martialis:hasConfidence  <https://martial.is/entity/01M8W1D3X5Y6Q7B5RXTC89TSV9/hasConfidence>;
+        martialis:hasEvidence    <https://martial.is/entity/01M8W1D3X5Y6Q7B5RXTC89TSV9/hasEvidence/0>;
+        martialis:honorType      <https://w3id.org/martialis/vocab/honor-type/title>;
+        martialis:honorValue     "UFC Interim Featherweight Champion";
+        martialis:latestYear     2016 .
 
 <https://martial.is/entity/01M61T316B391PK0TAQGHA2NW2/birthEvent>
         rdf:type                martialis:BirthEvent;
@@ -137112,6 +137825,16 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         prov:wasDerivedFrom    <https://martial.is/entity/01M6ENPY5W3X80VTM4RM28S3FH>;
         martialis:hasEvidence  <https://martial.is/entity/01M6ENVCFAYVEMB4PWTPTHRDW6/hasInteraction/0/hasEvidence/0>;
         martialis:hasEvidence  <https://martial.is/entity/01M6ENVCFAYVEMB4PWTPTHRDW6/hasInteraction/0/hasEvidence/1> .
+
+<https://martial.is/entity/01M8W0ENFQRX6RGMQGXYRS3DB3/hasEvidence/1>
+        rdf:type                      martialis:SourceAssertionRelation;
+        martialis:basedOnSource       <https://martial.is/entity/01M6C13E8N9XJPMGPK31D6W0CX>;
+        martialis:evidenceType        <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType     infotype:secondary;
+        martialis:quotation           "Liddell knocked the veteran grappler out in minutes to finally become ufc light heavyweight champion just as the company reached a new high.";
+        martialis:sourceLocation      "256";
+        martialis:sourceLocatorLabel  "page";
+        martialis:supports            true .
 
 <https://martial.is/entity/01M3YH7N5GRQ53Z8VCZYKEWDF4/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -139986,6 +140709,19 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:endYear    1956;
         martialis:startYear  1952 .
 
+<https://martial.is/entity/01M8W06XY0EGJ5RJPYDHM4JTWP>
+        rdf:type                 martialis:HonorAssertion;
+        prov:hadPrimarySource    <https://martial.is/entity/01M8W06XY020X0QRTXE1RBQ2NR>;
+        prov:wasDerivedFrom      <https://martial.is/entity/01M8W06XY020X0QRTXE1RBQ2NR>;
+        martialis:conferredBy    <https://martial.is/entity/01M8V43DYW8973W2WC7X5XXR4T>;
+        martialis:dateConferred  "2025";
+        martialis:earliestYear   2025;
+        martialis:hasConfidence  <https://martial.is/entity/01M8W06XY0EGJ5RJPYDHM4JTWP/hasConfidence>;
+        martialis:hasEvidence    <https://martial.is/entity/01M8W06XY0EGJ5RJPYDHM4JTWP/hasEvidence/0>;
+        martialis:honorType      <https://w3id.org/martialis/vocab/honor-type/title>;
+        martialis:honorValue     "UFC Hall of Fame, Pioneer wing";
+        martialis:latestYear     2025 .
+
 <https://martial.is/entity/01M6C18DS7A4JT7XM8JM2ZVVDC/birthEvent>
         rdf:type                martialis:BirthEvent;
         prov:wasDerivedFrom     <https://martial.is/entity/01M6C13E8N9XJPMGPK31D6W0CX>;
@@ -142226,7 +142962,7 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
 
 <https://martial.is/data.ttl#dataset/class/Source>
         void:class     martialis:Source;
-        void:entities  1713 .
+        void:entities  1727 .
 
 <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1SC/nationality/0>
         rdf:type               martialis:NationalityEntry;
@@ -142459,6 +143195,14 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:confidenceLevel      conflevel:probable;
         martialis:confidenceRationale  "USAdojo gives the rank; Black Belt puts it nine years after his 1954 fifth dan." .
 
+<https://martial.is/entity/01M8W06XY0WRZTE12A20GGNZH2/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8W06XY01N9HEM46YPBG15JQ>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:primary;
+        martialis:quotation        "Modern Era Wing - June 2024";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M3YH7N5GT9V9PB9J5WZA3W1E/hasInteraction/0>
         rdf:type                     martialis:TeacherInteraction;
         prov:wasDerivedFrom          <https://martial.is/entity/01M0T8BCW0F5ZVVP0681TZDVA1>;
@@ -142493,6 +143237,11 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:informationType  infotype:secondary;
         martialis:quotation        "He holds the rank of 8th dan and was certified as shihan (master teacher) by Aikido World Headquarters (Hombu Dojo).";
         martialis:supports         true .
+
+<https://martial.is/entity/01M8W06XY01N9HEM46YPBG15JQ/publisher>
+        rdf:type                martialis:Publisher;
+        schema:name             "UFC";
+        martialis:publisherOrg  <https://martial.is/entity/01M8V43DYW8973W2WC7X5XXR4T> .
 
 <https://martial.is/entity/01KZVDNBGA10DSEWNVPRZV3P79/hasContributor/0>
         rdf:type                   martialis:Contributor;
@@ -144081,6 +144830,13 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:earliestYear  1965;
         martialis:hasEvidence   <https://martial.is/entity/01M0TFB9H0Y2EQSEH7XHKCEA1P/birthEvent/hasEvidence/0>;
         martialis:latestYear    1965 .
+
+<https://martial.is/entity/01M8W1D3X5JZDERGA0X9A6TVYV/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:confirmed;
+        martialis:confidenceRationale  "UFC.com, the conferring body's own announcement." .
 
 <https://martial.is/entity/01M3YH7N5GHPYY5HBPBGPGP9B4/hasInteraction/0/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -147619,6 +148375,18 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:sourceLocation      "Timeline (1993)";
         martialis:sourceLocatorLabel  "section";
         martialis:supports            true .
+
+<https://martial.is/entity/01M8W1D3X5W47R87YXDR88YT4J>
+        rdf:type                 martialis:HonorAssertion;
+        prov:wasDerivedFrom      <https://martial.is/entity/01M8W1D3X5JZ6W06KJM4N1DYP0>;
+        martialis:conferredBy    <https://martial.is/entity/01M8V43DYW8973W2WC7X5XXR4T>;
+        martialis:dateConferred  "2015-11-14";
+        martialis:earliestYear   2015;
+        martialis:hasConfidence  <https://martial.is/entity/01M8W1D3X5W47R87YXDR88YT4J/hasConfidence>;
+        martialis:hasEvidence    <https://martial.is/entity/01M8W1D3X5W47R87YXDR88YT4J/hasEvidence/0>;
+        martialis:honorType      <https://w3id.org/martialis/vocab/honor-type/title>;
+        martialis:honorValue     "UFC Women's Bantamweight Champion";
+        martialis:latestYear     2015 .
 
 <https://martial.is/entity/01M3YH7N5GEDQZFWK9R011TTXQ/hasInteraction/0>
         rdf:type                     martialis:TeacherInteraction;
@@ -159903,6 +160671,21 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:relatedStyle       <https://martial.is/entity/01M5JRHX02FJ6XZ3X069NVX3SE>;
         martialis:styleRelationType  stylerel:variant_of .
 
+<https://martial.is/entity/01M8W0ENFQRX6RGMQGXYRS3DB3>
+        rdf:type                 martialis:HonorAssertion;
+        prov:wasDerivedFrom      <https://martial.is/entity/01M8W1D3X5V7SPBJ9R4BMPHFHZ>;
+        prov:wasDerivedFrom      <https://martial.is/entity/01M6C13E8N9XJPMGPK31D6W0CX>;
+        martialis:conferredBy    <https://martial.is/entity/01M8V43DYW8973W2WC7X5XXR4T>;
+        martialis:dateConferred  "2005-04-16";
+        martialis:earliestYear   2005;
+        martialis:hasConfidence  <https://martial.is/entity/01M8W0ENFQRX6RGMQGXYRS3DB3/hasConfidence>;
+        martialis:hasEvidence    <https://martial.is/entity/01M8W0ENFQRX6RGMQGXYRS3DB3/hasEvidence/0>;
+        martialis:hasEvidence    <https://martial.is/entity/01M8W0ENFQRX6RGMQGXYRS3DB3/hasEvidence/1>;
+        martialis:hasEvidence    <https://martial.is/entity/01M8W0ENFQRX6RGMQGXYRS3DB3/hasEvidence/2>;
+        martialis:honorType      <https://w3id.org/martialis/vocab/honor-type/title>;
+        martialis:honorValue     "UFC Light Heavyweight Champion";
+        martialis:latestYear     2005 .
+
 <https://martial.is/entity/006G01NTX69KM1Y9K5D9DFKTVG/foundedEvent/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/006G01NTX6FM1AF22NQ5YJXGB0>;
@@ -160625,6 +161408,23 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:confidenceLevel      conflevel:possible;
         martialis:confidenceRationale  "Implied only: teacher of a mythical hero." .
 
+<https://martial.is/entity/01M8W06XY0MGV94J8X2R8ABFSY>
+        rdf:type                        martialis:Source;
+        schema:datePublished            "2024-03-01";
+        schema:description              "UFC.com Hall of Fame page for Wanderlei Silva: his wing and month of induction, with a career summary."@en;
+        schema:inLanguage               "en";
+        schema:keywords                 "ufc";
+        schema:keywords                 "mma";
+        schema:name                     "Wanderlei Silva Hall of Fame";
+        schema:publisher                <https://martial.is/entity/01M8W06XY0MGV94J8X2R8ABFSY/publisher>;
+        schema:url                      <https://www.ufc.com/hof/wanderlei-silva-hall-of-fame>;
+        martialis:accessed              "2026-12-02";
+        martialis:earliestYear          2024;
+        martialis:latestYear            2024;
+        martialis:sourceClassification  srcclass:original;
+        martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/biography>;
+        martialis:sourceType            "webpage" .
+
 <https://martial.is/entity/01M5JVVMHMBZXJ6S76XTFS5RRP/hasConfidence>
         rdf:type                       martialis:Confidence;
         prov:wasAttributedTo           <https://martial.is/agent/FSM>;
@@ -160695,6 +161495,13 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:assessedBy           <https://martial.is/agent/FSM>;
         martialis:confidenceLevel      conflevel:confirmed;
         martialis:confidenceRationale  "Van Damme has consistently named Goetz as his original and principal instructor in multiple interviews across three decades" .
+
+<https://martial.is/entity/01M8W1D3X5TMZ9ST18JQ1Z37E6/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:confirmed;
+        martialis:confidenceRationale  "UFC.com, the conferring body's own article." .
 
 <https://martial.is/entity/01M6C5JZZGMCP4Z6AAK4PRS17B/hasInteraction/0>
         rdf:type                     martialis:TeacherInteraction;
@@ -163117,6 +163924,14 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         rdf:type     martialis:Publisher;
         schema:name  "Motobu-ryu (motobu-ryu.org)" .
 
+<https://martial.is/entity/01M8W06XY0HXCAZYMG5SG8S53E/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8W06XY0WSEX21T8AXPK2YBK>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:primary;
+        martialis:quotation        "Modern Wing - July 2023";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M6A2JTHV4ENW9PDEMG8XWRM2/hasSite/0/location>
         rdf:type               martialis:GeoRef;
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/BRA>;
@@ -163797,6 +164612,13 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:assessedBy           <https://martial.is/agent/FSM>;
         martialis:confidenceLevel      conflevel:probable;
         martialis:confidenceRationale  "Single source." .
+
+<https://martial.is/entity/01M8W06XY0TNW5ZVQVAC6TP3ZN/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:confirmed;
+        martialis:confidenceRationale  "UFC.com, the conferring body's own list." .
 
 <https://martial.is/entity/01M3YH7N5GW6RY8N9387SGG2K8/hasInteraction/0/interactionPeriod>
         rdf:type             martialis:TimeInterval;
@@ -166172,6 +166994,13 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:interactionPeriod  <https://martial.is/entity/01M3YH7N5GD2870M50KSK8V8HJ/hasInteraction/0/interactionPeriod>;
         martialis:interactionPlace   <https://martial.is/entity/01KY52HE49EXT0704VAEYG0W59> .
 
+<https://martial.is/entity/01M8W06XY0254MWW32RH4WX3GM/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:confirmed;
+        martialis:confidenceRationale  "UFC.com, the conferring body's own Hall of Fame page." .
+
 <https://martial.is/entity/01M3YH7N5GGZNK3CCX4ZAGBBMG/hasInteraction/0/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01M2WGNYAW6K10EEMQDG8VYGVG>;
@@ -166775,6 +167604,12 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:sourceLocatorLabel  "page";
         martialis:supports            true .
 
+<https://martial.is/entity/01M8W1D3X5V7SPBJ9R4BMPHFHZ/hasContributor/0>
+        rdf:type                   martialis:Contributor;
+        schema:familyName          "Gerbasi";
+        schema:givenName           "Thomas";
+        martialis:contributorRole  "author" .
+
 <https://martial.is/entity/01M5H4AFG2HW78GX30TX4CCST3/hasEvidence/0>
         rdf:type                      martialis:SourceAssertionRelation;
         martialis:basedOnSource       <https://martial.is/entity/01M5G930MN1VM84DEZNGEZP48E>;
@@ -166839,6 +167674,26 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
 <https://martial.is/entity/01M6EF6KKAXFSNSC622CTJPFEY/publisher>
         rdf:type     martialis:Publisher;
         schema:name  "kenshi 24/7" .
+
+<https://martial.is/entity/01M8W1D3X5SRQA24BMPK15V02Y>
+        rdf:type                        martialis:Source;
+        schema:archivedAt               <https://web.archive.org/web/20260616140636/https://www.ufc.com/news/aldo-tops-edgar-claim-interim-title>;
+        schema:datePublished            "2016-07-09";
+        schema:description              "UFC.com report of the UFC 200 bout in which José Aldo beat Frankie Edgar for the interim featherweight title."@en;
+        schema:inLanguage               "en";
+        schema:keywords                 "ufc";
+        schema:keywords                 "mma";
+        schema:name                     "Aldo tops Edgar to claim interim title";
+        schema:publisher                <https://martial.is/entity/01M8W1D3X5SRQA24BMPK15V02Y/publisher>;
+        schema:url                      <https://www.ufc.com/news/aldo-tops-edgar-claim-interim-title>;
+        martialis:accessed              "2026-12-02";
+        martialis:archiveDate           "2026-06-16";
+        martialis:earliestYear          2016;
+        martialis:hasContributor        <https://martial.is/entity/01M8W1D3X5SRQA24BMPK15V02Y/hasContributor/0>;
+        martialis:latestYear            2016;
+        martialis:sourceClassification  srcclass:authored;
+        martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/news>;
+        martialis:sourceType            "article" .
 
 <https://martial.is/entity/01M8EYTMF3J9W8V3KVEHNZH4HV>
         rdf:type                       martialis:Person;
@@ -168201,6 +169056,14 @@ dcat:Distribution  rdf:type  owl:Class .
         rdf:type             martialis:TimeInterval;
         martialis:startYear  1968 .
 
+<https://martial.is/entity/01M8W06XY015G06DFGC7TG5MP2/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8V56RNHHYCAADR28V1G8043>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:primary;
+        martialis:quotation        "Rashad Evans (inducted 2019)";
+        martialis:supports         true .
+
 <https://martial.is/entity/01KZ6XT5DS9BPQ109R3EJ8MKVG/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01KZ6XT5DSE2WFVPWC8ET939CN>;
@@ -169129,7 +169992,10 @@ dcat:Distribution  rdf:type  owl:Class .
         schema:sameAs                  <http://www.wikidata.org/entity/Q352733>;
         martialis:birthEvent           <https://martial.is/entity/01M8PM9NP8GPPAGFC52R5BNKHC/birthEvent>;
         martialis:hasEvidence          <https://martial.is/entity/01M8PM9NP8GPPAGFC52R5BNKHC/hasEvidence/0>;
+        martialis:hasHonorAssertion    <https://martial.is/entity/01M8W1D3X5BD04S0QH4XKQ9D68>;
         martialis:hasHonorAssertion    <https://martial.is/entity/01M8V56RNHDF58AWR4CSHB7ZDW>;
+        martialis:hasHonorAssertion    <https://martial.is/entity/01M8W1D3X5C0Y3DJGA1QKFBFDG>;
+        martialis:hasHonorAssertion    <https://martial.is/entity/01M8W1D3X5H3YGHYTBG2HDSJKH>;
         martialis:hasTeacherAssertion  <https://martial.is/entity/01M8PM9NP88D4PKKBB3RJQT215>;
         martialis:hasTeacherAssertion  <https://martial.is/entity/01M8PM9NP8FDFXG3E026MWXVFR>;
         martialis:primaryImage         <https://martial.is/entity/01M8PM9NP8GPPAGFC52R5BNKHC/image>;
@@ -170283,6 +171149,14 @@ dcat:Distribution  rdf:type  owl:Class .
         rdf:type               martialis:NationalityEntry;
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/BRA>;
         schema:sameAs          <http://www.wikidata.org/entity/Q155> .
+
+<https://martial.is/entity/01M8W1D3X5BD04S0QH4XKQ9D68/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8W1D3X59GJCSCZDXD5WQWWJ>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:primary;
+        martialis:quotation        "Tim Sylvia – March 3, 2007 – UFC 68 [...] as he won his unprecedented third UFC heavyweight title, and fifth title overall.";
+        martialis:supports         true .
 
 <https://martial.is/entity/01M6C1R0059KK0F0S9CJY0FPVH>
         rdf:type                  martialis:TeacherAssertion;
@@ -173190,6 +174064,14 @@ dcat:Distribution  rdf:type  owl:Class .
         rdf:type               martialis:NationalityEntry;
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/CHN>;
         schema:sameAs          <http://www.wikidata.org/entity/Q148> .
+
+<https://martial.is/entity/01M8W1D3X5XC0ZTHJAXHBPJ9SQ/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8W1D3X545YJNKHPDYPWZ9R4>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:primary;
+        martialis:quotation        "Carlos Newton I – November 2, 2001 – UFC 34 [...] Hughes erased the stigma of two early losses to Dennis Hallman by being crowned UFC welterweight champion.";
+        martialis:supports         true .
 
 <https://martial.is/entity/01M5H542JFMSRWHNK5P636E9BM/deathEvent>
         rdf:type                martialis:DeathEvent;
@@ -176785,6 +177667,9 @@ dcat:Distribution  rdf:type  owl:Class .
         schema:sameAs                  <http://www.wikidata.org/entity/Q512119>;
         martialis:birthEvent           <https://martial.is/entity/01M8SA0X7HNPCBVAKBTYERMSD8/birthEvent>;
         martialis:hasEvidence          <https://martial.is/entity/01M8SA0X7HNPCBVAKBTYERMSD8/hasEvidence/0>;
+        martialis:hasHonorAssertion    <https://martial.is/entity/01M8W1D3X5JZDERGA0X9A6TVYV>;
+        martialis:hasHonorAssertion    <https://martial.is/entity/01M8W06XY0HXCAZYMG5SG8S53E>;
+        martialis:hasHonorAssertion    <https://martial.is/entity/01M8W1D3X5Y6Q7B5RXTC89TSV9>;
         martialis:hasRankAssertion     <https://martial.is/entity/01M8SA0X7HVTRPXFRTV737MRFH>;
         martialis:hasTeacherAssertion  <https://martial.is/entity/01M8SA0X7H80656X0M4BSKC0GZ>;
         martialis:hasTeacherAssertion  <https://martial.is/entity/01M8SA0X7H11BSA6QBTNFFQ0YM>;
@@ -177581,6 +178466,14 @@ dcat:Distribution  rdf:type  owl:Class .
         martialis:sourceLocation      "22";
         martialis:sourceLocatorLabel  "page";
         martialis:supports            true .
+
+<https://martial.is/entity/01M8W06XY0TKEDGZVER1MDRAW9/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8W06XY0TC2Y8043THH1ETYQ>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:primary;
+        martialis:quotation        "UFC today announced that former UFC middleweight champion Chris Weidman will be inducted into the UFC Hall of Fame’s ‘Modern Wing’ as a member of the Class of 2026.";
+        martialis:supports         true .
 
 <https://martial.is/entity/01M5HMKR974M77KE0WPHSZ8TJS/hasSite/0/location>
         rdf:type               martialis:GeoRef;
@@ -179029,6 +179922,20 @@ dcat:Distribution  rdf:type  owl:Class .
         martialis:rankStyle      <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9B>;
         martialis:rankSystem     <https://martial.is/entity/01M11K25NF0E7HG8HWVWM2P3FG>;
         martialis:rankType       <https://w3id.org/martialis/vocab/rank-type/dan> .
+
+<https://martial.is/entity/01M8W1D3X5C0Y3DJGA1QKFBFDG>
+        rdf:type                 martialis:HonorAssertion;
+        prov:wasDerivedFrom      <https://martial.is/entity/01M8W1D3X59GJCSCZDXD5WQWWJ>;
+        prov:wasDerivedFrom      <https://martial.is/entity/01M6C13E8N9XJPMGPK31D6W0CX>;
+        martialis:conferredBy    <https://martial.is/entity/01M8V43DYW8973W2WC7X5XXR4T>;
+        martialis:dateConferred  "1997-12-21";
+        martialis:earliestYear   1997;
+        martialis:hasConfidence  <https://martial.is/entity/01M8W1D3X5C0Y3DJGA1QKFBFDG/hasConfidence>;
+        martialis:hasEvidence    <https://martial.is/entity/01M8W1D3X5C0Y3DJGA1QKFBFDG/hasEvidence/1>;
+        martialis:hasEvidence    <https://martial.is/entity/01M8W1D3X5C0Y3DJGA1QKFBFDG/hasEvidence/0>;
+        martialis:honorType      <https://w3id.org/martialis/vocab/honor-type/title>;
+        martialis:honorValue     "UFC Heavyweight Champion";
+        martialis:latestYear     1997 .
 
 <https://martial.is/entity/01M5H6E6RGBDYEGAMK62PHX3H0/hasInteraction/0/interactionPeriod>
         rdf:type             martialis:TimeInterval;
@@ -182744,6 +183651,18 @@ dcterms:RightsStatement
         martialis:role            <https://w3id.org/martialis/vocab/teacher-role/student>;
         martialis:teacher         <https://martial.is/entity/01M1KR4J6ETKEKQJW0WHJCWXNG> .
 
+<https://martial.is/entity/01M8W1D3X5H3YGHYTBG2HDSJKH>
+        rdf:type                 martialis:HonorAssertion;
+        prov:wasDerivedFrom      <https://martial.is/entity/01M8W1D3X59GJCSCZDXD5WQWWJ>;
+        martialis:conferredBy    <https://martial.is/entity/01M8V43DYW8973W2WC7X5XXR4T>;
+        martialis:dateConferred  "2000-11-17";
+        martialis:earliestYear   2000;
+        martialis:hasConfidence  <https://martial.is/entity/01M8W1D3X5H3YGHYTBG2HDSJKH/hasConfidence>;
+        martialis:hasEvidence    <https://martial.is/entity/01M8W1D3X5H3YGHYTBG2HDSJKH/hasEvidence/0>;
+        martialis:honorType      <https://w3id.org/martialis/vocab/honor-type/title>;
+        martialis:honorValue     "UFC Heavyweight Champion";
+        martialis:latestYear     2000 .
+
 <https://martial.is/entity/01M8GYATAX0V5K5GJQCFXYCWT1/hasConfidence>
         rdf:type                       martialis:Confidence;
         prov:wasAttributedTo           <https://martial.is/agent/FSM>;
@@ -185254,6 +186173,7 @@ dcterms:RightsStatement
         schema:sameAs                  <http://www.wikidata.org/entity/Q3526023>;
         martialis:birthEvent           <https://martial.is/entity/01M6EHHZQ6FMAMMMDTDRKPZ4SX/birthEvent>;
         martialis:hasEvidence          <https://martial.is/entity/01M6EHHZQ6FMAMMMDTDRKPZ4SX/hasEvidence/0>;
+        martialis:hasHonorAssertion    <https://martial.is/entity/01M8W06XY0RT2P09YSPBX3TJ0F>;
         martialis:hasTeacherAssertion  <https://martial.is/entity/01M6EHHZQ6J9R3KSB0SXEY9T32>;
         martialis:hasTeacherAssertion  <https://martial.is/entity/01M6EHHZQ6QB4GXP6WVSVKCRYT>;
         martialis:hasTeacherAssertion  <https://martial.is/entity/01M6EHHZQ6VHRMGPBM7NG5AP6V>;
@@ -185336,6 +186256,14 @@ dcterms:RightsStatement
         martialis:sourceLocation      "senseiF.html";
         martialis:sourceLocatorLabel  "title-locator";
         martialis:supports            true .
+
+<https://martial.is/entity/01M8W06XY0RT2P09YSPBX3TJ0F/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8V56RNHHYCAADR28V1G8043>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:primary;
+        martialis:quotation        "Khabib Nurmagomedov (inducted 2022)";
+        martialis:supports         true .
 
 <https://martial.is/entity/01KZSHP507FKSXXQW7X571RCGW/publisher>
         rdf:type     martialis:Publisher;
@@ -187121,6 +188049,19 @@ dcterms:RightsStatement
         martialis:hasEvidence   <https://martial.is/entity/01M6ERSPBWYXEVP0GSKX6NXABT/birthEvent/hasEvidence/1>;
         martialis:latestYear    1990 .
 
+<https://martial.is/entity/01M8W06XY04TFE4JTSRXNP8PH7>
+        rdf:type                 martialis:HonorAssertion;
+        prov:hadPrimarySource    <https://martial.is/entity/01M8W06XY0MGV94J8X2R8ABFSY>;
+        prov:wasDerivedFrom      <https://martial.is/entity/01M8W06XY0MGV94J8X2R8ABFSY>;
+        martialis:conferredBy    <https://martial.is/entity/01M8V43DYW8973W2WC7X5XXR4T>;
+        martialis:dateConferred  "2024";
+        martialis:earliestYear   2024;
+        martialis:hasConfidence  <https://martial.is/entity/01M8W06XY04TFE4JTSRXNP8PH7/hasConfidence>;
+        martialis:hasEvidence    <https://martial.is/entity/01M8W06XY04TFE4JTSRXNP8PH7/hasEvidence/0>;
+        martialis:honorType      <https://w3id.org/martialis/vocab/honor-type/title>;
+        martialis:honorValue     "UFC Hall of Fame, Pioneer wing";
+        martialis:latestYear     2024 .
+
 <https://martial.is/entity/01M3YH7N5G02PEDYFGF5XNS857>
         rdf:type                 martialis:RankAssertion;
         prov:wasDerivedFrom      <https://martial.is/entity/01KZC8XAP860JTX4GZG84AM8QR>;
@@ -187701,6 +188642,26 @@ dcterms:RightsStatement
         martialis:assessedBy           <https://martial.is/agent/FSM>;
         martialis:confidenceLevel      conflevel:probable;
         martialis:confidenceRationale  "Kogure says Tomiki taught both judo and aikido in the Waseda judo club he joined, and the Aikido Journal encyclopedia says he practised both under Tomiki." .
+
+<https://martial.is/entity/01M8W1D3X5JZ6W06KJM4N1DYP0>
+        rdf:type                        martialis:Source;
+        schema:archivedAt               <https://web.archive.org/web/20260617204551/https://www.ufc.com/news/holly-holm-new-champion-world>;
+        schema:datePublished            "2015-11-14";
+        schema:description              "UFC.com report of the UFC 193 main event in Melbourne, where Holly Holm took the women's bantamweight title from Ronda Rousey."@en;
+        schema:inLanguage               "en";
+        schema:keywords                 "ufc";
+        schema:keywords                 "mma";
+        schema:name                     "Holly Holm: new champion of the world";
+        schema:publisher                <https://martial.is/entity/01M8W1D3X5JZ6W06KJM4N1DYP0/publisher>;
+        schema:url                      <https://www.ufc.com/news/holly-holm-new-champion-world>;
+        martialis:accessed              "2026-12-02";
+        martialis:archiveDate           "2026-06-17";
+        martialis:earliestYear          2015;
+        martialis:hasContributor        <https://martial.is/entity/01M8W1D3X5JZ6W06KJM4N1DYP0/hasContributor/0>;
+        martialis:latestYear            2015;
+        martialis:sourceClassification  srcclass:authored;
+        martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/news>;
+        martialis:sourceType            "article" .
 
 <https://martial.is/entity/01M7W1N6CXVVNKGADP5T19HEGN/hasContributor/0>
         rdf:type                     martialis:Contributor;
@@ -190489,6 +191450,7 @@ dcterms:RightsStatement
         schema:sameAs                  <http://www.wikidata.org/entity/Q552182>;
         martialis:birthEvent           <https://martial.is/entity/01M8SHPQBHP1N4EWXGNRS2TJWG/birthEvent>;
         martialis:hasEvidence          <https://martial.is/entity/01M8SHPQBHP1N4EWXGNRS2TJWG/hasEvidence/0>;
+        martialis:hasHonorAssertion    <https://martial.is/entity/01M8W06XY0WRZTE12A20GGNZH2>;
         martialis:hasRankAssertion     <https://martial.is/entity/01M8SHPQBH76VNKB1MFWHGQXXT>;
         martialis:hasRankAssertion     <https://martial.is/entity/01M8SHPQBHNXG6W74P4AYS2BAF>;
         martialis:hasRankAssertion     <https://martial.is/entity/01M8SHPQBHMHVDYE030KVQMJ0G>;
@@ -193026,6 +193988,13 @@ dcterms:RightsStatement
         martialis:sourceLocatorLabel  "page";
         martialis:supports            true .
 
+<https://martial.is/entity/01M8W06XY0EGJ5RJPYDHM4JTWP/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:confirmed;
+        martialis:confidenceRationale  "UFC.com, the conferring body's own Hall of Fame page." .
+
 <https://martial.is/entity/01M3YH7N5GQZ0ES0AX1DV8RXAV/hasInteraction/0/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01M1CK3ZEX3JC5J8B3FS1RPGNS>;
@@ -194650,6 +195619,19 @@ dcterms:RightsStatement
 <https://martial.is/entity/01M35DXD9HFMZYVHDGGF7947AM/publisher>
         rdf:type     martialis:Publisher;
         schema:name  "Tenshin Dojo" .
+
+<https://martial.is/entity/01M8W06XY0TNW5ZVQVAC6TP3ZN>
+        rdf:type                 martialis:HonorAssertion;
+        prov:hadPrimarySource    <https://martial.is/entity/01M8V56RNHHYCAADR28V1G8043>;
+        prov:wasDerivedFrom      <https://martial.is/entity/01M8V56RNHHYCAADR28V1G8043>;
+        martialis:conferredBy    <https://martial.is/entity/01M8V43DYW8973W2WC7X5XXR4T>;
+        martialis:dateConferred  "2016";
+        martialis:earliestYear   2016;
+        martialis:hasConfidence  <https://martial.is/entity/01M8W06XY0TNW5ZVQVAC6TP3ZN/hasConfidence>;
+        martialis:hasEvidence    <https://martial.is/entity/01M8W06XY0TNW5ZVQVAC6TP3ZN/hasEvidence/0>;
+        martialis:honorType      <https://w3id.org/martialis/vocab/honor-type/title>;
+        martialis:honorValue     "UFC Hall of Fame, Pioneer wing";
+        martialis:latestYear     2016 .
 
 <https://martial.is/entity/01M0DCY9PEG8YC4B135Z5JRZ9B/image>
         rdf:type                    martialis:Photo;
@@ -200074,6 +201056,19 @@ dcterms:RightsStatement
         martialis:role            <https://w3id.org/martialis/vocab/teacher-role/student>;
         martialis:teacher         <https://martial.is/entity/01M5H4EE3XKYP8N2XDHWF8D97G> .
 
+<https://martial.is/entity/01M8W06XY0JE6HAB06VWPHNC07>
+        rdf:type                 martialis:HonorAssertion;
+        prov:hadPrimarySource    <https://martial.is/entity/01M8V56RNHHYCAADR28V1G8043>;
+        prov:wasDerivedFrom      <https://martial.is/entity/01M8V56RNHHYCAADR28V1G8043>;
+        martialis:conferredBy    <https://martial.is/entity/01M8V43DYW8973W2WC7X5XXR4T>;
+        martialis:dateConferred  "2015";
+        martialis:earliestYear   2015;
+        martialis:hasConfidence  <https://martial.is/entity/01M8W06XY0JE6HAB06VWPHNC07/hasConfidence>;
+        martialis:hasEvidence    <https://martial.is/entity/01M8W06XY0JE6HAB06VWPHNC07/hasEvidence/0>;
+        martialis:honorType      <https://w3id.org/martialis/vocab/honor-type/title>;
+        martialis:honorValue     "UFC Hall of Fame, Modern wing";
+        martialis:latestYear     2015 .
+
 <https://martial.is/entity/01KZEDDCFCG0PFJGWZ9DNGK637/deathEvent>
         rdf:type                martialis:DeathEvent;
         prov:wasDerivedFrom     <https://martial.is/entity/01KZEK9QGVTAM4Z8TP48QHCQC9>;
@@ -200159,6 +201154,13 @@ dcterms:RightsStatement
         martialis:assessedBy           <https://martial.is/agent/FSM>;
         martialis:confidenceLevel      conflevel:confirmed;
         martialis:confidenceRationale  "CMJJ Gear states Carlos was taught and mentored directly by Rolls Gracie in Copacabana, training with him until Rolls' death in 1982, when Carlos was a blue belt" .
+
+<https://martial.is/entity/01M8W0ENFQRX6RGMQGXYRS3DB3/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:confirmed;
+        martialis:confidenceRationale  "UFC.com, the conferring body's own report; Snowden agrees." .
 
 <https://martial.is/entity/01KXTSQXW6P83R31HCRY2PRTBR>
         rdf:type                        martialis:Source;
@@ -202555,6 +203557,13 @@ dcterms:RightsStatement
         schema:contentUrl           <https://upload.wikimedia.org/wikipedia/commons/5/5c/GregJackson.png>;
         martialis:imageAttribution  <https://martial.is/entity/01M6C1ZABV6FHQ2EXVCNW3NV8P/image/imageAttribution>;
         martialis:mediaRights       <https://w3id.org/martialis/vocab/media-rights/cc-by-sa-4.0> .
+
+<https://martial.is/entity/01M8W06XY0A9NVMYYYJA9M9VCD/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:confirmed;
+        martialis:confidenceRationale  "UFC.com, the conferring body's own list." .
 
 <https://martial.is/entity/01M3YH7N5G23YMKN8ZBTVBRPEH/hasConfidence>
         rdf:type                       martialis:Confidence;
@@ -205433,6 +206442,13 @@ dcterms:RightsStatement
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/POL>;
         schema:sameAs          <http://www.wikidata.org/entity/Q36> .
 
+<https://martial.is/entity/01M8W06XY0TKEDGZVER1MDRAW9/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:confirmed;
+        martialis:confidenceRationale  "UFC.com, the conferring body's own announcement." .
+
 <https://martial.is/entity/01M3YH7N5GH8JYMTHX7S0APJDY>
         rdf:type                  martialis:TeacherAssertion;
         martialis:assertedStyle   <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9B>;
@@ -207267,6 +208283,7 @@ dcterms:RightsStatement
         martialis:birthEvent           <https://martial.is/entity/01KYQB8J2N5752Q7E1JM7PNQPG/birthEvent>;
         martialis:hasEvidence          <https://martial.is/entity/01KYQB8J2N5752Q7E1JM7PNQPG/hasEvidence/0>;
         martialis:hasEvidence          <https://martial.is/entity/01KYQB8J2N5752Q7E1JM7PNQPG/hasEvidence/1>;
+        martialis:hasHonorAssertion    <https://martial.is/entity/01M8W06XY0EGJ5RJPYDHM4JTWP>;
         martialis:hasRankAssertion     <https://martial.is/entity/01M3YH7N5GW5XGEMYZ9X0XKWTZ>;
         martialis:hasTeacherAssertion  <https://martial.is/entity/01M3YH7N5GBEHAAWK46K865CVH>;
         martialis:primaryImage         <https://martial.is/entity/01KYQB8J2N5752Q7E1JM7PNQPG/image>;
@@ -207303,6 +208320,16 @@ dcterms:RightsStatement
         martialis:hasInteraction  <https://martial.is/entity/01M3YH7N5GKJ6J8K6N71KV9PG5/hasInteraction/0>;
         martialis:role            <https://w3id.org/martialis/vocab/teacher-role/student>;
         martialis:teacher         <https://martial.is/entity/01KZW2JNB8NH2ZZDYW1RNPGE52> .
+
+<https://martial.is/entity/01M8W0ENFQRX6RGMQGXYRS3DB3/hasEvidence/2>
+        rdf:type                      martialis:SourceAssertionRelation;
+        martialis:basedOnSource       <https://martial.is/entity/01M6C13E8N9XJPMGPK31D6W0CX>;
+        martialis:evidenceType        <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType     infotype:secondary;
+        martialis:quotation           "UFC 52 4/16/05 MGM Grand (Las Vegas, Nevada) Main Event: Chuck Liddell defeated Randy Couture (KO, won UFC Light Heavyweight Champion)";
+        martialis:sourceLocation      "535";
+        martialis:sourceLocatorLabel  "page";
+        martialis:supports            true .
 
 <https://martial.is/entity/01M377JZDNZE0QK5A178X0B9YB/deathEvent>
         rdf:type                martialis:DeathEvent;
@@ -208081,6 +209108,14 @@ dcterms:RightsStatement
         martialis:confidenceLevel      conflevel:confirmed;
         martialis:confidenceRationale  "Wikipedia and Callan/Heffernan/Spenn both record Mayer as the first non-Japanese woman awarded a shōdan (black belt) in judo on 23 February 1935, after a three-day grading at the Butokukai in Kyoto under Professor Isogai, presented by Prince Nashimoto (who is otherwise undocumented)." .
 
+<https://martial.is/entity/01M8W1D3X5H3YGHYTBG2HDSJKH/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8W1D3X59GJCSCZDXD5WQWWJ>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:primary;
+        martialis:quotation        "Kevin Randleman – November 17, 2000 – UFC 28 [...] he earned the UFC heavyweight title by decisioning Maurice Smith [...] Couture had other ideas, scoring a third round stoppage of the Hammer House standout to regain his title in his first fight back.";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M6C18DS78MZH961E4QQGHKV5/hasEvidence/0>
         rdf:type                      martialis:SourceAssertionRelation;
         martialis:basedOnSource       <https://martial.is/entity/01M6C13E8N9XJPMGPK31D6W0CX>;
@@ -208736,6 +209771,7 @@ dcterms:RightsStatement
         martialis:birthEvent           <https://martial.is/entity/01M8NP2TCVGK2NTVX101E9B4E4/birthEvent>;
         martialis:hasEvidence          <https://martial.is/entity/01M8NP2TCVGK2NTVX101E9B4E4/hasEvidence/0>;
         martialis:hasHonorAssertion    <https://martial.is/entity/01M8V56RNHE5GQ9FR1HTBXGYH9>;
+        martialis:hasHonorAssertion    <https://martial.is/entity/01M8W0ENFQRX6RGMQGXYRS3DB3>;
         martialis:hasRankAssertion     <https://martial.is/entity/01M8P9WFFM6NTCQFNGQWEXND3G>;
         martialis:hasRankAssertion     <https://martial.is/entity/01M8NP2TCV3N2A0DQEM6B903CY>;
         martialis:hasTeacherAssertion  <https://martial.is/entity/01M8NP2TCVJFAJ8C1TKWASRSJ8>;
@@ -210953,6 +211989,11 @@ dcterms:RightsStatement
         martialis:informationType  infotype:secondary;
         martialis:quotation        "I was training on the ground with him and told Yuri [Carlton] to ‘train the boy a bit more’ because he wasn’t ready. The guy trained for more than a year and a half before Yuri sent";
         martialis:supports         true .
+
+<https://martial.is/entity/01M8W06XY0MGV94J8X2R8ABFSY/publisher>
+        rdf:type                martialis:Publisher;
+        schema:name             "UFC";
+        martialis:publisherOrg  <https://martial.is/entity/01M8V43DYW8973W2WC7X5XXR4T> .
 
 <https://martial.is/entity/01M5H542JFMSRWHNK5P636E9BM>
         rdf:type                       martialis:Person;
@@ -213626,6 +214667,13 @@ dcterms:RightsStatement
         rdf:type                   martialis:Contributor;
         schema:name                "Wikipedia contributors";
         martialis:contributorRole  "contributor" .
+
+<https://martial.is/entity/01M8W1D3X5BD04S0QH4XKQ9D68/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:confirmed;
+        martialis:confidenceRationale  "UFC.com, the conferring body's own article." .
 
 <https://martial.is/entity/01M040GCQ9ZDBW8Y6WQETDBCM7>
         rdf:type                        martialis:Source;
@@ -217545,6 +218593,11 @@ dcterms:RightsStatement
         martialis:selfPublished         false;
         martialis:sourceClassification  srcclass:authored;
         martialis:sourceType            "website" .
+
+<https://martial.is/entity/01M8W06XY0WSEX21T8AXPK2YBK/publisher>
+        rdf:type                martialis:Publisher;
+        schema:name             "UFC";
+        martialis:publisherOrg  <https://martial.is/entity/01M8V43DYW8973W2WC7X5XXR4T> .
 
 <https://martial.is/entity/01M8GYATAX0V5K5GJQCFXYCWT1/hasInteraction/0>
         rdf:type                     martialis:TeacherInteraction;
@@ -224785,6 +225838,11 @@ dcterms:RightsStatement
         martialis:hasEvidence   <https://martial.is/entity/01KZBSKM8JX1YBJ2T2V9BF2FEC/birthEvent/hasEvidence/0>;
         martialis:latestYear    1941 .
 
+<https://martial.is/entity/01M8W06XY0TC2Y8043THH1ETYQ/publisher>
+        rdf:type                martialis:Publisher;
+        schema:name             "UFC";
+        martialis:publisherOrg  <https://martial.is/entity/01M8V43DYW8973W2WC7X5XXR4T> .
+
 <https://martial.is/entity/01M69YKDGXRT8E0QA9VKH6K11C/hasInteraction/0>
         rdf:type                     martialis:TeacherInteraction;
         prov:wasDerivedFrom          <https://martial.is/entity/01M69VJBQCHMMFMBTHKD733P9H>;
@@ -224797,6 +225855,13 @@ dcterms:RightsStatement
         martialis:assessedBy           <https://martial.is/agent/FSM>;
         martialis:confidenceLevel      conflevel:probable;
         martialis:confidenceRationale  "The Santos judo history book records Kurachi as Pan American champion at 4th dan in 1956" .
+
+<https://martial.is/entity/01M8W06XY06V4411EM2Y9CQWMS/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:confirmed;
+        martialis:confidenceRationale  "UFC.com, the conferring body's own list." .
 
 <https://martial.is/entity/01M5H40EZXTYC2MNCJGCBA7T1P>
         rdf:type                  martialis:TeacherAssertion;
@@ -225573,6 +226638,19 @@ dcterms:RightsStatement
         martialis:assessedBy           <https://martial.is/agent/FSM>;
         martialis:confidenceLevel      conflevel:probable;
         martialis:confidenceRationale  "Judo Canada's own history only." .
+
+<https://martial.is/entity/01M8W06XY0254MWW32RH4WX3GM>
+        rdf:type                 martialis:HonorAssertion;
+        prov:hadPrimarySource    <https://martial.is/entity/01M8W06XY0PGZNNKKB0BGCA88G>;
+        prov:wasDerivedFrom      <https://martial.is/entity/01M8W06XY0PGZNNKKB0BGCA88G>;
+        martialis:conferredBy    <https://martial.is/entity/01M8V43DYW8973W2WC7X5XXR4T>;
+        martialis:dateConferred  "2023";
+        martialis:earliestYear   2023;
+        martialis:hasConfidence  <https://martial.is/entity/01M8W06XY0254MWW32RH4WX3GM/hasConfidence>;
+        martialis:hasEvidence    <https://martial.is/entity/01M8W06XY0254MWW32RH4WX3GM/hasEvidence/0>;
+        martialis:honorType      <https://w3id.org/martialis/vocab/honor-type/title>;
+        martialis:honorValue     "UFC Hall of Fame, Pioneer wing";
+        martialis:latestYear     2023 .
 
 <https://martial.is/entity/01M39T3H2EHB96KE9SV2KH8ZCD/nationality/0>
         rdf:type               martialis:NationalityEntry;
@@ -226677,6 +227755,12 @@ dcterms:RightsStatement
         martialis:role            <https://w3id.org/martialis/vocab/teacher-role/student>;
         martialis:teacher         <https://martial.is/entity/01KJJAWN29MA64W22606R3WD7D> .
 
+<https://martial.is/entity/01M8W1D3X5JZ6W06KJM4N1DYP0/hasContributor/0>
+        rdf:type                   martialis:Contributor;
+        schema:familyName          "Gerbasi";
+        schema:givenName           "Thomas";
+        martialis:contributorRole  "author" .
+
 <https://martial.is/entity/01M3YH7N5GEJ1Q1P51HWSXBNM5/hasConfidence>
         rdf:type                       martialis:Confidence;
         prov:wasAttributedTo           <https://martial.is/agent/FSM>;
@@ -226841,6 +227925,23 @@ dcterms:RightsStatement
         rdf:type             martialis:TimeInterval;
         martialis:endYear    1908;
         martialis:startYear  1903 .
+
+<https://martial.is/entity/01M8W06XY0WSEX21T8AXPK2YBK>
+        rdf:type                        martialis:Source;
+        schema:datePublished            "2023-06-29";
+        schema:description              "UFC.com Hall of Fame page for José Aldo: his wing and month of induction, with the induction announcement and a career summary."@en;
+        schema:inLanguage               "en";
+        schema:keywords                 "ufc";
+        schema:keywords                 "mma";
+        schema:name                     "José Aldo Hall of Fame";
+        schema:publisher                <https://martial.is/entity/01M8W06XY0WSEX21T8AXPK2YBK/publisher>;
+        schema:url                      <https://www.ufc.com/hof/jose-aldo-hall-of-fame>;
+        martialis:accessed              "2026-12-02";
+        martialis:earliestYear          2023;
+        martialis:latestYear            2023;
+        martialis:sourceClassification  srcclass:original;
+        martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/biography>;
+        martialis:sourceType            "webpage" .
 
 <https://martial.is/entity/01M41JZ0GP8RNWJFJGREP6HXYA/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -229983,6 +231084,11 @@ void:vocabulary  rdf:type  owl:ObjectProperty .
         martialis:sourceLocatorLabel  "page";
         martialis:supports            true .
 
+<https://martial.is/entity/01M8W1D3X50XK5FJP4KXTVX1XB/publisher>
+        rdf:type                martialis:Publisher;
+        schema:name             "UFC";
+        martialis:publisherOrg  <https://martial.is/entity/01M8V43DYW8973W2WC7X5XXR4T> .
+
 <https://martial.is/entity/01KZ6D9E8Q3F78F13SS130W679/hasSite/0>
         rdf:type         martialis:Site;
         schema:location  <https://martial.is/entity/01KZ6D9E8Q3F78F13SS130W679/hasSite/0/location> .
@@ -230461,6 +231567,11 @@ void:vocabulary  rdf:type  owl:ObjectProperty .
         martialis:sourceLocatorLabel  "page";
         martialis:supports            true .
 
+<https://martial.is/entity/01M8W1D3X545YJNKHPDYPWZ9R4/publisher>
+        rdf:type                martialis:Publisher;
+        schema:name             "UFC";
+        martialis:publisherOrg  <https://martial.is/entity/01M8V43DYW8973W2WC7X5XXR4T> .
+
 <https://martial.is/entity/01M3YH7N5G3DKB9RV3FT809FZK/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01M0AZQ3TJ9K5V2Z20K5370P1A>;
@@ -230591,6 +231702,7 @@ void:vocabulary  rdf:type  owl:ObjectProperty .
         schema:sameAs                  <http://www.wikidata.org/entity/Q968201>;
         martialis:birthEvent           <https://martial.is/entity/01M6C1R0051SHWDNBK2HK0Y893/birthEvent>;
         martialis:hasEvidence          <https://martial.is/entity/01M6C1R0051SHWDNBK2HK0Y893/hasEvidence/0>;
+        martialis:hasHonorAssertion    <https://martial.is/entity/01M8W06XY008JYQRT4370A1MPA>;
         martialis:hasTeacherAssertion  <https://martial.is/entity/01M6C1R00544AGT9R4VEHP95E0>;
         martialis:primaryImage         <https://martial.is/entity/01M6C1R0051SHWDNBK2HK0Y893/image>;
         martialis:teaches              <https://martial.is/entity/01M8RR11NQG1KAX58WP35GTD58>;
@@ -230816,6 +231928,13 @@ void:vocabulary  rdf:type  owl:ObjectProperty .
         martialis:informationType  infotype:secondary;
         martialis:quotation        "Tom Cribb (8 July 1781 – 11 May 1848) was an English bare-knuckle boxer of the 19th century.";
         martialis:supports         true .
+
+<https://martial.is/entity/01M8W06XY0WRZTE12A20GGNZH2/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:confirmed;
+        martialis:confidenceRationale  "UFC.com, the conferring body's own Hall of Fame page." .
 
 <https://martial.is/entity/01M6C18DS7MFJMMJ2GXSZJ19SX/hasEvidence/0>
         rdf:type                      martialis:SourceAssertionRelation;
@@ -231434,6 +232553,9 @@ void:vocabulary  rdf:type  owl:ObjectProperty .
         schema:sameAs                  <http://www.wikidata.org/entity/Q455763>;
         martialis:birthEvent           <https://martial.is/entity/01M8S72E7Y2WV6YBEDQMVBF9VV/birthEvent>;
         martialis:hasEvidence          <https://martial.is/entity/01M8S72E7Y2WV6YBEDQMVBF9VV/hasEvidence/0>;
+        martialis:hasHonorAssertion    <https://martial.is/entity/01M8W1D3X5TMZ9ST18JQ1Z37E6>;
+        martialis:hasHonorAssertion    <https://martial.is/entity/01M8W06XY06V4411EM2Y9CQWMS>;
+        martialis:hasHonorAssertion    <https://martial.is/entity/01M8W1D3X5XC0ZTHJAXHBPJ9SQ>;
         martialis:hasTeacherAssertion  <https://martial.is/entity/01M8S72E7Y78EYKNCYNAQPKA19>;
         martialis:primaryImage         <https://martial.is/entity/01M8S72E7Y2WV6YBEDQMVBF9VV/image>;
         martialis:wasTaughtBy          <https://martial.is/entity/01M8S72E7YT87FGJV346ZFE62S> .
@@ -232242,6 +233364,26 @@ void:uriSpace  rdf:type  owl:DatatypeProperty .
         martialis:informationType  infotype:secondary;
         martialis:quotation        "For a period the school was affiliated with the Ki Society International, and Ishisaka was an associate lecturer with this organization. Later Ishisaka became independent of the Ki Society.";
         martialis:supports         true .
+
+<https://martial.is/entity/01M8W06XY0TC2Y8043THH1ETYQ>
+        rdf:type                        martialis:Source;
+        schema:archivedAt               <https://web.archive.org/web/20260810103825/https://www.ufc.com/news/chris-weidman-named-ufc-hall-fame-class-2026>;
+        schema:datePublished            "2026-05-10";
+        schema:description              "UFC.com announcement of Chris Weidman's induction into the Modern Wing of the UFC Hall of Fame, with a career summary."@en;
+        schema:inLanguage               "en";
+        schema:keywords                 "ufc";
+        schema:keywords                 "mma";
+        schema:name                     "Chris Weidman Named To UFC Hall Of Fame Class Of 2026";
+        schema:publisher                <https://martial.is/entity/01M8W06XY0TC2Y8043THH1ETYQ/publisher>;
+        schema:url                      <https://www.ufc.com/news/chris-weidman-named-ufc-hall-fame-class-2026>;
+        martialis:accessed              "2026-12-02";
+        martialis:archiveDate           "2026-08-10";
+        martialis:earliestYear          2026;
+        martialis:hasContributor        <https://martial.is/entity/01M8W06XY0TC2Y8043THH1ETYQ/hasContributor/0>;
+        martialis:latestYear            2026;
+        martialis:sourceClassification  srcclass:authored;
+        martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/news>;
+        martialis:sourceType            "article" .
 
 <https://martial.is/entity/01M6EF8Y2K269NEXCV4ZB4DJ2X>
         rdf:type                 martialis:HonorAssertion;
@@ -233862,6 +235004,13 @@ dcterms:identifier  rdf:type  owl:AnnotationProperty .
         martialis:hasEvidence    <https://martial.is/entity/01M5JCH27MS0ZE9JQKV84Y1Z79/hasEvidence/0>;
         martialis:member         <https://martial.is/entity/01KZC4PN01Y3PH3HRWWJPAH82A> .
 
+<https://martial.is/entity/01M8W1D3X5XC0ZTHJAXHBPJ9SQ/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:confirmed;
+        martialis:confidenceRationale  "UFC.com, the conferring body's own article." .
+
 <https://martial.is/entity/01M4R7G9S0A1HXYMRH8P15MY07>
         rdf:type                     martialis:Participation;
         prov:wasDerivedFrom          <https://martial.is/entity/01M2WGNYAW6K10EEMQDG8VYGVG>;
@@ -233891,6 +235040,7 @@ dcterms:identifier  rdf:type  owl:AnnotationProperty .
         schema:sameAs                  <http://www.wikidata.org/entity/Q644831>;
         martialis:birthEvent           <https://martial.is/entity/01M8SA0X7HTFS14GHTWE2KSQME/birthEvent>;
         martialis:hasEvidence          <https://martial.is/entity/01M8SA0X7HTFS14GHTWE2KSQME/hasEvidence/0>;
+        martialis:hasHonorAssertion    <https://martial.is/entity/01M8W06XY0PN9F02CFWBETWGN0>;
         martialis:hasTeacherAssertion  <https://martial.is/entity/01M8SA0X7H39P9E2YJY6B5M097>;
         martialis:primaryImage         <https://martial.is/entity/01M8SA0X7HTFS14GHTWE2KSQME/image>;
         martialis:wasTaughtBy          <https://martial.is/entity/01KZQ7BS7KRNM0NPD97WPGG2P2> .
@@ -234632,6 +235782,13 @@ dcterms:identifier  rdf:type  owl:AnnotationProperty .
         rdf:type         martialis:Site;
         schema:location  <https://martial.is/entity/01KJJAWN29MA64W22606R3WD82/hasSite/0/location> .
 
+<https://martial.is/entity/01M8W1D3X5Y6Q7B5RXTC89TSV9/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:confirmed;
+        martialis:confidenceRationale  "UFC.com, the conferring body's own report." .
+
 <https://martial.is/entity/01M6ENPY5W56SJHX52FKDXH44M/hasContributor/0>
         rdf:type                   martialis:Contributor;
         schema:name                "BJJEE";
@@ -234640,6 +235797,19 @@ dcterms:identifier  rdf:type  owl:AnnotationProperty .
 <https://martial.is/entity/01M84FERQJJEDT09KSPEBGM1QD/publisher>
         rdf:type     martialis:Publisher;
         schema:name  "Wikimedia Foundation" .
+
+<https://martial.is/entity/01M8W06XY015G06DFGC7TG5MP2>
+        rdf:type                 martialis:HonorAssertion;
+        prov:hadPrimarySource    <https://martial.is/entity/01M8V56RNHHYCAADR28V1G8043>;
+        prov:wasDerivedFrom      <https://martial.is/entity/01M8V56RNHHYCAADR28V1G8043>;
+        martialis:conferredBy    <https://martial.is/entity/01M8V43DYW8973W2WC7X5XXR4T>;
+        martialis:dateConferred  "2019";
+        martialis:earliestYear   2019;
+        martialis:hasConfidence  <https://martial.is/entity/01M8W06XY015G06DFGC7TG5MP2/hasConfidence>;
+        martialis:hasEvidence    <https://martial.is/entity/01M8W06XY015G06DFGC7TG5MP2/hasEvidence/0>;
+        martialis:honorType      <https://w3id.org/martialis/vocab/honor-type/title>;
+        martialis:honorValue     "UFC Hall of Fame, Modern wing";
+        martialis:latestYear     2019 .
 
 <https://martial.is/entity/01M7T5671E3FKFRZK0WGY5DXJW>
         rdf:type                        martialis:Source;
@@ -235065,6 +236235,14 @@ dcterms:identifier  rdf:type  owl:AnnotationProperty .
         martialis:assessedBy           <https://martial.is/agent/FSM>;
         martialis:confidenceLevel      conflevel:confirmed;
         martialis:confidenceRationale  "Marcello names him as a fighter he trained (Bleacher Report), and Schembri, a third party, says Marcello taught him (MMA Debate 2015)." .
+
+<https://martial.is/entity/01M8W06XY0JE6HAB06VWPHNC07/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M8V56RNHHYCAADR28V1G8043>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:primary;
+        martialis:quotation        "BJ Penn (inducted 2015)";
+        martialis:supports         true .
 
 <https://martial.is/entity/01M5HP66GEQYPW3X3DBTV01R64/hasConfidence>
         rdf:type                       martialis:Confidence;
@@ -237076,6 +238254,25 @@ dcterms:identifier  rdf:type  owl:AnnotationProperty .
         martialis:informationType  infotype:secondary;
         martialis:quotation        "At his request, he was transferred in 1961 to Tachikawa Air Base in Japan, which enabled him to study directly under Morihei Ueshiba at the Hombu dojo in Tokyo [...] Suenaka was a 1st generation student of aikido founder Morihei Ueshiba.";
         martialis:supports         true .
+
+<https://martial.is/entity/01M8W1D3X50XK5FJP4KXTVX1XB>
+        rdf:type                        martialis:Source;
+        schema:archivedAt               <https://web.archive.org/web/20261111211623/https://www.ufc.com/news/mcgregor-vacates-featherweight-title-aldo-new-undisputed-champion>;
+        schema:datePublished            "2016-11-26";
+        schema:description              "UFC.com announcement that Conor McGregor vacated the featherweight title and that José Aldo was elevated from interim to undisputed champion."@en;
+        schema:inLanguage               "en";
+        schema:keywords                 "ufc";
+        schema:keywords                 "mma";
+        schema:name                     "McGregor vacates featherweight title; Aldo new undisputed champion";
+        schema:publisher                <https://martial.is/entity/01M8W1D3X50XK5FJP4KXTVX1XB/publisher>;
+        schema:url                      <https://www.ufc.com/news/mcgregor-vacates-featherweight-title-aldo-new-undisputed-champion>;
+        martialis:accessed              "2026-12-02";
+        martialis:archiveDate           "2026-11-11";
+        martialis:earliestYear          2016;
+        martialis:latestYear            2016;
+        martialis:sourceClassification  srcclass:authored;
+        martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/news>;
+        martialis:sourceType            "article" .
 
 <https://martial.is/entity/01M5JPY6FN0Z6YVBCE4TGCDEJG/hasEvidence/0>
         rdf:type                      martialis:SourceAssertionRelation;
