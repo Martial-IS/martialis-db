@@ -56,15 +56,17 @@ def _notation(curie):
     """The local name of a CURIE (conflevel:probable -> probable), or None."""
     return curie.split(":", 1)[-1] if isinstance(curie, str) else None
 
-# The year "plausibly living" is judged from. A constant, not today's date: the committed index must
-# be byte-identical when no record changed, and CI fails on any difference. Bump it with a release.
+# The year from where "plausibly living" is judged (a constant); the committed index must be
+# byte-identical when no record changed, and CI fails on any difference - we should change it when
+# the year of a release also changes.
+
 REFERENCE_YEAR = 2026
 
 # Age past which a missing death date is a real documentation gap rather than someone still alive.
-# Used only by the coverage indicator (which are indicated as dots in the webapp), never by the
-# score. Below this we cannot distinguish "alive" from "not researched", since the schema has no
-# liveness flag (yet) `death: {date: null}` means both), so we decline to penalise for something
-# that is not really certain or known.
+# Used only by the coverage indicator (which are indicated as dots in the webapp, for example), and
+# not by the score. Below this, we cannot distinguish "alive" from "not researched" (i.e. entries
+# that do not have a date of death), since the schema has no liveness flag (yet) `death: {date:
+# null}` means both), so we do not penalise for something that is not really certain or known.
 LIFESPAN_CAP = 110
 
 # Tier cut points on the published (0-100, log-normalised) score. The score is relative to the _top
