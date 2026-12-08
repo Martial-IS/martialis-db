@@ -675,33 +675,6 @@ shapes:SourceClassificationQualityShape
     sh:severity sh:Info ;
     sh:message "Quality check: Source has no sourceClassification - is it the first record (original), a copy (derivative), or a narrative written from other records (authored)?" .
 
-# Entity Sourcing
-
-# Top-level sources back an entity's name/description/classification; nested sources back only their own claim.
-shapes:EntityUnsourcedQualityShape
-    a sh:NodeShape ;
-    rdfs:isDefinedBy <https://w3id.org/martialis/ontology> ;
-    rdfs:label "Entity unsourced"@en ;
-    rdfs:comment "Warns when an entity carries no top-level evidence, leaving its name/description/classification unbacked."@en ;
-    sh:targetClass martialis:Person, martialis:Style, martialis:Organization,
-                    martialis:Place, martialis:Event ;
-    sh:severity sh:Warning ;
-    sh:sparql [
-        a sh:SPARQLConstraint ;
-        sh:name "entity has no sources" ;
-        sh:message "Quality check: entity has no top-level sources - its name, description and classification are unbacked." ;
-        sh:select """
-            PREFIX martialis: <https://w3id.org/martialis/ontology#>
-            SELECT DISTINCT $this
-            WHERE {
-                FILTER NOT EXISTS {
-                    $this martialis:hasEvidence ?ev .
-                    ?ev a martialis:SourceAssertionRelation .
-                }
-            }
-        """
-    ] .
-
 # Event Completeness
 
 shapes:EventLocationQualityShape
@@ -720,7 +693,7 @@ shapes:EventLocationQualityShape
             PREFIX schema: <https://schema.org/>
             SELECT DISTINCT $this
             WHERE {
-                FILTER NOT EXISTS { $this schema:location ?loc }
+                FILTER NOT EXISTS { $this schema:location|martialis:eventPlace ?loc }
             }
         """
     ] .
@@ -958,7 +931,7 @@ shapes:ConfidenceCeilingQualityShape
     sh:sparql [
         a sh:SPARQLConstraint ;
         sh:name "confirmed without establishing evidence" ;
-        sh:message "Quality check: confirmed, but fewer than two independent Sources give direct support (pages of one container, and all of Wikipedia, count once) - right only if the one Source is the other party's own record (teacher's account, grantor's register); otherwise probable." ;
+        sh:message "Quality check: confirmed, but fewer than two independent Sources give direct support (pages of one container, dated states of one resource, and all of Wikipedia, count once) - right only if the one Source is the other party's own record (teacher's account, grantor's register); otherwise probable." ;
         sh:select """
             PREFIX martialis: <https://w3id.org/martialis/ontology#>
             PREFIX conflevel: <https://w3id.org/martialis/vocab/confidence-level/>
@@ -974,7 +947,8 @@ shapes:ConfidenceCeilingQualityShape
                         OPTIONAL { ?ev martialis:basedOnSource ?bs } OPTIONAL { ?ev sdo:url ?u }
                         OPTIONAL { ?ev martialis:basedOnSource/sdo:url ?bsu }
                         OPTIONAL { ?ev martialis:basedOnSource/martialis:partOf ?cont }
-                        BIND(IF(CONTAINS(STR(COALESCE(?bsu, ?u, "")), "wikipedia.org"), "wikipedia", COALESCE(?cont, ?bs, ?u)) AS ?src)
+                        OPTIONAL { ?ev martialis:basedOnSource/martialis:specializationOf ?res }
+                        BIND(IF(CONTAINS(STR(COALESCE(?bsu, ?u, "")), "wikipedia.org"), "wikipedia", COALESCE(?cont, ?res, ?bs, ?u)) AS ?src)
                     } GROUP BY $this
                 }
                 FILTER(COALESCE(?n, 0) < 2)

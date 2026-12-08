@@ -1,5 +1,5 @@
-# Assertions carrying at least one piece of evidence. Teacher evidence
-# hangs off interactions, so TeacherAssertions usually have none directly.
+# Assertions carrying at least one piece of evidence, directly or on one of
+# their interactions (teacher claims keep their evidence there).
 PREFIX martialis: <https://w3id.org/martialis/ontology#>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 SELECT (COUNT(DISTINCT ?a) AS ?assertions)
@@ -7,5 +7,5 @@ SELECT (COUNT(DISTINCT ?a) AS ?assertions)
 WHERE {
   ?class rdfs:subClassOf* martialis:Assertion .
   ?a a ?class .
-  OPTIONAL { ?a martialis:hasEvidence ?ev . BIND(?a AS ?withEvidence) }
+  OPTIONAL { ?a (martialis:hasEvidence|martialis:hasInteraction/martialis:hasEvidence) ?ev . BIND(?a AS ?withEvidence) }
 }

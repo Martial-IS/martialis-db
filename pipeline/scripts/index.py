@@ -26,7 +26,6 @@ Frederico Muñoz <fsm@martial.is>, Martialis Project
 
 import argparse
 import bisect
-import datetime
 import json
 import math
 import random
@@ -57,7 +56,9 @@ def _notation(curie):
     """The local name of a CURIE (conflevel:probable -> probable), or None."""
     return curie.split(":", 1)[-1] if isinstance(curie, str) else None
 
-NOW_YEAR = datetime.date.today().year
+# The year "plausibly living" is judged from. A constant, not today's date: the committed index must
+# be byte-identical when no record changed, and CI fails on any difference. Bump it with a release.
+REFERENCE_YEAR = 2026
 
 # Age past which a missing death date is a real documentation gap rather than someone still alive.
 # Used only by the coverage indicator (which are indicated as dots in the webapp), never by the
@@ -147,9 +148,9 @@ def display_name(name_map):
 
 
 def birth_year(person):
-    """The first year in the EDTF birth date: 1883, 1883~, [1793,1794] -> 1883, 1793."""
-    m = re.search(r"\d{4}", str(birth_date(person) or ""))
-    return int(m.group()) if m else None
+    """The first year in the EDTF birth date: 1883, 1883~, [1793,1794] -> 1883, 1793; 189X -> 1890."""
+    m = re.search(r"-?\d{2}[\dX]{2}", str(birth_date(person) or ""))
+    return int(m.group().replace("X", "0")) if m else None
 
 
 
@@ -282,7 +283,8 @@ def variant_parents(styles):
     vparent = {}
     for sid, s in styles.items():
         for r in (s.get("hasStyleRelationAssertion") or []):
-            if _notation(r.get("styleRelationType")) == "variant_of" and r.get("relatedStyle"):
+            if (_notation(r.get("styleRelationType")) == "variant_of" and r.get("relatedStyle")
+                    and confidence_level(r) not in ("doubtful", "refuted")):
                 vparent.setdefault(sid, r["relatedStyle"])
     return vparent
 
@@ -302,7 +304,7 @@ def plausibly_living(person):
     if person.get("deathEvent"):
         return False
     by = birth_year(person)
-    return by is None or (NOW_YEAR - by) < LIFESPAN_CAP
+    return by is None or (REFERENCE_YEAR - by) < LIFESPAN_CAP
 
 
 def coverage_score(person):
@@ -482,9 +484,9 @@ def do_compute(args):
     # Standard competition ranking ("1224"): equal raw scores share a rank, so co-teachers of the
     # same students tie. A person with no recorded students has no rank: a rank would only say where
     # the records stop.
-    raws = sorted((e["raw"] for e in entries.values()), reverse=True)
+    neg_raws = sorted(-e["raw"] for e in entries.values())
     for e in entries.values():
-        e["rank"] = 1 + bisect.bisect_left([-r for r in raws], -e["raw"]) if e["raw"] > 0 else None
+        e["rank"] = 1 + bisect.bisect_left(neg_raws, -e["raw"]) if e["raw"] > 0 else None
 
     # No timestamp or commit: the output must be byte-identical when nothing changed, so CI commits
     # it only on a real change. The database snapshot that carries this file records its own commit.

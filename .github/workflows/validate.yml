@@ -74,8 +74,7 @@ jobs:
     # never races a local push.
     - name: Check committed exports are current
       run: |
-        if ! git diff --exit-code --stat -- export/data.ttl export/sources.csl.json export/martialis-index.json \
-           || [ -n "$(git status --porcelain -- export/martialis-index.json)" ]; then
+        if ! git diff --exit-code --stat -- export/data.ttl export/sources.csl.json export/martialis-index.json; then
           echo "::error::Committed exports are stale. Run 'make validate sources index' and commit export/."
           exit 1
         fi

@@ -32,7 +32,7 @@ def edtf_to_csl:
   if . == null or . == "" then null
   elif type == "number" then {"date-parts": [[.]]}
   else . as $raw
-    | ($raw | test("[?~%]")) as $circa
+    | ($raw | test("[?~%X]")) as $circa
     | ($raw | sub("^[\\[{]"; "") | sub("[\\]}]$"; "")) as $body
     | (if ($body | test("/")) then ($body | split("/"))
        elif ($body | test(",")) then [($body | split(",") | first), ($body | split(",") | last)]

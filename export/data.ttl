@@ -10830,7 +10830,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         void:classPartition   <https://martial.is/data.ttl#dataset/class/Event>;
         void:dataDump         <https://martial.is/data.ttl>;
         void:entities         3453;
-        void:triples          193088;
+        void:triples          193094;
         void:uriSpace         "https://martial.is/entity/";
         void:vocabulary       <http://purl.org/ontology/bibo/>;
         void:vocabulary       prov:;
@@ -22999,6 +22999,7 @@ void:classPartition  rdf:type  owl:ObjectProperty .
 
 <https://martial.is/entity/01M3YH7N5FN2Z8E8PQMCCWBNR5>
         rdf:type                 martialis:HonorAssertion;
+        prov:hadPrimarySource    <https://martial.is/entity/01M3FXQYPZ5TSYZEZSXGMEQ4MS>;
         prov:wasDerivedFrom      <https://martial.is/entity/01KZ4CF8P1KPZDKYK5VTQ8AV0P>;
         prov:wasDerivedFrom      <https://martial.is/entity/01M3FXQYPZ5TSYZEZSXGMEQ4MS>;
         prov:wasDerivedFrom      <https://martial.is/entity/01KXTSQXW5H2G5FMTP0RTYT0X8>;
@@ -99993,13 +99994,15 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:contributorRole  "contributor" .
 
 <https://martial.is/entity/01M3FXQYPZ5TSYZEZSXGMEQ4MS>
-        rdf:type                    martialis:Source;
-        schema:archivedAt           <https://web.archive.org/web/20061026183811/http://www.dnbk.org/irepresentatives.cfm>;
-        schema:description          "The post-war Dai Nippon Butoku Kai's own list of appointed officials of its International Division, captured 26 October 2006. Names Georges Stobbaerts as Aikido Hanshi, Representative of Portugal."@en;
-        schema:url                  <http://www.dnbk.org/irepresentatives.cfm>;
-        martialis:accessed          "2026-09-26";
-        martialis:archiveDate       "2006-10-26";
-        martialis:specializationOf  <https://martial.is/entity/01M3FXQYPZXPHBJNJD44040X58> .
+        rdf:type                        martialis:Source;
+        schema:archivedAt               <https://web.archive.org/web/20061026183811/http://www.dnbk.org/irepresentatives.cfm>;
+        schema:description              "The post-war Dai Nippon Butoku Kai's own list of appointed officials of its International Division, captured 26 October 2006. Names Georges Stobbaerts as Aikido Hanshi, Representative of Portugal."@en;
+        schema:url                      <http://www.dnbk.org/irepresentatives.cfm>;
+        martialis:accessed              "2026-09-26";
+        martialis:archiveDate           "2006-10-26";
+        martialis:lineageTradition      false;
+        martialis:sourceClassification  srcclass:original;
+        martialis:specializationOf      <https://martial.is/entity/01M3FXQYPZXPHBJNJD44040X58> .
 
 <https://martial.is/entity/01M5JTMYPEYRC7G02MMJMR402R/deathEvent>
         rdf:type                martialis:DeathEvent;
@@ -196257,6 +196260,7 @@ dcterms:RightsStatement
 
 <https://martial.is/entity/01M3YH7N5GH3ZPW3HD8XH2R2FF>
         rdf:type                 martialis:HonorAssertion;
+        prov:hadPrimarySource    <https://martial.is/entity/01M3FQ1RXXPCR74V2M3NP193PJ>;
         prov:wasDerivedFrom      <https://martial.is/entity/01KXTSQXW6P83R31HCRY2PRTD8>;
         prov:wasDerivedFrom      <https://martial.is/entity/01M3FQ1RXXPCR74V2M3NP193PJ>;
         martialis:hasConfidence  <https://martial.is/entity/01M3YH7N5GH3ZPW3HD8XH2R2FF/hasConfidence>;
@@ -202764,13 +202768,15 @@ dcterms:RightsStatement
         martialis:confidenceRationale  "Like Water and Black Belt both state it; neither is a record of the school." .
 
 <https://martial.is/entity/01M3FQ1RXXPCR74V2M3NP193PJ>
-        rdf:type                    martialis:Source;
-        schema:datePublished        "2023-12";
-        schema:description          "The post-war Dai Nippon Butoku Kai's own current list of appointed officials of its International Division, as of December 2023. Names Jose Manuel Araujo as Aikido Kyoshi, Coordinator of Portugal."@en;
-        martialis:accessed          "2026-09-26";
-        martialis:earliestYear      2023;
-        martialis:latestYear        2023;
-        martialis:specializationOf  <https://martial.is/entity/01M3FXQYPZXPHBJNJD44040X58> .
+        rdf:type                        martialis:Source;
+        schema:datePublished            "2023-12";
+        schema:description              "The post-war Dai Nippon Butoku Kai's own current list of appointed officials of its International Division, as of December 2023. Names Jose Manuel Araujo as Aikido Kyoshi, Coordinator of Portugal."@en;
+        martialis:accessed              "2026-09-26";
+        martialis:earliestYear          2023;
+        martialis:latestYear            2023;
+        martialis:lineageTradition      false;
+        martialis:sourceClassification  srcclass:original;
+        martialis:specializationOf      <https://martial.is/entity/01M3FXQYPZXPHBJNJD44040X58> .
 
 <https://martial.is/entity/01M3YH7N5F7MD7CEJMFK9V1F29/hasInteraction/0/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
