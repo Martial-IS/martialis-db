@@ -5,7 +5,7 @@ $m[0] as $m |
 | ($m.enums // {} | keys) as $literal
 | def iri($c): ($m.classes[$c].class_uri // "martialis:\($c)" | split(":")) as [$p, $l]
     | if $m.prefixes[$p] then $m.prefixes[$p] + $l else "\($p):\($l)" end;
-.["@context"] |= with_entries(select(.key as $k | $mixins | index($k) | not)
+.["@context"] |= with_entries(select(.key as $k | $mixins + ["LanguageMap"] | index($k) | not)
   | .key as $k | ($s[$k] // {}) as $d | .value |=
     if $k == "type" then "@type"
     elif type != "object" then .

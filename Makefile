@@ -632,8 +632,8 @@ shacl: rdf
 	  grep -q "$$s" export/.control.ttl \
 	    || { echo "shacl: negative control rejected but does not name $$s"; exit 1; }; \
 	done; \
-	grep -q 'TeacherInteraction has no evidence' export/.control.ttl \
-	  || { echo "shacl: negative control rejected but the evidence constraint did not fire"; exit 1; }; \
+	grep -q 'TeacherInteractionShape/hasEvidence' export/.control.ttl \
+	  || { echo "shacl: negative control rejected but the generated evidence constraint did not fire"; exit 1; }; \
 	for m in 'and no anchor asserts' 'and no period asserts'; do \
 	  grep -q "$$m" export/.control.ttl \
 	    || { echo "shacl: negative control rejected but the unidentified-teacher constraint '$$m' did not fire"; exit 1; }; \

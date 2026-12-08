@@ -620,6 +620,9 @@ classes:
       A place/period/evidence record within a teacher-student relationship.
     mixins: [ProvEntity]
     slots: [interactionPlace, atEvent, interactionPeriod, notes, hasEvidence]
+    slot_usage:
+      hasEvidence:
+        required: true
 
   RankAssertion:
     class_uri: martialis:RankAssertion
@@ -946,7 +949,11 @@ slots:
 
   countryCode:
     slot_uri: sdo:addressCountry
+    description: >-
+      The country as an EU Publications Office country authority IRI (eucountry:AUS), or a local
+      exception (country:XRY) for a country the authority does not cover.
     range: uriorcurie
+    pattern: "^(eucountry:[A-Z]{3}|country:[A-Z]{3})$"
 
   wikidata:
     slot_uri: sdo:sameAs
@@ -1608,6 +1615,7 @@ slots:
     description: >-
       The agent who performed the confidence assessment (https://martial.is/agent/).
     range: uriorcurie
+    pattern: "^agent:[^\\s]+$"
 
   confidenceRationale:
     slot_uri: martialis:confidenceRationale

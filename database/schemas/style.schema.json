@@ -28,6 +28,7 @@
           "items": {
             "$ref": "#/$defs/SourceAssertionRelation"
           },
+          "minItems": 1,
           "type": "array"
         },
         "id": {
@@ -209,6 +210,7 @@
       "properties": {
         "assessedBy": {
           "description": "The agent who performed the confidence assessment (https://martial.is/agent/).",
+          "pattern": "^agent:[^\\s]+$",
           "type": [
             "string",
             "null"
@@ -548,6 +550,7 @@
           "items": {
             "$ref": "#/$defs/SourceAssertionRelation"
           },
+          "minItems": 1,
           "type": "array"
         },
         "id": {
@@ -683,6 +686,7 @@
           "items": {
             "$ref": "#/$defs/SourceAssertionRelation"
           },
+          "minItems": 1,
           "type": "array"
         },
         "hasParticipation": {
@@ -927,6 +931,8 @@
       "description": "A place reference: free-text label plus an authority IRI.",
       "properties": {
         "countryCode": {
+          "description": "The country as an EU Publications Office country authority IRI (eucountry:AUS), or a local exception (country:XRY) for a country the authority does not cover.",
+          "pattern": "^(eucountry:[A-Z]{3}|country:[A-Z]{3})$",
           "type": [
             "string",
             "null"
@@ -985,6 +991,7 @@
           "items": {
             "$ref": "#/$defs/SourceAssertionRelation"
           },
+          "minItems": 1,
           "type": "array"
         },
         "historicity": {
@@ -1072,6 +1079,7 @@
           "items": {
             "$ref": "#/$defs/SourceAssertionRelation"
           },
+          "minItems": 1,
           "type": "array"
         },
         "honorGrade": {
@@ -1151,6 +1159,7 @@
           "items": {
             "$ref": "#/$defs/SourceAssertionRelation"
           },
+          "minItems": 1,
           "type": "array"
         },
         "id": {
@@ -1213,6 +1222,7 @@
           "items": {
             "$ref": "#/$defs/SourceAssertionRelation"
           },
+          "minItems": 1,
           "type": "array"
         },
         "id": {
@@ -1267,16 +1277,20 @@
       "additionalProperties": {
         "anyOf": [
           {
+            "minLength": 1,
             "type": "string"
           },
           {
             "items": {
+              "minLength": 1,
               "type": "string"
             },
+            "minItems": 1,
             "type": "array"
           }
         ]
       },
+      "minProperties": 1,
       "type": "object"
     },
     "LifeEvent": {
@@ -1323,6 +1337,7 @@
           "items": {
             "$ref": "#/$defs/SourceAssertionRelation"
           },
+          "minItems": 1,
           "type": "array"
         },
         "id": {
@@ -1367,6 +1382,8 @@
       "description": "One nationality of a person: a country code, optionally with its Wikidata item.",
       "properties": {
         "countryCode": {
+          "description": "The country as an EU Publications Office country authority IRI (eucountry:AUS), or a local exception (country:XRY) for a country the authority does not cover.",
+          "pattern": "^(eucountry:[A-Z]{3}|country:[A-Z]{3})$",
           "type": [
             "string",
             "null"
@@ -1396,6 +1413,7 @@
           "items": {
             "$ref": "#/$defs/SourceAssertionRelation"
           },
+          "minItems": 1,
           "type": "array"
         },
         "id": {
@@ -1516,6 +1534,7 @@
           "items": {
             "$ref": "#/$defs/SourceAssertionRelation"
           },
+          "minItems": 1,
           "type": "array"
         },
         "hasMembership": {
@@ -1655,6 +1674,7 @@
           "items": {
             "$ref": "#/$defs/SourceAssertionRelation"
           },
+          "minItems": 1,
           "type": "array"
         },
         "id": {
@@ -1779,6 +1799,7 @@
           "items": {
             "$ref": "#/$defs/SourceAssertionRelation"
           },
+          "minItems": 1,
           "type": "array"
         },
         "hasHistoricityAssertion": {
@@ -2011,6 +2032,7 @@
           "items": {
             "$ref": "#/$defs/SourceAssertionRelation"
           },
+          "minItems": 1,
           "type": "array"
         },
         "hasInstructorRole": {
@@ -2038,6 +2060,7 @@
           "items": {
             "$ref": "#/$defs/Site"
           },
+          "minItems": 1,
           "type": "array"
         },
         "id": {
@@ -2232,6 +2255,7 @@
           "items": {
             "$ref": "#/$defs/SourceAssertionRelation"
           },
+          "minItems": 1,
           "type": "array"
         },
         "id": {
@@ -2393,6 +2417,7 @@
           "items": {
             "$ref": "#/$defs/SourceAssertionRelation"
           },
+          "minItems": 1,
           "type": "array"
         },
         "id": {
@@ -3101,6 +3126,7 @@
           "items": {
             "$ref": "#/$defs/SourceAssertionRelation"
           },
+          "minItems": 1,
           "type": "array"
         },
         "hasStyleRelationAssertion": {
@@ -3251,6 +3277,7 @@
           "items": {
             "$ref": "#/$defs/SourceAssertionRelation"
           },
+          "minItems": 1,
           "type": "array"
         },
         "id": {
@@ -3314,6 +3341,7 @@
           "items": {
             "$ref": "#/$defs/TeacherInteraction"
           },
+          "minItems": 1,
           "type": "array"
         },
         "id": {
@@ -3367,10 +3395,8 @@
           "items": {
             "$ref": "#/$defs/SourceAssertionRelation"
           },
-          "type": [
-            "array",
-            "null"
-          ]
+          "minItems": 1,
+          "type": "array"
         },
         "interactionPeriod": {
           "anyOf": [
@@ -3398,6 +3424,9 @@
           ]
         }
       },
+      "required": [
+        "hasEvidence"
+      ],
       "title": "TeacherInteraction",
       "type": "object"
     },
@@ -3525,6 +3554,7 @@
       "items": {
         "$ref": "#/$defs/SourceAssertionRelation"
       },
+      "minItems": 1,
       "type": "array"
     },
     "hasStyleRelationAssertion": {

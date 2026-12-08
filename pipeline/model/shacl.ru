@@ -9,8 +9,9 @@ PREFIX x: <urn:x-tmp:>
 
 # type and id are @type/@id, not predicates.
 DELETE { ?n sh:property ?s . ?s ?p ?o } WHERE { VALUES ?d { martialis:type martialis:id } ?s sh:path ?d ; ?p ?o . OPTIONAL { ?n sh:property ?s } } ;
-# A language map is literals, one per language: no class, node kind or upper bound, and no shape of its own.
-DELETE { ?s sh:class martialis:LanguageMap ; sh:nodeKind ?k ; sh:maxCount ?m }
+# A language map is language-tagged literals, one or more per language: no class or upper bound,
+# and no shape of its own.
+DELETE { ?s sh:class martialis:LanguageMap ; sh:nodeKind ?k ; sh:maxCount ?m } INSERT { ?s sh:datatype rdf:langString }
 WHERE  { ?s sh:class martialis:LanguageMap OPTIONAL { ?s sh:nodeKind ?k } OPTIONAL { ?s sh:maxCount ?m } } ;
 DELETE { ?s ?p ?o } WHERE { ?s sh:targetClass martialis:LanguageMap ; ?p ?o } ;
 # A pattern on an IRI-valued slot is written against the authored CURIE; SHACL sees the expanded IRI (patterns.jq).

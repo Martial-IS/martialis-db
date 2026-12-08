@@ -68,6 +68,8 @@ DELETE WHERE { martialis:LanguageMap ?p ?o } ;
 DELETE { ?c ?q ?r . ?r ?p ?o }
 WHERE  { ?r owl:onProperty ?prop ; owl:allValuesFrom ?d ; ?p ?o . x:iri x:p ?prop
          FILTER (STRSTARTS(STR(?d), STR(xsd:)) || EXISTS { ?d a rdfs:Datatype }) OPTIONAL { ?c ?q ?r } } ;
+DELETE { ?prop rdfs:range ?d }
+WHERE  { x:iri x:p ?prop . ?prop rdfs:range ?d FILTER (STRSTARTS(STR(?d), STR(xsd:)) || EXISTS { ?d a rdfs:Datatype }) } ;
 
 # Assert nothing about terms the ontology does not own, nor the emitter's header.
 DELETE { ?s ?p ?o }

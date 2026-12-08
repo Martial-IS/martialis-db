@@ -5628,6 +5628,10 @@ martialis:TeacherInteraction rdf:type owl:Class ;
                                                owl:allValuesFrom martialis:Place
                                              ] ,
                                              [ rdf:type owl:Restriction ;
+                                               owl:onProperty martialis:hasEvidence ;
+                                               owl:minCardinality "1"^^xsd:nonNegativeInteger
+                                             ] ,
+                                             [ rdf:type owl:Restriction ;
                                                owl:onProperty martialis:interactionPeriod ;
                                                owl:maxCardinality "1"^^xsd:nonNegativeInteger
                                              ] ,

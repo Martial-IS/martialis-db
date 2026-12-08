@@ -247,34 +247,6 @@ shapes:SiteContainmentCycleShape
         """
     ] .
 
-# Country value integrity
-#################################################################
-
-shapes:AddressCountryShape
-    a sh:NodeShape ;
-    rdfs:label "address country value"@en ;
-    rdfs:comment "Every schema:addressCountry value must be a country IRI: an EU Publications Office country authority IRI or a local exception (XRY) - never a bare code string."@en ;
-    sh:targetSubjectsOf schema:addressCountry ;
-    sh:property [
-        sh:path schema:addressCountry ;
-        sh:nodeKind sh:IRI ;
-        sh:pattern "^(http://publications\\.europa\\.eu/resource/authority/country/[A-Z]{3}|https://w3id\\.org/martialis/vocab/country/[A-Z]{3})$" ;
-        sh:message "countryCode must be an EU authority country CURIE (eucountry:AUS) or a local exception (country:XRY), not a bare code string."
-    ] .
-
-# TeacherInteraction: evidence required
-#################################################################
-
-shapes:TeacherInteractionEvidenceShape
-    a sh:NodeShape ;
-    rdfs:label "Interaction has evidence"@en ;
-    sh:targetClass martialis:TeacherInteraction ;
-    sh:property [
-        sh:path martialis:hasEvidence ;
-        sh:minCount 1 ;
-        sh:message "TeacherInteraction has no evidence - an interaction is what a source documents, so it must cite at least one."
-    ] .
-
 # sameAs: one external identity, one record
 #################################################################
 #
@@ -432,24 +404,10 @@ shapes:SourceSpecializationShape
         """
     ] .
 
-# Confidence: assessedBy is an agent IRI
-#################################################################
-
-shapes:AssessedByShape
-    a sh:NodeShape ;
-    rdfs:label "assessedBy is an agent"@en ;
-    sh:targetClass martialis:Confidence ;
-    sh:property [
-        sh:path martialis:assessedBy ;
-        sh:nodeKind sh:IRI ;
-        sh:pattern "^https://martial\\.is/agent/" ;
-        sh:message "assessedBy must be an agent IRI under https://martial.is/agent/ (see martialis:Agent)."
-    ] .
-
 # Locator range ordering
 #################################################################
-# Locator format is JSON Schema's job; this checks that a numeric-label range
-# ascends. Dotted forms are excluded from the comparison.
+# A numeric-label range must ascend. Dotted forms are excluded from the
+# comparison.
 
 shapes:LocatorRangeShape
     a sh:NodeShape ;

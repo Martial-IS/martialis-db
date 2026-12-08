@@ -218,6 +218,7 @@ martialis:TeacherInteractionShape
 <https://w3id.org/martialis/ontology#TeacherInteractionShape/hasEvidence>
         sh:class        martialis:SourceAssertionRelation;
         sh:description  "Links an entity (assertion, interaction, life event, or top-level entity) to its evidence records.";
+        sh:minCount     1;
         sh:nodeKind     sh:BlankNodeOrIRI;
         sh:order        4;
         sh:path         martialis:hasEvidence .
@@ -391,6 +392,7 @@ martialis:StyleShape  rdf:type  sh:NodeShape;
         sh:path         martialis:rankSystem .
 
 <https://w3id.org/martialis/ontology#StyleShape/name>
+        sh:datatype     rdf:langString;
         sh:description  "Primary name, as a language map.";
         sh:minCount     1;
         sh:order        2;
@@ -445,6 +447,7 @@ martialis:StyleShape  rdf:type  sh:NodeShape;
         sh:path         martialis:dissolvedEvent .
 
 <https://w3id.org/martialis/ontology#StyleShape/description>
+        sh:datatype     rdf:langString;
         sh:description  "Reader-facing description, as a language map.";
         sh:order        11;
         sh:path         sdo:description .
@@ -458,6 +461,7 @@ martialis:StyleShape  rdf:type  sh:NodeShape;
         sh:path         martialis:confersRank .
 
 <https://w3id.org/martialis/ontology#StyleShape/alternateName>
+        sh:datatype     rdf:langString;
         sh:description  "Alternative names, as a language map.";
         sh:order        3;
         sh:path         sdo:alternateName .
@@ -1040,6 +1044,7 @@ martialis:SourceShape
         sh:path         martialis:doi .
 
 <https://w3id.org/martialis/ontology#SourceShape/description>
+        sh:datatype     rdf:langString;
         sh:description  "Reader-facing description, as a language map.";
         sh:order        44;
         sh:path         sdo:description .
@@ -1494,6 +1499,7 @@ martialis:RankingSystemShape
         rdf:rest   () .
 
 <https://w3id.org/martialis/ontology#RankingSystemShape/name>
+        sh:datatype     rdf:langString;
         sh:description  "Primary name, as a language map.";
         sh:minCount     1;
         sh:order        2;
@@ -1543,6 +1549,7 @@ martialis:RankingSystemShape
         sh:path         martialis:foundedEvent .
 
 <https://w3id.org/martialis/ontology#RankingSystemShape/description>
+        sh:datatype     rdf:langString;
         sh:description  "Reader-facing description, as a language map.";
         sh:order        10;
         sh:path         sdo:description .
@@ -1556,6 +1563,7 @@ martialis:RankingSystemShape
         sh:path         martialis:derivedFromSystem .
 
 <https://w3id.org/martialis/ontology#RankingSystemShape/alternateName>
+        sh:datatype     rdf:langString;
         sh:description  "Alternative names, as a language map.";
         sh:order        3;
         sh:path         sdo:alternateName .
@@ -1937,6 +1945,7 @@ martialis:PlaceShape  rdf:type  sh:NodeShape;
         rdf:rest   <https://w3id.org/martialis/ontology#PlaceShape/placeType/in/2> .
 
 <https://w3id.org/martialis/ontology#PlaceShape/name>
+        sh:datatype     rdf:langString;
         sh:description  "Primary name, as a language map.";
         sh:minCount     1;
         sh:order        2;
@@ -2020,11 +2029,13 @@ martialis:PlaceShape  rdf:type  sh:NodeShape;
         sh:path         martialis:dissolvedEvent .
 
 <https://w3id.org/martialis/ontology#PlaceShape/description>
+        sh:datatype     rdf:langString;
         sh:description  "Reader-facing description, as a language map.";
         sh:order        15;
         sh:path         sdo:description .
 
 <https://w3id.org/martialis/ontology#PlaceShape/alternateName>
+        sh:datatype     rdf:langString;
         sh:description  "Alternative names, as a language map.";
         sh:order        3;
         sh:path         sdo:alternateName .
@@ -2180,6 +2191,7 @@ martialis:PersonShape
         sh:path         sdo:nationality .
 
 <https://w3id.org/martialis/ontology#PersonShape/name>
+        sh:datatype     rdf:langString;
         sh:description  "Primary name, as a language map.";
         sh:minCount     1;
         sh:order        2;
@@ -2253,6 +2265,7 @@ martialis:PersonShape
         sh:path         martialis:hasDocumentTransmissionAssertion .
 
 <https://w3id.org/martialis/ontology#PersonShape/description>
+        sh:datatype     rdf:langString;
         sh:description  "Reader-facing description, as a language map.";
         sh:order        7;
         sh:path         sdo:description .
@@ -2274,6 +2287,7 @@ martialis:PersonShape
         sh:path         martialis:birthEvent .
 
 <https://w3id.org/martialis/ontology#PersonShape/alternateName>
+        sh:datatype     rdf:langString;
         sh:description  "Alternative names, as a language map.";
         sh:order        3;
         sh:path         sdo:alternateName .
@@ -2454,6 +2468,7 @@ martialis:OrganizationShape
         rdf:rest   <https://w3id.org/martialis/ontology#OrganizationShape/orgType/in/2> .
 
 <https://w3id.org/martialis/ontology#OrganizationShape/name>
+        sh:datatype     rdf:langString;
         sh:description  "Primary name, as a language map.";
         sh:minCount     1;
         sh:order        2;
@@ -2536,11 +2551,13 @@ martialis:OrganizationShape
         sh:path         martialis:dissolvedEvent .
 
 <https://w3id.org/martialis/ontology#OrganizationShape/description>
+        sh:datatype     rdf:langString;
         sh:description  "Reader-facing description, as a language map.";
         sh:order        15;
         sh:path         sdo:description .
 
 <https://w3id.org/martialis/ontology#OrganizationShape/alternateName>
+        sh:datatype     rdf:langString;
         sh:description  "Alternative names, as a language map.";
         sh:order        3;
         sh:path         sdo:alternateName .
@@ -2628,10 +2645,12 @@ martialis:NationalityEntryShape
         rdf:rest   () .
 
 <https://w3id.org/martialis/ontology#NationalityEntryShape/addressCountry>
-        sh:maxCount  1;
-        sh:nodeKind  sh:IRI;
-        sh:order     0;
-        sh:path      sdo:addressCountry .
+        sh:description  "The country as an EU Publications Office country authority IRI (eucountry:AUS), or a local exception (country:XRY) for a country the authority does not cover.";
+        sh:maxCount     1;
+        sh:nodeKind     sh:IRI;
+        sh:order        0;
+        sh:path         sdo:addressCountry;
+        sh:pattern      "^(http://publications\\.europa\\.eu/resource/authority/country/[A-Z]{3}|https://w3id\\.org/martialis/vocab/country/[A-Z]{3})$" .
 
 martialis:MembershipShape
         rdf:type              sh:NodeShape;
@@ -3085,10 +3104,12 @@ martialis:GeoRefShape
         sh:path         sdo:geo .
 
 <https://w3id.org/martialis/ontology#GeoRefShape/addressCountry>
-        sh:maxCount  1;
-        sh:nodeKind  sh:IRI;
-        sh:order     1;
-        sh:path      sdo:addressCountry .
+        sh:description  "The country as an EU Publications Office country authority IRI (eucountry:AUS), or a local exception (country:XRY) for a country the authority does not cover.";
+        sh:maxCount     1;
+        sh:nodeKind     sh:IRI;
+        sh:order        1;
+        sh:path         sdo:addressCountry;
+        sh:pattern      "^(http://publications\\.europa\\.eu/resource/authority/country/[A-Z]{3}|https://w3id\\.org/martialis/vocab/country/[A-Z]{3})$" .
 
 martialis:FoundingEventShape
         rdf:type              sh:NodeShape;
@@ -3240,6 +3261,7 @@ martialis:EventShape  rdf:type  sh:NodeShape;
         sh:path      sdo:organizer .
 
 <https://w3id.org/martialis/ontology#EventShape/name>
+        sh:datatype     rdf:langString;
         sh:description  "Primary name, as a language map.";
         sh:minCount     1;
         sh:order        2;
@@ -3346,6 +3368,7 @@ martialis:EventShape  rdf:type  sh:NodeShape;
         sh:path         martialis:eventPlace .
 
 <https://w3id.org/martialis/ontology#EventShape/description>
+        sh:datatype     rdf:langString;
         sh:description  "Reader-facing description, as a language map.";
         sh:order        16;
         sh:path         sdo:description .
@@ -3386,6 +3409,7 @@ martialis:EventShape  rdf:type  sh:NodeShape;
         rdf:rest   <https://w3id.org/martialis/ontology#EventShape/dateCalendar/in/2> .
 
 <https://w3id.org/martialis/ontology#EventShape/alternateName>
+        sh:datatype     rdf:langString;
         sh:description  "Alternative names, as a language map.";
         sh:order        3;
         sh:path         sdo:alternateName .
@@ -3979,7 +4003,8 @@ martialis:ConfidenceShape
         sh:maxCount     1;
         sh:nodeKind     sh:IRI;
         sh:order        1;
-        sh:path         martialis:assessedBy .
+        sh:path         martialis:assessedBy;
+        sh:pattern      "^https://martial\\.is/agent/[^\\s]+$" .
 
 martialis:BirthEventShape
         rdf:type              sh:NodeShape;
