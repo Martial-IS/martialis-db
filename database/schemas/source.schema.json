@@ -958,6 +958,7 @@
         },
         "wikidata": {
           "description": "The Wikidata item that IS this source, place reference or nationality, as a wd: CURIE. A source has one only when it is a work with its own item (a book, a periodical); a Wikipedia article has none, and the item of its subject is not its identity. An entity record lists its identity links, Wikidata among them, in sameAs.",
+          "pattern": "^wd:Q[1-9][0-9]*$",
           "type": [
             "string",
             "null"
@@ -1391,6 +1392,7 @@
         },
         "wikidata": {
           "description": "The Wikidata item that IS this source, place reference or nationality, as a wd: CURIE. A source has one only when it is a work with its own item (a book, a periodical); a Wikipedia article has none, and the item of its subject is not its identity. An entity record lists its identity links, Wikidata among them, in sameAs.",
+          "pattern": "^wd:Q[1-9][0-9]*$",
           "type": [
             "string",
             "null"
@@ -2617,6 +2619,7 @@
         },
         "doi": {
           "description": "Digital Object Identifier.",
+          "pattern": "^10\\.[0-9]{4,9}/[^\\s]+$",
           "type": [
             "string",
             "null"
@@ -2707,6 +2710,7 @@
           ]
         },
         "language": {
+          "pattern": "^[a-z]{2,3}(-[A-Za-z0-9]{2,8})*$",
           "type": [
             "string",
             "null"
@@ -2865,6 +2869,7 @@
         },
         "wikidata": {
           "description": "The Wikidata item that IS this source, place reference or nationality, as a wd: CURIE. A source has one only when it is a work with its own item (a book, a periodical); a Wikipedia article has none, and the item of its subject is not its identity. An entity record lists its identity links, Wikidata among them, in sameAs.",
+          "pattern": "^wd:Q[1-9][0-9]*$",
           "type": [
             "string",
             "null"
@@ -3583,6 +3588,7 @@
     },
     "doi": {
       "description": "Digital Object Identifier.",
+      "pattern": "^10\\.[0-9]{4,9}/[^\\s]+$",
       "type": [
         "string",
         "null"
@@ -3673,6 +3679,7 @@
       ]
     },
     "language": {
+      "pattern": "^[a-z]{2,3}(-[A-Za-z0-9]{2,8})*$",
       "type": [
         "string",
         "null"
@@ -3831,6 +3838,7 @@
     },
     "wikidata": {
       "description": "The Wikidata item that IS this source, place reference or nationality, as a wd: CURIE. A source has one only when it is a work with its own item (a book, a periodical); a Wikipedia article has none, and the item of its subject is not its identity. An entity record lists its identity links, Wikidata among them, in sameAs.",
+      "pattern": "^wd:Q[1-9][0-9]*$",
       "type": [
         "string",
         "null"

@@ -30,7 +30,6 @@
 @prefix fabio: <http://purl.org/spar/fabio/> .
 @prefix affrel: <https://w3id.org/martialis/vocab/affiliation-relation/> .
 @prefix linkml: <https://w3id.org/linkml/> .
-@prefix schema: <https://schema.org/> .
 @prefix datecal: <https://w3id.org/martialis/vocab/date-calendar/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix editrel: <https://w3id.org/martialis/vocab/edition-relation/> .
@@ -85,7 +84,7 @@
                                                     <https://w3id.org/martialis/ontology/shapes/structural> ;
                                        owl:versionInfo "1.0.0" ;
                                        <http://xmlns.com/foaf/0.1/logo> <https://martial.is/static/images/circle_inv.png> ;
-                                       schema:codeRepository <https://github.com/Martial-IS/martialis-db> ;
+                                       sdo:codeRepository <https://github.com/Martial-IS/martialis-db> ;
                                        <https://w3id.org/mod#status> <http://purl.org/ontology/bibo/status/published> .
 
 #################################################################
@@ -177,15 +176,15 @@ skos:scopeNote rdf:type owl:AnnotationProperty .
 
 
 ###  https://schema.org/codeRepository
-schema:codeRepository rdf:type owl:AnnotationProperty .
+sdo:codeRepository rdf:type owl:AnnotationProperty .
 
 
 ###  https://schema.org/domainIncludes
-schema:domainIncludes rdf:type owl:AnnotationProperty .
+sdo:domainIncludes rdf:type owl:AnnotationProperty .
 
 
 ###  https://schema.org/rangeIncludes
-schema:rangeIncludes rdf:type owl:AnnotationProperty .
+sdo:rangeIncludes rdf:type owl:AnnotationProperty .
 
 
 ###  https://w3id.org/martialis/ontology#conceptScheme
@@ -267,75 +266,75 @@ prov:specializationOf rdf:type owl:ObjectProperty .
 
 
 ###  https://schema.org/about
-schema:about rdf:type owl:ObjectProperty .
+sdo:about rdf:type owl:ObjectProperty .
 
 
 ###  https://schema.org/addressCountry
-schema:addressCountry rdf:type owl:ObjectProperty .
+sdo:addressCountry rdf:type owl:ObjectProperty .
 
 
 ###  https://schema.org/archivedAt
-schema:archivedAt rdf:type owl:ObjectProperty .
+sdo:archivedAt rdf:type owl:ObjectProperty .
 
 
 ###  https://schema.org/birthPlace
-schema:birthPlace rdf:type owl:ObjectProperty .
+sdo:birthPlace rdf:type owl:ObjectProperty .
 
 
 ###  https://schema.org/contentUrl
-schema:contentUrl rdf:type owl:ObjectProperty .
+sdo:contentUrl rdf:type owl:ObjectProperty .
 
 
 ###  https://schema.org/deathPlace
-schema:deathPlace rdf:type owl:ObjectProperty .
+sdo:deathPlace rdf:type owl:ObjectProperty .
 
 
 ###  https://schema.org/email
-schema:email rdf:type owl:ObjectProperty .
+sdo:email rdf:type owl:ObjectProperty .
 
 
 ###  https://schema.org/geo
-schema:geo rdf:type owl:ObjectProperty .
+sdo:geo rdf:type owl:ObjectProperty .
 
 
 ###  https://schema.org/image
-schema:image rdf:type owl:ObjectProperty .
+sdo:image rdf:type owl:ObjectProperty .
 
 
 ###  https://schema.org/location
-schema:location rdf:type owl:ObjectProperty .
+sdo:location rdf:type owl:ObjectProperty .
 
 
 ###  https://schema.org/logo
-schema:logo rdf:type owl:ObjectProperty .
+sdo:logo rdf:type owl:ObjectProperty .
 
 
 ###  https://schema.org/nationality
-schema:nationality rdf:type owl:ObjectProperty .
+sdo:nationality rdf:type owl:ObjectProperty .
 
 
 ###  https://schema.org/organizer
-schema:organizer rdf:type owl:ObjectProperty .
+sdo:organizer rdf:type owl:ObjectProperty .
 
 
 ###  https://schema.org/publisher
-schema:publisher rdf:type owl:ObjectProperty .
+sdo:publisher rdf:type owl:ObjectProperty .
 
 
 ###  https://schema.org/sameAs
-schema:sameAs rdf:type owl:ObjectProperty .
+sdo:sameAs rdf:type owl:ObjectProperty .
 
 
 ###  https://schema.org/superEvent
-schema:superEvent rdf:type owl:ObjectProperty .
+sdo:superEvent rdf:type owl:ObjectProperty .
 
 
 ###  https://schema.org/url
-schema:url rdf:type owl:ObjectProperty .
+sdo:url rdf:type owl:ObjectProperty .
 
 
 ###  https://schema.org/video
-schema:video rdf:type owl:ObjectProperty .
+sdo:video rdf:type owl:ObjectProperty .
 
 
 ###  https://w3id.org/martialis/ontology#affiliationRelation
@@ -368,8 +367,8 @@ martialis:assertedStyle rdf:type owl:ObjectProperty ;
                                    "stíll sem fullyrðingin varðar"@is ,
                                    "主張された流派"@ja ,
                                    "所述流派"@zh ;
-                        schema:domainIncludes martialis:DocumentTransmissionAssertion ,
-                                              martialis:TeacherAssertion .
+                        sdo:domainIncludes martialis:DocumentTransmissionAssertion ,
+                                           martialis:TeacherAssertion .
 
 
 ###  https://w3id.org/martialis/ontology#assessedBy
@@ -400,13 +399,13 @@ martialis:atEvent rdf:type owl:ObjectProperty ;
                              "á viðburði"@is ,
                              "于活动"@zh ,
                              "行事にて"@ja ;
-                  schema:domainIncludes martialis:AffiliationAssertion ,
-                                        martialis:DissolutionEvent ,
-                                        martialis:DocumentTransmissionAssertion ,
-                                        martialis:FoundingEvent ,
-                                        martialis:HonorAssertion ,
-                                        martialis:RankAssertion ,
-                                        martialis:TeacherInteraction .
+                  sdo:domainIncludes martialis:AffiliationAssertion ,
+                                     martialis:DissolutionEvent ,
+                                     martialis:DocumentTransmissionAssertion ,
+                                     martialis:FoundingEvent ,
+                                     martialis:HonorAssertion ,
+                                     martialis:RankAssertion ,
+                                     martialis:TeacherInteraction .
 
 
 ###  https://w3id.org/martialis/ontology#basedOnSource
@@ -422,8 +421,8 @@ martialis:basedOnSource rdf:type owl:ObjectProperty ;
                                    "fondé sur la source"@fr ,
                                    "依据来源"@zh ,
                                    "典拠資料"@ja ;
-                        schema:domainIncludes martialis:Attribution ,
-                                              martialis:SourceAssertionRelation .
+                        sdo:domainIncludes martialis:Attribution ,
+                                           martialis:SourceAssertionRelation .
 
 
 ###  https://w3id.org/martialis/ontology#birthEvent
@@ -472,8 +471,8 @@ martialis:conferredBy rdf:type owl:ObjectProperty ;
                                  "verliehen von"@de ,
                                  "授与団体"@ja ,
                                  "授予机构"@zh ;
-                      schema:domainIncludes martialis:HonorAssertion ,
-                                            martialis:RankAssertion .
+                      sdo:domainIncludes martialis:HonorAssertion ,
+                                         martialis:RankAssertion .
 
 
 ###  https://w3id.org/martialis/ontology#confidenceLevel
@@ -538,11 +537,11 @@ martialis:dateCalendar rdf:type owl:ObjectProperty ;
                                   "tímatal dagsetningar"@is ,
                                   "历法"@zh ,
                                   "暦法"@ja ;
-                       schema:domainIncludes martialis:Event ,
-                                             martialis:HonorAssertion ,
-                                             martialis:LifeEvent ,
-                                             martialis:RankAssertion ,
-                                             martialis:Source ;
+                       sdo:domainIncludes martialis:Event ,
+                                          martialis:HonorAssertion ,
+                                          martialis:LifeEvent ,
+                                          martialis:RankAssertion ,
+                                          martialis:Source ;
                        martialis:conceptScheme <https://w3id.org/martialis/vocab/date-calendar> .
 
 
@@ -608,9 +607,9 @@ martialis:dissolvedEvent rdf:type owl:ObjectProperty ;
                                     "événement de dissolution"@fr ,
                                     "解散イベント"@ja ,
                                     "解散事件"@zh ;
-                         schema:domainIncludes martialis:Organization ,
-                                               martialis:Place ,
-                                               martialis:Style .
+                         sdo:domainIncludes martialis:Organization ,
+                                            martialis:Place ,
+                                            martialis:Style .
 
 
 ###  https://w3id.org/martialis/ontology#editionOf
@@ -676,10 +675,10 @@ martialis:eventPlace rdf:type owl:ObjectProperty ;
                                 "staður viðburðar"@is ,
                                 "会場"@ja ,
                                 "活动地点"@zh ;
-                     skos:broadMatch schema:location ;
-                     schema:domainIncludes martialis:DissolutionEvent ,
-                                           martialis:Event ,
-                                           martialis:FoundingEvent .
+                     skos:broadMatch sdo:location ;
+                     sdo:domainIncludes martialis:DissolutionEvent ,
+                                        martialis:Event ,
+                                        martialis:FoundingEvent .
 
 
 ###  https://w3id.org/martialis/ontology#eventType
@@ -712,8 +711,8 @@ martialis:evidenceType rdf:type owl:ObjectProperty ;
                                   "type de preuve"@fr ,
                                   "証拠の種別"@ja ,
                                   "证据类型"@zh ;
-                       schema:domainIncludes martialis:Attribution ,
-                                             martialis:SourceAssertionRelation ;
+                       sdo:domainIncludes martialis:Attribution ,
+                                          martialis:SourceAssertionRelation ;
                        martialis:conceptScheme <https://w3id.org/martialis/vocab/evidence-type> .
 
 
@@ -730,10 +729,10 @@ martialis:foundedEvent rdf:type owl:ObjectProperty ;
                                   "événement de fondation"@fr ,
                                   "创立事件"@zh ,
                                   "創設イベント"@ja ;
-                       schema:domainIncludes martialis:Organization ,
-                                             martialis:Place ,
-                                             martialis:RankingSystem ,
-                                             martialis:Style .
+                       sdo:domainIncludes martialis:Organization ,
+                                          martialis:Place ,
+                                          martialis:RankingSystem ,
+                                          martialis:Style .
 
 
 ###  https://w3id.org/martialis/ontology#founder
@@ -780,8 +779,8 @@ martialis:grantedBy rdf:type owl:ObjectProperty ;
                                "verliehen durch"@de ,
                                "授与者"@ja ,
                                "授予者"@zh ;
-                    schema:domainIncludes martialis:HonorAssertion ,
-                                          martialis:RankAssertion .
+                    sdo:domainIncludes martialis:HonorAssertion ,
+                                       martialis:RankAssertion .
 
 
 ###  https://w3id.org/martialis/ontology#hasAffiliationAssertion
@@ -797,8 +796,8 @@ martialis:hasAffiliationAssertion rdf:type owl:ObjectProperty ;
                                              "tiene aserción de afiliación"@es ,
                                              "具有隶属关系断言"@zh ,
                                              "所属関係アサーションを有する"@ja ;
-                                  schema:domainIncludes martialis:Organization ,
-                                                        martialis:Place .
+                                  sdo:domainIncludes martialis:Organization ,
+                                                     martialis:Place .
 
 
 ###  https://w3id.org/martialis/ontology#hasConfidence
@@ -862,15 +861,15 @@ martialis:hasEvidence rdf:type owl:ObjectProperty ;
                                  "tiene evidencia"@es ,
                                  "具有证据"@zh ,
                                  "根拠を有する"@ja ;
-                      schema:domainIncludes martialis:Agent ,
-                                            martialis:Assertion ,
-                                            martialis:Event ,
-                                            martialis:LifeEvent ,
-                                            martialis:Place ,
-                                            martialis:RankingSystem ,
-                                            martialis:Site ,
-                                            martialis:Style ,
-                                            martialis:TeacherInteraction .
+                      sdo:domainIncludes martialis:Agent ,
+                                         martialis:Assertion ,
+                                         martialis:Event ,
+                                         martialis:LifeEvent ,
+                                         martialis:Place ,
+                                         martialis:RankingSystem ,
+                                         martialis:Site ,
+                                         martialis:Style ,
+                                         martialis:TeacherInteraction .
 
 
 ###  https://w3id.org/martialis/ontology#hasHistoricityAssertion
@@ -998,8 +997,8 @@ martialis:hasOfficerRole rdf:type owl:ObjectProperty ;
                                     "tiene cargo directivo"@es ,
                                     "具有领导职务"@zh ,
                                     "役員職を有する"@ja ;
-                         schema:domainIncludes martialis:Organization ,
-                                               martialis:Place .
+                         sdo:domainIncludes martialis:Organization ,
+                                            martialis:Place .
 
 
 ###  https://w3id.org/martialis/ontology#hasParticipation
@@ -1048,8 +1047,8 @@ martialis:hasSite rdf:type owl:ObjectProperty ;
                              "具有所在地"@zh ,
                              "所在地を有する"@ja ;
                   skos:closeMatch org:hasSite ;
-                  schema:domainIncludes martialis:Organization ,
-                                        martialis:Place .
+                  sdo:domainIncludes martialis:Organization ,
+                                     martialis:Place .
 
 
 ###  https://w3id.org/martialis/ontology#hasStyleRelationAssertion
@@ -1196,8 +1195,8 @@ martialis:imageAttribution rdf:type owl:ObjectProperty ;
                                       "image attribution"@en ,
                                       "图片署名"@zh ,
                                       "画像クレジット"@ja ;
-                           schema:domainIncludes martialis:Photo ,
-                                                 martialis:Video .
+                           sdo:domainIncludes martialis:Photo ,
+                                              martialis:Video .
 
 
 ###  https://w3id.org/martialis/ontology#informationType
@@ -1213,8 +1212,8 @@ martialis:informationType rdf:type owl:ObjectProperty ;
                                      "type d’information"@fr ,
                                      "信息类型"@zh ,
                                      "情報の種別"@ja ;
-                          schema:domainIncludes martialis:Attribution ,
-                                                martialis:SourceAssertionRelation ;
+                          sdo:domainIncludes martialis:Attribution ,
+                                             martialis:SourceAssertionRelation ;
                           martialis:conceptScheme <https://w3id.org/martialis/vocab/information-type> .
 
 
@@ -1330,8 +1329,8 @@ martialis:mediaRights rdf:type owl:ObjectProperty ;
                                  "réttindi myndar"@is ,
                                  "图片权利"@zh ,
                                  "画像の権利"@ja ;
-                      schema:domainIncludes martialis:Photo ,
-                                            martialis:Video ;
+                      sdo:domainIncludes martialis:Photo ,
+                                         martialis:Video ;
                       martialis:conceptScheme <https://w3id.org/martialis/vocab/media-rights> .
 
 
@@ -1397,11 +1396,11 @@ martialis:object rdf:type owl:ObjectProperty ;
                             "objeto"@pt ,
                             "宾语"@zh ,
                             "目的語"@ja ;
-                 schema:domainIncludes martialis:Assertion ;
-                 schema:rangeIncludes martialis:Organization ,
-                                      martialis:Person ,
-                                      martialis:Source ,
-                                      martialis:Style .
+                 sdo:domainIncludes martialis:Assertion ;
+                 sdo:rangeIncludes martialis:Organization ,
+                                   martialis:Person ,
+                                   martialis:Source ,
+                                   martialis:Style .
 
 
 ###  https://w3id.org/martialis/ontology#officer
@@ -1607,7 +1606,7 @@ martialis:possiblySameAs rdf:type owl:ObjectProperty ,
 
 ###  https://w3id.org/martialis/ontology#primaryImage
 martialis:primaryImage rdf:type owl:ObjectProperty ;
-                       rdfs:subPropertyOf schema:image ;
+                       rdfs:subPropertyOf sdo:image ;
                        rdfs:range martialis:Photo ;
                        rdfs:comment "The single primary depiction of an entity. The multivalued photos gallery uses schema:image; a single-valued slot cannot share that IRI without its maxCount 1 shape firing on the gallery."@en ;
                        rdfs:isDefinedBy <https://w3id.org/martialis/ontology> ;
@@ -1619,8 +1618,8 @@ martialis:primaryImage rdf:type owl:ObjectProperty ;
                                   "primary image"@en ,
                                   "主图"@zh ,
                                   "主画像"@ja ;
-                       schema:domainIncludes martialis:Person ,
-                                             martialis:Source .
+                       sdo:domainIncludes martialis:Person ,
+                                          martialis:Source .
 
 
 ###  https://w3id.org/martialis/ontology#publisherOrg
@@ -1688,8 +1687,8 @@ martialis:rankSystem rdf:type owl:ObjectProperty ;
                                 "verwendetes Graduierungssystem"@de ,
                                 "採用段級制度"@ja ,
                                 "采用的段级制度"@zh ;
-                     schema:domainIncludes martialis:RankAssertion ,
-                                           martialis:Style .
+                     sdo:domainIncludes martialis:RankAssertion ,
+                                        martialis:Style .
 
 
 ###  https://w3id.org/martialis/ontology#rankType
@@ -1971,8 +1970,8 @@ martialis:validDuring rdf:type owl:ObjectProperty ;
                                  "válido durante"@pt ,
                                  "有効期間"@ja ,
                                  "有效期间"@zh ;
-                      schema:domainIncludes martialis:AffiliationAssertion ,
-                                            martialis:DocumentTransmissionAssertion .
+                      sdo:domainIncludes martialis:AffiliationAssertion ,
+                                         martialis:DocumentTransmissionAssertion .
 
 
 ###  https://w3id.org/martialis/ontology#variantOf
@@ -2062,87 +2061,87 @@ bibo:volume rdf:type owl:DatatypeProperty .
 
 
 ###  https://schema.org/address
-schema:address rdf:type owl:DatatypeProperty .
+sdo:address rdf:type owl:DatatypeProperty .
 
 
 ###  https://schema.org/alternateName
-schema:alternateName rdf:type owl:DatatypeProperty .
+sdo:alternateName rdf:type owl:DatatypeProperty .
 
 
 ###  https://schema.org/birthDate
-schema:birthDate rdf:type owl:DatatypeProperty .
+sdo:birthDate rdf:type owl:DatatypeProperty .
 
 
 ###  https://schema.org/bookEdition
-schema:bookEdition rdf:type owl:DatatypeProperty .
+sdo:bookEdition rdf:type owl:DatatypeProperty .
 
 
 ###  https://schema.org/citation
-schema:citation rdf:type owl:DatatypeProperty .
+sdo:citation rdf:type owl:DatatypeProperty .
 
 
 ###  https://schema.org/datePublished
-schema:datePublished rdf:type owl:DatatypeProperty .
+sdo:datePublished rdf:type owl:DatatypeProperty .
 
 
 ###  https://schema.org/deathDate
-schema:deathDate rdf:type owl:DatatypeProperty .
+sdo:deathDate rdf:type owl:DatatypeProperty .
 
 
 ###  https://schema.org/description
-schema:description rdf:type owl:DatatypeProperty .
+sdo:description rdf:type owl:DatatypeProperty .
 
 
 ###  https://schema.org/dissolutionDate
-schema:dissolutionDate rdf:type owl:DatatypeProperty .
+sdo:dissolutionDate rdf:type owl:DatatypeProperty .
 
 
 ###  https://schema.org/endDate
-schema:endDate rdf:type owl:DatatypeProperty .
+sdo:endDate rdf:type owl:DatatypeProperty .
 
 
 ###  https://schema.org/familyName
-schema:familyName rdf:type owl:DatatypeProperty .
+sdo:familyName rdf:type owl:DatatypeProperty .
 
 
 ###  https://schema.org/foundingDate
-schema:foundingDate rdf:type owl:DatatypeProperty .
+sdo:foundingDate rdf:type owl:DatatypeProperty .
 
 
 ###  https://schema.org/givenName
-schema:givenName rdf:type owl:DatatypeProperty .
+sdo:givenName rdf:type owl:DatatypeProperty .
 
 
 ###  https://schema.org/inLanguage
-schema:inLanguage rdf:type owl:DatatypeProperty .
+sdo:inLanguage rdf:type owl:DatatypeProperty .
 
 
 ###  https://schema.org/isbn
-schema:isbn rdf:type owl:DatatypeProperty .
+sdo:isbn rdf:type owl:DatatypeProperty .
 
 
 ###  https://schema.org/issn
-schema:issn rdf:type owl:DatatypeProperty .
+sdo:issn rdf:type owl:DatatypeProperty .
 
 
 ###  https://schema.org/keywords
-schema:keywords rdf:type owl:DatatypeProperty .
+sdo:keywords rdf:type owl:DatatypeProperty .
 
 
 ###  https://schema.org/latitude
-schema:latitude rdf:type owl:DatatypeProperty .
+sdo:latitude rdf:type owl:DatatypeProperty .
 
 
 ###  https://schema.org/longitude
-schema:longitude rdf:type owl:DatatypeProperty .
+sdo:longitude rdf:type owl:DatatypeProperty .
 
 
 ###  https://schema.org/name
-schema:name rdf:type owl:DatatypeProperty .
+sdo:name rdf:type owl:DatatypeProperty .
 
 
 ###  https://schema.org/startDate
-schema:startDate rdf:type owl:DatatypeProperty .
+sdo:startDate rdf:type owl:DatatypeProperty .
 
 
 ###  https://w3id.org/martialis/ontology#accessed
@@ -2360,8 +2359,8 @@ martialis:dateConferred rdf:type owl:DatatypeProperty ;
                                    "fecha de concesión"@es ,
                                    "授与日"@ja ,
                                    "授予日期"@zh ;
-                        schema:domainIncludes martialis:HonorAssertion ,
-                                              martialis:RankAssertion .
+                        sdo:domainIncludes martialis:HonorAssertion ,
+                                           martialis:RankAssertion .
 
 
 ###  https://w3id.org/martialis/ontology#dateOriginal
@@ -2377,11 +2376,11 @@ martialis:dateOriginal rdf:type owl:DatatypeProperty ;
                                   "upprunaleg dagsetning"@is ,
                                   "原典の日付"@ja ,
                                   "原始日期"@zh ;
-                       schema:domainIncludes martialis:Event ,
-                                             martialis:HonorAssertion ,
-                                             martialis:LifeEvent ,
-                                             martialis:RankAssertion ,
-                                             martialis:Source .
+                       sdo:domainIncludes martialis:Event ,
+                                          martialis:HonorAssertion ,
+                                          martialis:LifeEvent ,
+                                          martialis:RankAssertion ,
+                                          martialis:Source .
 
 
 ###  https://w3id.org/martialis/ontology#dissolutionReason
@@ -2403,6 +2402,7 @@ martialis:dissolutionReason rdf:type owl:DatatypeProperty ;
 martialis:doi rdf:type owl:DatatypeProperty ;
               rdfs:subPropertyOf bibo:doi ;
               rdfs:domain martialis:Source ;
+              rdfs:range xsd:string ;
               rdfs:comment "Digital Object Identifier."@en ;
               rdfs:isDefinedBy <https://w3id.org/martialis/ontology> ;
               rdfs:label "DOI"@de ,
@@ -2443,11 +2443,11 @@ martialis:earliestYear rdf:type owl:DatatypeProperty ;
                                   "fyrsta mögulega ár"@is ,
                                   "最早年"@ja ,
                                   "最早年份"@zh ;
-                       schema:domainIncludes martialis:Event ,
-                                             martialis:HonorAssertion ,
-                                             martialis:LifeEvent ,
-                                             martialis:RankAssertion ,
-                                             martialis:Source .
+                       sdo:domainIncludes martialis:Event ,
+                                          martialis:HonorAssertion ,
+                                          martialis:LifeEvent ,
+                                          martialis:RankAssertion ,
+                                          martialis:Source .
 
 
 ###  https://w3id.org/martialis/ontology#endYear
@@ -2468,6 +2468,7 @@ martialis:endYear rdf:type owl:DatatypeProperty ;
 
 ###  https://w3id.org/martialis/ontology#gradeOrdinal
 martialis:gradeOrdinal rdf:type owl:DatatypeProperty ;
+                       rdfs:domain skos:Concept ;
                        rdfs:range xsd:integer ;
                        rdfs:comment "A sort key on a skos:Concept within an ordered scheme (a grade ladder, ascending = more senior; the confidence scale, ascending = more certain); SKOS has no native ordinal-successor relation."@en ;
                        rdfs:isDefinedBy <https://w3id.org/martialis/ontology> ;
@@ -2525,11 +2526,11 @@ martialis:latestYear rdf:type owl:DatatypeProperty ;
                                 "síðasta mögulega ár"@is ,
                                 "最晚年"@ja ,
                                 "最晚年份"@zh ;
-                     schema:domainIncludes martialis:Event ,
-                                           martialis:HonorAssertion ,
-                                           martialis:LifeEvent ,
-                                           martialis:RankAssertion ,
-                                           martialis:Source .
+                     sdo:domainIncludes martialis:Event ,
+                                        martialis:HonorAssertion ,
+                                        martialis:LifeEvent ,
+                                        martialis:RankAssertion ,
+                                        martialis:Source .
 
 
 ###  https://w3id.org/martialis/ontology#lineageTradition
@@ -2699,8 +2700,8 @@ martialis:quotation rdf:type owl:DatatypeProperty ;
                                "tilvitnun"@is ,
                                "引文"@zh ,
                                "引用"@ja ;
-                    schema:domainIncludes martialis:Attribution ,
-                                          martialis:SourceAssertionRelation .
+                    sdo:domainIncludes martialis:Attribution ,
+                                       martialis:SourceAssertionRelation .
 
 
 ###  https://w3id.org/martialis/ontology#rankOrdinal
@@ -2748,15 +2749,15 @@ martialis:researchNote rdf:type owl:DatatypeProperty ;
                                   "研究笔记"@zh ,
                                   "調査メモ"@ja ;
                        skos:closeMatch skos:editorialNote ;
-                       schema:domainIncludes martialis:Agent ,
-                                             martialis:Assertion ,
-                                             martialis:Event ,
-                                             martialis:Place ,
-                                             martialis:RankingSystem ,
-                                             martialis:Site ,
-                                             martialis:Source ,
-                                             martialis:Style ,
-                                             martialis:TeacherInteraction .
+                       sdo:domainIncludes martialis:Agent ,
+                                          martialis:Assertion ,
+                                          martialis:Event ,
+                                          martialis:Place ,
+                                          martialis:RankingSystem ,
+                                          martialis:Site ,
+                                          martialis:Source ,
+                                          martialis:Style ,
+                                          martialis:TeacherInteraction .
 
 
 ###  https://w3id.org/martialis/ontology#section
@@ -2919,43 +2920,43 @@ prov:Entity rdf:type owl:Class .
 
 
 ###  https://schema.org/CreativeWork
-schema:CreativeWork rdf:type owl:Class .
+sdo:CreativeWork rdf:type owl:Class .
 
 
 ###  https://schema.org/Event
-schema:Event rdf:type owl:Class .
+sdo:Event rdf:type owl:Class .
 
 
 ###  https://schema.org/GeoCoordinates
-schema:GeoCoordinates rdf:type owl:Class .
+sdo:GeoCoordinates rdf:type owl:Class .
 
 
 ###  https://schema.org/ImageObject
-schema:ImageObject rdf:type owl:Class .
+sdo:ImageObject rdf:type owl:Class .
 
 
 ###  https://schema.org/Intangible
-schema:Intangible rdf:type owl:Class .
+sdo:Intangible rdf:type owl:Class .
 
 
 ###  https://schema.org/Organization
-schema:Organization rdf:type owl:Class .
+sdo:Organization rdf:type owl:Class .
 
 
 ###  https://schema.org/Person
-schema:Person rdf:type owl:Class .
+sdo:Person rdf:type owl:Class .
 
 
 ###  https://schema.org/Place
-schema:Place rdf:type owl:Class .
+sdo:Place rdf:type owl:Class .
 
 
 ###  https://schema.org/SportsActivityLocation
-schema:SportsActivityLocation rdf:type owl:Class .
+sdo:SportsActivityLocation rdf:type owl:Class .
 
 
 ###  https://schema.org/VideoObject
-schema:VideoObject rdf:type owl:Class .
+sdo:VideoObject rdf:type owl:Class .
 
 
 ###  https://w3id.org/martialis/ontology#AffiliationAssertion
@@ -3091,11 +3092,11 @@ martialis:Attribution rdf:type owl:Class ;
                                         owl:allValuesFrom skos:Concept
                                       ] ,
                                       [ rdf:type owl:Restriction ;
-                                        owl:onProperty schema:archivedAt ;
+                                        owl:onProperty sdo:archivedAt ;
                                         owl:maxCardinality "1"^^xsd:nonNegativeInteger
                                       ] ,
                                       [ rdf:type owl:Restriction ;
-                                        owl:onProperty schema:url ;
+                                        owl:onProperty sdo:url ;
                                         owl:maxCardinality "1"^^xsd:nonNegativeInteger
                                       ] ,
                                       [ rdf:type owl:Restriction ;
@@ -3111,7 +3112,7 @@ martialis:Attribution rdf:type owl:Class ;
                                         owl:maxCardinality "1"^^xsd:nonNegativeInteger
                                       ] ,
                                       [ rdf:type owl:Restriction ;
-                                        owl:onProperty schema:citation ;
+                                        owl:onProperty sdo:citation ;
                                         owl:allValuesFrom xsd:string
                                       ] ,
                                       [ rdf:type owl:Restriction ;
@@ -3119,7 +3120,7 @@ martialis:Attribution rdf:type owl:Class ;
                                         owl:allValuesFrom xsd:string
                                       ] ,
                                       [ rdf:type owl:Restriction ;
-                                        owl:onProperty schema:citation ;
+                                        owl:onProperty sdo:citation ;
                                         owl:maxCardinality "1"^^xsd:nonNegativeInteger
                                       ] ,
                                       [ rdf:type owl:Restriction ;
@@ -3142,7 +3143,7 @@ martialis:Attribution rdf:type owl:Class ;
 martialis:BirthEvent rdf:type owl:Class ;
                      rdfs:subClassOf martialis:LifeEvent ,
                                      [ rdf:type owl:Restriction ;
-                                       owl:onProperty schema:location ;
+                                       owl:onProperty sdo:location ;
                                        owl:allValuesFrom martialis:GeoRef
                                      ] ,
                                      [ rdf:type owl:Restriction ;
@@ -3154,7 +3155,7 @@ martialis:BirthEvent rdf:type owl:Class ;
                                        owl:allValuesFrom martialis:SourceAssertionRelation
                                      ] ,
                                      [ rdf:type owl:Restriction ;
-                                       owl:onProperty schema:location ;
+                                       owl:onProperty sdo:location ;
                                        owl:maxCardinality "1"^^xsd:nonNegativeInteger
                                      ] ,
                                      [ rdf:type owl:Restriction ;
@@ -3162,7 +3163,7 @@ martialis:BirthEvent rdf:type owl:Class ;
                                        owl:maxCardinality "1"^^xsd:nonNegativeInteger
                                      ] ,
                                      [ rdf:type owl:Restriction ;
-                                       owl:onProperty schema:startDate ;
+                                       owl:onProperty sdo:startDate ;
                                        owl:allValuesFrom xsd:string
                                      ] ,
                                      [ rdf:type owl:Restriction ;
@@ -3170,7 +3171,7 @@ martialis:BirthEvent rdf:type owl:Class ;
                                        owl:allValuesFrom xsd:string
                                      ] ,
                                      [ rdf:type owl:Restriction ;
-                                       owl:onProperty schema:startDate ;
+                                       owl:onProperty sdo:startDate ;
                                        owl:maxCardinality "1"^^xsd:nonNegativeInteger
                                      ] ,
                                      [ rdf:type owl:Restriction ;
@@ -3244,15 +3245,15 @@ martialis:Contributor rdf:type owl:Class ;
                                         owl:maxCardinality "1"^^xsd:nonNegativeInteger
                                       ] ,
                                       [ rdf:type owl:Restriction ;
-                                        owl:onProperty schema:familyName ;
+                                        owl:onProperty sdo:familyName ;
                                         owl:allValuesFrom xsd:string
                                       ] ,
                                       [ rdf:type owl:Restriction ;
-                                        owl:onProperty schema:givenName ;
+                                        owl:onProperty sdo:givenName ;
                                         owl:allValuesFrom xsd:string
                                       ] ,
                                       [ rdf:type owl:Restriction ;
-                                        owl:onProperty schema:name ;
+                                        owl:onProperty sdo:name ;
                                         owl:allValuesFrom xsd:string
                                       ] ,
                                       [ rdf:type owl:Restriction ;
@@ -3276,15 +3277,15 @@ martialis:Contributor rdf:type owl:Class ;
                                         owl:cardinality "1"^^xsd:nonNegativeInteger
                                       ] ,
                                       [ rdf:type owl:Restriction ;
-                                        owl:onProperty schema:familyName ;
+                                        owl:onProperty sdo:familyName ;
                                         owl:maxCardinality "1"^^xsd:nonNegativeInteger
                                       ] ,
                                       [ rdf:type owl:Restriction ;
-                                        owl:onProperty schema:givenName ;
+                                        owl:onProperty sdo:givenName ;
                                         owl:maxCardinality "1"^^xsd:nonNegativeInteger
                                       ] ,
                                       [ rdf:type owl:Restriction ;
-                                        owl:onProperty schema:name ;
+                                        owl:onProperty sdo:name ;
                                         owl:maxCardinality "1"^^xsd:nonNegativeInteger
                                       ] ,
                                       [ rdf:type owl:Restriction ;
@@ -3313,21 +3314,21 @@ martialis:Contributor rdf:type owl:Class ;
 
 ###  https://w3id.org/martialis/ontology#Coordinates
 martialis:Coordinates rdf:type owl:Class ;
-                      rdfs:subClassOf schema:GeoCoordinates ,
+                      rdfs:subClassOf sdo:GeoCoordinates ,
                                       [ rdf:type owl:Restriction ;
-                                        owl:onProperty schema:latitude ;
+                                        owl:onProperty sdo:latitude ;
                                         owl:allValuesFrom xsd:double
                                       ] ,
                                       [ rdf:type owl:Restriction ;
-                                        owl:onProperty schema:longitude ;
+                                        owl:onProperty sdo:longitude ;
                                         owl:allValuesFrom xsd:double
                                       ] ,
                                       [ rdf:type owl:Restriction ;
-                                        owl:onProperty schema:latitude ;
+                                        owl:onProperty sdo:latitude ;
                                         owl:cardinality "1"^^xsd:nonNegativeInteger
                                       ] ,
                                       [ rdf:type owl:Restriction ;
-                                        owl:onProperty schema:longitude ;
+                                        owl:onProperty sdo:longitude ;
                                         owl:cardinality "1"^^xsd:nonNegativeInteger
                                       ] ;
                       rdfs:comment "A WGS84 point. Latitude and longitude are both required, so a coordinate cannot be recorded half-formed."@en ;
@@ -3346,7 +3347,7 @@ martialis:Coordinates rdf:type owl:Class ;
 martialis:DeathEvent rdf:type owl:Class ;
                      rdfs:subClassOf martialis:LifeEvent ,
                                      [ rdf:type owl:Restriction ;
-                                       owl:onProperty schema:location ;
+                                       owl:onProperty sdo:location ;
                                        owl:allValuesFrom martialis:GeoRef
                                      ] ,
                                      [ rdf:type owl:Restriction ;
@@ -3358,7 +3359,7 @@ martialis:DeathEvent rdf:type owl:Class ;
                                        owl:allValuesFrom martialis:SourceAssertionRelation
                                      ] ,
                                      [ rdf:type owl:Restriction ;
-                                       owl:onProperty schema:location ;
+                                       owl:onProperty sdo:location ;
                                        owl:maxCardinality "1"^^xsd:nonNegativeInteger
                                      ] ,
                                      [ rdf:type owl:Restriction ;
@@ -3366,7 +3367,7 @@ martialis:DeathEvent rdf:type owl:Class ;
                                        owl:maxCardinality "1"^^xsd:nonNegativeInteger
                                      ] ,
                                      [ rdf:type owl:Restriction ;
-                                       owl:onProperty schema:startDate ;
+                                       owl:onProperty sdo:startDate ;
                                        owl:allValuesFrom xsd:string
                                      ] ,
                                      [ rdf:type owl:Restriction ;
@@ -3374,7 +3375,7 @@ martialis:DeathEvent rdf:type owl:Class ;
                                        owl:allValuesFrom xsd:string
                                      ] ,
                                      [ rdf:type owl:Restriction ;
-                                       owl:onProperty schema:startDate ;
+                                       owl:onProperty sdo:startDate ;
                                        owl:maxCardinality "1"^^xsd:nonNegativeInteger
                                      ] ,
                                      [ rdf:type owl:Restriction ;
@@ -3397,7 +3398,7 @@ martialis:DeathEvent rdf:type owl:Class ;
 martialis:DissolutionEvent rdf:type owl:Class ;
                            rdfs:subClassOf martialis:LifeEvent ,
                                            [ rdf:type owl:Restriction ;
-                                             owl:onProperty schema:location ;
+                                             owl:onProperty sdo:location ;
                                              owl:allValuesFrom martialis:GeoRef
                                            ] ,
                                            [ rdf:type owl:Restriction ;
@@ -3421,7 +3422,7 @@ martialis:DissolutionEvent rdf:type owl:Class ;
                                              owl:allValuesFrom martialis:SourceAssertionRelation
                                            ] ,
                                            [ rdf:type owl:Restriction ;
-                                             owl:onProperty schema:location ;
+                                             owl:onProperty sdo:location ;
                                              owl:maxCardinality "1"^^xsd:nonNegativeInteger
                                            ] ,
                                            [ rdf:type owl:Restriction ;
@@ -3437,7 +3438,7 @@ martialis:DissolutionEvent rdf:type owl:Class ;
                                              owl:maxCardinality "1"^^xsd:nonNegativeInteger
                                            ] ,
                                            [ rdf:type owl:Restriction ;
-                                             owl:onProperty schema:endDate ;
+                                             owl:onProperty sdo:endDate ;
                                              owl:allValuesFrom xsd:string
                                            ] ,
                                            [ rdf:type owl:Restriction ;
@@ -3449,7 +3450,7 @@ martialis:DissolutionEvent rdf:type owl:Class ;
                                              owl:allValuesFrom xsd:string
                                            ] ,
                                            [ rdf:type owl:Restriction ;
-                                             owl:onProperty schema:endDate ;
+                                             owl:onProperty sdo:endDate ;
                                              owl:maxCardinality "1"^^xsd:nonNegativeInteger
                                            ] ,
                                            [ rdf:type owl:Restriction ;
@@ -3571,29 +3572,29 @@ martialis:EditionOf rdf:type owl:Class ;
 
 ###  https://w3id.org/martialis/ontology#Event
 martialis:Event rdf:type owl:Class ;
-                rdfs:subClassOf schema:Event ,
+                rdfs:subClassOf sdo:Event ,
                                 [ rdf:type owl:Restriction ;
-                                  owl:onProperty schema:about ;
+                                  owl:onProperty sdo:about ;
                                   owl:allValuesFrom martialis:Style
                                 ] ,
                                 [ rdf:type owl:Restriction ;
-                                  owl:onProperty schema:image ;
+                                  owl:onProperty sdo:image ;
                                   owl:allValuesFrom martialis:Photo
                                 ] ,
                                 [ rdf:type owl:Restriction ;
-                                  owl:onProperty schema:location ;
+                                  owl:onProperty sdo:location ;
                                   owl:allValuesFrom martialis:GeoRef
                                 ] ,
                                 [ rdf:type owl:Restriction ;
-                                  owl:onProperty schema:organizer ;
+                                  owl:onProperty sdo:organizer ;
                                   owl:allValuesFrom martialis:Organization
                                 ] ,
                                 [ rdf:type owl:Restriction ;
-                                  owl:onProperty schema:superEvent ;
+                                  owl:onProperty sdo:superEvent ;
                                   owl:allValuesFrom martialis:Event
                                 ] ,
                                 [ rdf:type owl:Restriction ;
-                                  owl:onProperty schema:video ;
+                                  owl:onProperty sdo:video ;
                                   owl:allValuesFrom martialis:Video
                                 ] ,
                                 [ rdf:type owl:Restriction ;
@@ -3625,15 +3626,15 @@ martialis:Event rdf:type owl:Class ;
                                   owl:cardinality "1"^^xsd:nonNegativeInteger
                                 ] ,
                                 [ rdf:type owl:Restriction ;
-                                  owl:onProperty schema:location ;
+                                  owl:onProperty sdo:location ;
                                   owl:maxCardinality "1"^^xsd:nonNegativeInteger
                                 ] ,
                                 [ rdf:type owl:Restriction ;
-                                  owl:onProperty schema:superEvent ;
+                                  owl:onProperty sdo:superEvent ;
                                   owl:maxCardinality "1"^^xsd:nonNegativeInteger
                                 ] ,
                                 [ rdf:type owl:Restriction ;
-                                  owl:onProperty schema:url ;
+                                  owl:onProperty sdo:url ;
                                   owl:maxCardinality "1"^^xsd:nonNegativeInteger
                                 ] ,
                                 [ rdf:type owl:Restriction ;
@@ -3645,11 +3646,11 @@ martialis:Event rdf:type owl:Class ;
                                   owl:maxCardinality "1"^^xsd:nonNegativeInteger
                                 ] ,
                                 [ rdf:type owl:Restriction ;
-                                  owl:onProperty schema:keywords ;
+                                  owl:onProperty sdo:keywords ;
                                   owl:allValuesFrom xsd:string
                                 ] ,
                                 [ rdf:type owl:Restriction ;
-                                  owl:onProperty schema:startDate ;
+                                  owl:onProperty sdo:startDate ;
                                   owl:allValuesFrom xsd:string
                                 ] ,
                                 [ rdf:type owl:Restriction ;
@@ -3661,11 +3662,11 @@ martialis:Event rdf:type owl:Class ;
                                   owl:allValuesFrom xsd:string
                                 ] ,
                                 [ rdf:type owl:Restriction ;
-                                  owl:onProperty schema:name ;
+                                  owl:onProperty sdo:name ;
                                   owl:minCardinality "1"^^xsd:nonNegativeInteger
                                 ] ,
                                 [ rdf:type owl:Restriction ;
-                                  owl:onProperty schema:startDate ;
+                                  owl:onProperty sdo:startDate ;
                                   owl:cardinality "1"^^xsd:nonNegativeInteger
                                 ] ,
                                 [ rdf:type owl:Restriction ;
@@ -3692,7 +3693,7 @@ martialis:Event rdf:type owl:Class ;
 martialis:FoundingEvent rdf:type owl:Class ;
                         rdfs:subClassOf martialis:LifeEvent ,
                                         [ rdf:type owl:Restriction ;
-                                          owl:onProperty schema:location ;
+                                          owl:onProperty sdo:location ;
                                           owl:allValuesFrom martialis:GeoRef
                                         ] ,
                                         [ rdf:type owl:Restriction ;
@@ -3716,7 +3717,7 @@ martialis:FoundingEvent rdf:type owl:Class ;
                                           owl:allValuesFrom martialis:SourceAssertionRelation
                                         ] ,
                                         [ rdf:type owl:Restriction ;
-                                          owl:onProperty schema:location ;
+                                          owl:onProperty sdo:location ;
                                           owl:maxCardinality "1"^^xsd:nonNegativeInteger
                                         ] ,
                                         [ rdf:type owl:Restriction ;
@@ -3728,7 +3729,7 @@ martialis:FoundingEvent rdf:type owl:Class ;
                                           owl:maxCardinality "1"^^xsd:nonNegativeInteger
                                         ] ,
                                         [ rdf:type owl:Restriction ;
-                                          owl:onProperty schema:startDate ;
+                                          owl:onProperty sdo:startDate ;
                                           owl:allValuesFrom xsd:string
                                         ] ,
                                         [ rdf:type owl:Restriction ;
@@ -3736,7 +3737,7 @@ martialis:FoundingEvent rdf:type owl:Class ;
                                           owl:allValuesFrom xsd:string
                                         ] ,
                                         [ rdf:type owl:Restriction ;
-                                          owl:onProperty schema:startDate ;
+                                          owl:onProperty sdo:startDate ;
                                           owl:maxCardinality "1"^^xsd:nonNegativeInteger
                                         ] ,
                                         [ rdf:type owl:Restriction ;
@@ -3757,29 +3758,29 @@ martialis:FoundingEvent rdf:type owl:Class ;
 
 ###  https://w3id.org/martialis/ontology#GeoRef
 martialis:GeoRef rdf:type owl:Class ;
-                 rdfs:subClassOf schema:Place ,
+                 rdfs:subClassOf sdo:Place ,
                                  [ rdf:type owl:Restriction ;
-                                   owl:onProperty schema:geo ;
+                                   owl:onProperty sdo:geo ;
                                    owl:allValuesFrom martialis:Coordinates
                                  ] ,
                                  [ rdf:type owl:Restriction ;
-                                   owl:onProperty schema:addressCountry ;
+                                   owl:onProperty sdo:addressCountry ;
                                    owl:maxCardinality "1"^^xsd:nonNegativeInteger
                                  ] ,
                                  [ rdf:type owl:Restriction ;
-                                   owl:onProperty schema:geo ;
+                                   owl:onProperty sdo:geo ;
                                    owl:maxCardinality "1"^^xsd:nonNegativeInteger
                                  ] ,
                                  [ rdf:type owl:Restriction ;
-                                   owl:onProperty schema:sameAs ;
+                                   owl:onProperty sdo:sameAs ;
                                    owl:maxCardinality "1"^^xsd:nonNegativeInteger
                                  ] ,
                                  [ rdf:type owl:Restriction ;
-                                   owl:onProperty schema:name ;
+                                   owl:onProperty sdo:name ;
                                    owl:allValuesFrom xsd:string
                                  ] ,
                                  [ rdf:type owl:Restriction ;
-                                   owl:onProperty schema:name ;
+                                   owl:onProperty sdo:name ;
                                    owl:maxCardinality "1"^^xsd:nonNegativeInteger
                                  ] ;
                  rdfs:comment "A place reference: free-text label plus an authority IRI."@en ;
@@ -4074,7 +4075,7 @@ martialis:InstructorRole rdf:type owl:Class ;
 ###  https://w3id.org/martialis/ontology#LifeEvent
 martialis:LifeEvent rdf:type owl:Class ;
                     rdfs:subClassOf prov:Entity ,
-                                    schema:Event ,
+                                    sdo:Event ,
                                     [ rdf:type owl:Class ;
                                       owl:unionOf ( martialis:BirthEvent
                                                     martialis:DeathEvent
@@ -4153,11 +4154,11 @@ martialis:Membership rdf:type owl:Class ;
 ###  https://w3id.org/martialis/ontology#NationalityEntry
 martialis:NationalityEntry rdf:type owl:Class ;
                            rdfs:subClassOf [ rdf:type owl:Restriction ;
-                                             owl:onProperty schema:addressCountry ;
+                                             owl:onProperty sdo:addressCountry ;
                                              owl:maxCardinality "1"^^xsd:nonNegativeInteger
                                            ] ,
                                            [ rdf:type owl:Restriction ;
-                                             owl:onProperty schema:sameAs ;
+                                             owl:onProperty sdo:sameAs ;
                                              owl:maxCardinality "1"^^xsd:nonNegativeInteger
                                            ] ;
                            rdfs:comment "One nationality of a person: a country code, optionally with its Wikidata item."@en ;
@@ -4239,18 +4240,18 @@ martialis:OfficerRole rdf:type owl:Class ;
 ###  https://w3id.org/martialis/ontology#Organization
 martialis:Organization rdf:type owl:Class ;
                        rdfs:subClassOf org:Organization ,
-                                       schema:Organization ,
+                                       sdo:Organization ,
                                        martialis:Agent ,
                                        [ rdf:type owl:Restriction ;
-                                         owl:onProperty schema:image ;
+                                         owl:onProperty sdo:image ;
                                          owl:allValuesFrom martialis:Photo
                                        ] ,
                                        [ rdf:type owl:Restriction ;
-                                         owl:onProperty schema:logo ;
+                                         owl:onProperty sdo:logo ;
                                          owl:allValuesFrom martialis:Photo
                                        ] ,
                                        [ rdf:type owl:Restriction ;
-                                         owl:onProperty schema:video ;
+                                         owl:onProperty sdo:video ;
                                          owl:allValuesFrom martialis:Video
                                        ] ,
                                        [ rdf:type owl:Restriction ;
@@ -4294,11 +4295,11 @@ martialis:Organization rdf:type owl:Class ;
                                          owl:cardinality "1"^^xsd:nonNegativeInteger
                                        ] ,
                                        [ rdf:type owl:Restriction ;
-                                         owl:onProperty schema:logo ;
+                                         owl:onProperty sdo:logo ;
                                          owl:maxCardinality "1"^^xsd:nonNegativeInteger
                                        ] ,
                                        [ rdf:type owl:Restriction ;
-                                         owl:onProperty schema:url ;
+                                         owl:onProperty sdo:url ;
                                          owl:maxCardinality "1"^^xsd:nonNegativeInteger
                                        ] ,
                                        [ rdf:type owl:Restriction ;
@@ -4310,7 +4311,7 @@ martialis:Organization rdf:type owl:Class ;
                                          owl:maxCardinality "1"^^xsd:nonNegativeInteger
                                        ] ,
                                        [ rdf:type owl:Restriction ;
-                                         owl:onProperty schema:keywords ;
+                                         owl:onProperty sdo:keywords ;
                                          owl:allValuesFrom xsd:string
                                        ] ,
                                        [ rdf:type owl:Restriction ;
@@ -4318,7 +4319,7 @@ martialis:Organization rdf:type owl:Class ;
                                          owl:allValuesFrom xsd:string
                                        ] ,
                                        [ rdf:type owl:Restriction ;
-                                         owl:onProperty schema:name ;
+                                         owl:onProperty sdo:name ;
                                          owl:minCardinality "1"^^xsd:nonNegativeInteger
                                        ] ,
                                        [ rdf:type owl:Restriction ;
@@ -4406,18 +4407,18 @@ martialis:Participation rdf:type owl:Class ;
 
 ###  https://w3id.org/martialis/ontology#Person
 martialis:Person rdf:type owl:Class ;
-                 rdfs:subClassOf schema:Person ,
+                 rdfs:subClassOf sdo:Person ,
                                  martialis:Agent ,
                                  [ rdf:type owl:Restriction ;
-                                   owl:onProperty schema:image ;
+                                   owl:onProperty sdo:image ;
                                    owl:allValuesFrom martialis:Photo
                                  ] ,
                                  [ rdf:type owl:Restriction ;
-                                   owl:onProperty schema:nationality ;
+                                   owl:onProperty sdo:nationality ;
                                    owl:allValuesFrom martialis:NationalityEntry
                                  ] ,
                                  [ rdf:type owl:Restriction ;
-                                   owl:onProperty schema:video ;
+                                   owl:onProperty sdo:video ;
                                    owl:allValuesFrom martialis:Video
                                  ] ,
                                  [ rdf:type owl:Restriction ;
@@ -4477,7 +4478,7 @@ martialis:Person rdf:type owl:Class ;
                                    owl:maxCardinality "1"^^xsd:nonNegativeInteger
                                  ] ,
                                  [ rdf:type owl:Restriction ;
-                                   owl:onProperty schema:keywords ;
+                                   owl:onProperty sdo:keywords ;
                                    owl:allValuesFrom xsd:string
                                  ] ,
                                  [ rdf:type owl:Restriction ;
@@ -4485,7 +4486,7 @@ martialis:Person rdf:type owl:Class ;
                                    owl:allValuesFrom xsd:string
                                  ] ,
                                  [ rdf:type owl:Restriction ;
-                                   owl:onProperty schema:name ;
+                                   owl:onProperty sdo:name ;
                                    owl:minCardinality "1"^^xsd:nonNegativeInteger
                                  ] ,
                                  [ rdf:type owl:Restriction ;
@@ -4506,7 +4507,7 @@ martialis:Person rdf:type owl:Class ;
 
 ###  https://w3id.org/martialis/ontology#Photo
 martialis:Photo rdf:type owl:Class ;
-                rdfs:subClassOf schema:ImageObject ,
+                rdfs:subClassOf sdo:ImageObject ,
                                 [ rdf:type owl:Restriction ;
                                   owl:onProperty martialis:imageAttribution ;
                                   owl:allValuesFrom martialis:Attribution
@@ -4516,7 +4517,7 @@ martialis:Photo rdf:type owl:Class ;
                                   owl:allValuesFrom skos:Concept
                                 ] ,
                                 [ rdf:type owl:Restriction ;
-                                  owl:onProperty schema:contentUrl ;
+                                  owl:onProperty sdo:contentUrl ;
                                   owl:cardinality "1"^^xsd:nonNegativeInteger
                                 ] ,
                                 [ rdf:type owl:Restriction ;
@@ -4541,17 +4542,17 @@ martialis:Photo rdf:type owl:Class ;
 
 ###  https://w3id.org/martialis/ontology#Place
 martialis:Place rdf:type owl:Class ;
-                rdfs:subClassOf schema:SportsActivityLocation ,
+                rdfs:subClassOf sdo:SportsActivityLocation ,
                                 [ rdf:type owl:Restriction ;
-                                  owl:onProperty schema:image ;
+                                  owl:onProperty sdo:image ;
                                   owl:allValuesFrom martialis:Photo
                                 ] ,
                                 [ rdf:type owl:Restriction ;
-                                  owl:onProperty schema:logo ;
+                                  owl:onProperty sdo:logo ;
                                   owl:allValuesFrom martialis:Photo
                                 ] ,
                                 [ rdf:type owl:Restriction ;
-                                  owl:onProperty schema:video ;
+                                  owl:onProperty sdo:video ;
                                   owl:allValuesFrom martialis:Video
                                 ] ,
                                 [ rdf:type owl:Restriction ;
@@ -4599,11 +4600,11 @@ martialis:Place rdf:type owl:Class ;
                                   owl:cardinality "1"^^xsd:nonNegativeInteger
                                 ] ,
                                 [ rdf:type owl:Restriction ;
-                                  owl:onProperty schema:logo ;
+                                  owl:onProperty sdo:logo ;
                                   owl:maxCardinality "1"^^xsd:nonNegativeInteger
                                 ] ,
                                 [ rdf:type owl:Restriction ;
-                                  owl:onProperty schema:url ;
+                                  owl:onProperty sdo:url ;
                                   owl:maxCardinality "1"^^xsd:nonNegativeInteger
                                 ] ,
                                 [ rdf:type owl:Restriction ;
@@ -4615,7 +4616,7 @@ martialis:Place rdf:type owl:Class ;
                                   owl:maxCardinality "1"^^xsd:nonNegativeInteger
                                 ] ,
                                 [ rdf:type owl:Restriction ;
-                                  owl:onProperty schema:keywords ;
+                                  owl:onProperty sdo:keywords ;
                                   owl:allValuesFrom xsd:string
                                 ] ,
                                 [ rdf:type owl:Restriction ;
@@ -4623,7 +4624,7 @@ martialis:Place rdf:type owl:Class ;
                                   owl:allValuesFrom xsd:string
                                 ] ,
                                 [ rdf:type owl:Restriction ;
-                                  owl:onProperty schema:name ;
+                                  owl:onProperty sdo:name ;
                                   owl:minCardinality "1"^^xsd:nonNegativeInteger
                                 ] ,
                                 [ rdf:type owl:Restriction ;
@@ -4653,11 +4654,11 @@ martialis:Publisher rdf:type owl:Class ;
                                       owl:maxCardinality "1"^^xsd:nonNegativeInteger
                                     ] ,
                                     [ rdf:type owl:Restriction ;
-                                      owl:onProperty schema:name ;
+                                      owl:onProperty sdo:name ;
                                       owl:allValuesFrom xsd:string
                                     ] ,
                                     [ rdf:type owl:Restriction ;
-                                      owl:onProperty schema:name ;
+                                      owl:onProperty sdo:name ;
                                       owl:cardinality "1"^^xsd:nonNegativeInteger
                                     ] ;
                     rdfs:comment "The publisher of a Source: its name, optionally linked to an Organization record."@en ;
@@ -4794,7 +4795,7 @@ martialis:RankAssertion rdf:type owl:Class ;
 
 ###  https://w3id.org/martialis/ontology#RankingSystem
 martialis:RankingSystem rdf:type owl:Class ;
-                        rdfs:subClassOf schema:Intangible ,
+                        rdfs:subClassOf sdo:Intangible ,
                                         [ rdf:type owl:Restriction ;
                                           owl:onProperty martialis:derivedFromSystem ;
                                           owl:allValuesFrom martialis:RankingSystem
@@ -4840,7 +4841,7 @@ martialis:RankingSystem rdf:type owl:Class ;
                                           owl:allValuesFrom xsd:string
                                         ] ,
                                         [ rdf:type owl:Restriction ;
-                                          owl:onProperty schema:name ;
+                                          owl:onProperty sdo:name ;
                                           owl:minCardinality "1"^^xsd:nonNegativeInteger
                                         ] ,
                                         [ rdf:type owl:Restriction ;
@@ -4875,7 +4876,7 @@ martialis:RankingSystem rdf:type owl:Class ;
 martialis:Site rdf:type owl:Class ;
                rdfs:subClassOf prov:Entity ,
                                [ rdf:type owl:Restriction ;
-                                 owl:onProperty schema:location ;
+                                 owl:onProperty sdo:location ;
                                  owl:allValuesFrom martialis:GeoRef
                                ] ,
                                [ rdf:type owl:Restriction ;
@@ -4891,7 +4892,7 @@ martialis:Site rdf:type owl:Class ;
                                  owl:allValuesFrom martialis:Place
                                ] ,
                                [ rdf:type owl:Restriction ;
-                                 owl:onProperty schema:location ;
+                                 owl:onProperty sdo:location ;
                                  owl:cardinality "1"^^xsd:nonNegativeInteger
                                ] ,
                                [ rdf:type owl:Restriction ;
@@ -4903,7 +4904,7 @@ martialis:Site rdf:type owl:Class ;
                                  owl:maxCardinality "1"^^xsd:nonNegativeInteger
                                ] ,
                                [ rdf:type owl:Restriction ;
-                                 owl:onProperty schema:address ;
+                                 owl:onProperty sdo:address ;
                                  owl:allValuesFrom xsd:string
                                ] ,
                                [ rdf:type owl:Restriction ;
@@ -4911,7 +4912,7 @@ martialis:Site rdf:type owl:Class ;
                                  owl:allValuesFrom xsd:string
                                ] ,
                                [ rdf:type owl:Restriction ;
-                                 owl:onProperty schema:address ;
+                                 owl:onProperty sdo:address ;
                                  owl:maxCardinality "1"^^xsd:nonNegativeInteger
                                ] ,
                                [ rdf:type owl:Restriction ;
@@ -4936,9 +4937,9 @@ martialis:Source rdf:type owl:Class ;
                  rdfs:subClassOf bibo:Document ,
                                  fabio:Expression ,
                                  prov:Entity ,
-                                 schema:CreativeWork ,
+                                 sdo:CreativeWork ,
                                  [ rdf:type owl:Restriction ;
-                                   owl:onProperty schema:publisher ;
+                                   owl:onProperty sdo:publisher ;
                                    owl:allValuesFrom martialis:Publisher
                                  ] ,
                                  [ rdf:type owl:Restriction ;
@@ -4978,19 +4979,19 @@ martialis:Source rdf:type owl:Class ;
                                    owl:allValuesFrom martialis:Source
                                  ] ,
                                  [ rdf:type owl:Restriction ;
-                                   owl:onProperty schema:archivedAt ;
+                                   owl:onProperty sdo:archivedAt ;
                                    owl:maxCardinality "1"^^xsd:nonNegativeInteger
                                  ] ,
                                  [ rdf:type owl:Restriction ;
-                                   owl:onProperty schema:publisher ;
+                                   owl:onProperty sdo:publisher ;
                                    owl:maxCardinality "1"^^xsd:nonNegativeInteger
                                  ] ,
                                  [ rdf:type owl:Restriction ;
-                                   owl:onProperty schema:sameAs ;
+                                   owl:onProperty sdo:sameAs ;
                                    owl:maxCardinality "1"^^xsd:nonNegativeInteger
                                  ] ,
                                  [ rdf:type owl:Restriction ;
-                                   owl:onProperty schema:url ;
+                                   owl:onProperty sdo:url ;
                                    owl:maxCardinality "1"^^xsd:nonNegativeInteger
                                  ] ,
                                  [ rdf:type owl:Restriction ;
@@ -5038,35 +5039,35 @@ martialis:Source rdf:type owl:Class ;
                                    owl:allValuesFrom xsd:string
                                  ] ,
                                  [ rdf:type owl:Restriction ;
-                                   owl:onProperty schema:alternateName ;
+                                   owl:onProperty sdo:alternateName ;
                                    owl:allValuesFrom xsd:string
                                  ] ,
                                  [ rdf:type owl:Restriction ;
-                                   owl:onProperty schema:bookEdition ;
+                                   owl:onProperty sdo:bookEdition ;
                                    owl:allValuesFrom xsd:string
                                  ] ,
                                  [ rdf:type owl:Restriction ;
-                                   owl:onProperty schema:datePublished ;
+                                   owl:onProperty sdo:datePublished ;
                                    owl:allValuesFrom xsd:string
                                  ] ,
                                  [ rdf:type owl:Restriction ;
-                                   owl:onProperty schema:inLanguage ;
+                                   owl:onProperty sdo:inLanguage ;
                                    owl:allValuesFrom xsd:string
                                  ] ,
                                  [ rdf:type owl:Restriction ;
-                                   owl:onProperty schema:isbn ;
+                                   owl:onProperty sdo:isbn ;
                                    owl:allValuesFrom xsd:string
                                  ] ,
                                  [ rdf:type owl:Restriction ;
-                                   owl:onProperty schema:issn ;
+                                   owl:onProperty sdo:issn ;
                                    owl:allValuesFrom xsd:string
                                  ] ,
                                  [ rdf:type owl:Restriction ;
-                                   owl:onProperty schema:keywords ;
+                                   owl:onProperty sdo:keywords ;
                                    owl:allValuesFrom xsd:string
                                  ] ,
                                  [ rdf:type owl:Restriction ;
-                                   owl:onProperty schema:name ;
+                                   owl:onProperty sdo:name ;
                                    owl:allValuesFrom xsd:string
                                  ] ,
                                  [ rdf:type owl:Restriction ;
@@ -5170,31 +5171,31 @@ martialis:Source rdf:type owl:Class ;
                                    owl:maxCardinality "1"^^xsd:nonNegativeInteger
                                  ] ,
                                  [ rdf:type owl:Restriction ;
-                                   owl:onProperty schema:alternateName ;
+                                   owl:onProperty sdo:alternateName ;
                                    owl:maxCardinality "1"^^xsd:nonNegativeInteger
                                  ] ,
                                  [ rdf:type owl:Restriction ;
-                                   owl:onProperty schema:bookEdition ;
+                                   owl:onProperty sdo:bookEdition ;
                                    owl:maxCardinality "1"^^xsd:nonNegativeInteger
                                  ] ,
                                  [ rdf:type owl:Restriction ;
-                                   owl:onProperty schema:datePublished ;
+                                   owl:onProperty sdo:datePublished ;
                                    owl:maxCardinality "1"^^xsd:nonNegativeInteger
                                  ] ,
                                  [ rdf:type owl:Restriction ;
-                                   owl:onProperty schema:inLanguage ;
+                                   owl:onProperty sdo:inLanguage ;
                                    owl:maxCardinality "1"^^xsd:nonNegativeInteger
                                  ] ,
                                  [ rdf:type owl:Restriction ;
-                                   owl:onProperty schema:isbn ;
+                                   owl:onProperty sdo:isbn ;
                                    owl:maxCardinality "1"^^xsd:nonNegativeInteger
                                  ] ,
                                  [ rdf:type owl:Restriction ;
-                                   owl:onProperty schema:issn ;
+                                   owl:onProperty sdo:issn ;
                                    owl:maxCardinality "1"^^xsd:nonNegativeInteger
                                  ] ,
                                  [ rdf:type owl:Restriction ;
-                                   owl:onProperty schema:name ;
+                                   owl:onProperty sdo:name ;
                                    owl:maxCardinality "1"^^xsd:nonNegativeInteger
                                  ] ,
                                  [ rdf:type owl:Restriction ;
@@ -5314,11 +5315,11 @@ martialis:SourceAssertionRelation rdf:type owl:Class ;
                                                     owl:allValuesFrom skos:Concept
                                                   ] ,
                                                   [ rdf:type owl:Restriction ;
-                                                    owl:onProperty schema:archivedAt ;
+                                                    owl:onProperty sdo:archivedAt ;
                                                     owl:maxCardinality "1"^^xsd:nonNegativeInteger
                                                   ] ,
                                                   [ rdf:type owl:Restriction ;
-                                                    owl:onProperty schema:url ;
+                                                    owl:onProperty sdo:url ;
                                                     owl:maxCardinality "1"^^xsd:nonNegativeInteger
                                                   ] ,
                                                   [ rdf:type owl:Restriction ;
@@ -5334,7 +5335,7 @@ martialis:SourceAssertionRelation rdf:type owl:Class ;
                                                     owl:maxCardinality "1"^^xsd:nonNegativeInteger
                                                   ] ,
                                                   [ rdf:type owl:Restriction ;
-                                                    owl:onProperty schema:citation ;
+                                                    owl:onProperty sdo:citation ;
                                                     owl:allValuesFrom xsd:string
                                                   ] ,
                                                   [ rdf:type owl:Restriction ;
@@ -5354,7 +5355,7 @@ martialis:SourceAssertionRelation rdf:type owl:Class ;
                                                     owl:allValuesFrom xsd:boolean
                                                   ] ,
                                                   [ rdf:type owl:Restriction ;
-                                                    owl:onProperty schema:citation ;
+                                                    owl:onProperty sdo:citation ;
                                                     owl:maxCardinality "1"^^xsd:nonNegativeInteger
                                                   ] ,
                                                   [ rdf:type owl:Restriction ;
@@ -5387,13 +5388,13 @@ martialis:SourceAssertionRelation rdf:type owl:Class ;
 
 ###  https://w3id.org/martialis/ontology#Style
 martialis:Style rdf:type owl:Class ;
-                rdfs:subClassOf schema:CreativeWork ,
+                rdfs:subClassOf sdo:CreativeWork ,
                                 [ rdf:type owl:Restriction ;
-                                  owl:onProperty schema:image ;
+                                  owl:onProperty sdo:image ;
                                   owl:allValuesFrom martialis:Photo
                                 ] ,
                                 [ rdf:type owl:Restriction ;
-                                  owl:onProperty schema:video ;
+                                  owl:onProperty sdo:video ;
                                   owl:allValuesFrom martialis:Video
                                 ] ,
                                 [ rdf:type owl:Restriction ;
@@ -5445,7 +5446,7 @@ martialis:Style rdf:type owl:Class ;
                                   owl:maxCardinality "1"^^xsd:nonNegativeInteger
                                 ] ,
                                 [ rdf:type owl:Restriction ;
-                                  owl:onProperty schema:keywords ;
+                                  owl:onProperty sdo:keywords ;
                                   owl:allValuesFrom xsd:string
                                 ] ,
                                 [ rdf:type owl:Restriction ;
@@ -5457,7 +5458,7 @@ martialis:Style rdf:type owl:Class ;
                                   owl:allValuesFrom xsd:string
                                 ] ,
                                 [ rdf:type owl:Restriction ;
-                                  owl:onProperty schema:name ;
+                                  owl:onProperty sdo:name ;
                                   owl:minCardinality "1"^^xsd:nonNegativeInteger
                                 ] ,
                                 [ rdf:type owl:Restriction ;
@@ -5706,7 +5707,7 @@ martialis:TraditionOnlyAssertion rdf:type owl:Class ;
 
 ###  https://w3id.org/martialis/ontology#Video
 martialis:Video rdf:type owl:Class ;
-                rdfs:subClassOf schema:VideoObject ,
+                rdfs:subClassOf sdo:VideoObject ,
                                 [ rdf:type owl:Restriction ;
                                   owl:onProperty martialis:imageAttribution ;
                                   owl:allValuesFrom martialis:Attribution
@@ -5716,7 +5717,7 @@ martialis:Video rdf:type owl:Class ;
                                   owl:allValuesFrom skos:Concept
                                 ] ,
                                 [ rdf:type owl:Restriction ;
-                                  owl:onProperty schema:contentUrl ;
+                                  owl:onProperty sdo:contentUrl ;
                                   owl:cardinality "1"^^xsd:nonNegativeInteger
                                 ] ,
                                 [ rdf:type owl:Restriction ;
@@ -5745,9 +5746,9 @@ martialis:Video rdf:type owl:Class ;
 
 ###  https://orcid.org/0009-0000-9488-3542
 <https://orcid.org/0009-0000-9488-3542> rdf:type owl:NamedIndividual ,
-                                                 schema:Person ;
-                                        schema:email <mailto:fsm@martial.is> ;
-                                        schema:name "Frederico Muñoz" .
+                                                 sdo:Person ;
+                                        sdo:email <mailto:fsm@martial.is> ;
+                                        sdo:name "Frederico Muñoz" .
 
 
 ###  mailto:fsm@martial.is

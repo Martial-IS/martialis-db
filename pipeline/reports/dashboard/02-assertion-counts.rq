@@ -4,5 +4,5 @@ SELECT ?assertion (COUNT(?a) AS ?count) WHERE {
   ?class rdfs:subClassOf* martialis:Assertion .
   ?a a ?class .
   BIND(STRAFTER(STR(?class), "ontology#") AS ?assertion)
-  FILTER(?assertion != "Assertion")
+  FILTER(?assertion NOT IN ("Assertion", "TraditionOnlyAssertion"))
 } GROUP BY ?assertion ORDER BY DESC(?count)

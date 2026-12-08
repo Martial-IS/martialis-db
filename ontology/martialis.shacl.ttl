@@ -863,7 +863,8 @@ martialis:SourceShape
         sh:maxCount     1;
         sh:nodeKind     sh:IRI;
         sh:order        38;
-        sh:path         sdo:sameAs .
+        sh:path         sdo:sameAs;
+        sh:pattern      "^http://www\\.wikidata\\.org/entity/Q[1-9][0-9]*$" .
 
 <https://w3id.org/martialis/ontology#SourceShape/researchNote>
         sh:datatype     xsd:string;
@@ -1006,7 +1007,8 @@ martialis:SourceShape
         sh:maxCount  1;
         sh:nodeKind  sh:Literal;
         sh:order     32;
-        sh:path      sdo:inLanguage .
+        sh:path      sdo:inLanguage;
+        sh:pattern   "^[a-z]{2,3}(-[A-Za-z0-9]{2,8})*$" .
 
 <https://w3id.org/martialis/ontology#SourceShape/ignoredProperties>
         rdf:first  rdf:type;
@@ -1041,7 +1043,8 @@ martialis:SourceShape
         sh:maxCount     1;
         sh:nodeKind     sh:Literal;
         sh:order        35;
-        sh:path         martialis:doi .
+        sh:path         martialis:doi;
+        sh:pattern      "^10\\.[0-9]{4,9}/[^\\s]+$" .
 
 <https://w3id.org/martialis/ontology#SourceShape/description>
         sh:datatype     rdf:langString;
@@ -2638,7 +2641,8 @@ martialis:NationalityEntryShape
         sh:maxCount     1;
         sh:nodeKind     sh:IRI;
         sh:order        1;
-        sh:path         sdo:sameAs .
+        sh:path         sdo:sameAs;
+        sh:pattern      "^http://www\\.wikidata\\.org/entity/Q[1-9][0-9]*$" .
 
 <https://w3id.org/martialis/ontology#NationalityEntryShape/ignoredProperties>
         rdf:first  rdf:type;
@@ -3081,7 +3085,8 @@ martialis:GeoRefShape
         sh:maxCount     1;
         sh:nodeKind     sh:IRI;
         sh:order        2;
-        sh:path         sdo:sameAs .
+        sh:path         sdo:sameAs;
+        sh:pattern      "^http://www\\.wikidata\\.org/entity/Q[1-9][0-9]*$" .
 
 <https://w3id.org/martialis/ontology#GeoRefShape/name>
         sh:datatype     xsd:string;

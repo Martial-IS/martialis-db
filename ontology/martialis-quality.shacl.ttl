@@ -191,7 +191,7 @@ shapes:TeacherInteractionWikipediaOnlyQualityShape
                 FILTER NOT EXISTS {
                     $this martialis:hasEvidence ?e2 .
                     FILTER NOT EXISTS {
-                        { ?e2 martialis:basedOnSource/schema:url ?u2 } UNION { ?e2 schema:url ?u2 }
+                        { ?e2 martialis:basedOnSource/martialis:specializationOf?/schema:url ?u2 } UNION { ?e2 schema:url ?u2 }
                         FILTER(CONTAINS(STR(?u2), "wikipedia.org"))
                     }
                 }
@@ -442,7 +442,7 @@ shapes:RankAssertionWikipediaOnlyQualityShape
                 FILTER NOT EXISTS {
                     $this martialis:hasEvidence ?e2 .
                     FILTER NOT EXISTS {
-                        { ?e2 martialis:basedOnSource/schema:url ?u2 } UNION { ?e2 schema:url ?u2 }
+                        { ?e2 martialis:basedOnSource/martialis:specializationOf?/schema:url ?u2 } UNION { ?e2 schema:url ?u2 }
                         FILTER(CONTAINS(STR(?u2), "wikipedia.org"))
                     }
                 }
@@ -597,7 +597,8 @@ shapes:AlternateNameQualityShape
     rdfs:isDefinedBy <https://w3id.org/martialis/ontology> ;
     rdfs:label "Alternate name hygiene"@en ;
     rdfs:comment "Warns when alternateName values contain semicolons - should be separate values."@en ;
-    sh:targetClass martialis:Person ;
+    sh:targetClass martialis:Person, martialis:Style, martialis:Organization,
+                    martialis:Place, martialis:Event, martialis:RankingSystem ;
     sh:severity sh:Warning ;
     sh:sparql [
         sh:name "alternate name semicolons" ;
@@ -731,14 +732,14 @@ shapes:SourceCompletenessShape
     a sh:NodeShape ;
     rdfs:isDefinedBy <https://w3id.org/martialis/ontology> ;
     rdfs:label "Source completeness"@en ;
-    rdfs:comment "Info: sources with no issued date."@en ;
+    rdfs:comment "Info: sources with no issued date. A dated state is exempt: it carries archivedDate or accessedDate."@en ;
     sh:targetClass martialis:Source ;
-    sh:property [
-        sh:path schema:datePublished ;
-        sh:minCount 1 ;
-        sh:severity sh:Info ;
-        sh:message "Quality check: Source has no issued date - consider adding if available."
-    ] .
+    sh:or (
+        [ sh:path schema:datePublished ; sh:minCount 1 ]
+        [ sh:path martialis:specializationOf ; sh:minCount 1 ]
+    ) ;
+    sh:severity sh:Info ;
+    sh:message "Quality check: Source has no issued date - consider adding if available." .
 
 # Each Source SPARQLConstraint needs its own shape-level severity; grouped by (target class, severity).
 
@@ -945,8 +946,8 @@ shapes:ConfidenceCeilingQualityShape
                         $this (martialis:hasEvidence | martialis:hasInteraction/martialis:hasEvidence) ?ev .
                         ?ev martialis:supports true ; martialis:evidenceType evidencetype:direct .
                         OPTIONAL { ?ev martialis:basedOnSource ?bs } OPTIONAL { ?ev sdo:url ?u }
-                        OPTIONAL { ?ev martialis:basedOnSource/sdo:url ?bsu }
-                        OPTIONAL { ?ev martialis:basedOnSource/martialis:partOf ?cont }
+                        OPTIONAL { ?ev martialis:basedOnSource/martialis:specializationOf?/sdo:url ?bsu }
+                        OPTIONAL { ?ev martialis:basedOnSource/martialis:specializationOf?/martialis:partOf ?cont }
                         OPTIONAL { ?ev martialis:basedOnSource/martialis:specializationOf ?res }
                         BIND(IF(CONTAINS(STR(COALESCE(?bsu, ?u, "")), "wikipedia.org"), "wikipedia", COALESCE(?cont, ?res, ?bs, ?u)) AS ?src)
                     } GROUP BY $this
@@ -1004,7 +1005,7 @@ shapes:ConfidenceCeilingQualityShape
                       martialis:hasConfidence/martialis:confidenceLevel conflevel:confirmed .
                 FILTER NOT EXISTS {
                     $this (martialis:conferredBy | martialis:grantedBy) ?grantor ;
-                          martialis:hasEvidence/martialis:basedOnSource/sdo:publisher/martialis:publisherOrg ?grantor .
+                          martialis:hasEvidence/martialis:basedOnSource/martialis:specializationOf?/sdo:publisher/martialis:publisherOrg ?grantor .
                 }
             }
         """

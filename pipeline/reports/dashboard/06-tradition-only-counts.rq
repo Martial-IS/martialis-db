@@ -1,0 +1,10 @@
+# Claims whose every supporting citation is lineage tradition, per assertion
+# type: the share of 02-assertion-counts.rq that rests on a school's own account.
+PREFIX martialis: <https://w3id.org/martialis/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?assertion (COUNT(?a) AS ?count) WHERE {
+  ?a a martialis:TraditionOnlyAssertion, ?class .
+  ?class rdfs:subClassOf martialis:Assertion .
+  FILTER(?class != martialis:TraditionOnlyAssertion)
+  BIND(STRAFTER(STR(?class), "ontology#") AS ?assertion)
+} GROUP BY ?assertion ORDER BY DESC(?count)

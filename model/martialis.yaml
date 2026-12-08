@@ -958,6 +958,7 @@ slots:
   wikidata:
     slot_uri: sdo:sameAs
     range: uriorcurie
+    pattern: "^wd:Q[1-9][0-9]*$"
     description: >-
       The Wikidata item that IS this source, place reference or nationality, as a wd: CURIE.
       A source has one only when it is a work with its own item (a book, a periodical); a
@@ -1802,6 +1803,7 @@ slots:
       Section of the container in which this item appears (e.g. a newspaper section). CSL 'section'.
   language:
     slot_uri: sdo:inLanguage
+    pattern: "^[a-z]{2,3}(-[A-Za-z0-9]{2,8})*$"
 
   archive:
     slot_uri: martialis:archive
@@ -1826,6 +1828,7 @@ slots:
     slot_uri: sdo:issn
   doi:
     slot_uri: martialis:doi
+    pattern: "^10\\.[0-9]{4,9}/[^\\s]+$"
     description: >-
       Digital Object Identifier.
   pmid:

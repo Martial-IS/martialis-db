@@ -454,6 +454,7 @@ martialis:gradeOrdinal a owl:DatatypeProperty ;
         "ordem do grau"@pt,
         "级位序数"@zh ;
     rdfs:comment "A sort key on a skos:Concept within an ordered scheme (a grade ladder, ascending = more senior; the confidence scale, ascending = more certain); SKOS has no native ordinal-successor relation."@en ;
+    rdfs:domain skos:Concept ;
     rdfs:range xsd:integer .
 
 martialis:gradeScheme rdfs:label "Gradschema"@de,

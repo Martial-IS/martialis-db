@@ -2,7 +2,7 @@
 PREFIX owl: <http://www.w3.org/2002/07/owl#>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
-PREFIX schema: <https://schema.org/>
+PREFIX sdo: <https://schema.org/>
 SELECT ?term ?problem WHERE {
   { ?term a owl:ObjectProperty, owl:DatatypeProperty BIND ("both an object and a datatype property: split it in the model" AS ?problem) }
   UNION { ?term a owl:ObjectProperty . [] owl:onProperty ?term ; owl:allValuesFrom|owl:someValuesFrom ?f
@@ -13,6 +13,6 @@ SELECT ?term ?problem WHERE {
           BIND ("two English definitions: model description and overlay comment" AS ?problem) }
   UNION { ?term rdfs:label ?a, ?b FILTER (lang(?a) = lang(?b) && STR(?a) < STR(?b))
           BIND (CONCAT("two labels in ", IF(lang(?a) = "", "no language", lang(?a))) AS ?problem) }
-  UNION { ?term rdfs:domain ?a FILTER EXISTS { { ?term rdfs:domain ?b FILTER (?b != ?a) } UNION { ?term schema:domainIncludes [] } }
+  UNION { ?term rdfs:domain ?a FILTER EXISTS { { ?term rdfs:domain ?b FILTER (?b != ?a) } UNION { ?term sdo:domainIncludes [] } }
           BIND ("domain stated twice: the model's classes give it, drop it from the overlay" AS ?problem) }
   FILTER STRSTARTS(STR(?term), "https://w3id.org/martialis/ontology#") }
