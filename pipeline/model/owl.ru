@@ -7,7 +7,15 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
 PREFIX linkml: <https://w3id.org/linkml/>
 PREFIX martialis: <https://w3id.org/martialis/ontology#>
+PREFIX schema: <https://schema.org/>
 PREFIX x: <urn:x-tmp:>
+
+# Which classes carry each owned property, read before the steps below prune restrictions:
+# the property's domain is derived from it at the end.
+INSERT { ?p x:on ?c }
+WHERE  { ?c rdfs:subClassOf [ owl:onProperty ?p ]
+         FILTER (isIRI(?c) && STRSTARTS(STR(?c), STR(martialis:)) && STRSTARTS(STR(?p), STR(martialis:)))
+         FILTER (?p NOT IN (martialis:type, martialis:id)) } ;
 
 # The scheme of every concept-valued property, from its enum's values.
 INSERT { ?prop martialis:conceptScheme ?scheme }
@@ -93,8 +101,22 @@ DELETE { ?b ?p ?o } WHERE { ?b ?p ?o FILTER isBlank(?b) FILTER NOT EXISTS { ?roo
 DELETE WHERE { x:iri ?p ?o } ;
 DELETE WHERE { x:langmap ?p ?o } ;
 
+# Domains from the classes that carry the property: a class whose every subclass carries it stands
+# for them; one carrier is the rdfs:domain, several are documented with schema:domainIncludes.
+INSERT { ?p x:on ?sup }
+WHERE  { ?p x:on ?sub . ?sub rdfs:subClassOf ?sup FILTER STRSTARTS(STR(?sup), STR(martialis:))
+         FILTER NOT EXISTS { ?other rdfs:subClassOf ?sup FILTER NOT EXISTS { ?p x:on ?other } } } ;
+DELETE { ?p x:on ?sub } WHERE { ?p x:on ?sub, ?sup . ?sub rdfs:subClassOf ?sup } ;
+INSERT { ?p rdfs:domain ?c } WHERE { ?p x:on ?c FILTER NOT EXISTS { ?p x:on ?o FILTER (?o != ?c) } } ;
+INSERT { ?p schema:domainIncludes ?c } WHERE { ?p x:on ?c, ?o FILTER (?o != ?c) } ;
+DELETE WHERE { ?p x:on ?c } ;
+
 # The hand-authored overlay, after the pruning above: its disjointness axioms are root blank nodes.
 INSERT { ?s ?p ?o } WHERE { GRAPH ?g { ?s ?p ?o } FILTER STRENDS(STR(?g), "ontology-overlay.ttl") } ;
+
+# Every term in the namespace is defined by this ontology.
+INSERT { ?t rdfs:isDefinedBy <https://w3id.org/martialis/ontology> }
+WHERE  { ?t a ?k FILTER (isIRI(?t) && STRSTARTS(STR(?t), STR(martialis:))) } ;
 
 # Declare every imported term the ontology mentions, with the role its import module gives it,
 # so the file parses the same with or without its imports.

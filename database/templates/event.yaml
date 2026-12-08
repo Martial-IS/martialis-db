@@ -34,7 +34,7 @@ location:
 # People and organizations involved, each with a role from the event-role
 # scheme (eventrole:competitor, eventrole:official, eventrole:organizer,
 # eventrole:demonstrator, eventrole:guest, eventrole:instructor, eventrole:signatory,
-# eventrole:other) and its own evidence. A student of a course or seminar is
+# eventrole:examiner, eventrole:recommender, eventrole:other) and its own evidence. A student of a course or seminar is
 # not a participation: it is a hasTeacherAssertion on the student's record
 # whose interaction names this event in atEvent.
 hasParticipation:
@@ -52,7 +52,9 @@ hasParticipation:
 #   - id: <a fresh ULID from `ulid`>
 #     participantOrganization: 01KJJAWN28MWKKSN4J02MVY1S2
 #     participationRole: eventrole:competitor
-#     hasEvidence: []
+#     hasEvidence:
+#       - basedOnSource: <ULID of the Source>
+#         supports: true
 website: null
 description:
   en: Short description of the event.

@@ -1012,7 +1012,7 @@ slots:
     slot_uri: martialis:foundedEvent
     description: >-
       Founding event with date, location, and sources. Used by Style, Organization, Place, and
-      RankingSystem (YAML 'instituted').
+      RankingSystem.
     range: FoundingEvent
     inlined: true
 
@@ -1233,8 +1233,7 @@ slots:
   assertedStyle:
     slot_uri: martialis:assertedStyle
     description: >-
-      The style associated with a teacher-student assertion, denial, or document-transmission
-      claim (assertedStyle).
+      The style associated with a teacher-student assertion or a document-transmission claim.
     range: Style
 
   role:
@@ -1448,8 +1447,8 @@ slots:
   founder:
     slot_uri: martialis:founder
     description: >-
-      Person(s) who founded the style, organization, or place. Multi-valued to support
-      co-founders.
+      Person(s) who founded the style, organization, place or ranking system. Multi-valued to
+      support co-founders.
     range: Person
     multivalued: true
 
@@ -1707,6 +1706,9 @@ slots:
     slot_uri: sdo:name
   droppingParticle:
     slot_uri: martialis:droppingParticle
+    description: >-
+      CSL name-variable dropping-particle: a name part dropped when the name is alphabetized
+      (e.g. 'van' in 'van Beethoven, Ludwig').
   nonDroppingParticle:
     slot_uri: martialis:nonDroppingParticle
     description: >-
@@ -1714,6 +1716,9 @@ slots:
       alphabetized (e.g. 'de' in 'de Gaulle, Charles').
   suffix:
     slot_uri: martialis:suffix
+    description: >-
+      CSL name-variable suffix: a name part after the given name, such as 'Jr.' or 'III'. Not an
+      honorific.
   contributorPerson:
     slot_uri: martialis:contributorPerson
     description: >-
@@ -1780,6 +1785,9 @@ slots:
       Chapter number of this item within the containing work. CSL 'chapter-number'.
   part:
     slot_uri: martialis:partNumber
+    description: >-
+      Part number of this item within the containing work. CSL 'part'. Not to be confused with
+      martialis:partOf (containment).
   section:
     slot_uri: martialis:section
     description: >-

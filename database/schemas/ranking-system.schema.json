@@ -267,6 +267,7 @@
           "description": "CSL's 26-value contributor role vocabulary: author, editor, translator, interviewer, director, compiler, illustrator, and others."
         },
         "droppingParticle": {
+          "description": "CSL name-variable dropping-particle: a name part dropped when the name is alphabetized (e.g. 'van' in 'van Beethoven, Ludwig').",
           "type": [
             "string",
             "null"
@@ -298,6 +299,7 @@
           ]
         },
         "suffix": {
+          "description": "CSL name-variable suffix: a name part after the given name, such as 'Jr.' or 'III'. Not an honorific.",
           "type": [
             "string",
             "null"
@@ -521,7 +523,7 @@
       "description": "A claim that the subject (Person) learned from a document rather than a person (densho, manual, book, video), referenced via transmissionDocument.",
       "properties": {
         "assertedStyle": {
-          "description": "The style associated with a teacher-student assertion, denial, or document-transmission claim (assertedStyle).",
+          "description": "The style associated with a teacher-student assertion or a document-transmission claim.",
           "type": [
             "string",
             "null"
@@ -879,7 +881,7 @@
           ]
         },
         "founder": {
-          "description": "Person(s) who founded the style, organization, or place. Multi-valued to support co-founders.",
+          "description": "Person(s) who founded the style, organization, place or ranking system. Multi-valued to support co-founders.",
           "items": {
             "type": "string"
           },
@@ -1497,7 +1499,7 @@
               "type": "null"
             }
           ],
-          "description": "Founding event with date, location, and sources. Used by Style, Organization, Place, and RankingSystem (YAML 'instituted')."
+          "description": "Founding event with date, location, and sources. Used by Style, Organization, Place, and RankingSystem."
         },
         "hasAffiliationAssertion": {
           "description": "Domain intentionally omitted: applies to both Place and Organization.",
@@ -1992,7 +1994,7 @@
               "type": "null"
             }
           ],
-          "description": "Founding event with date, location, and sources. Used by Style, Organization, Place, and RankingSystem (YAML 'instituted')."
+          "description": "Founding event with date, location, and sources. Used by Style, Organization, Place, and RankingSystem."
         },
         "hasAffiliationAssertion": {
           "description": "Domain intentionally omitted: applies to both Place and Organization.",
@@ -2249,7 +2251,7 @@
           "description": "The specific grade within an enumerated RankingSystem's scheme (e.g. Menkyo Kaiden). Not combined with rankType, which is for numbered systems only; a degree on the grade is rankOrdinal."
         },
         "rankOrdinal": {
-          "description": "The grade number in the RankingSystem's own count: the dan or kyu number in a numbered system (6 for 6th dan); with a rankGrade, the degree the source states on that grade (6 for a 6th-degree BJJ black belt, 8 for an 8th-degree coral belt).",
+          "description": "The grade number in the RankingSystem's own count: the dan or kyu number in a numbered system (6 for 6th dan); with a rankGrade, the degree the source states on that grade (e.g. 6 for a Judo rokudan black belt, 8 for a hachidan belt).",
           "type": [
             "integer",
             "null"
@@ -2376,7 +2378,7 @@
               "type": "null"
             }
           ],
-          "description": "Founding event with date, location, and sources. Used by Style, Organization, Place, and RankingSystem (YAML 'instituted')."
+          "description": "Founding event with date, location, and sources. Used by Style, Organization, Place, and RankingSystem."
         },
         "gradeScheme": {
           "description": "The skos:ConceptScheme enumerating this system's grades (see ontology/vocabularies.ttl), required when martialis:rankingSystemKind is 'enumerated'.",
@@ -2726,6 +2728,7 @@
           ]
         },
         "part": {
+          "description": "Part number of this item within the containing work. CSL 'part'. Not to be confused with martialis:partOf (containment).",
           "type": [
             "string",
             "null"
@@ -3091,7 +3094,7 @@
               "type": "null"
             }
           ],
-          "description": "Founding event with date, location, and sources. Used by Style, Organization, Place, and RankingSystem (YAML 'instituted')."
+          "description": "Founding event with date, location, and sources. Used by Style, Organization, Place, and RankingSystem."
         },
         "hasEvidence": {
           "description": "Links an entity (assertion, interaction, life event, or top-level entity) to its evidence records.",
@@ -3286,7 +3289,7 @@
       "description": "A claim that a person taught the subject a style. The teacher is martialis:teacher. With no teacher, the claim states that a teacher existed whom no source names: every interaction then needs a Place or Event anchor and a dated period, and no wasTaughtBy/teaches edge is materialized. A claim assessed doubtful or refuted stays a TeacherAssertion and gives no edge either. Evidence attaches to the interactions.",
       "properties": {
         "assertedStyle": {
-          "description": "The style associated with a teacher-student assertion, denial, or document-transmission claim (assertedStyle).",
+          "description": "The style associated with a teacher-student assertion or a document-transmission claim.",
           "type": [
             "string",
             "null"
@@ -3504,7 +3507,7 @@
           "type": "null"
         }
       ],
-      "description": "Founding event with date, location, and sources. Used by Style, Organization, Place, and RankingSystem (YAML 'instituted')."
+      "description": "Founding event with date, location, and sources. Used by Style, Organization, Place, and RankingSystem."
     },
     "gradeScheme": {
       "description": "The skos:ConceptScheme enumerating this system's grades (see ontology/vocabularies.ttl), required when martialis:rankingSystemKind is 'enumerated'.",

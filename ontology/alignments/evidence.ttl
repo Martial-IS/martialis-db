@@ -79,7 +79,7 @@ martialis:Confidence skos:relatedMatch hico:InterpretationAct .
     owl:annotatedSource martialis:Confidence ;
     owl:annotatedProperty skos:relatedMatch ;
     owl:annotatedTarget hico:InterpretationAct ;
-    rdfs:comment "An agent's attributed conclusion about a claim. Its martialis:confidenceLevel concept plays the role of CRMinf's I6 Belief Value." .
+    rdfs:comment "Related, not equivalent: a HiCO interpretation act is an agent's act of interpreting a source by a stated criterion; a Confidence records the outcome of such an act (its level and rationale), not the act." .
 
 martialis:supports skos:relatedMatch cito:citesAsEvidence , cito:disputes .
 [] a owl:Axiom ;

@@ -314,7 +314,7 @@ martialis:TeacherAssertionShape
 
 <https://w3id.org/martialis/ontology#TeacherAssertionShape/assertedStyle>
         sh:class        martialis:Style;
-        sh:description  "The style associated with a teacher-student assertion, denial, or document-transmission claim (assertedStyle).";
+        sh:description  "The style associated with a teacher-student assertion or a document-transmission claim.";
         sh:maxCount     1;
         sh:nodeKind     sh:IRI;
         sh:order        0;
@@ -430,7 +430,7 @@ martialis:StyleShape  rdf:type  sh:NodeShape;
 
 <https://w3id.org/martialis/ontology#StyleShape/foundedEvent>
         sh:class        martialis:FoundingEvent;
-        sh:description  "Founding event with date, location, and sources. Used by Style, Organization, Place, and RankingSystem (YAML 'instituted').";
+        sh:description  "Founding event with date, location, and sources. Used by Style, Organization, Place, and RankingSystem.";
         sh:maxCount     1;
         sh:nodeKind     sh:BlankNodeOrIRI;
         sh:order        7;
@@ -924,11 +924,12 @@ martialis:SourceShape
         sh:path         martialis:partOf .
 
 <https://w3id.org/martialis/ontology#SourceShape/partNumber>
-        sh:datatype  xsd:string;
-        sh:maxCount  1;
-        sh:nodeKind  sh:Literal;
-        sh:order     23;
-        sh:path      martialis:partNumber .
+        sh:datatype     xsd:string;
+        sh:description  "Part number of this item within the containing work. CSL 'part'. Not to be confused with martialis:partOf (containment).";
+        sh:maxCount     1;
+        sh:nodeKind     sh:Literal;
+        sh:order        23;
+        sh:path         martialis:partNumber .
 
 <https://w3id.org/martialis/ontology#SourceShape/pages>
         sh:datatype  xsd:string;
@@ -1535,7 +1536,7 @@ martialis:RankingSystemShape
 
 <https://w3id.org/martialis/ontology#RankingSystemShape/foundedEvent>
         sh:class        martialis:FoundingEvent;
-        sh:description  "Founding event with date, location, and sources. Used by Style, Organization, Place, and RankingSystem (YAML 'instituted').";
+        sh:description  "Founding event with date, location, and sources. Used by Style, Organization, Place, and RankingSystem.";
         sh:maxCount     1;
         sh:nodeKind     sh:BlankNodeOrIRI;
         sh:order        9;
@@ -1613,7 +1614,7 @@ martialis:RankAssertionShape
 
 <https://w3id.org/martialis/ontology#RankAssertionShape/rankOrdinal>
         sh:datatype     xsd:integer;
-        sh:description  "The grade number in the RankingSystem's own count: the dan or kyu number in a numbered system (6 for 6th dan); with a rankGrade, the degree the source states on that grade (6 for a 6th-degree BJJ black belt, 8 for an 8th-degree coral belt).";
+        sh:description  "The grade number in the RankingSystem's own count: the dan or kyu number in a numbered system (6 for 6th dan); with a rankGrade, the degree the source states on that grade (e.g. 6 for a Judo rokudan black belt, 8 for a hachidan belt).";
         sh:maxCount     1;
         sh:nodeKind     sh:Literal;
         sh:order        2;
@@ -2004,7 +2005,7 @@ martialis:PlaceShape  rdf:type  sh:NodeShape;
 
 <https://w3id.org/martialis/ontology#PlaceShape/foundedEvent>
         sh:class        martialis:FoundingEvent;
-        sh:description  "Founding event with date, location, and sources. Used by Style, Organization, Place, and RankingSystem (YAML 'instituted').";
+        sh:description  "Founding event with date, location, and sources. Used by Style, Organization, Place, and RankingSystem.";
         sh:maxCount     1;
         sh:nodeKind     sh:BlankNodeOrIRI;
         sh:order        9;
@@ -2520,7 +2521,7 @@ martialis:OrganizationShape
 
 <https://w3id.org/martialis/ontology#OrganizationShape/foundedEvent>
         sh:class        martialis:FoundingEvent;
-        sh:description  "Founding event with date, location, and sources. Used by Style, Organization, Place, and RankingSystem (YAML 'instituted').";
+        sh:description  "Founding event with date, location, and sources. Used by Style, Organization, Place, and RankingSystem.";
         sh:maxCount     1;
         sh:nodeKind     sh:BlankNodeOrIRI;
         sh:order        6;
@@ -3126,7 +3127,7 @@ martialis:FoundingEventShape
 
 <https://w3id.org/martialis/ontology#FoundingEventShape/founder>
         sh:class        martialis:Person;
-        sh:description  "Person(s) who founded the style, organization, or place. Multi-valued to support co-founders.";
+        sh:description  "Person(s) who founded the style, organization, place or ranking system. Multi-valued to support co-founders.";
         sh:nodeKind     sh:IRI;
         sh:order        5;
         sh:path         martialis:founder .
@@ -3501,7 +3502,7 @@ martialis:DocumentTransmissionAssertionShape
 
 <https://w3id.org/martialis/ontology#DocumentTransmissionAssertionShape/assertedStyle>
         sh:class        martialis:Style;
-        sh:description  "The style associated with a teacher-student assertion, denial, or document-transmission claim (assertedStyle).";
+        sh:description  "The style associated with a teacher-student assertion or a document-transmission claim.";
         sh:maxCount     1;
         sh:nodeKind     sh:IRI;
         sh:order        1;
@@ -3749,11 +3750,12 @@ martialis:ContributorShape
         sh:targetClass        martialis:Contributor .
 
 <https://w3id.org/martialis/ontology#ContributorShape/suffix>
-        sh:datatype  xsd:string;
-        sh:maxCount  1;
-        sh:nodeKind  sh:Literal;
-        sh:order     6;
-        sh:path      martialis:suffix .
+        sh:datatype     xsd:string;
+        sh:description  "CSL name-variable suffix: a name part after the given name, such as 'Jr.' or 'III'. Not an honorific.";
+        sh:maxCount     1;
+        sh:nodeKind     sh:Literal;
+        sh:order        6;
+        sh:path         martialis:suffix .
 
 <https://w3id.org/martialis/ontology#ContributorShape/nonDroppingParticle>
         sh:datatype     xsd:string;
@@ -3789,11 +3791,12 @@ martialis:ContributorShape
         sh:path      sdo:familyName .
 
 <https://w3id.org/martialis/ontology#ContributorShape/droppingParticle>
-        sh:datatype  xsd:string;
-        sh:maxCount  1;
-        sh:nodeKind  sh:Literal;
-        sh:order     4;
-        sh:path      martialis:droppingParticle .
+        sh:datatype     xsd:string;
+        sh:description  "CSL name-variable dropping-particle: a name part dropped when the name is alphabetized (e.g. 'van' in 'van Beethoven, Ludwig').";
+        sh:maxCount     1;
+        sh:nodeKind     sh:Literal;
+        sh:order        4;
+        sh:path         martialis:droppingParticle .
 
 <https://w3id.org/martialis/ontology#ContributorShape/contributorRole>
         sh:description  "CSL's 26-value contributor role vocabulary: author, editor, translator, interviewer, director, compiler, illustrator, and others.";
