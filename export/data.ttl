@@ -10972,8 +10972,8 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         void:classPartition   <https://martial.is/data.ttl#dataset/class/Organization>;
         void:classPartition   <https://martial.is/data.ttl#dataset/class/Event>;
         void:dataDump         <https://martial.is/data.ttl>;
-        void:entities         3454;
-        void:triples          195877;
+        void:entities         3455;
+        void:triples          195883;
         void:uriSpace         "https://martial.is/entity/";
         void:vocabulary       <http://purl.org/ontology/bibo/>;
         void:vocabulary       prov:;
@@ -29864,12 +29864,6 @@ void:classPartition  rdf:type  owl:ObjectProperty .
         martialis:role            <https://w3id.org/martialis/vocab/teacher-role/uchi_deshi>;
         martialis:teacher         <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1TV> .
 
-<https://martial.is/entity/01M0A7YYEFNNVJ1W07NHA7XJHG/image/imageAttribution>
-        rdf:type                   martialis:Attribution;
-        schema:citation            "Martial Arts Studies";
-        schema:url                 <https://mas.cardiffuniversitypress.org/articles/10.18573/mas.166>;
-        martialis:informationType  infotype:primary .
-
 <https://martial.is/entity/01M3YH7N5G6TNYP7KD1QAGHK6G>
         rdf:type                  martialis:TeacherAssertion;
         martialis:assertedStyle   <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9G>;
@@ -37754,6 +37748,10 @@ void:classPartition  rdf:type  owl:ObjectProperty .
         rdf:type           martialis:TimeInterval;
         martialis:endYear  1879 .
 
+<https://martial.is/entity/01M9REP0MKCA60NH10P3E0WM5G/publisher>
+        rdf:type     martialis:Publisher;
+        schema:name  "Dapo Martial Arts" .
+
 <https://martial.is/entity/01M5JTMYPE1CWTGFP3TYWZ745X>
         rdf:type               martialis:Person;
         schema:description     "Fencing master in Antwerp who taught between 1564 and 1584; Girard Thibault's first teacher."@en;
@@ -43837,6 +43835,12 @@ dcat:downloadURL  rdf:type  owl:ObjectProperty .
         prov:wasDerivedFrom          <https://martial.is/entity/01M69VJBQCHMMFMBTHKD733P9H>;
         martialis:hasEvidence        <https://martial.is/entity/01M69YKDH9B3P3MZBTAB5YPM6F/hasInteraction/1/hasEvidence/0>;
         martialis:interactionPeriod  <https://martial.is/entity/01M69YKDH9B3P3MZBTAB5YPM6F/hasInteraction/1/interactionPeriod> .
+
+<https://martial.is/entity/01M9REP0MKCA60NH10P3E0WM5G/image/imageAttribution>
+        rdf:type                   martialis:Attribution;
+        schema:citation            "Dapo Martial Arts logo";
+        schema:url                 <https://dapomartialarts.com/>;
+        martialis:informationType  infotype:primary .
 
 <https://martial.is/entity/01M5JG4Y25D6RS15RPSXHTDTAS/birthEvent/birthPlace>
         rdf:type               martialis:GeoRef;
@@ -69157,6 +69161,19 @@ dcat:mediaType  rdf:type  owl:ObjectProperty .
         martialis:informationType  infotype:secondary;
         martialis:quotation        "Hélio começou a ensinar jiu-jitsu a Rolls antes do menino aprender a andar. Aos 12, o garoto ajudava o tio nas aulas na Academia Gracie.";
         martialis:supports         true .
+
+<https://martial.is/entity/01M9REP0MKCA60NH10P3E0WM5G>
+        rdf:type                        martialis:Source;
+        schema:description              "Website of Dapo Martial Arts, a martial arts school in Mississauga, Canada (karate, Brazilian jiu-jitsu, arnis/kali and tai chi), with articles on martial arts history."@en;
+        schema:inLanguage               "en";
+        schema:name                     "Dapo Martial Arts";
+        schema:publisher                <https://martial.is/entity/01M9REP0MKCA60NH10P3E0WM5G/publisher>;
+        schema:url                      <https://dapomartialarts.com/>;
+        martialis:accessed              "2026-12-13";
+        martialis:peerReview            <https://w3id.org/martialis/vocab/peer-review/not_peer_reviewed>;
+        martialis:primaryImage          <https://martial.is/entity/01M9REP0MKCA60NH10P3E0WM5G/image>;
+        martialis:sourceClassification  srcclass:authored;
+        martialis:sourceType            "website" .
 
 <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1SA/hasEvidence/1>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -153036,7 +153053,7 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
 
 <https://martial.is/data.ttl#dataset/class/Source>
         void:class     martialis:Source;
-        void:entities  1838 .
+        void:entities  1839 .
 
 <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1SC/nationality/0>
         rdf:type               martialis:NationalityEntry;
@@ -155793,11 +155810,6 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         prov:wasDerivedFrom          <https://martial.is/entity/01KJJAWN29MA64W22606R3WDA1>;
         martialis:hasEvidence        <https://martial.is/entity/01M3YH7N5F6TY5X29X8528VTWK/hasInteraction/0/hasEvidence/0>;
         martialis:interactionPeriod  <https://martial.is/entity/01M3YH7N5F6TY5X29X8528VTWK/hasInteraction/0/interactionPeriod> .
-
-<https://martial.is/entity/01KZGP69MFN8VH0Y3ZSPBJT6C8/image>
-        rdf:type                    martialis:Photo;
-        schema:contentUrl           <https://dapomartialarts.com/wp-content/uploads/2026/10/dapo-martial-arts-wordmark-horizontal-300x158.png>;
-        martialis:imageAttribution  <https://martial.is/entity/01KZGP69MFN8VH0Y3ZSPBJT6C8/image/imageAttribution> .
 
 <https://martial.is/entity/01M3YH7N5FQWFGK5ZT7PAV1DXM/hasInteraction/0>
         rdf:type                     martialis:TeacherInteraction;
@@ -186472,12 +186484,6 @@ dcat:Distribution  rdf:type  owl:Class .
         martialis:confidenceLevel      conflevel:probable;
         martialis:confidenceRationale  "ja Wikipedia is the most extensive version and describes how Noguchi devised it after Muay Thai. Green and Svinth concur: Muay Thai was exported through Japanese kickboxing. Kickboxers are not counted as Muay Thai practitioners, hence not a variant." .
 
-<https://martial.is/entity/01KZGP69MFN8VH0Y3ZSPBJT6C8/image/imageAttribution>
-        rdf:type                   martialis:Attribution;
-        schema:citation            "Dapo Martial Arts logo";
-        schema:url                 <https://dapomartialarts.com/>;
-        martialis:informationType  infotype:primary .
-
 <https://martial.is/entity/01KYEZC87AX510ZSYXWYCWEPCJ/logo>
         rdf:type                    martialis:Photo;
         schema:contentUrl           <https://upload.wikimedia.org/wikipedia/en/2/24/The_Snake_Pit_logo.png>;
@@ -193714,10 +193720,11 @@ dcat:Distribution  rdf:type  owl:Class .
         martialis:earliestYear          2021;
         martialis:hasContributor        <https://martial.is/entity/01KZGP69MFN8VH0Y3ZSPBJT6C8/hasContributor/0>;
         martialis:latestYear            2021;
-        martialis:primaryImage          <https://martial.is/entity/01KZGP69MFN8VH0Y3ZSPBJT6C8/image>;
+        martialis:partOf                <https://martial.is/entity/01M9REP0MKCA60NH10P3E0WM5G>;
+        martialis:peerReview            <https://w3id.org/martialis/vocab/peer-review/not_peer_reviewed>;
         martialis:sourceClassification  srcclass:authored;
         martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/history>;
-        martialis:sourceType            "article" .
+        martialis:sourceType            "webpage" .
 
 <https://martial.is/entity/01M6ERRV5G3SMA1GA714KKT9R6>
         rdf:type                        martialis:Source;
@@ -196905,6 +196912,11 @@ dcterms:RightsStatement
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/CHN>;
         schema:name            "Guanxian";
         schema:sameAs          <http://www.wikidata.org/entity/Q1198245> .
+
+<https://martial.is/entity/01M9REP0MKCA60NH10P3E0WM5G/image>
+        rdf:type                    martialis:Photo;
+        schema:contentUrl           <https://dapomartialarts.com/wp-content/uploads/2026/10/dapo-martial-arts-wordmark-horizontal-300x158.png>;
+        martialis:imageAttribution  <https://martial.is/entity/01M9REP0MKCA60NH10P3E0WM5G/image/imageAttribution> .
 
 <https://martial.is/entity/01M6EF8Y2KBW5P717GWGYW7S5Q/hasInteraction/0/hasEvidence/1>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -220048,11 +220060,6 @@ dcterms:RightsStatement
         martialis:quotation        "Alfred Hutton FSA (10 March 1839 – 18 December 1910) was a British Army officer, antiquarian and writer.";
         martialis:supports         true .
 
-<https://martial.is/entity/01M0A7YYEFNNVJ1W07NHA7XJHG/image>
-        rdf:type                    martialis:Photo;
-        schema:contentUrl           <https://storage.googleapis.com/jnl-uc-j-mas-public/journals/1/pageHeaderLogoImage_en_US.jpg>;
-        martialis:imageAttribution  <https://martial.is/entity/01M0A7YYEFNNVJ1W07NHA7XJHG/image/imageAttribution> .
-
 <https://martial.is/entity/01M95N7AW28WTBNVEMPCTCSFM9/publisher>
         rdf:type     martialis:Publisher;
         schema:name  "Sherdog" .
@@ -237348,7 +237355,6 @@ dcterms:RightsStatement
         martialis:hasContributor        <https://martial.is/entity/01M0A7YYEFNNVJ1W07NHA7XJHG/hasContributor/4>;
         martialis:latestYear            2023;
         martialis:partOf                <https://martial.is/entity/01M64QW2FNYYY634EK3GGC2VTG>;
-        martialis:primaryImage          <https://martial.is/entity/01M0A7YYEFNNVJ1W07NHA7XJHG/image>;
         martialis:sourceClassification  srcclass:authored;
         martialis:sourceType            "article" .
 
