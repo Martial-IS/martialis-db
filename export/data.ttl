@@ -10973,7 +10973,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         void:classPartition   <https://martial.is/data.ttl#dataset/class/Event>;
         void:dataDump         <https://martial.is/data.ttl>;
         void:entities         3454;
-        void:triples          195861;
+        void:triples          195877;
         void:uriSpace         "https://martial.is/entity/";
         void:vocabulary       <http://purl.org/ontology/bibo/>;
         void:vocabulary       prov:;
@@ -84604,7 +84604,7 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
 
 <https://martial.is/entity/01KZGP69MFN8VH0Y3ZSPBJT6C8/publisher>
         rdf:type     martialis:Publisher;
-        schema:name  "CMAC Dapo (cmacdapo.com)" .
+        schema:name  "Dapo Martial Arts" .
 
 <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1TC/deathEvent/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -108706,6 +108706,12 @@ void:dataDump  rdf:type  owl:ObjectProperty .
         martialis:teaches              <https://martial.is/entity/01M69YKDGWJA7M7CQ3JQ6XJKSZ>;
         martialis:teaches              <https://martial.is/entity/01KYD5XMNMNAG3CPC17GKACPW0>;
         martialis:wasTaughtBy          <https://martial.is/entity/01KYD5XMNM4DH8KAWBC1TE9BDJ> .
+
+<https://martial.is/entity/01KZGP69MFN8VH0Y3ZSPBJT6C8/hasContributor/0>
+        rdf:type                   martialis:Contributor;
+        schema:familyName          "Senson";
+        schema:givenName           "Alex";
+        martialis:contributorRole  "author" .
 
 <https://martial.is/entity/01M3YH7N5F5D819AZMGREPNJ1Z/hasInteraction/0/interactionPeriod>
         rdf:type             martialis:TimeInterval;
@@ -155788,6 +155794,11 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:hasEvidence        <https://martial.is/entity/01M3YH7N5F6TY5X29X8528VTWK/hasInteraction/0/hasEvidence/0>;
         martialis:interactionPeriod  <https://martial.is/entity/01M3YH7N5F6TY5X29X8528VTWK/hasInteraction/0/interactionPeriod> .
 
+<https://martial.is/entity/01KZGP69MFN8VH0Y3ZSPBJT6C8/image>
+        rdf:type                    martialis:Photo;
+        schema:contentUrl           <https://dapomartialarts.com/wp-content/uploads/2026/10/dapo-martial-arts-wordmark-horizontal-300x158.png>;
+        martialis:imageAttribution  <https://martial.is/entity/01KZGP69MFN8VH0Y3ZSPBJT6C8/image/imageAttribution> .
+
 <https://martial.is/entity/01M3YH7N5FQWFGK5ZT7PAV1DXM/hasInteraction/0>
         rdf:type                     martialis:TeacherInteraction;
         prov:wasDerivedFrom          <https://martial.is/entity/01M6C13E8N9XJPMGPK31D6W0CX>;
@@ -186461,6 +186472,12 @@ dcat:Distribution  rdf:type  owl:Class .
         martialis:confidenceLevel      conflevel:probable;
         martialis:confidenceRationale  "ja Wikipedia is the most extensive version and describes how Noguchi devised it after Muay Thai. Green and Svinth concur: Muay Thai was exported through Japanese kickboxing. Kickboxers are not counted as Muay Thai practitioners, hence not a variant." .
 
+<https://martial.is/entity/01KZGP69MFN8VH0Y3ZSPBJT6C8/image/imageAttribution>
+        rdf:type                   martialis:Attribution;
+        schema:citation            "Dapo Martial Arts logo";
+        schema:url                 <https://dapomartialarts.com/>;
+        martialis:informationType  infotype:primary .
+
 <https://martial.is/entity/01KYEZC87AX510ZSYXWYCWEPCJ/logo>
         rdf:type                    martialis:Photo;
         schema:contentUrl           <https://upload.wikimedia.org/wikipedia/en/2/24/The_Snake_Pit_logo.png>;
@@ -193682,17 +193699,22 @@ dcat:Distribution  rdf:type  owl:Class .
 
 <https://martial.is/entity/01KZGP69MFN8VH0Y3ZSPBJT6C8>
         rdf:type                        martialis:Source;
-        schema:archivedAt               <https://web.archive.org/web/20261018093347/https://cmacdapo.com/creation-goju-ryu-karate-history-series-2-3/>;
-        schema:description              "CMAC Dapo article on the creation of Goju-ryu karate, covering the Fujian roots of Naha-te. States Chojun Miyagi was born into a wealthy family and at age 11 began training with Ryuko Aragaki, a Tomari-te expert; after three years he was introduced to Higashionna (Higaonna) in 1902; his training was severe, including shime and conditioning with chishi, heavy jars, dumbbells, kongoken and makiwara. Also covers Seisho Aragaki as first teacher of Kanryo Higashionna, his training with Wai Xinxian and teaching at Taitei Kojo's dojo, and the introduction of Higashionna to the Kojo dojo around 1870."@en;
+        schema:archivedAt               <https://web.archive.org/web/20261213185948/https://dapomartialarts.com/creation-goju-ryu-karate-history-series-2-3/>;
+        schema:datePublished            "2021-06-19";
+        schema:description              "Dapo Martial Arts article on the creation of Goju-ryu karate, covering the Fujian roots of Naha-te. States Chojun Miyagi was born into a wealthy family and at age 11 began training with Ryuko Aragaki, a Tomari-te expert; after three years he was introduced to Higashionna (Higaonna) in 1902; his training was severe, including shime and conditioning with chishi, heavy jars, dumbbells, kongoken and makiwara. Also covers Seisho Aragaki as first teacher of Kanryo Higashionna, his training with Wai Xinxian and teaching at Taitei Kojo's dojo, and the introduction of Higashionna to the Kojo dojo around 1870."@en;
         schema:inLanguage               "en";
         schema:keywords                 "article";
         schema:keywords                 "goju-ryu";
         schema:keywords                 "karate";
-        schema:name                     "The Creation of Goju-Ryu Karate: History Series 2-3";
+        schema:name                     "The Creation of Goju Ryu · History of Karate Series Part 2/3";
         schema:publisher                <https://martial.is/entity/01KZGP69MFN8VH0Y3ZSPBJT6C8/publisher>;
-        schema:url                      <https://cmacdapo.com/creation-goju-ryu-karate-history-series-2-3/>;
-        martialis:accessed              "2026-10-18";
-        martialis:archiveDate           "2026-10-18";
+        schema:url                      <https://dapomartialarts.com/creation-goju-ryu-karate-history-series-2-3/>;
+        martialis:accessed              "2026-12-13";
+        martialis:archiveDate           "2026-12-13";
+        martialis:earliestYear          2021;
+        martialis:hasContributor        <https://martial.is/entity/01KZGP69MFN8VH0Y3ZSPBJT6C8/hasContributor/0>;
+        martialis:latestYear            2021;
+        martialis:primaryImage          <https://martial.is/entity/01KZGP69MFN8VH0Y3ZSPBJT6C8/image>;
         martialis:sourceClassification  srcclass:authored;
         martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/history>;
         martialis:sourceType            "article" .
