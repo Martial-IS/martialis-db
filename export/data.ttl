@@ -186,6 +186,20 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         schema:location       <https://martial.is/entity/01KJJAWN29MA64W22606R3WD8H/hasSite/0/location>;
         martialis:sitePeriod  <https://martial.is/entity/01KJJAWN29MA64W22606R3WD8H/hasSite/0/sitePeriod> .
 
+<https://martial.is/entity/01M9V50GX60WFJ5BF33DAG7J17>
+        rdf:type                       martialis:Person;
+        schema:alternateName           "W. M. Platt"@en;
+        schema:description             "Canadian karate teacher, founder in 1983 of Classical Martial Arts Canada in Burlington, Ontario, and head of its Honbu dojo."@en;
+        schema:keywords                "goju-ryu";
+        schema:keywords                "karate";
+        schema:name                    "Wallace Platt"@en;
+        schema:nationality             <https://martial.is/entity/01M9V50GX60WFJ5BF33DAG7J17/nationality/0>;
+        martialis:hasEvidence          <https://martial.is/entity/01M9V50GX60WFJ5BF33DAG7J17/hasEvidence/1>;
+        martialis:hasEvidence          <https://martial.is/entity/01M9V50GX60WFJ5BF33DAG7J17/hasEvidence/0>;
+        martialis:hasTeacherAssertion  <https://martial.is/entity/01M9V50GX65C3DGSP3A85V1TF6>;
+        martialis:teaches              <https://martial.is/entity/01M9WKEK27Z0PBX84EJD4Z5WJB>;
+        martialis:wasTaughtBy          <https://martial.is/entity/01KZ0ZT8VBPHFXAD3JS8ZRYQWG> .
+
 <https://martial.is/entity/01M5JPY6FNBJFPMEXF6S55F3NN>
         rdf:type                        martialis:Source;
         schema:alternateName            "John Gully";
@@ -1551,6 +1565,12 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         martialis:teaches      <https://martial.is/entity/01M5H3WJ4FFYW21VZ36306373H>;
         martialis:teaches      <https://martial.is/entity/01M5H3WJ4F533TGBC8XTK393S7> .
 
+<https://martial.is/entity/01M9TJZMCX5BHSZA1K75X3392F/birthEvent/birthPlace>
+        rdf:type               martialis:GeoRef;
+        schema:addressCountry  <http://publications.europa.eu/resource/authority/country/PHL>;
+        schema:name            "Hinigaran";
+        schema:sameAs          <http://www.wikidata.org/entity/Q195322> .
+
 <https://martial.is/entity/01M84FERQJE3FK1R6Z7Y2C5A4N/hasEvidence/1>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01KXTSQXW6P83R31HCRY2PRTBB>;
@@ -2292,6 +2312,14 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         martialis:hasEvidence   <https://martial.is/entity/01KYFY7JK9BQCB590B1KR0MHJT/hasEvidence/0>;
         martialis:primaryImage  <https://martial.is/entity/01KYFY7JK9BQCB590B1KR0MHJT/image>;
         martialis:teaches       <https://martial.is/entity/01KYF39J6HSNDTTW9532CVQX6T> .
+
+<https://martial.is/entity/01M9WKEK27SD5DYTJ5X9F4GE3S/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M9WKEK27HTF7WE8AEYTF5M5J>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:primary;
+        martialis:quotation        "5th dan Goju Ryu Karate-Do – CMAC";
+        martialis:supports         true .
 
 <https://martial.is/entity/01M1CC980TYXQ77FNJFEVQ25D4>
         rdf:type                        martialis:Source;
@@ -3430,6 +3458,11 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         martialis:informationType  infotype:secondary;
         martialis:quotation        "His students included notable figures such as Lord Peregrin Willoughby, Sir Walter Raleigh";
         martialis:supports         true .
+
+<https://martial.is/entity/01M9TJZMCXYST3ZR7K2EGJSRV4/hasInteraction/0>
+        rdf:type               martialis:TeacherInteraction;
+        prov:wasDerivedFrom    <https://martial.is/entity/01M6C5JZZGEDZ1Y9BPX0MNM79D>;
+        martialis:hasEvidence  <https://martial.is/entity/01M9TJZMCXYST3ZR7K2EGJSRV4/hasInteraction/0/hasEvidence/0> .
 
 <https://martial.is/entity/01M969YEYZ0K22RZ3X7A3KKXQF/hasEvidence/1>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -6239,6 +6272,14 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         martialis:founder      <https://martial.is/entity/01KZBVGHHA2S95DPKR6CGDPZ8W>;
         martialis:hasEvidence  <https://martial.is/entity/01KZDXQH2MZV48WR0RZ9GKTSN5/foundedEvent/hasEvidence/0> .
 
+<https://martial.is/entity/01M9TJZMCXWA84CW3YBXT8C3WY/birthEvent/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M9TJZMCX97929E9Q9B9196SW>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:undetermined;
+        martialis:quotation        "Grandmaster Venancio Anciong Bacon was born on October 15th, 1912 in Carcar, Sout of Cebu Province.";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M3YH7N5GH37AYT064R4AS9NY>
         rdf:type                 martialis:HonorAssertion;
         prov:wasDerivedFrom      <https://martial.is/entity/01KZ6XT5DS4T605KJ3WVWDE88R>;
@@ -6825,6 +6866,16 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         martialis:informationType  infotype:secondary;
         martialis:quotation        "英国の柔術専門家であるパーシー・ロングハーストが第二次世界大戦直後に書いた『柔術の教科書』第9版用の上西の伝記によると、上西は「数年前に亡くなった」となっている。";
         martialis:supports         true .
+
+<https://martial.is/entity/01M9TJZMCXZ18F9DAW854NQFNW/deathEvent/hasEvidence/0>
+        rdf:type                      martialis:SourceAssertionRelation;
+        martialis:basedOnSource       <https://martial.is/entity/01M9TJZMCXD6DTX2H2ZGY8CGPY>;
+        martialis:evidenceType        <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType     infotype:secondary;
+        martialis:quotation           "El Profesor Remy Amador Presas (19 de diciembre de 1936 - 28 de agosto de 2001).";
+        martialis:sourceLocation      "54";
+        martialis:sourceLocatorLabel  "page";
+        martialis:supports            true .
 
 <https://martial.is/entity/01M7GB0SCSZ99YVGEW6VP03XKN/birthEvent>
         rdf:type                martialis:BirthEvent;
@@ -7533,6 +7584,12 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         martialis:sourceClassification  srcclass:authored;
         martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/obituary>;
         martialis:sourceType            "article-newspaper" .
+
+<https://martial.is/entity/01M9TJZMCX5BHSZA1K75X3392F/image>
+        rdf:type                    martialis:Photo;
+        schema:contentUrl           <https://upload.wikimedia.org/wikipedia/commons/d/d9/%D0%AD%D1%80%D0%BD%D0%B5%D1%81%D1%82%D0%BE_%D0%90%D0%BC%D0%B0%D0%B4%D0%BE%D1%80_%D0%9F%D1%80%D0%B5%D1%81%D0%B0%D1%81.jpg>;
+        martialis:imageAttribution  <https://martial.is/entity/01M9TJZMCX5BHSZA1K75X3392F/image/imageAttribution>;
+        martialis:mediaRights       <https://w3id.org/martialis/vocab/media-rights/cc-by-sa-4.0> .
 
 <https://martial.is/entity/01M61PWHY3YSWYVW9FNTPSAS3T>
         rdf:type                  martialis:TeacherAssertion;
@@ -10704,6 +10761,15 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         schema:givenName           "António Miguel Morais";
         martialis:contributorRole  "author" .
 
+<https://martial.is/entity/01M9WKEK27Z0PBX84EJD4Z5WJB/birthEvent>
+        rdf:type                martialis:BirthEvent;
+        prov:wasDerivedFrom     <https://martial.is/entity/01M9WKEK27HTF7WE8AEYTF5M5J>;
+        schema:location         <https://martial.is/entity/01M9WKEK27Z0PBX84EJD4Z5WJB/birthEvent/birthPlace>;
+        schema:startDate        "1972-10-12";
+        martialis:earliestYear  1972;
+        martialis:hasEvidence   <https://martial.is/entity/01M9WKEK27Z0PBX84EJD4Z5WJB/birthEvent/hasEvidence/0>;
+        martialis:latestYear    1972 .
+
 <https://martial.is/entity/01M3YH7N5GZ0K8268C2SC90BQ4/hasConfidence>
         rdf:type                       martialis:Confidence;
         prov:wasAttributedTo           <https://martial.is/agent/FSM>;
@@ -10972,8 +11038,8 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         void:classPartition   <https://martial.is/data.ttl#dataset/class/Organization>;
         void:classPartition   <https://martial.is/data.ttl#dataset/class/Event>;
         void:dataDump         <https://martial.is/data.ttl>;
-        void:entities         3455;
-        void:triples          195883;
+        void:entities         3480;
+        void:triples          197087;
         void:uriSpace         "https://martial.is/entity/";
         void:vocabulary       <http://purl.org/ontology/bibo/>;
         void:vocabulary       prov:;
@@ -11853,6 +11919,16 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         martialis:sourceLocatorLabel  "page";
         martialis:supports            true .
 
+<https://martial.is/entity/01M9TJZMCX1BWMP3GZ940F0BQ2>
+        rdf:type                     martialis:StyleRelationAssertion;
+        prov:wasDerivedFrom          <https://martial.is/entity/01M9TJZMCX7EEDZFX8WPCSPHTM>;
+        prov:wasDerivedFrom          <https://martial.is/entity/01M9TJZMCX97929E9Q9B9196SW>;
+        martialis:hasConfidence      <https://martial.is/entity/01M9TJZMCX1BWMP3GZ940F0BQ2/hasConfidence>;
+        martialis:hasEvidence        <https://martial.is/entity/01M9TJZMCX1BWMP3GZ940F0BQ2/hasEvidence/0>;
+        martialis:hasEvidence        <https://martial.is/entity/01M9TJZMCX1BWMP3GZ940F0BQ2/hasEvidence/1>;
+        martialis:relatedStyle       <https://martial.is/entity/01KYEY02EKTWX5K8ZBVZ9SQHYS>;
+        martialis:styleRelationType  stylerel:variant_of .
+
 <https://martial.is/entity/01KZ45S0STSVVFR5DYGJ23NQF6/hasSite/0>
         rdf:type         martialis:Site;
         schema:address   "Rua da Escola Politécnica, 60, 1200 Lisboa";
@@ -12486,6 +12562,13 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         martialis:assessedBy           <https://martial.is/agent/FSM>;
         martialis:confidenceLevel      conflevel:possible;
         martialis:confidenceRationale  "No primary source documents this teaching relationship. The claim appears only in English-language secondary material and is absent from Japanese-language sources and from first-person accounts, including Gichin Funakoshi's Karate-do - My Way of Life. Absence of evidence, not explicit denial." .
+
+<https://martial.is/entity/01M9TJZMCXHBBJYFM2D3KRZSA3/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:probable;
+        martialis:confidenceRationale  "O'Grady (1998) says he began Balintawak in Cebu under Timor Maranga; CTMAJ says he first studied under Moncal and Maranga before Bacon. Both are Modern Arnis lineage accounts with no outside source, so probable." .
 
 <https://martial.is/entity/01KYD5XMNM4DH8KAWBC1TE9BDJ/image>
         rdf:type                    martialis:Photo;
@@ -14331,6 +14414,14 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         rdf:type                martialis:Publisher;
         schema:name             "Federação Portuguesa de Judo";
         martialis:publisherOrg  <https://martial.is/entity/01KJJAWN29MA64W22606R3WD82> .
+
+<https://martial.is/entity/01M9WKEK27FDBESF40SDYPZ7SN/hasInteraction/0/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M9WKT62VPG2N5ESSSE1RYAMM>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:primary;
+        martialis:quotation        "In 2007, a relationship with GM Bambit Dulay deepened a study of Arnis he had begun in 1998";
+        martialis:supports         true .
 
 <https://martial.is/entity/01M3YH7N5G1A9MSQ05XW2QNWXV/hasInteraction/0>
         rdf:type               martialis:TeacherInteraction;
@@ -16933,6 +17024,13 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         martialis:quotation        "Born May 1908, died in 1993 (85 years old)";
         martialis:supports         true .
 
+<https://martial.is/entity/01M9V0X4X4Q9SVDN8DA4THZTRH/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:confirmed;
+        martialis:confidenceRationale  "The FMAdigest 2008 profile lists Remy Presas among his teachers. Fajardo saw Dulay at those sessions in the late 1990s." .
+
 <https://martial.is/entity/01M3YH7N5GCGFGD3WCSTJGSFNH/hasInteraction/0/hasEvidence/1>
         rdf:type                   martialis:SourceAssertionRelation;
         schema:archivedAt          <https://ja.wikipedia.org/w/index.php?title=%E5%AE%89%E9%83%A8%E4%B8%80%E9%83%8E&oldid=110833953>;
@@ -17586,6 +17684,13 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         martialis:peerReview            <https://w3id.org/martialis/vocab/peer-review/not_peer_reviewed>;
         martialis:sourceClassification  srcclass:authored;
         martialis:sourceType            "entry-encyclopedia" .
+
+<https://martial.is/entity/01M9WKEK27FDBESF40SDYPZ7SN/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:probable;
+        martialis:confidenceRationale  "Festival biography and school page document it." .
 
 <https://martial.is/entity/01M6ERSPBWRQG1WQJQY5W36JKG/deathEvent/deathPlace>
         rdf:type               martialis:GeoRef;
@@ -18323,6 +18428,14 @@ void:class  rdf:type  owl:ObjectProperty .
         martialis:sourceLocation      "255";
         martialis:sourceLocatorLabel  "page";
         martialis:supports            true .
+
+<https://martial.is/entity/01M9TJZMCXSX080HBH53H8CRK4/hasInteraction/0/hasEvidence/2>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M9TJZMCX394HQBCTP696P95H>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "At the age of six he began studying arnis with his father, then with his grandfather, Leon Presas, as well as his uncle.";
+        martialis:supports         true .
 
 <https://martial.is/entity/01M3YH7N5GZ1J35SKQVXF56B7S>
         rdf:type                 martialis:HonorAssertion;
@@ -21322,6 +21435,10 @@ void:class  rdf:type  owl:ObjectProperty .
         martialis:quotation        "instead a student of Takenaka Motonoshin 竹中元之進, himself a direct student of Takino Yūken";
         martialis:supports         true .
 
+<https://martial.is/entity/01M9V50GX65W6C2NFP6HKVB62M/publisher>
+        rdf:type     martialis:Publisher;
+        schema:name  "Classical Martial Arts Centre - Fudoshin Dojo" .
+
 <https://martial.is/entity/01M6EFJQBCFCB786ETNHJYVZQA/deathEvent/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01M6EF6KKA5D6Q2JYWWB39JHQ9>;
@@ -21393,6 +21510,12 @@ void:class  rdf:type  owl:ObjectProperty .
         martialis:earliestYear  1968;
         martialis:hasEvidence   <https://martial.is/entity/01KYG003XDQ8P2KEBEWHV84NHX/birthEvent/hasEvidence/0>;
         martialis:latestYear    1968 .
+
+<https://martial.is/entity/01M9TJZMCXNJD9P95YKDWXD7C9/photos/0>
+        rdf:type                    martialis:Photo;
+        schema:contentUrl           <https://upload.wikimedia.org/wikipedia/commons/c/c7/SanpedroBalintawak.jpg>;
+        martialis:imageAttribution  <https://martial.is/entity/01M9TJZMCXNJD9P95YKDWXD7C9/photos/0/imageAttribution>;
+        martialis:mediaRights       <https://w3id.org/martialis/vocab/media-rights/public_domain_mark> .
 
 <https://martial.is/entity/01M6C5JZZGMCP4Z6AAK4PRS17B/hasInteraction/0/hasEvidence/1>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -21482,6 +21605,13 @@ void:class  rdf:type  owl:ObjectProperty .
         rdf:type               martialis:TeacherInteraction;
         prov:wasDerivedFrom    <https://martial.is/entity/01M5G930MN1VM84DEZNGEZP48E>;
         martialis:hasEvidence  <https://martial.is/entity/01M5HN449V52G92Q55V62GH308/hasInteraction/0/hasEvidence/0> .
+
+<https://martial.is/entity/01M9V0X4X40QXXBJAASBZ2XKHD/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:probable;
+        martialis:confidenceRationale  "Information from the FMAdigest profile." .
 
 <https://martial.is/entity/01M3YH7N5GKJHTYKFTEQZ9J4WX/hasConfidence>
         rdf:type                       martialis:Confidence;
@@ -22267,6 +22397,26 @@ void:class  rdf:type  owl:ObjectProperty .
         martialis:assessedBy           <https://martial.is/agent/FSM>;
         martialis:confidenceLevel      conflevel:probable;
         martialis:confidenceRationale  "The Japanese Wikipedia article on Toku Sanpo records that after his 1917 reinstatement at the Kodokan he taught the younger generation including Ushijima Tatsukuma and Hayashi Iwazo" .
+
+<https://martial.is/entity/01M9WKT62VPG2N5ESSSE1RYAMM>
+        rdf:type                        martialis:Source;
+        schema:archivedAt               <https://web.archive.org/web/20261215102719/https://dapomartialarts.com/basselsj-martial-arts-biography/>;
+        schema:description              "The school's page on its founder and chief instructor, Jason Bassels (\"BasselsJ\"): his teachers W. M. Platt, Bambit Dulay and Jimson Dearos, his ranks in Goju-ryu, Kobudo, internal arts and Arnis, and his teaching and seminars."@en;
+        schema:inLanguage               "en";
+        schema:keywords                 "biography";
+        schema:keywords                 "arnis";
+        schema:keywords                 "karate";
+        schema:name                     "BasselsJ, Founder and Chief Instructor";
+        schema:publisher                <https://martial.is/entity/01M9WKT62VPG2N5ESSSE1RYAMM/publisher>;
+        schema:url                      <https://dapomartialarts.com/basselsj-martial-arts-biography/>;
+        martialis:accessed              "2026-12-15";
+        martialis:archiveDate           "2026-12-15";
+        martialis:lineageTradition      true;
+        martialis:partOf                <https://martial.is/entity/01M9REP0MKCA60NH10P3E0WM5G>;
+        martialis:peerReview            <https://w3id.org/martialis/vocab/peer-review/not_peer_reviewed>;
+        martialis:sourceClassification  srcclass:authored;
+        martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/biography>;
+        martialis:sourceType            "webpage" .
 
 <https://martial.is/entity/01M3YH7N5G94SHZRN25006AMJE/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -25306,6 +25456,14 @@ void:classPartition  rdf:type  owl:ObjectProperty .
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/JPN>;
         schema:sameAs          <http://www.wikidata.org/entity/Q17> .
 
+<https://martial.is/entity/01M9WKEK27ZE2WM9SYPB1KWKW2>
+        rdf:type                  martialis:TeacherAssertion;
+        martialis:assertedStyle   <https://martial.is/entity/01KZC8S2GEGBJJT9RKV5M0HJ3N>;
+        martialis:hasConfidence   <https://martial.is/entity/01M9WKEK27ZE2WM9SYPB1KWKW2/hasConfidence>;
+        martialis:hasInteraction  <https://martial.is/entity/01M9WKEK27ZE2WM9SYPB1KWKW2/hasInteraction/0>;
+        martialis:role            <https://w3id.org/martialis/vocab/teacher-role/student>;
+        martialis:teacher         <https://martial.is/entity/01M9V50GX60WFJ5BF33DAG7J17> .
+
 <https://martial.is/entity/01M3YH7N5GEJSPV1B7TJ28JVGF>
         rdf:type                 martialis:RankAssertion;
         martialis:dateConferred  "1927";
@@ -26882,6 +27040,16 @@ void:classPartition  rdf:type  owl:ObjectProperty .
         martialis:hasInteraction  <https://martial.is/entity/01M6BFF6ZQ0JS3WKTH2VYGKY7Z/hasInteraction/0>;
         martialis:role            <https://w3id.org/martialis/vocab/teacher-role/student>;
         martialis:teacher         <https://martial.is/entity/01M6BFF6ZQ4VXCW4EDKEWJHX7V> .
+
+<https://martial.is/entity/01M9TJZMCXZ18F9DAW854NQFNW/birthEvent/hasEvidence/0>
+        rdf:type                      martialis:SourceAssertionRelation;
+        martialis:basedOnSource       <https://martial.is/entity/01M9TJZMCXD6DTX2H2ZGY8CGPY>;
+        martialis:evidenceType        <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType     infotype:secondary;
+        martialis:quotation           "El Profesor Remy Amador Presas (19 de diciembre de 1936 - 28 de agosto de 2001).";
+        martialis:sourceLocation      "54";
+        martialis:sourceLocatorLabel  "page";
+        martialis:supports            true .
 
 <https://martial.is/entity/01KZ9TV15DAKTA2KEF6NFKDJD3/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -28784,8 +28952,10 @@ void:classPartition  rdf:type  owl:ObjectProperty .
         schema:keywords                "koryu";
         schema:name                    "Såzen Larsen Kusano"@en;
         martialis:hasEvidence          <https://martial.is/entity/01M6C5JZZGMGB4KWEY3722R5PD/hasEvidence/0>;
+        martialis:hasTeacherAssertion  <https://martial.is/entity/01M9TJZMCXYST3ZR7K2EGJSRV4>;
         martialis:hasTeacherAssertion  <https://martial.is/entity/01M6C5MBP39PTHR5BC9G5JFDH3>;
-        martialis:wasTaughtBy          <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1TZ> .
+        martialis:wasTaughtBy          <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1TZ>;
+        martialis:wasTaughtBy          <https://martial.is/entity/01M9TJZMCX5BHSZA1K75X3392F> .
 
 <https://martial.is/entity/01M3YH7N5GBBAHW66A0N87C9TD/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -29320,6 +29490,17 @@ void:classPartition  rdf:type  owl:ObjectProperty .
 <https://martial.is/entity/01KZGMHT4PVTB1ZJ89P18AJRSS/publisher>
         rdf:type     martialis:Publisher;
         schema:name  "Shorin-Ryu Romania (shorinryu.ro)" .
+
+<https://martial.is/entity/01M9TJZMCXZ18F9DAW854NQFNW/deathEvent>
+        rdf:type                martialis:DeathEvent;
+        prov:wasDerivedFrom     <https://martial.is/entity/01M9TJZMCX394HQBCTP696P95H>;
+        prov:wasDerivedFrom     <https://martial.is/entity/01M9TJZMCXD6DTX2H2ZGY8CGPY>;
+        schema:location         <https://martial.is/entity/01M9TJZMCXZ18F9DAW854NQFNW/deathEvent/deathPlace>;
+        schema:startDate        "2001-08-28";
+        martialis:earliestYear  2001;
+        martialis:hasEvidence   <https://martial.is/entity/01M9TJZMCXZ18F9DAW854NQFNW/deathEvent/hasEvidence/0>;
+        martialis:hasEvidence   <https://martial.is/entity/01M9TJZMCXZ18F9DAW854NQFNW/deathEvent/hasEvidence/1>;
+        martialis:latestYear    2001 .
 
 <https://martial.is/entity/01M69YCY5PCBJ2S3JE360SQSEA>
         rdf:type                  martialis:TeacherAssertion;
@@ -32074,6 +32255,18 @@ void:classPartition  rdf:type  owl:ObjectProperty .
         martialis:confidenceLevel      conflevel:probable;
         martialis:confidenceRationale  "Single source." .
 
+<https://martial.is/entity/01M9WKEK27WWT0VJAZKJWRR0BK>
+        rdf:type                 martialis:RankAssertion;
+        prov:wasDerivedFrom      <https://martial.is/entity/01M9WKT62VPG2N5ESSSE1RYAMM>;
+        prov:wasDerivedFrom      <https://martial.is/entity/01M9WKEK27HTF7WE8AEYTF5M5J>;
+        martialis:hasConfidence  <https://martial.is/entity/01M9WKEK27WWT0VJAZKJWRR0BK/hasConfidence>;
+        martialis:hasEvidence    <https://martial.is/entity/01M9WKEK27WWT0VJAZKJWRR0BK/hasEvidence/0>;
+        martialis:hasEvidence    <https://martial.is/entity/01M9WKEK27WWT0VJAZKJWRR0BK/hasEvidence/1>;
+        martialis:rankOrdinal    5;
+        martialis:rankStyle      <https://martial.is/entity/01KYJC7J3MB81B06881FVFYGAG>;
+        martialis:rankSystem     <https://martial.is/entity/01M11K25NF0E7HG8HWVWM2P3FG>;
+        martialis:rankType       <https://w3id.org/martialis/vocab/rank-type/dan> .
+
 <https://martial.is/entity/01M5KQTRGX7M45QZ05J78CKN26/hasInteraction/0>
         rdf:type                     martialis:TeacherInteraction;
         prov:wasDerivedFrom          <https://martial.is/entity/01M5KQTRGXS63SA9P8MREVXD44>;
@@ -32757,6 +32950,13 @@ void:classPartition  rdf:type  owl:ObjectProperty .
         martialis:hasInteraction  <https://martial.is/entity/01M8PCJ05FQFXNX0MDSXD80ZP9/hasInteraction/0>;
         martialis:role            <https://w3id.org/martialis/vocab/teacher-role/student>;
         martialis:teacher         <https://martial.is/entity/01KYS8C0AF6DD44239NY1DZ286> .
+
+<https://martial.is/entity/01M9TJZMCXA2ARR96PVBBYWWCM/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:confirmed;
+        martialis:confidenceRationale  "Wikipedia (cit. Wiley and Paman) and CTMAJ both name Balintawak, with the Presas family style, as the base of Modern Arnis." .
 
 <https://martial.is/entity/01M3YH7N5GV04CQ1GVXHNJP6BA/hasEvidence/1>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -36186,6 +36386,14 @@ void:classPartition  rdf:type  owl:ObjectProperty .
         rdf:type     martialis:Publisher;
         schema:name  "Sherdog" .
 
+<https://martial.is/entity/01M9TJZMCXRVW6G96HKND3P85X>
+        rdf:type                  martialis:TeacherAssertion;
+        martialis:assertedStyle   <https://martial.is/entity/01M9TJZMCXNJD9P95YKDWXD7C9>;
+        martialis:hasConfidence   <https://martial.is/entity/01M9TJZMCXRVW6G96HKND3P85X/hasConfidence>;
+        martialis:hasInteraction  <https://martial.is/entity/01M9TJZMCXRVW6G96HKND3P85X/hasInteraction/0>;
+        martialis:role            <https://w3id.org/martialis/vocab/teacher-role/student>;
+        martialis:teacher         <https://martial.is/entity/01M9TJZMCXWA84CW3YBXT8C3WY> .
+
 <https://martial.is/entity/01M6ERSPBW67HZR2V8W0YRC3S3/image>
         rdf:type                    martialis:Photo;
         schema:contentUrl           <https://upload.wikimedia.org/wikipedia/commons/a/a0/Kareem_Abdul-Jabbar_May_2014.jpg>;
@@ -36372,6 +36580,13 @@ void:classPartition  rdf:type  owl:ObjectProperty .
         martialis:hasConfidence        <https://martial.is/entity/01M3YH7N5G4DS2NSVNH6R51JH1/hasConfidence>;
         martialis:hasEvidence          <https://martial.is/entity/01M3YH7N5G4DS2NSVNH6R51JH1/hasEvidence/0>;
         martialis:relatedOrganization  <https://martial.is/entity/01KZDXQH2MMMES77A4TW4V7HD5> .
+
+<https://martial.is/entity/01M9TJZMCXHPBH1TZ1SJ4MZ2K4/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M9TJZMCX7EEDZFX8WPCSPHTM>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:supports         true .
 
 <https://martial.is/entity/01KZ27S9JE2A7ZCTF7GY4DRZ22/publisher>
         rdf:type     martialis:Publisher;
@@ -36846,6 +37061,14 @@ void:classPartition  rdf:type  owl:ObjectProperty .
         martialis:sourceLocation      "231";
         martialis:sourceLocatorLabel  "page";
         martialis:supports            true .
+
+<https://martial.is/entity/01M9TJZMCXSX080HBH53H8CRK4>
+        rdf:type                  martialis:TeacherAssertion;
+        martialis:assertedStyle   <https://martial.is/entity/01KYEY02EKTWX5K8ZBVZ9SQHYS>;
+        martialis:hasConfidence   <https://martial.is/entity/01M9TJZMCXSX080HBH53H8CRK4/hasConfidence>;
+        martialis:hasInteraction  <https://martial.is/entity/01M9TJZMCXSX080HBH53H8CRK4/hasInteraction/0>;
+        martialis:role            <https://w3id.org/martialis/vocab/teacher-role/student>;
+        martialis:teacher         <https://martial.is/entity/01M9TJZMCXQMXYKH7ZEH1208NR> .
 
 <https://martial.is/entity/01KJJAWN29MA64W22606R3WD6C/hasEvidence/1>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -37613,6 +37836,18 @@ void:classPartition  rdf:type  owl:ObjectProperty .
         martialis:assessedBy           <https://martial.is/agent/FSM>;
         martialis:confidenceLevel      conflevel:probable;
         martialis:confidenceRationale  "English Wikipedia says the art was adapted from the Daitō-ryū Choi taught. Green and Svinth report Choi's Daitō-ryū training as his own undocumented claim, so not confirmed." .
+
+<https://martial.is/entity/01M9WKEK27SD5DYTJ5X9F4GE3S>
+        rdf:type                 martialis:RankAssertion;
+        prov:wasDerivedFrom      <https://martial.is/entity/01M9WKT62VPG2N5ESSSE1RYAMM>;
+        prov:wasDerivedFrom      <https://martial.is/entity/01M9WKEK27HTF7WE8AEYTF5M5J>;
+        martialis:hasConfidence  <https://martial.is/entity/01M9WKEK27SD5DYTJ5X9F4GE3S/hasConfidence>;
+        martialis:hasEvidence    <https://martial.is/entity/01M9WKEK27SD5DYTJ5X9F4GE3S/hasEvidence/0>;
+        martialis:hasEvidence    <https://martial.is/entity/01M9WKEK27SD5DYTJ5X9F4GE3S/hasEvidence/1>;
+        martialis:rankOrdinal    5;
+        martialis:rankStyle      <https://martial.is/entity/01KZC8S2GEGBJJT9RKV5M0HJ3N>;
+        martialis:rankSystem     <https://martial.is/entity/01M11K25NF0E7HG8HWVWM2P3FG>;
+        martialis:rankType       <https://w3id.org/martialis/vocab/rank-type/dan> .
 
 <https://martial.is/entity/01M8FA6QA404G9J1NPYB1M58JZ>
         rdf:type                     martialis:Place;
@@ -38406,6 +38641,13 @@ void:classPartition  rdf:type  owl:ObjectProperty .
         martialis:hasEvidence  <https://martial.is/entity/01M6BFF6ZQQZF84SAKDB4XA54J/hasInteraction/0/hasEvidence/0>;
         martialis:hasEvidence  <https://martial.is/entity/01M6BFF6ZQQZF84SAKDB4XA54J/hasInteraction/0/hasEvidence/1> .
 
+<https://martial.is/entity/01M9TJZMCXZ18F9DAW854NQFNW/hasEvidence/2>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M9TJZMCXD6DTX2H2ZGY8CGPY>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:supports         true .
+
 <https://martial.is/entity/01M59SGGN93XJ2FNYR4JRC0JSF/publisher>
         rdf:type     martialis:Publisher;
         schema:name  "Vladimir Putin – personal website (en.putin.kremlin.ru)" .
@@ -38886,6 +39128,14 @@ void:classPartition  rdf:type  owl:ObjectProperty .
         martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
         martialis:informationType  infotype:secondary;
         martialis:quotation        "Em 1958 o Mestre K.K. assinou então um contrato para ficar em Portugal por um período de dois anos. Nesta sequência, aceita o convite para integrar o corpo docente do então Instituto Nacional de Educação Física (INEF), onde lecionou durante dez anos [...]  Destaca-se o nome do Fernando Costa Matos, atleta olímpico que iniciou o Judo no INEF em 1959 e em 1964 participou pela 1.ª vez nos J. Olímpicosde Tóquio.";
+        martialis:supports         true .
+
+<https://martial.is/entity/01M9TJZMCX1BWMP3GZ940F0BQ2/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M9TJZMCX7EEDZFX8WPCSPHTM>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Balintawak Eskrima or Balintawak Arnis is a Filipino martial art created by Grandmaster Venancio \"Anciong\" Bacon in the 1950s to enhance and preserve the combative nature of arnis";
         martialis:supports         true .
 
 <https://martial.is/entity/01M3YH7N5G9Z61BPP0YE3KPD7P/hasInteraction/0/interactionPeriod>
@@ -40467,6 +40717,16 @@ void:classPartition  rdf:type  owl:ObjectProperty .
         martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/news>;
         martialis:sourceType            "article" .
 
+<https://martial.is/entity/01M9TJZMCXA2ARR96PVBBYWWCM>
+        rdf:type                     martialis:StyleRelationAssertion;
+        prov:wasDerivedFrom          <https://martial.is/entity/01M9TJZMCX3R836AVRZR7CRGCW>;
+        prov:wasDerivedFrom          <https://martial.is/entity/01M9TJZMCXGVC7RT7XYQDVH798>;
+        martialis:hasConfidence      <https://martial.is/entity/01M9TJZMCXA2ARR96PVBBYWWCM/hasConfidence>;
+        martialis:hasEvidence        <https://martial.is/entity/01M9TJZMCXA2ARR96PVBBYWWCM/hasEvidence/0>;
+        martialis:hasEvidence        <https://martial.is/entity/01M9TJZMCXA2ARR96PVBBYWWCM/hasEvidence/1>;
+        martialis:relatedStyle       <https://martial.is/entity/01M9TJZMCXNJD9P95YKDWXD7C9>;
+        martialis:styleRelationType  stylerel:derived_from .
+
 <https://martial.is/entity/01M0TT32BHAWCNBHTEWN9SY1VY/publisher>
         rdf:type     martialis:Publisher;
         schema:name  "Wikimedia Foundation" .
@@ -41843,6 +42103,23 @@ void:classPartition  rdf:type  owl:ObjectProperty .
         martialis:quotation        "Handa had a collaboration with Fusen ryu (Fusen school) jujutsu-expert Mataemon Tanabe, and their dojo became known for their expertise in competitive grappling or ne-waza [Wolf 2016].";
         martialis:supports         true .
 
+<https://martial.is/entity/01M9WKEK27HTF7WE8AEYTF5M5J>
+        rdf:type                        martialis:Source;
+        schema:archivedAt               <https://web.archive.org/web/20240619173305/http://www.fmaworldfestival.com/Bios/JasonBassels>;
+        schema:description              "Instructor biography of Jason Bassels on the FMA World Festival site: birth in Toronto, training under W. M. Platt and Bambit Dulay, ranks with Classical Martial Arts Canada, MATTI IMAFP role, teaching from 2003, travels, seminars and community work."@en;
+        schema:inLanguage               "en";
+        schema:keywords                 "biography";
+        schema:keywords                 "arnis";
+        schema:keywords                 "karate";
+        schema:name                     "Guro Jason Bassels";
+        schema:publisher                <https://martial.is/entity/01M9WKEK27HTF7WE8AEYTF5M5J/publisher>;
+        schema:url                      <http://www.fmaworldfestival.com/Bios/JasonBassels>;
+        martialis:accessed              "2026-12-15";
+        martialis:archiveDate           "2024-06-19";
+        martialis:sourceClassification  srcclass:authored;
+        martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/biography>;
+        martialis:sourceType            "webpage" .
+
 <https://martial.is/entity/01M8FAVMHMGR08470TCVF0HQ3P/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01M8FA6QA42CSK74PJSXW2Z3WB>;
@@ -42279,6 +42556,14 @@ void:classPartition  rdf:type  owl:ObjectProperty .
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/JPN>;
         schema:name            "Okayama";
         schema:sameAs          <http://www.wikidata.org/entity/Q200078> .
+
+<https://martial.is/entity/01M9TJZMCXSX080HBH53H8CRK4/hasInteraction/0/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M9TJZMCXGVC7RT7XYQDVH798>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Professor Presas was trained in the family style of Arnis, Presas Style by his grandfather.";
+        martialis:supports         true .
 
 <https://martial.is/entity/01M4R9845W6SA4ZV971B7JXFR6/hasConfidence>
         rdf:type                       martialis:Confidence;
@@ -45198,6 +45483,18 @@ dcat:downloadURL  rdf:type  owl:ObjectProperty .
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/GBR>;
         schema:sameAs          <http://www.wikidata.org/entity/Q145> .
 
+<https://martial.is/entity/01M9TJZMCXNJD9P95YKDWXD7C9/foundedEvent>
+        rdf:type                martialis:FoundingEvent;
+        prov:wasDerivedFrom     <https://martial.is/entity/01M9TJZMCX7EEDZFX8WPCSPHTM>;
+        prov:wasDerivedFrom     <https://martial.is/entity/01M9TJZMCX97929E9Q9B9196SW>;
+        schema:location         <https://martial.is/entity/01M9TJZMCXNJD9P95YKDWXD7C9/foundedEvent/location>;
+        schema:startDate        "195X";
+        martialis:earliestYear  1950;
+        martialis:founder       <https://martial.is/entity/01M9TJZMCXWA84CW3YBXT8C3WY>;
+        martialis:hasEvidence   <https://martial.is/entity/01M9TJZMCXNJD9P95YKDWXD7C9/foundedEvent/hasEvidence/1>;
+        martialis:hasEvidence   <https://martial.is/entity/01M9TJZMCXNJD9P95YKDWXD7C9/foundedEvent/hasEvidence/0>;
+        martialis:latestYear    1959 .
+
 <https://martial.is/entity/01M64QW2FNNK7QDSABA187EH2H/publisher>
         rdf:type                martialis:Publisher;
         schema:name             "All Japan Judo Federation";
@@ -45723,6 +46020,13 @@ dcat:downloadURL  rdf:type  owl:ObjectProperty .
         martialis:assessedBy           <https://martial.is/agent/FSM>;
         martialis:confidenceLevel      conflevel:confirmed;
         martialis:confidenceRationale  "USA Judo's own announcement; SFGate and Wikipedia agree." .
+
+<https://martial.is/entity/01M9WKEK27Z0PBX84EJD4Z5WJB/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M9WKT62VPG2N5ESSSE1RYAMM>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:primary;
+        martialis:supports         true .
 
 <https://martial.is/entity/01M84FERQJ1KY6F5BXNFD7HD1T/hasInteraction/0/interactionPeriod>
         rdf:type             martialis:TimeInterval;
@@ -49015,6 +49319,25 @@ dcat:downloadURL  rdf:type  owl:ObjectProperty .
         martialis:confidenceLevel      conflevel:probable;
         martialis:confidenceRationale  "The Japanese Wikipedia chronology records jodo (杖道) 5th dan in 1956, alongside the kendo 5th dan" .
 
+<https://martial.is/entity/01M9V0X4X4805PMJMGE8B47JRP>
+        rdf:type                        martialis:Source;
+        schema:datePublished            "2008";
+        schema:description              "Unsigned profile of Samuel \"Bambit\" Dulay in the FMAdigest special issue \"Man, Woman, and School of the Year 2008\": his training from 1969, his role in the IMAFP, his rank, and a list of his teachers and the styles he learned from each."@en;
+        schema:inLanguage               "en";
+        schema:keywords                 "biography";
+        schema:keywords                 "arnis";
+        schema:name                     "Man of the Year 2008: Senior Master Samuel “Bambit” Dulay";
+        schema:publisher                <https://martial.is/entity/01M9V0X4X4805PMJMGE8B47JRP/publisher>;
+        schema:url                      <https://www.usadojo.com/wp-content/uploads/2017/02/FMA-Special-Issue-2008-Recognition.pdf>;
+        martialis:accessed              "2026-12-14";
+        martialis:earliestYear          2008;
+        martialis:latestYear            2008;
+        martialis:partOf                <https://martial.is/entity/01M9V0X4X4ZVJG6DBN8GHM2A3M>;
+        martialis:peerReview            <https://w3id.org/martialis/vocab/peer-review/not_peer_reviewed>;
+        martialis:sourceClassification  srcclass:authored;
+        martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/biography>;
+        martialis:sourceType            "article-magazine" .
+
 <https://martial.is/entity/01M5H45XTYYSGVDWSZ3K2218WQ>
         rdf:type                  martialis:TeacherAssertion;
         martialis:assertedStyle   <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9C>;
@@ -49022,6 +49345,12 @@ dcat:downloadURL  rdf:type  owl:ObjectProperty .
         martialis:hasInteraction  <https://martial.is/entity/01M5H45XTYYSGVDWSZ3K2218WQ/hasInteraction/0>;
         martialis:role            <https://w3id.org/martialis/vocab/teacher-role/student>;
         martialis:teacher         <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1TW> .
+
+<https://martial.is/entity/01M9TJZMCXWA84CW3YBXT8C3WY/birthEvent/birthPlace>
+        rdf:type               martialis:GeoRef;
+        schema:addressCountry  <http://publications.europa.eu/resource/authority/country/PHL>;
+        schema:name            "Carcar";
+        schema:sameAs          <http://www.wikidata.org/entity/Q315851> .
 
 <https://martial.is/entity/01M6C1FR4AETNA138B62FV4W73/hasInteraction/0>
         rdf:type               martialis:TeacherInteraction;
@@ -49758,6 +50087,15 @@ dcat:downloadURL  rdf:type  owl:ObjectProperty .
         schema:url                 <https://judoinfo.com/oda/>;
         martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
         martialis:informationType  infotype:secondary;
+        martialis:supports         true .
+
+<https://martial.is/entity/01M9V0X4X40QXXBJAASBZ2XKHD/hasInteraction/0/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M9V0X4X4805PMJMGE8B47JRP>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "In addition to training under Professor Presas in Modern Arnis, he holds instructor rankings in Judo, Jujitsu, Ernesto Presas Arnis, and “Modified Tapado”.";
+        martialis:sourceLocation   "5";
         martialis:supports         true .
 
 <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9V/foundedEvent/hasEvidence/0>
@@ -52116,6 +52454,13 @@ void:Dataset  rdf:type  owl:Class .
         martialis:confidenceLevel      conflevel:probable;
         martialis:confidenceRationale  "Mentioned in blog article alongside other notable karateka, though source has expired certificate (moved to Patreon)" .
 
+<https://martial.is/entity/01M9TJZMCXVJS9DWR7DVX0WKQ4/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:confirmed;
+        martialis:confidenceRationale  "O'Grady says Bacon took him as a personal student, and CTMAJ that he learned and mastered Balintawak from Bacon." .
+
 <https://martial.is/entity/01M3YH7N5GD7HKJBM5B7BR3VNC/hasConfidence>
         rdf:type                       martialis:Confidence;
         prov:wasAttributedTo           <https://martial.is/agent/FSM>;
@@ -53326,6 +53671,25 @@ void:Dataset  rdf:type  owl:Class .
         martialis:earliestYear  1995;
         martialis:hasEvidence   <https://martial.is/entity/01KYSNKBS29Z1VFPW04W6HKA6T/foundedEvent/hasEvidence/0>;
         martialis:latestYear    1995 .
+
+<https://martial.is/entity/01M9TJZMCX7EEDZFX8WPCSPHTM>
+        rdf:type                        martialis:Source;
+        schema:archivedAt               <https://en.wikipedia.org/w/index.php?title=Balintawak_Eskrima&oldid=1340128731>;
+        schema:description              "English Wikipedia article on Balintawak Eskrima, the Filipino martial art founded by Venancio \"Anciong\" Bacon in Cebu."@en;
+        schema:inLanguage               "en";
+        schema:keywords                 "arnis";
+        schema:keywords                 "balintawak";
+        schema:keywords                 "secondary-source";
+        schema:name                     "Balintawak Eskrima";
+        schema:publisher                <https://martial.is/entity/01M9TJZMCX7EEDZFX8WPCSPHTM/publisher>;
+        schema:url                      <https://en.wikipedia.org/wiki/Balintawak_Eskrima>;
+        martialis:accessed              "2026-12-14";
+        martialis:archiveDate           "2026-02-24";
+        martialis:hasContributor        <https://martial.is/entity/01M9TJZMCX7EEDZFX8WPCSPHTM/hasContributor/0>;
+        martialis:partOf                <https://martial.is/entity/01M0DAPE2TQH2MRBECJBV2VK35>;
+        martialis:peerReview            <https://w3id.org/martialis/vocab/peer-review/not_peer_reviewed>;
+        martialis:sourceClassification  srcclass:authored;
+        martialis:sourceType            "entry-encyclopedia" .
 
 <https://martial.is/entity/01M1KR4J6ETKEKQJW0WHJCWXNG/nationality/0>
         rdf:type               martialis:NationalityEntry;
@@ -56638,6 +57002,21 @@ dcat:landingPage  rdf:type  owl:ObjectProperty .
         martialis:informationType  infotype:secondary;
         martialis:supports         true .
 
+<https://martial.is/entity/01M9TJZMCXHPBH1TZ1SJ4MZ2K4>
+        rdf:type                       martialis:Person;
+        schema:alternateName           "Timor Maranga"@en;
+        schema:alternateName           "Timoteo \"Timor\" Maranga"@en;
+        schema:description             "Balintawak eskrima master in Cebu and one of the founders of the Balintawak Street Self-Defense Club (with Venancio Bacon)."@en;
+        schema:keywords                "arnis";
+        schema:keywords                "balintawak";
+        schema:name                    "Timoteo Maranga"@en;
+        schema:nationality             <https://martial.is/entity/01M9TJZMCXHPBH1TZ1SJ4MZ2K4/nationality/0>;
+        martialis:hasEvidence          <https://martial.is/entity/01M9TJZMCXHPBH1TZ1SJ4MZ2K4/hasEvidence/0>;
+        martialis:hasEvidence          <https://martial.is/entity/01M9TJZMCXHPBH1TZ1SJ4MZ2K4/hasEvidence/1>;
+        martialis:hasTeacherAssertion  <https://martial.is/entity/01M9TJZMCXRVW6G96HKND3P85X>;
+        martialis:teaches              <https://martial.is/entity/01M9TJZMCXZ18F9DAW854NQFNW>;
+        martialis:wasTaughtBy          <https://martial.is/entity/01M9TJZMCXWA84CW3YBXT8C3WY> .
+
 <https://martial.is/entity/01KYND6715HFZV8WHQ6W7PATNX/birthEvent/birthPlace>
         rdf:type               martialis:GeoRef;
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/JPN>;
@@ -56984,6 +57363,25 @@ dcat:landingPage  rdf:type  owl:ObjectProperty .
         martialis:hasEvidence           <https://martial.is/entity/01M643DPBNBWMSH614JYJ1HKZX/hasEvidence/1>;
         martialis:transmissionDocument  <https://martial.is/entity/01M643DPBN0JCY5XH0EAGH4GQX> .
 
+<https://martial.is/entity/01M9TJZMCX97929E9Q9B9196SW>
+        rdf:type                        martialis:Source;
+        schema:archivedAt               <https://web.archive.org/web/20230601152538/https://www.usadojo.com/anciong-bacon-and-balintawak-eskrima/>;
+        schema:description              "Unsigned USAdojo article on Venancio \"Anciong\" Bacon: his birth in Carcar, Cebu, his study under Lorenzo Saavedra of the Doce Pares club, his founding of Balintawak, and his students, including Jose Villasin, Teofilo Velez and Timoteo Maranga; it continues with Jose Millan and Eusebio Monino."@en;
+        schema:inLanguage               "en";
+        schema:keywords                 "biography";
+        schema:keywords                 "arnis";
+        schema:keywords                 "balintawak";
+        schema:name                     "Anciong Bacon and Balintawak Eskrima";
+        schema:publisher                <https://martial.is/entity/01M9TJZMCX97929E9Q9B9196SW/publisher>;
+        schema:url                      <https://www.usadojo.com/anciong-bacon-and-balintawak-eskrima/>;
+        martialis:accessed              "2026-12-14";
+        martialis:archiveDate           "2023-06-01";
+        martialis:partOf                <https://martial.is/entity/01M0DCY9PEY2P170DEM54SBV42>;
+        martialis:peerReview            <https://w3id.org/martialis/vocab/peer-review/not_peer_reviewed>;
+        martialis:sourceClassification  srcclass:authored;
+        martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/biography>;
+        martialis:sourceType            "webpage" .
+
 <https://martial.is/entity/01M5JCH27MS0ZE9JQKV84Y1Z79/hasConfidence>
         rdf:type                       martialis:Confidence;
         prov:wasAttributedTo           <https://martial.is/agent/FSM>;
@@ -57217,6 +57615,27 @@ dcat:landingPage  rdf:type  owl:ObjectProperty .
         martialis:assessedBy           <https://martial.is/agent/FSM>;
         martialis:confidenceLevel      conflevel:confirmed;
         martialis:confidenceRationale  "Sherdog and UFC.com agree." .
+
+<https://martial.is/entity/01M9V0X4X4YEFM2PA90JK6D4TR>
+        rdf:type                        martialis:Source;
+        schema:datePublished            "2006";
+        schema:description              "Godofredo Fajardo's memoir of training with Remy Presas in Manila on his visits from the late 1980s, and of the formation of the International Modern Arnis Federation of the Philippines (IMAFP) around 2000. Printed in the FMAdigest IMAFP Special Edition 2006."@en;
+        schema:inLanguage               "en";
+        schema:keywords                 "arnis";
+        schema:keywords                 "memoir";
+        schema:name                     "Training with the Professor, The Second Time Around";
+        schema:publisher                <https://martial.is/entity/01M9V0X4X4YEFM2PA90JK6D4TR/publisher>;
+        schema:url                      <https://www.usadojo.com/wp-content/uploads/2017/02/fma-special-edition-imafp.pdf>;
+        martialis:accessed              "2026-12-14";
+        martialis:earliestYear          2006;
+        martialis:hasContributor        <https://martial.is/entity/01M9V0X4X4YEFM2PA90JK6D4TR/hasContributor/0>;
+        martialis:hasContributor        <https://martial.is/entity/01M9V0X4X4YEFM2PA90JK6D4TR/hasContributor/1>;
+        martialis:latestYear            2006;
+        martialis:partOf                <https://martial.is/entity/01M9V0X4X4ZVJG6DBN8GHM2A3M>;
+        martialis:peerReview            <https://w3id.org/martialis/vocab/peer-review/not_peer_reviewed>;
+        martialis:sourceClassification  srcclass:authored;
+        martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/memoir>;
+        martialis:sourceType            "article-magazine" .
 
 <https://martial.is/entity/01M3YH7N5GDWXD3Q9QVQMJF01Z/hasConfidence>
         rdf:type                       martialis:Confidence;
@@ -60305,6 +60724,12 @@ void:triples  rdf:type  owl:DatatypeProperty .
         schema:name            "Cedar Rapids, Iowa";
         schema:sameAs          <http://www.wikidata.org/entity/Q486439> .
 
+<https://martial.is/entity/01M9TJZMCX507KM6CR64TZBGF0/hasContributor/0>
+        rdf:type                   martialis:Contributor;
+        schema:familyName          "O'Grady";
+        schema:givenName           "Paul";
+        martialis:contributorRole  "author" .
+
 <https://martial.is/entity/01M4R9845W8FMR1GGFJAY8R7FP/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01KZ7330AKX9TPKPX4G5S0H419>;
@@ -62034,6 +62459,11 @@ void:entities  rdf:type  owl:DatatypeProperty .
         martialis:informationType  infotype:secondary;
         martialis:quotation        "In 1999, he received the medal of \"Chevalier de l'ordre National du Mérite\" from the French government.";
         martialis:supports         true .
+
+<https://martial.is/entity/01M9TJZMCXRVW6G96HKND3P85X/hasInteraction/0>
+        rdf:type               martialis:TeacherInteraction;
+        prov:wasDerivedFrom    <https://martial.is/entity/01M9TJZMCX97929E9Q9B9196SW>;
+        martialis:hasEvidence  <https://martial.is/entity/01M9TJZMCXRVW6G96HKND3P85X/hasInteraction/0/hasEvidence/0> .
 
 <https://martial.is/entity/01M3YH7N5GHFQYM5TX5MCD33QD/hasInteraction/0>
         rdf:type                     martialis:TeacherInteraction;
@@ -64448,6 +64878,14 @@ void:entities  rdf:type  owl:DatatypeProperty .
         rdf:type     martialis:Publisher;
         schema:name  "MixedMartialArts.com" .
 
+<https://martial.is/entity/01M9TJZMCX9ZXBR3RZGC8NXRSJ/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M9TJZMCXGVC7RT7XYQDVH798>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Modern Arnis is in some ways a generic term for Professor Remy Presas' personal interpretation of Filipino martial art.";
+        martialis:supports         true .
+
 <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1T8/hasEvidence/1>
         rdf:type                   martialis:SourceAssertionRelation;
         schema:citation            "Portela pays tribute to Pedro Valente - GRES Portela";
@@ -64984,6 +65422,14 @@ void:entities  rdf:type  owl:DatatypeProperty .
         martialis:hasEvidence   <https://martial.is/entity/01KYD74HFE49JZRNYJDXWMF02Q/deathEvent/hasEvidence/1>;
         martialis:hasEvidence   <https://martial.is/entity/01KYD74HFE49JZRNYJDXWMF02Q/deathEvent/hasEvidence/0>;
         martialis:latestYear    1913 .
+
+<https://martial.is/entity/01M9WKEK27FDBESF40SDYPZ7SN/hasInteraction/0/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M9WKEK27HTF7WE8AEYTF5M5J>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:primary;
+        martialis:quotation        "In 2007, a relationship began to evolve with GM Bambit Dulay, a leader in his community and a tireless champion for Arnis. This ignited a substantial interest to deepen his training that began in 1998, and contribute to its presence within Canada.";
+        martialis:supports         true .
 
 <https://martial.is/entity/01M3YH7N5G5TACK65QZ49KRGY7/hasConfidence>
         rdf:type                       martialis:Confidence;
@@ -67565,6 +68011,13 @@ void:entities  rdf:type  owl:DatatypeProperty .
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/JPN>;
         schema:sameAs          <http://www.wikidata.org/entity/Q17> .
 
+<https://martial.is/entity/01M9TJZMCX1BWMP3GZ940F0BQ2/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:probable;
+        martialis:confidenceRationale  "Wikipedia calls Balintawak a Filipino martial art made to preserve the combative nature of arnis. USAdojo only names it Balintawak Eskrima." .
+
 <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1T2/image>
         rdf:type                    martialis:Photo;
         schema:contentUrl           <https://archive.org/download/screenshot-from-2025-05-11-16-58-43/Screenshot%20From%202025-05-11%2016-58-43.png>;
@@ -68156,6 +68609,13 @@ dcat:mediaType  rdf:type  owl:ObjectProperty .
         martialis:sourceLocation      "128";
         martialis:sourceLocatorLabel  "page";
         martialis:supports            true .
+
+<https://martial.is/entity/01M9V50GX65C3DGSP3A85V1TF6/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:probable;
+        martialis:confidenceRationale  "CMAC's manual lists him among Kim's students (also Peter Urban)." .
 
 <https://martial.is/entity/01M3YH7N5GEXNS0W92ZR2NCEAC/hasInteraction/0>
         rdf:type               martialis:TeacherInteraction;
@@ -69933,6 +70393,12 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:quotation        "He began his study of DAITO-RYU JUJUTSU under Sokaku TAKEDA in 1915.";
         martialis:supports         true .
 
+<https://martial.is/entity/01M9TJZMCXZ18F9DAW854NQFNW/image/imageAttribution>
+        rdf:type                   martialis:Attribution;
+        schema:citation            "Robert James DeMott, Wikimedia Commons";
+        schema:url                 <https://commons.wikimedia.org/wiki/File:Remy_Presas.jpg>;
+        martialis:informationType  infotype:secondary .
+
 <https://martial.is/entity/01M37HHSSMEKVHRSH02YD0AVSP/hasSite/0/location>
         rdf:type               martialis:GeoRef;
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/JPN>;
@@ -71022,6 +71488,15 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:quotation        "Grandmaster Miyahira was 10th Dan Hanshi and he was the president of Okinawa Shorin Ryu Karatedo Kyokai";
         martialis:supports         true .
 
+<https://martial.is/entity/01M9V0X4X40QXXBJAASBZ2XKHD/hasInteraction/0/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M9V0X4X4805PMJMGE8B47JRP>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Master Samuel “Bambit” Dulay’s lineage of teachers and styles: [...] Master Ernesto Presas: IPMAF Mano-Mano and Classical Arnis.";
+        martialis:sourceLocation   "6";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M3YH7N5G2M7DHG91D2WM5JZ5/hasInteraction/0/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01KZ7330AK37C9BFBPZ95ASM9E>;
@@ -71191,6 +71666,14 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:assessedBy           <https://martial.is/agent/FSM>;
         martialis:confidenceLevel      conflevel:probable;
         martialis:confidenceRationale  "Book source mentions continued training with Omori and Yano around 1930" .
+
+<https://martial.is/entity/01M9TJZMCXYST3ZR7K2EGJSRV4>
+        rdf:type                  martialis:TeacherAssertion;
+        martialis:assertedStyle   <https://martial.is/entity/01KYEY02EKTWX5K8ZBVZ9SQHYS>;
+        martialis:hasConfidence   <https://martial.is/entity/01M9TJZMCXYST3ZR7K2EGJSRV4/hasConfidence>;
+        martialis:hasInteraction  <https://martial.is/entity/01M9TJZMCXYST3ZR7K2EGJSRV4/hasInteraction/0>;
+        martialis:role            <https://w3id.org/martialis/vocab/teacher-role/student>;
+        martialis:teacher         <https://martial.is/entity/01M9TJZMCX5BHSZA1K75X3392F> .
 
 <https://martial.is/entity/01M3YH7N5GFJZABDVWAKVFGPM1/validDuring>
         rdf:type             martialis:TimeInterval;
@@ -72232,6 +72715,10 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
 <https://martial.is/entity/01M84GEM14MPDT7NJ0YPRJPWT9/publisher>
         rdf:type     martialis:Publisher;
         schema:name  "Aïkido Montarnaud" .
+
+<https://martial.is/entity/01M9TJZMCX7EEDZFX8WPCSPHTM/publisher>
+        rdf:type     martialis:Publisher;
+        schema:name  "Wikimedia Foundation" .
 
 <https://martial.is/entity/01M9433HBENNRGB60YW2E82KPF/hasConfidence>
         rdf:type                       martialis:Confidence;
@@ -74995,6 +75482,11 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:relatedStyle       <https://martial.is/entity/01M5JRHX02FJ6XZ3X069NVX3SE>;
         martialis:styleRelationType  stylerel:variant_of .
 
+<https://martial.is/entity/01M9WKEK27Z0PBX84EJD4Z5WJB/image/imageAttribution>
+        rdf:type                   martialis:Attribution;
+        martialis:basedOnSource    <https://martial.is/entity/01M9WKT62VPG2N5ESSSE1RYAMM>;
+        martialis:informationType  infotype:primary .
+
 <https://martial.is/entity/01M3YH7N5G39PM2T4X2CH1PZXA/hasEvidence/1>
         rdf:type                   martialis:SourceAssertionRelation;
         schema:archivedAt          <https://fr.wikipedia.org/w/index.php?title=Kazuo_It%C5%8D&oldid=233922205>;
@@ -75112,6 +75604,11 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
 <https://martial.is/entity/01M5JTMYPE51WTDV1JJZE73DNZ/publisher>
         rdf:type     martialis:Publisher;
         schema:name  "Wikimedia Foundation" .
+
+<https://martial.is/entity/01M9TJZMCX5BHSZA1K75X3392F/nationality/0>
+        rdf:type               martialis:NationalityEntry;
+        schema:addressCountry  <http://publications.europa.eu/resource/authority/country/PHL>;
+        schema:sameAs          <http://www.wikidata.org/entity/Q928> .
 
 <https://martial.is/entity/01KZEFA2088C137TY8NABKN9MM/birthEvent/birthPlace>
         rdf:type               martialis:GeoRef;
@@ -76271,6 +76768,11 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:sourceClassification  srcclass:original;
         martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/interview>;
         martialis:sourceType            "interview" .
+
+<https://martial.is/entity/01M9V50GX60WFJ5BF33DAG7J17/nationality/0>
+        rdf:type               martialis:NationalityEntry;
+        schema:addressCountry  <http://publications.europa.eu/resource/authority/country/CAN>;
+        schema:sameAs          <http://www.wikidata.org/entity/Q16> .
 
 <https://martial.is/entity/01KXTSQXW6P83R31HCRY2PRTBB/publisher>
         rdf:type     martialis:Publisher;
@@ -81323,6 +81825,14 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:hasEvidence  <https://martial.is/entity/01M6A2JTHV4ENW9PDEMG8XWRM2/hasSite/1/hasEvidence/0>;
         martialis:sitePeriod   <https://martial.is/entity/01M6A2JTHV4ENW9PDEMG8XWRM2/hasSite/1/sitePeriod> .
 
+<https://martial.is/entity/01M9WKEK27Z0PBX84EJD4Z5WJB/birthEvent/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M9WKEK27HTF7WE8AEYTF5M5J>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:primary;
+        martialis:quotation        "Born in Toronto, Ontario on October 12, 1972 as a first generation Canadian, Jason R P Bassels brings to the study of the martial arts a comprehensive skillset that stems from life experience.";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M5JG4Y25F6GED71TMVEE8MHJ/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01M5JG4Y255DHM9P4V4MQXM5MJ>;
@@ -82507,6 +83017,14 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/USA>;
         schema:sameAs          <http://www.wikidata.org/entity/Q30> .
 
+<https://martial.is/entity/01M9V0X4X4Q9SVDN8DA4THZTRH>
+        rdf:type                  martialis:TeacherAssertion;
+        martialis:assertedStyle   <https://martial.is/entity/01M9TJZMCX3VMJRQGA29J2NVV3>;
+        martialis:hasConfidence   <https://martial.is/entity/01M9V0X4X4Q9SVDN8DA4THZTRH/hasConfidence>;
+        martialis:hasInteraction  <https://martial.is/entity/01M9V0X4X4Q9SVDN8DA4THZTRH/hasInteraction/0>;
+        martialis:role            <https://w3id.org/martialis/vocab/teacher-role/student>;
+        martialis:teacher         <https://martial.is/entity/01M9TJZMCXZ18F9DAW854NQFNW> .
+
 <https://martial.is/entity/01M6BFF6ZQYAV0AD38S8H976NG>
         rdf:type                 martialis:RankAssertion;
         rdf:type                 martialis:TraditionOnlyAssertion;
@@ -82740,7 +83258,7 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         schema:birthPlace      <https://martial.is/entity/01M5FJCW4HY8JESPF1C61C7XBH/birthEvent/birthPlace>;
         schema:deathDate       "2002-05-22";
         schema:deathPlace      <https://martial.is/entity/01M5FJCW4HY8JESPF1C61C7XBH/deathEvent/deathPlace>;
-        schema:description     "Filipino eskrima master, known as the father of Larga Mano in America; he emigrated to Stockton, California in 1926, founded the Bahala Na Club and the Bahala Na Martial Arts Association, and taught Dan Inosanto."@en;
+        schema:description     "Filipino eskrima master, known as the father of Larga Mano in America. He emigrated to Stockton, California in 1926, and founded the Bahala Na Club and the Bahala Na Martial Arts Association. Teacher of, amongst others, Dan Inosanto."@en;
         schema:keywords        "eskrima";
         schema:keywords        "filipino-martial-arts";
         schema:name            "Leo M. Giron"@en;
@@ -84424,6 +84942,8 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         schema:sameAs          <http://www.wikidata.org/entity/Q752190>;
         martialis:hasEvidence  <https://martial.is/entity/01KYEY02EKTWX5K8ZBVZ9SQHYS/hasEvidence/1>;
         martialis:hasEvidence  <https://martial.is/entity/01KYEY02EKTWX5K8ZBVZ9SQHYS/hasEvidence/0>;
+        martialis:hasVariant   <https://martial.is/entity/01M9TJZMCXNJD9P95YKDWXD7C9>;
+        martialis:hasVariant   <https://martial.is/entity/01M9TJZMCX3VMJRQGA29J2NVV3>;
         martialis:styleType    <https://w3id.org/martialis/vocab/style-classification/traditional> .
 
 <https://martial.is/entity/01KYMDKKCPZRCC1AKKWAERY02W/deathEvent>
@@ -89275,6 +89795,16 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:quotation        "1913 – Awarded hanshi.";
         martialis:supports         true .
 
+<https://martial.is/entity/01M9TJZMCX9ZXBR3RZGC8NXRSJ>
+        rdf:type                     martialis:StyleRelationAssertion;
+        prov:wasDerivedFrom          <https://martial.is/entity/01M9TJZMCX3R836AVRZR7CRGCW>;
+        prov:wasDerivedFrom          <https://martial.is/entity/01M9TJZMCXGVC7RT7XYQDVH798>;
+        martialis:hasConfidence      <https://martial.is/entity/01M9TJZMCX9ZXBR3RZGC8NXRSJ/hasConfidence>;
+        martialis:hasEvidence        <https://martial.is/entity/01M9TJZMCX9ZXBR3RZGC8NXRSJ/hasEvidence/1>;
+        martialis:hasEvidence        <https://martial.is/entity/01M9TJZMCX9ZXBR3RZGC8NXRSJ/hasEvidence/0>;
+        martialis:relatedStyle       <https://martial.is/entity/01KYEY02EKTWX5K8ZBVZ9SQHYS>;
+        martialis:styleRelationType  stylerel:variant_of .
+
 <https://martial.is/entity/01M69ZB9CEPEEZBWGA1PDRF4K1/publisher>
         rdf:type     martialis:Publisher;
         schema:name  "Wikimedia Foundation" .
@@ -94008,6 +94538,12 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:hasEvidence        <https://martial.is/entity/01KZYBPHEFDQWJV578KM4WJHP7/dissolvedEvent/hasEvidence/0>;
         martialis:latestYear         1956 .
 
+<https://martial.is/entity/01M9TJZMCX5BHSZA1K75X3392F/image/imageAttribution>
+        rdf:type                   martialis:Attribution;
+        schema:citation            "Алтаир1978, Wikimedia Commons";
+        schema:url                 <https://commons.wikimedia.org/wiki/File:%D0%AD%D1%80%D0%BD%D0%B5%D1%81%D1%82%D0%BE_%D0%90%D0%BC%D0%B0%D0%B4%D0%BE%D1%80_%D0%9F%D1%80%D0%B5%D1%81%D0%B0%D1%81.jpg>;
+        martialis:informationType  infotype:secondary .
+
 <https://martial.is/entity/01KZH5KBKXH1SZ0CCDVKPM2M31/hasContributor/0>
         rdf:type                   martialis:Contributor;
         schema:familyName          "Lipinski";
@@ -94097,6 +94633,13 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
 <https://martial.is/entity/01M5H3WJ4FSNS4F2YQ347HM01T/hasInteraction/0/interactionPeriod>
         rdf:type             martialis:TimeInterval;
         martialis:startYear  1914 .
+
+<https://martial.is/entity/01M9TJZMCXZ18F9DAW854NQFNW/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M9TJZMCX394HQBCTP696P95H>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:supports         true .
 
 <https://martial.is/entity/01M8SHPQBHY9F1YFQCM488MB0E/hasConfidence>
         rdf:type                       martialis:Confidence;
@@ -95015,6 +95558,14 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:informationType  infotype:secondary;
         martialis:supports         true .
 
+<https://martial.is/entity/01M9TJZMCXNJD9P95YKDWXD7C9/foundedEvent/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M9TJZMCX97929E9Q9B9196SW>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:undetermined;
+        martialis:quotation        "GM Bacon developed and established his own system and named it Balintawak after the small street where he used to practice with one of his first students Eduardo Baculi.";
+        martialis:supports         true .
+
 <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1SA/image/imageAttribution>
         rdf:type         martialis:Attribution;
         schema:citation  "National Diet Library";
@@ -95101,6 +95652,23 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:earliestYear  1936;
         martialis:hasEvidence   <https://martial.is/entity/01KZXKNZTB7EAY3WWFESHEM8JM/birthEvent/hasEvidence/0>;
         martialis:latestYear    1936 .
+
+<https://martial.is/entity/01M9V0X4X4W828590ZPKE83NXT>
+        rdf:type                       martialis:Person;
+        schema:alternateName           "Bambit Dulay"@en;
+        schema:alternateName           "Samuel D. Dulay"@en;
+        schema:description             "Filipino Modern Arnis master, known the for the tapi-tapi concept. External Vice President of the International Modern Arnis Federation Philippines (IMAFP), which he helpedRemy Presas organise."@en;
+        schema:keywords                "arnis";
+        schema:keywords                "modern-arnis";
+        schema:name                    "Samuel Dulay"@en;
+        schema:nationality             <https://martial.is/entity/01M9V0X4X4W828590ZPKE83NXT/nationality/0>;
+        martialis:hasEvidence          <https://martial.is/entity/01M9V0X4X4W828590ZPKE83NXT/hasEvidence/1>;
+        martialis:hasEvidence          <https://martial.is/entity/01M9V0X4X4W828590ZPKE83NXT/hasEvidence/0>;
+        martialis:hasTeacherAssertion  <https://martial.is/entity/01M9V0X4X4Q9SVDN8DA4THZTRH>;
+        martialis:hasTeacherAssertion  <https://martial.is/entity/01M9V0X4X40QXXBJAASBZ2XKHD>;
+        martialis:teaches              <https://martial.is/entity/01M9WKEK27Z0PBX84EJD4Z5WJB>;
+        martialis:wasTaughtBy          <https://martial.is/entity/01M9TJZMCX5BHSZA1K75X3392F>;
+        martialis:wasTaughtBy          <https://martial.is/entity/01M9TJZMCXZ18F9DAW854NQFNW> .
 
 <https://martial.is/entity/01M3M0D4PBFC5QWQZH8C0K4JBQ/publisher>
         rdf:type                martialis:Publisher;
@@ -98376,6 +98944,10 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         schema:givenName           "Marcelo";
         martialis:contributorRole  "author" .
 
+<https://martial.is/entity/01M9TJZMCX97929E9Q9B9196SW/publisher>
+        rdf:type     martialis:Publisher;
+        schema:name  "USAdojo" .
+
 <https://martial.is/entity/01M6C5JZZGVV24N4ZFNV23BH26/hasContributor/1>
         rdf:type                   martialis:Contributor;
         schema:familyName          "Rodrigues";
@@ -98812,6 +99384,13 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:basedOnSource    <https://martial.is/entity/01KZEK9QGV7TMPG4BZG7V66X13>;
         martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
         martialis:informationType  infotype:secondary;
+        martialis:supports         true .
+
+<https://martial.is/entity/01M9V0X4X4W828590ZPKE83NXT/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M9V0X4X4YEFM2PA90JK6D4TR>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:primary;
         martialis:supports         true .
 
 <https://martial.is/entity/01M3YH7N5GASHZA88TQDEYBKTY/hasConfidence>
@@ -100007,6 +100586,13 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         rdf:type     martialis:Publisher;
         schema:name  "BJJ Heroes" .
 
+<https://martial.is/entity/01M9TJZMCXWA84CW3YBXT8C3WY/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M9TJZMCX97929E9Q9B9196SW>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:undetermined;
+        martialis:supports         true .
+
 <https://martial.is/entity/01M3YH7N5G8KQ91DNXP0F2ZSX0/hasInteraction/0>
         rdf:type                     martialis:TeacherInteraction;
         prov:wasDerivedFrom          <https://martial.is/entity/01KZ6XT5DSE2WFVPWC8ET939CN>;
@@ -101075,6 +101661,13 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:hasEvidence  <https://martial.is/entity/01M1KSJ12QYNQ749RFPZ5M4GDJ/hasEvidence/1>;
         martialis:teaches      <https://martial.is/entity/01M0QZ9H4W5FQD8EGQG7V4HYJR> .
 
+<https://martial.is/entity/01M9TJZMCXQMXYKH7ZEH1208NR/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M9TJZMCX507KM6CR64TZBGF0>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:supports         true .
+
 <https://martial.is/entity/01M5JSGG509W79591M2G1MZ0Y3/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01M5JSGG50TR1YYVEQVG36889N>;
@@ -101754,6 +102347,21 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/BRA>;
         schema:name            "Rio de Janeiro";
         schema:sameAs          <http://www.wikidata.org/entity/Q8678> .
+
+<https://martial.is/entity/01M9V50GX60GW0MQCFH65JN5J4>
+        rdf:type                        martialis:Source;
+        schema:description              "Student manual of the Toronto Central Region schools of Classical Martial Arts Centre, an affiliate of Classical Martial Arts Canada: creed, kyu syllabus, and a short Goju-ryu history with biographies of Richard Kim and Peter Urban."@en;
+        schema:inLanguage               "en";
+        schema:keywords                 "goju-ryu";
+        schema:keywords                 "karate";
+        schema:name                     "Karate-Do & Jiu Jitsu Kyu Manual";
+        schema:publisher                <https://martial.is/entity/01M9V50GX60GW0MQCFH65JN5J4/publisher>;
+        schema:url                      <https://martialartstoronto.ca/wp-content/uploads/2018/07/Adult-Karate-Do-Manual.pdf>;
+        martialis:accessed              "2026-12-14";
+        martialis:lineageTradition      true;
+        martialis:sourceClassification  srcclass:authored;
+        martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/curriculum>;
+        martialis:sourceType            "document" .
 
 <https://martial.is/entity/01M5H45XTYJY7D4PTWFM7XYVHY/hasConfidence>
         rdf:type                       martialis:Confidence;
@@ -103574,6 +104182,14 @@ void:dataDump  rdf:type  owl:ObjectProperty .
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/JPN>;
         schema:sameAs          <http://www.wikidata.org/entity/Q17> .
 
+<https://martial.is/entity/01M9TJZMCX3VMJRQGA29J2NVV3/foundedEvent/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M9TJZMCXGVC7RT7XYQDVH798>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "In 1957 Professor Presas established Modern Arnis and he was officially declared the father and founder of Modern Arnis by the Filipino Government.";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M6BGZPMBE2K12P8MYK05SA8J/hasEvidence/0>
         rdf:type                      martialis:SourceAssertionRelation;
         martialis:basedOnSource       <https://martial.is/entity/01M6BEFR8F54EAE9EDZHFEC7EF>;
@@ -103602,6 +104218,14 @@ void:dataDump  rdf:type  owl:ObjectProperty .
         martialis:hasEvidence    <https://martial.is/entity/01M3YH7N5GH1QVYEWW1508HXDV/hasEvidence/2>;
         martialis:honorType      <https://w3id.org/martialis/vocab/honor-type/title>;
         martialis:honorValue     "Kitō-ryū master" .
+
+<https://martial.is/entity/01M9TJZMCXYST3ZR7K2EGJSRV4/hasInteraction/0/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M6C5JZZGEDZ1Y9BPX0MNM79D>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Before going to Japan, Såzen Sensei studied arnis in the Philippines under Grandmaster Ernesto Presas.";
+        martialis:supports         true .
 
 <https://martial.is/entity/01M5HMWTY3JRBM6ZT1AEQZKRZN/hasInteraction/0>
         rdf:type               martialis:TeacherInteraction;
@@ -105634,6 +106258,13 @@ void:dataDump  rdf:type  owl:ObjectProperty .
         prov:wasDerivedFrom    <https://martial.is/entity/01M5JSGG5081ZEGH8JTM4FRCAV>;
         martialis:hasEvidence  <https://martial.is/entity/01M5JSGG50EKX56WWXD2M0FMFW/hasInteraction/0/hasEvidence/1>;
         martialis:hasEvidence  <https://martial.is/entity/01M5JSGG50EKX56WWXD2M0FMFW/hasInteraction/0/hasEvidence/0> .
+
+<https://martial.is/entity/01M9TJZMCXHBBJYFM2D3KRZSA3/hasInteraction/0>
+        rdf:type               martialis:TeacherInteraction;
+        prov:wasDerivedFrom    <https://martial.is/entity/01M9TJZMCXGVC7RT7XYQDVH798>;
+        prov:wasDerivedFrom    <https://martial.is/entity/01M9TJZMCX507KM6CR64TZBGF0>;
+        martialis:hasEvidence  <https://martial.is/entity/01M9TJZMCXHBBJYFM2D3KRZSA3/hasInteraction/0/hasEvidence/1>;
+        martialis:hasEvidence  <https://martial.is/entity/01M9TJZMCXHBBJYFM2D3KRZSA3/hasInteraction/0/hasEvidence/0> .
 
 <https://martial.is/entity/01M5JRHX026PBQ2CR97ZH8TZDP/hasConfidence>
         rdf:type                       martialis:Confidence;
@@ -110778,6 +111409,14 @@ void:dataDump  rdf:type  owl:ObjectProperty .
         martialis:hasEvidence  <https://martial.is/entity/01M3YH7N5GR035ZCKXXJGAV91D/hasInteraction/0/hasEvidence/1>;
         martialis:hasEvidence  <https://martial.is/entity/01M3YH7N5GR035ZCKXXJGAV91D/hasInteraction/0/hasEvidence/0> .
 
+<https://martial.is/entity/01M9WKEK27WWT0VJAZKJWRR0BK/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M9WKEK27HTF7WE8AEYTF5M5J>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:primary;
+        martialis:quotation        "5th dan Okinawan Kobudo – CMAC";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M3YH7N5GRVHGCQCW95D4E12D/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01M0TQQ4D975QSE0N8QCTF2K9X>;
@@ -111142,6 +111781,24 @@ void:dataDump  rdf:type  owl:ObjectProperty .
         prov:wasDerivedFrom    <https://martial.is/entity/01M6A208ZNPSHKF5VJ6T8GGKH5>;
         martialis:hasEvidence  <https://martial.is/entity/01M6A2JTJFPA7YMG89SR79R7D7/hasInteraction/0/hasEvidence/0> .
 
+<https://martial.is/entity/01M9TJZMCXGR13EG46MENVYJSG>
+        rdf:type                        martialis:Source;
+        schema:archivedAt               <https://en.wikipedia.org/w/index.php?title=Kombatan&oldid=1376501265>;
+        schema:description              "English Wikipedia article on Kombatan, the Filipino martial art system of Ernesto Presas (en.wikipedia \"Ernesto Presas\" redirects here)."@en;
+        schema:inLanguage               "en";
+        schema:keywords                 "arnis";
+        schema:keywords                 "secondary-source";
+        schema:name                     "Kombatan";
+        schema:publisher                <https://martial.is/entity/01M9TJZMCXGR13EG46MENVYJSG/publisher>;
+        schema:url                      <https://en.wikipedia.org/wiki/Kombatan>;
+        martialis:accessed              "2026-12-14";
+        martialis:archiveDate           "2026-09-24";
+        martialis:hasContributor        <https://martial.is/entity/01M9TJZMCXGR13EG46MENVYJSG/hasContributor/0>;
+        martialis:partOf                <https://martial.is/entity/01M0DAPE2TQH2MRBECJBV2VK35>;
+        martialis:peerReview            <https://w3id.org/martialis/vocab/peer-review/not_peer_reviewed>;
+        martialis:sourceClassification  srcclass:authored;
+        martialis:sourceType            "entry-encyclopedia" .
+
 <https://martial.is/entity/01KXTSQXW6P83R31HCRY2PRTDF/publisher>
         rdf:type     martialis:Publisher;
         schema:name  "Wikimedia Foundation" .
@@ -111409,6 +112066,13 @@ void:dataDump  rdf:type  owl:ObjectProperty .
         martialis:quotation        "Na época, recebemos também os ensinamento de outro francês, Gilbert Briskine, 4º Dan de Judo e mestre de Karaté-Do 空手道, Disciplina a quem a divulgação em Portugal muito deve.";
         martialis:supports         true .
 
+<https://martial.is/entity/01M9TJZMCXRVW6G96HKND3P85X/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:probable;
+        martialis:confidenceRationale  "The USAdojo article lists Maranga as one of Bacon's students. Wikipedia names him only as a co-founder of Bacon's club. O'Grady describes him as a top Balintawak practitioner." .
+
 <https://martial.is/entity/01M8CRJFWSH7G1973G6XM355TS/publisher>
         rdf:type     martialis:Publisher;
         schema:name  "Ju Jitsu Rugby" .
@@ -111507,6 +112171,14 @@ void:dataDump  rdf:type  owl:ObjectProperty .
         martialis:sourceLocation      "100";
         martialis:sourceLocatorLabel  "page";
         martialis:supports            true .
+
+<https://martial.is/entity/01M9WKEK27ZE2WM9SYPB1KWKW2/hasInteraction/0/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M9WKT62VPG2N5ESSSE1RYAMM>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:primary;
+        martialis:quotation        "His path toward teaching took shape in his early twenties under Sensei W. M. Platt, whose mentorship was pivotal to that decision; he has trained weekly since 1993.";
+        martialis:supports         true .
 
 <https://martial.is/entity/01M5MFZ126CFX87YEXCB4VM850/foundedEvent>
         rdf:type               martialis:FoundingEvent;
@@ -111828,6 +112500,20 @@ void:dataDump  rdf:type  owl:ObjectProperty .
         martialis:endYear    1883;
         martialis:startYear  1882 .
 
+<https://martial.is/entity/01M9V50GX65W6C2NFP6HKVB62M>
+        rdf:type                        martialis:Source;
+        schema:archivedAt               <https://web.archive.org/web/20260814190554/https://cmacfudoshin.com/>;
+        schema:description              "Home page of the Fudoshin Dojo, an affiliate school of Classical Martial Arts Canada, with a short note on the founding of that organization."@en;
+        schema:inLanguage               "en";
+        schema:keywords                 "karate";
+        schema:name                     "CMAC Fudoshin";
+        schema:publisher                <https://martial.is/entity/01M9V50GX65W6C2NFP6HKVB62M/publisher>;
+        schema:url                      <https://cmacfudoshin.com/>;
+        martialis:accessed              "2026-12-14";
+        martialis:archiveDate           "2026-08-14";
+        martialis:sourceClassification  srcclass:authored;
+        martialis:sourceType            "webpage" .
+
 <https://martial.is/entity/01M6EHHZQ6FMAMMMDTDRKPZ4SX/nationality/1>
         rdf:type               martialis:NationalityEntry;
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/RUS>;
@@ -111840,6 +112526,14 @@ void:dataDump  rdf:type  owl:ObjectProperty .
         martialis:informationType  infotype:secondary;
         martialis:quotation        "In 1601, Fabris was hired as chief rapier instructor to the court of Christianus Ⅳ, King of Denmark and Duke Johan Frederik's cousin.";
         martialis:supports         false .
+
+<https://martial.is/entity/01M9TJZMCXHBBJYFM2D3KRZSA3/hasInteraction/0/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M9TJZMCXGVC7RT7XYQDVH798>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "After leaving home at age 14, Professor Presas first studied under Rodolfo Moncal and Timoteo Maranga, and then graduated to Grandmaster Venancio \"Anciong\" Bacon in Cebu.";
+        martialis:supports         true .
 
 <https://martial.is/entity/01KYDPMZ5G4826TB15FPPVJBA1/deathEvent/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -112151,6 +112845,25 @@ void:dataDump  rdf:type  owl:ObjectProperty .
         martialis:assessedBy           <https://martial.is/agent/FSM>;
         martialis:confidenceLevel      conflevel:probable;
         martialis:confidenceRationale  "Single source." .
+
+<https://martial.is/entity/01M9TJZMCXNJD9P95YKDWXD7C9>
+        rdf:type                martialis:Style;
+        schema:alternateName    "Balintawak"@en;
+        schema:alternateName    "Balintawak Arnis"@en;
+        schema:description      "Filipino stick-fighting system founded in Cebu in the 1950s by Venancio \"Anciong\" Bacon, a former member of the Doce Pares club. Named after Balintawak Street, where it was first taught, it is known for its single-stick counter-for-counter play. It is one of the two foundations of Modern Arnis."@en;
+        schema:image            <https://martial.is/entity/01M9TJZMCXNJD9P95YKDWXD7C9/photos/0>;
+        schema:keywords         "arnis";
+        schema:keywords         "weapon-based";
+        schema:keywords         "eskrima";
+        schema:keywords         "filipino-martial-arts";
+        schema:name             "Balintawak Eskrima"@en;
+        schema:sameAs           <http://www.wikidata.org/entity/Q4076625>;
+        martialis:foundedEvent  <https://martial.is/entity/01M9TJZMCXNJD9P95YKDWXD7C9/foundedEvent>;
+        martialis:hasEvidence   <https://martial.is/entity/01M9TJZMCXNJD9P95YKDWXD7C9/hasEvidence/1>;
+        martialis:hasEvidence   <https://martial.is/entity/01M9TJZMCXNJD9P95YKDWXD7C9/hasEvidence/0>;
+        martialis:hasStyleRelationAssertion  <https://martial.is/entity/01M9TJZMCX1BWMP3GZ940F0BQ2>;
+        martialis:styleType     <https://w3id.org/martialis/vocab/style-classification/traditional>;
+        martialis:variantOf     <https://martial.is/entity/01KYEY02EKTWX5K8ZBVZ9SQHYS> .
 
 <https://martial.is/entity/01M3YH7N5GPJ1AMBJ6H2F1M9HG/hasConfidence>
         rdf:type                       martialis:Confidence;
@@ -113251,6 +113964,12 @@ void:dataDump  rdf:type  owl:ObjectProperty .
         martialis:quotation        "内藤 高治（ないとう たかはる、文久2年10月25日（1862年12月16日） - 昭和4年（1929年）4月9日）は、日本の剣道家。流派は北辰一刀流。称号は大日本武徳会剣道範士。";
         martialis:supports         true .
 
+<https://martial.is/entity/01M9TJZMCXD6DTX2H2ZGY8CGPY/hasContributor/0>
+        rdf:type                   martialis:Contributor;
+        schema:familyName          "Hobart";
+        schema:givenName           "Peter";
+        martialis:contributorRole  "author" .
+
 <https://martial.is/entity/01KY4XTGWFWR904ETDSKBJ7FAC/hasSite/0/location>
         rdf:type               martialis:GeoRef;
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/JPN>;
@@ -114066,6 +114785,13 @@ void:dataDump  rdf:type  owl:ObjectProperty .
         schema:geo             <https://martial.is/entity/01M69YRP0XPBMW04PV24ARCSVB/hasSite/0/location/geo>;
         schema:name            "Hong Kong";
         schema:sameAs          <http://www.wikidata.org/entity/Q8646> .
+
+<https://martial.is/entity/01M9WKEK27Z0PBX84EJD4Z5WJB/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M9WKEK27HTF7WE8AEYTF5M5J>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:primary;
+        martialis:supports         true .
 
 <https://martial.is/entity/01M61PWHY369AJ0M8F1BNZTNGP/hasInteraction/0/hasEvidence/0>
         rdf:type                      martialis:SourceAssertionRelation;
@@ -116496,7 +117222,7 @@ void:dataDump  rdf:type  owl:ObjectProperty .
 
 <https://martial.is/data.ttl#dataset/class/Person>
         void:class     martialis:Person;
-        void:entities  1102 .
+        void:entities  1110 .
 
 <https://martial.is/entity/01M5HMRGB7WN9HHYCGJYQZPTAB/hasEvidence/1>
         rdf:type                      martialis:SourceAssertionRelation;
@@ -122293,6 +123019,14 @@ dcat:Dataset  rdf:type  owl:Class .
         martialis:sourceLocatorLabel  "page";
         martialis:supports            true .
 
+<https://martial.is/entity/01M9TJZMCXVJS9DWR7DVX0WKQ4/hasInteraction/0/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M9TJZMCX507KM6CR64TZBGF0>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "After two years he caught the eye of Anciong Bacon, the Grandmaster of Balintawak. Bacon asked Presas to become one of his personal students.";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M95N7AW2XVYHF7AV73D35G8E/hasEvidence/1>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01M95N7AW2NC6JPJF42YCQ6CYP>;
@@ -126697,6 +127431,10 @@ dcat:Dataset  rdf:type  owl:Class .
         martialis:wasTaughtBy          <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1S5>;
         martialis:wasTaughtBy          <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1TN> .
 
+<https://martial.is/entity/01M9TJZMCX394HQBCTP696P95H/publisher>
+        rdf:type     martialis:Publisher;
+        schema:name  "Wikimedia Foundation" .
+
 <https://martial.is/entity/01M3YH7N5GNGC38ES66YYDPM81/hasInteraction/0/hasEvidence/2>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01KZGMHT4PVTB1ZJ89P18AJRSS>;
@@ -126987,6 +127725,10 @@ dcat:Dataset  rdf:type  owl:Class .
         martialis:officer        <https://martial.is/entity/01KYD5XMNM4DH8KAWBC1TE9BDJ>;
         martialis:officerPeriod  <https://martial.is/entity/01M69YRP0SSD06TME70YH67MBQ/officerPeriod>;
         martialis:officerTitle   "President" .
+
+<https://martial.is/entity/01M9WKT62VPG2N5ESSSE1RYAMM/publisher>
+        rdf:type     martialis:Publisher;
+        schema:name  "Dapo Martial Arts" .
 
 <https://martial.is/entity/01M8FA6QA44Y0026KVYCA6G44C>
         rdf:type                        martialis:Source;
@@ -129764,6 +130506,11 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         martialis:informationType  infotype:secondary;
         martialis:supports         true .
 
+<https://martial.is/entity/01M9TJZMCXQMXYKH7ZEH1208NR/nationality/0>
+        rdf:type               martialis:NationalityEntry;
+        schema:addressCountry  <http://publications.europa.eu/resource/authority/country/PHL>;
+        schema:sameAs          <http://www.wikidata.org/entity/Q928> .
+
 <https://martial.is/entity/01M8SHPQBHP1N4EWXGNRS2TJWG/hasEvidence/0>
         rdf:type                      martialis:SourceAssertionRelation;
         martialis:basedOnSource       <https://martial.is/entity/01M6C13E8N9XJPMGPK31D6W0CX>;
@@ -130620,6 +131367,12 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         martialis:hasInteraction  <https://martial.is/entity/01M6EF8Y2KH217V5NS8E5CQZX9/hasInteraction/0>;
         martialis:role            <https://w3id.org/martialis/vocab/teacher-role/student>;
         martialis:teacher         <https://martial.is/entity/01KJJAWN29MA64W22606R3WD6H> .
+
+<https://martial.is/entity/01M9TJZMCXNJD9P95YKDWXD7C9/photos/0/imageAttribution>
+        rdf:type                   martialis:Attribution;
+        schema:citation            "\"Johnny\" Chiuten, Wikimedia Commons";
+        schema:url                 <https://commons.wikimedia.org/wiki/File:SanpedroBalintawak.jpg>;
+        martialis:informationType  infotype:secondary .
 
 <https://martial.is/entity/01M8S72E7Y3R1G212WSJZ55T31/publisher>
         rdf:type     martialis:Publisher;
@@ -132040,6 +132793,13 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         schema:contentUrl           <https://archive.org/download/yano_20240827/yano.png>;
         martialis:imageAttribution  <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1S8/image/imageAttribution> .
 
+<https://martial.is/entity/01M9WKEK27SD5DYTJ5X9F4GE3S/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:probable;
+        martialis:confidenceRationale  "Festival biography and school page document it." .
+
 <https://martial.is/entity/01M3YH7N5GW12CNXVBMZ3W55S4/hasEvidence/1>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01KYSNKBS1JGV5BBCN1GEXZTHV>;
@@ -132185,6 +132945,12 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         martialis:assessedBy           <https://martial.is/agent/FSM>;
         martialis:confidenceLevel      conflevel:probable;
         martialis:confidenceRationale  "The ryu's own history page; one tradition." .
+
+<https://martial.is/entity/01M9V0X4X4YEFM2PA90JK6D4TR/hasContributor/0>
+        rdf:type                   martialis:Contributor;
+        schema:familyName          "Fajardo";
+        schema:givenName           "Godofredo";
+        martialis:contributorRole  "author" .
 
 <https://martial.is/entity/01M6C1ZABVTR9ZFP622PP5QW6E/image/imageAttribution>
         rdf:type                   martialis:Attribution;
@@ -136551,6 +137317,25 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         martialis:quotation        "Traité de fusion signé le 18 juin à Lormont par les trois anciens Présidents de ligue, Philippe Said (président de la ligue d'Aquitaine), Gerard Bayle (président de la ligue du Limousin) et Jean-Pierre Rault (président de la ligue Poitou- Charentes), et du Président de la FFJDA, Jean Luc Rougé, officialisant ainsi la création de la nouvelle grande ligue Aquitaine-Limousin Poitou-Charentes de Judo.";
         martialis:supports         true .
 
+<https://martial.is/entity/01M9TJZMCX394HQBCTP696P95H>
+        rdf:type                        martialis:Source;
+        schema:archivedAt               <https://en.wikipedia.org/w/index.php?title=Remy_Presas&oldid=1371459187>;
+        schema:description              "English Wikipedia article on Remy Presas (1936-2001), founder of Modern Arnis."@en;
+        schema:inLanguage               "en";
+        schema:keywords                 "arnis";
+        schema:keywords                 "modern-arnis";
+        schema:keywords                 "secondary-source";
+        schema:name                     "Remy Presas";
+        schema:publisher                <https://martial.is/entity/01M9TJZMCX394HQBCTP696P95H/publisher>;
+        schema:url                      <https://en.wikipedia.org/wiki/Remy_Presas>;
+        martialis:accessed              "2026-12-14";
+        martialis:archiveDate           "2026-08-26";
+        martialis:hasContributor        <https://martial.is/entity/01M9TJZMCX394HQBCTP696P95H/hasContributor/0>;
+        martialis:partOf                <https://martial.is/entity/01M0DAPE2TQH2MRBECJBV2VK35>;
+        martialis:peerReview            <https://w3id.org/martialis/vocab/peer-review/not_peer_reviewed>;
+        martialis:sourceClassification  srcclass:authored;
+        martialis:sourceType            "entry-encyclopedia" .
+
 <https://martial.is/entity/01M3YH7N5GG2ZQCMABB4DTXP1J/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
         schema:citation            "American Tang Soo Do (Wikipedia EN)";
@@ -137007,6 +137792,11 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         schema:geo             <https://martial.is/entity/01KYSNKBS29Z1VFPW04W6HKA6T/hasSite/0/location/geo>;
         schema:name            "Tokyo";
         schema:sameAs          <http://www.wikidata.org/entity/Q1490> .
+
+<https://martial.is/entity/01M9TJZMCXWA84CW3YBXT8C3WY/nationality/0>
+        rdf:type               martialis:NationalityEntry;
+        schema:addressCountry  <http://publications.europa.eu/resource/authority/country/PHL>;
+        schema:sameAs          <http://www.wikidata.org/entity/Q928> .
 
 <https://martial.is/entity/01M3YH7N5G76Y98XVWZDG2RRNX>
         rdf:type                 martialis:HonorAssertion;
@@ -137829,6 +138619,23 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         martialis:sourceLocation      "452";
         martialis:sourceLocatorLabel  "page";
         martialis:supports            true .
+
+<https://martial.is/entity/01M9TJZMCX3VMJRQGA29J2NVV3>
+        rdf:type                martialis:Style;
+        schema:description      "Filipino martial art founded by Remy Presas, built mainly on the Presas family style and Balintawak eskrima, with single stick, double stick, stick and dagger and empty-hand work. Presas spread it in the Philippines and, from the 1970s, in the United States and abroad through seminars and camps."@en;
+        schema:keywords         "arnis";
+        schema:keywords         "weapon-based";
+        schema:keywords         "modern-arnis";
+        schema:keywords         "filipino-martial-arts";
+        schema:name             "Modern Arnis"@en;
+        schema:sameAs           <http://www.wikidata.org/entity/Q693991>;
+        martialis:foundedEvent  <https://martial.is/entity/01M9TJZMCX3VMJRQGA29J2NVV3/foundedEvent>;
+        martialis:hasEvidence   <https://martial.is/entity/01M9TJZMCX3VMJRQGA29J2NVV3/hasEvidence/1>;
+        martialis:hasEvidence   <https://martial.is/entity/01M9TJZMCX3VMJRQGA29J2NVV3/hasEvidence/0>;
+        martialis:hasStyleRelationAssertion  <https://martial.is/entity/01M9TJZMCXA2ARR96PVBBYWWCM>;
+        martialis:hasStyleRelationAssertion  <https://martial.is/entity/01M9TJZMCX9ZXBR3RZGC8NXRSJ>;
+        martialis:styleType     <https://w3id.org/martialis/vocab/style-classification/modern>;
+        martialis:variantOf     <https://martial.is/entity/01KYEY02EKTWX5K8ZBVZ9SQHYS> .
 
 <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9W/hasEvidence/1>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -140224,6 +141031,14 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/GBR>;
         schema:sameAs          <http://www.wikidata.org/entity/Q145> .
 
+<https://martial.is/entity/01M9TJZMCX5BHSZA1K75X3392F/birthEvent/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M9TJZMCXGR13EG46MENVYJSG>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Ernesto A. Presas Sr. was born in the coastal town of Hinigaran, Negros Occidental on May 20, 1945.";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M3YH7N5GET15V402DB213504/hasConfidence>
         rdf:type                       martialis:Confidence;
         prov:wasAttributedTo           <https://martial.is/agent/FSM>;
@@ -140794,6 +141609,10 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         martialis:rankStyle      <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9B>;
         martialis:rankSystem     <https://martial.is/entity/01M11K25NF0E7HG8HWVWM2P3FG>;
         martialis:rankType       <https://w3id.org/martialis/vocab/rank-type/dan> .
+
+<https://martial.is/entity/01M9TJZMCX3VMJRQGA29J2NVV3/foundedEvent/location>
+        rdf:type               martialis:GeoRef;
+        schema:addressCountry  <http://publications.europa.eu/resource/authority/country/PHL> .
 
 <https://martial.is/entity/01M5H6E6RGRH22C35VGZBG23D7>
         rdf:type                       martialis:Person;
@@ -145690,6 +146509,13 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         martialis:confidenceLevel      conflevel:confirmed;
         martialis:confidenceRationale  "Independent sources state it." .
 
+<https://martial.is/entity/01M9TJZMCX9ZXBR3RZGC8NXRSJ/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:confirmed;
+        martialis:confidenceRationale  "Wikipedia calls Modern Arnis a system of Filipino fighting arts and CTMAJ calls it Presas's interpretation of Filipino martial art. Both treat it as a school of Arnis, not a separate art." .
+
 <https://martial.is/entity/01M4NFTR7J0DKNZNEHQ24QBW29>
         rdf:type                       martialis:AffiliationAssertion;
         prov:hadPrimarySource          <https://martial.is/entity/01M4NFTR7JJYA96PAJNYRZTJHK>;
@@ -147038,6 +147864,14 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         martialis:confidenceLevel      conflevel:probable;
         martialis:confidenceRationale  "JA Wikipedia states Ueshima was awarded 8th dan in Kodokan judo in 1965" .
 
+<https://martial.is/entity/01M9TJZMCXNJD9P95YKDWXD7C9/foundedEvent/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M9TJZMCX7EEDZFX8WPCSPHTM>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Balintawak Eskrima or Balintawak Arnis is a Filipino martial art created by Grandmaster Venancio \"Anciong\" Bacon in the 1950s";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M64QW2FN6PG9PRA7YFFTKEZG/image>
         rdf:type                    martialis:Photo;
         schema:contentUrl           <https://78884ca60822a34fb0e6-082b8fd5551e97bc65e327988b444396.ssl.cf3.rackcdn.com/icons/ijf_logo_color/AppIcon98x98@2x.png>;
@@ -147126,6 +147960,14 @@ dcat:version  rdf:type  owl:DatatypeProperty .
 <https://martial.is/entity/01M961QAH28QJW7QK5HWXJHEVC/publisher>
         rdf:type     martialis:Publisher;
         schema:name  "Sherdog" .
+
+<https://martial.is/entity/01M9TJZMCX3VMJRQGA29J2NVV3/foundedEvent/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M9TJZMCX3R836AVRZR7CRGCW>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Modern Arnis is the system of Filipino fighting arts founded by Remy Presas as a self-defense system.";
+        martialis:supports         true .
 
 <https://martial.is/entity/01KYQ4SCN9Q1R9X8CGDYHG7230>
         rdf:type                martialis:Style;
@@ -148079,6 +148921,15 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
         martialis:informationType  infotype:primary;
         martialis:quotation        "Josh Koscheck returned to the Octagon after a nine-month layoff to meet Strikeforce stalwart “Ruthless” Robbie Lawler";
+        martialis:supports         true .
+
+<https://martial.is/entity/01M9V0X4X4Q9SVDN8DA4THZTRH/hasInteraction/0/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M9V0X4X4YEFM2PA90JK6D4TR>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:primary;
+        martialis:quotation        "The Professor made several more visits after this. The training got a little bit more intense and more advance. [...] By this time, Bambit Dulay also joined us in our training.";
+        martialis:sourceLocation   "7";
         martialis:supports         true .
 
 <https://martial.is/entity/01KYDPMZ5JJKGQ5DDGFGM8FBJN/nationality/0>
@@ -151634,6 +152485,11 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:sourceLocatorLabel  "page";
         martialis:supports            true .
 
+<https://martial.is/entity/01M9TJZMCXZ18F9DAW854NQFNW/nationality/0>
+        rdf:type               martialis:NationalityEntry;
+        schema:addressCountry  <http://publications.europa.eu/resource/authority/country/PHL>;
+        schema:sameAs          <http://www.wikidata.org/entity/Q928> .
+
 <https://martial.is/entity/01KYSNKBSAAS27TBVHR0EBZ059/birthEvent/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
         schema:citation            "Renzo Gracie - Wikipedia (EN)";
@@ -152886,6 +153742,13 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:quotation        "Besides teaching Konishi Soke, he also taught kendo and Iaidō to Gigō Funakoshi, the third son of Gichin Funakoshi Sensei. It is thought that this led to the recognised influence in Shotokan of kendo and Iaidō based training.";
         martialis:supports         true .
 
+<https://martial.is/entity/01M9V50GX60WFJ5BF33DAG7J17/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M9V50GX60GW0MQCFH65JN5J4>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:supports         true .
+
 <https://martial.is/entity/01M5JPY6FN8SKKE9AVJYXNBKYJ/hasInteraction/0>
         rdf:type               martialis:TeacherInteraction;
         prov:wasDerivedFrom    <https://martial.is/entity/01M5JPY6FNC5TH6PMP2Y69X789>;
@@ -153053,7 +153916,7 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
 
 <https://martial.is/data.ttl#dataset/class/Source>
         void:class     martialis:Source;
-        void:entities  1839 .
+        void:entities  1854 .
 
 <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1SC/nationality/0>
         rdf:type               martialis:NationalityEntry;
@@ -155303,6 +156166,14 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:hasTeacherAssertion  <https://martial.is/entity/01M69Z4SFV0FBD2XB9EAMXHJDH>;
         martialis:wasTaughtBy          <https://martial.is/entity/01M69Z4SFD1DJBCEXPT7GBHWVM> .
 
+<https://martial.is/entity/01M9V50GX65C3DGSP3A85V1TF6>
+        rdf:type                  martialis:TeacherAssertion;
+        martialis:assertedStyle   <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9S>;
+        martialis:hasConfidence   <https://martial.is/entity/01M9V50GX65C3DGSP3A85V1TF6/hasConfidence>;
+        martialis:hasInteraction  <https://martial.is/entity/01M9V50GX65C3DGSP3A85V1TF6/hasInteraction/0>;
+        martialis:role            <https://w3id.org/martialis/vocab/teacher-role/student>;
+        martialis:teacher         <https://martial.is/entity/01KZ0ZT8VBPHFXAD3JS8ZRYQWG> .
+
 <https://martial.is/entity/01M5G97535CD65GJGZBW01Z6WN/hasInteraction/0>
         rdf:type                    martialis:TeacherInteraction;
         prov:wasDerivedFrom         <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9Y>;
@@ -155536,6 +156407,15 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:informationType  infotype:secondary;
         martialis:quotation        "É dirigida pelo Mestre Manuel Galrinho, 7º dan AAS, que foi aluno do Mestre Stobbaerts.";
         martialis:supports         true .
+
+<https://martial.is/entity/01M9TJZMCX3VMJRQGA29J2NVV3/foundedEvent>
+        rdf:type               martialis:FoundingEvent;
+        prov:wasDerivedFrom    <https://martial.is/entity/01M9TJZMCX3R836AVRZR7CRGCW>;
+        prov:wasDerivedFrom    <https://martial.is/entity/01M9TJZMCXGVC7RT7XYQDVH798>;
+        schema:location        <https://martial.is/entity/01M9TJZMCX3VMJRQGA29J2NVV3/foundedEvent/location>;
+        martialis:founder      <https://martial.is/entity/01M9TJZMCXZ18F9DAW854NQFNW>;
+        martialis:hasEvidence  <https://martial.is/entity/01M9TJZMCX3VMJRQGA29J2NVV3/foundedEvent/hasEvidence/1>;
+        martialis:hasEvidence  <https://martial.is/entity/01M9TJZMCX3VMJRQGA29J2NVV3/foundedEvent/hasEvidence/0> .
 
 <https://martial.is/entity/01M95ZBGW6YK3R9BDXPERD7NS6>
         rdf:type                     martialis:Participation;
@@ -157011,6 +157891,15 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:basedOnSource    <https://martial.is/entity/01M0QZ9H4W5FQD8EGQG7V4HYJM>;
         martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
         martialis:informationType  infotype:secondary;
+        martialis:supports         true .
+
+<https://martial.is/entity/01M9V50GX65C3DGSP3A85V1TF6/hasInteraction/0/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M9V50GX60GW0MQCFH65JN5J4>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "O'Sensei Richard Kim is considered by many to be one of the most knowledgeable Martial Artists. [...] His students include Peter Urban, Benny Allen, Don Warrener, and Wallace Platt.";
+        martialis:sourceLocation   "10";
         martialis:supports         true .
 
 <https://martial.is/entity/01M06FKBQ1AB6FKXQBFBFKKDRH/birthEvent>
@@ -159733,6 +160622,12 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:confidenceLevel      conflevel:confirmed;
         martialis:confidenceRationale  "Snowden and Sherdog agree." .
 
+<https://martial.is/entity/01M9TJZMCXZ18F9DAW854NQFNW/deathEvent/deathPlace>
+        rdf:type               martialis:GeoRef;
+        schema:addressCountry  <http://publications.europa.eu/resource/authority/country/CAN>;
+        schema:name            "Victoria, British Columbia";
+        schema:sameAs          <http://www.wikidata.org/entity/Q2132> .
+
 <https://martial.is/entity/01M3YH7N5G1NS5NAJW9WPEC9QC/hasInteraction/0>
         rdf:type                     martialis:TeacherInteraction;
         prov:wasDerivedFrom          <https://martial.is/entity/01M5G3Z7FXM179K2R3FN7DC8Y5>;
@@ -160442,6 +161337,13 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:basedOnSource    <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9Z>;
         martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
         martialis:informationType  infotype:primary;
+        martialis:supports         true .
+
+<https://martial.is/entity/01M9TJZMCXNJD9P95YKDWXD7C9/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M9TJZMCX97929E9Q9B9196SW>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:undetermined;
         martialis:supports         true .
 
 <https://martial.is/entity/01M0QCH9A486Y0EP2962ACKDAM/hasEvidence/0>
@@ -162063,6 +162965,10 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:informationType  infotype:secondary;
         martialis:supports         true .
 
+<https://martial.is/entity/01M9V0X4X4805PMJMGE8B47JRP/publisher>
+        rdf:type     martialis:Publisher;
+        schema:name  "FMAdigest" .
+
 <https://martial.is/entity/01M7GB0SCSQ9P4RH2E2KPEPJ4R/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01M7GB0SCS3QF6JMTR92WBQV2V>;
@@ -162218,6 +163124,11 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         rdf:type               martialis:NationalityEntry;
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/CAN>;
         schema:sameAs          <http://www.wikidata.org/entity/Q16> .
+
+<https://martial.is/entity/01M9TJZMCXHPBH1TZ1SJ4MZ2K4/nationality/0>
+        rdf:type               martialis:NationalityEntry;
+        schema:addressCountry  <http://publications.europa.eu/resource/authority/country/PHL>;
+        schema:sameAs          <http://www.wikidata.org/entity/Q928> .
 
 <https://martial.is/entity/01KYND6715TD9KDJCJTYW3WDGX/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -162473,6 +163384,14 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:hasStyleRelationAssertion  <https://martial.is/entity/01M6BGZPMBNDTGNPWE33WA81EC>;
         martialis:styleType     <https://w3id.org/martialis/vocab/style-classification/traditional>;
         martialis:variantOf     <https://martial.is/entity/01KYHNJKQDTEJ1A5MQ5JYPHDTB> .
+
+<https://martial.is/entity/01M9WKEK27WWT0VJAZKJWRR0BK/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M9WKT62VPG2N5ESSSE1RYAMM>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:primary;
+        martialis:quotation        "Also with Classical Martial Arts Canada, he holds a Godan – 5º Black Belt in Kobudo";
+        martialis:supports         true .
 
 <https://martial.is/entity/01M5HN921CNX4WQ34PJ5XD8N88>
         rdf:type               martialis:Person;
@@ -167706,6 +168625,14 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:confidenceLevel      conflevel:probable;
         martialis:confidenceRationale  "Student at the Butokukai's Bujutsu Kyoin Yoseijo in Kyoto (the school later renamed Budo Senmon Gakko), a five-month stint in 1905, under Naito Takaharu; documented in the Kenshi 24/7 article and Japanese Wikipedia." .
 
+<https://martial.is/entity/01M9TJZMCX9ZXBR3RZGC8NXRSJ/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M9TJZMCX3R836AVRZR7CRGCW>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Modern Arnis is the system of Filipino fighting arts founded by Remy Presas as a self-defense system.";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M1KRZF6S2231ZSC9VJQJFNCC/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01M0A7YYEF9JJJRSYS8B5TSD0Y>;
@@ -168107,6 +169034,25 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:confidenceLevel      conflevel:confirmed;
         martialis:confidenceRationale  "Jitsmagazine reports Carlos received his coral belt from his brothers in 2020; CMJJ Gear (his own association) states he is currently an 8th degree coral belt. The belt was awarded by his brothers, not by Carlos Gracie Jr." .
 
+<https://martial.is/entity/01M9TJZMCX3R836AVRZR7CRGCW>
+        rdf:type                        martialis:Source;
+        schema:archivedAt               <https://en.wikipedia.org/w/index.php?title=Modern_Arnis&oldid=1382526759>;
+        schema:description              "English Wikipedia article on Modern Arnis, the Filipino martial art founded by Remy Presas."@en;
+        schema:inLanguage               "en";
+        schema:keywords                 "arnis";
+        schema:keywords                 "modern-arnis";
+        schema:keywords                 "secondary-source";
+        schema:name                     "Modern Arnis";
+        schema:publisher                <https://martial.is/entity/01M9TJZMCX3R836AVRZR7CRGCW/publisher>;
+        schema:url                      <https://en.wikipedia.org/wiki/Modern_Arnis>;
+        martialis:accessed              "2026-12-14";
+        martialis:archiveDate           "2026-10-29";
+        martialis:hasContributor        <https://martial.is/entity/01M9TJZMCX3R836AVRZR7CRGCW/hasContributor/0>;
+        martialis:partOf                <https://martial.is/entity/01M0DAPE2TQH2MRBECJBV2VK35>;
+        martialis:peerReview            <https://w3id.org/martialis/vocab/peer-review/not_peer_reviewed>;
+        martialis:sourceClassification  srcclass:authored;
+        martialis:sourceType            "entry-encyclopedia" .
+
 <https://martial.is/entity/01M3YH7N5GJ6GV3RKMTPHG32H9/hasEvidence/1>
         rdf:type                      martialis:SourceAssertionRelation;
         martialis:basedOnSource       <https://martial.is/entity/01KYQ4SCN9Q5HSKHJKS6X7P4FE>;
@@ -168279,6 +169225,13 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:hasEvidence        <https://martial.is/entity/01M3YH7N5GPBMM8PK77MA7CV5S/hasEvidence/1>;
         martialis:relatedStyle       <https://martial.is/entity/01KYHNJKQDTEJ1A5MQ5JYPHDTB>;
         martialis:styleRelationType  stylerel:derived_from .
+
+<https://martial.is/entity/01M9TJZMCXSX080HBH53H8CRK4/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:confirmed;
+        martialis:confidenceRationale  "O'Grady names Leon Presas as the grandfather who taught him daily for 4 years. CTMAJ also mentions that his grandfather trained him in the Presas family style, and Wikipedia agrees. The sources differ slightly about his starting age (five or six)." .
 
 <https://martial.is/entity/01KZH55CZVPF2CADEWKWE5HJ8J/hasContributor/0>
         rdf:type                   martialis:Contributor;
@@ -168677,6 +169630,10 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:quotation        "In 1948, Koizumi was promoted to 6th dan in judo.";
         martialis:supports         true .
 
+<https://martial.is/entity/01M9V0X4X4ZVJG6DBN8GHM2A3M/publisher>
+        rdf:type     martialis:Publisher;
+        schema:name  "FMAdigest" .
+
 <https://martial.is/entity/01M5H4HK02ZJDS1TY896NFWN5S/hasInteraction/0>
         rdf:type                     martialis:TeacherInteraction;
         prov:wasDerivedFrom          <https://martial.is/entity/01M5G930MN1VM84DEZNGEZP48E>;
@@ -168952,6 +169909,13 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:sourceLocation      "48";
         martialis:sourceLocatorLabel  "page";
         martialis:supports            true .
+
+<https://martial.is/entity/01M9TJZMCX5BHSZA1K75X3392F/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M9TJZMCX3R836AVRZR7CRGCW>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:supports         true .
 
 <https://martial.is/entity/01M8Y27EQR3WN37DWMS4TZC34T/hasEvidence/1>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -169387,6 +170351,14 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:assessedBy           <https://martial.is/agent/FSM>;
         martialis:confidenceLevel      conflevel:probable;
         martialis:confidenceRationale  "Geis's own resume states he was promoted to 8th dan in judo in 1996 by the United States Judo Association and United States Judo Inc; conferredBy records the USJA half of the joint grant." .
+
+<https://martial.is/entity/01M9TJZMCXZ18F9DAW854NQFNW/deathEvent/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M9TJZMCX394HQBCTP696P95H>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Presas died on August 28, 2001, in Victoria, British Columbia, Canada from brain cancer.";
+        martialis:supports         true .
 
 <https://martial.is/entity/01M37HHSSMJZMQ23G7DSWVKT9V/deathEvent>
         rdf:type                martialis:DeathEvent;
@@ -170001,6 +170973,13 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:sourceLocation      "655";
         martialis:sourceLocatorLabel  "page";
         martialis:supports            true .
+
+<https://martial.is/entity/01M9TJZMCX3VMJRQGA29J2NVV3/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M9TJZMCXGVC7RT7XYQDVH798>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:supports         true .
 
 <https://martial.is/entity/01M69SBF1KCTXQ27Z06X6C3580/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -170649,6 +171628,7 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:hasTeacherAssertion  <https://martial.is/entity/01M3YH7N5GZVA60PS0BS0TVMTM>;
         martialis:hasTeacherAssertion  <https://martial.is/entity/01M3YH7N5GSBNNE91C5F3KX9MY>;
         martialis:primaryImage         <https://martial.is/entity/01KZ0ZT8VBPHFXAD3JS8ZRYQWG/image>;
+        martialis:teaches              <https://martial.is/entity/01M9V50GX60WFJ5BF33DAG7J17>;
         martialis:wasTaughtBy          <https://martial.is/entity/01M1KSJ12QF7MHXYFK8GNKJKFR>;
         martialis:wasTaughtBy          <https://martial.is/entity/01KZ0Y4CF4F7BSWN3P3T4QZC5G>;
         martialis:wasTaughtBy          <https://martial.is/entity/01M1KSJ12QB2MS2RB0QJ0S0CHZ>;
@@ -170798,6 +171778,12 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
 <https://martial.is/entity/01KXTSQXW6P83R31HCRY2PRTCC/publisher>
         rdf:type     martialis:Publisher;
         schema:name  "Wikimedia Foundation" .
+
+<https://martial.is/entity/01M9TJZMCXZ18F9DAW854NQFNW/image>
+        rdf:type                    martialis:Photo;
+        schema:contentUrl           <https://upload.wikimedia.org/wikipedia/commons/d/df/Remy_Presas.jpg>;
+        martialis:imageAttribution  <https://martial.is/entity/01M9TJZMCXZ18F9DAW854NQFNW/image/imageAttribution>;
+        martialis:mediaRights       <https://w3id.org/martialis/vocab/media-rights/cc-by-sa-3.0> .
 
 <https://martial.is/entity/01M8NP2TCVJFAJ8C1TKWASRSJ8>
         rdf:type                  martialis:TeacherAssertion;
@@ -172218,6 +173204,13 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:quotation        "however, Nakama also studied with Chomo Hanashiro, Chōtoku Kyan, Kenwa Mabuni, Choki Motobu, and Kentsu Yabu.";
         martialis:supports         true .
 
+<https://martial.is/entity/01M9TJZMCXWA84CW3YBXT8C3WY/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M9TJZMCX7EEDZFX8WPCSPHTM>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:supports         true .
+
 <https://martial.is/entity/01M3YH7N5GGJC24AMBP70JJ5ND/hasInteraction/0/hasEvidence/1>
         rdf:type                   martialis:SourceAssertionRelation;
         schema:citation            "Ryukyu Bugei website";
@@ -172226,6 +173219,16 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:informationType  infotype:secondary;
         martialis:quotation        "When he [Konishi] met Funakoshi Gichin in June 1925, he was finally able to learn Karate. However, since its contents was only Kata, together with Ōtsuka Hironori 大塚博紀 (1892–1982, founder of Wadō-ryū Karate-dō and Jūjutsu Kenpō) who was also a disciple of Funakoshi, Konishi began to devise Yakusoku Kumite 約束組手 and the like. Later Konishi studied Karate with Motobu Chōki and Mabuni Kenwa.";
         martialis:supports         true .
+
+<https://martial.is/entity/01M9TJZMCXQMXYKH7ZEH1208NR>
+        rdf:type               martialis:Person;
+        schema:description     "Filipino arnis practitioner of the Presas family style, grandfather and first teacher of Remy Presas, the founder of Modern Arnis."@en;
+        schema:keywords        "arnis";
+        schema:name            "Leon Presas"@en;
+        schema:nationality     <https://martial.is/entity/01M9TJZMCXQMXYKH7ZEH1208NR/nationality/0>;
+        martialis:hasEvidence  <https://martial.is/entity/01M9TJZMCXQMXYKH7ZEH1208NR/hasEvidence/0>;
+        martialis:hasEvidence  <https://martial.is/entity/01M9TJZMCXQMXYKH7ZEH1208NR/hasEvidence/1>;
+        martialis:teaches      <https://martial.is/entity/01M9TJZMCXZ18F9DAW854NQFNW> .
 
 <https://martial.is/entity/01M3YH7N5FX60SREW36EXEF63S/hasInteraction/0/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -176351,6 +177354,14 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:quotation        "In 1920 Jigoro Kano visited the Budokwai, on his way to the 1920 Olympic Games as Head of the Japanese Delegation";
         martialis:supports         true .
 
+<https://martial.is/entity/01M9V0X4X40QXXBJAASBZ2XKHD>
+        rdf:type                  martialis:TeacherAssertion;
+        martialis:assertedStyle   <https://martial.is/entity/01KYEY02EKTWX5K8ZBVZ9SQHYS>;
+        martialis:hasConfidence   <https://martial.is/entity/01M9V0X4X40QXXBJAASBZ2XKHD/hasConfidence>;
+        martialis:hasInteraction  <https://martial.is/entity/01M9V0X4X40QXXBJAASBZ2XKHD/hasInteraction/0>;
+        martialis:role            <https://w3id.org/martialis/vocab/teacher-role/student>;
+        martialis:teacher         <https://martial.is/entity/01M9TJZMCX5BHSZA1K75X3392F> .
+
 <https://martial.is/entity/01M3YH7N5GDECHZJDPFS7635R5/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01KZYBPHEFVBTPNFQJ3ZKDYP76>;
@@ -176792,6 +177803,10 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:earliestYear  1980;
         martialis:hasEvidence   <https://martial.is/entity/01KYMSJAD9QGRF97NBVP2KP9S2/deathEvent/hasEvidence/0>;
         martialis:latestYear    1980 .
+
+<https://martial.is/entity/01M9TJZMCX507KM6CR64TZBGF0/publisher>
+        rdf:type     martialis:Publisher;
+        schema:name  "World Modern Arnis Alliance" .
 
 <https://martial.is/entity/01M5HN449V0QBVBW0AA4A17N37/hasInteraction/0>
         rdf:type               martialis:TeacherInteraction;
@@ -178184,6 +179199,15 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
 <https://martial.is/entity/01M69VJBQCHMMFMBTHKD733P9H/publisher>
         rdf:type     martialis:Publisher;
         schema:name  "State University of New York Press" .
+
+<https://martial.is/entity/01M9TJZMCXWA84CW3YBXT8C3WY/birthEvent>
+        rdf:type                martialis:BirthEvent;
+        prov:wasDerivedFrom     <https://martial.is/entity/01M9TJZMCX97929E9Q9B9196SW>;
+        schema:location         <https://martial.is/entity/01M9TJZMCXWA84CW3YBXT8C3WY/birthEvent/birthPlace>;
+        schema:startDate        "1912-10-15";
+        martialis:earliestYear  1912;
+        martialis:hasEvidence   <https://martial.is/entity/01M9TJZMCXWA84CW3YBXT8C3WY/birthEvent/hasEvidence/0>;
+        martialis:latestYear    1912 .
 
 <https://martial.is/entity/01M8XNJBFKF568GV0BTA6CQEPR>
         rdf:type                     martialis:Participation;
@@ -182249,6 +183273,14 @@ dcat:Distribution  rdf:type  owl:Class .
         martialis:sourceClassification  srcclass:authored;
         martialis:sourceType            "website" .
 
+<https://martial.is/entity/01M9TJZMCXA2ARR96PVBBYWWCM/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M9TJZMCX3R836AVRZR7CRGCW>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "It is derived principally from the traditional Presas family style of the Bolo (machete) and the stick-dueling art of Balintawak Eskrima, with influences from other Filipino and Japanese martial arts.";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M3YH7N5GGJFGVF7CWDKP4XH8/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01M0QCH9A4JTJMMK1W61ARV8KD>;
@@ -185321,7 +186353,7 @@ dcat:Distribution  rdf:type  owl:Class .
 
 <https://martial.is/data.ttl#dataset/class/Style>
         void:class     martialis:Style;
-        void:entities  164 .
+        void:entities  166 .
 
 <https://martial.is/entity/01M7Q2SSTBKZ9C6JAGYK3M9T58/hasSite/0/location/geo>
         rdf:type          martialis:Coordinates;
@@ -185736,6 +186768,14 @@ dcat:Distribution  rdf:type  owl:Class .
         schema:geo             <https://martial.is/entity/01M5H5N9SHCCRJQ32FXYA6BDPE/hasSite/0/location/geo>;
         schema:name            "Montreal";
         schema:sameAs          <http://www.wikidata.org/entity/Q340> .
+
+<https://martial.is/entity/01M9TJZMCXVJS9DWR7DVX0WKQ4/hasInteraction/0/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M9TJZMCXGVC7RT7XYQDVH798>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "From Bacon he learned and mastered Bacon's Balintawak eskrima (eskrima = fencing), a counter for counter style known for aggressive counter attacks.";
+        martialis:supports         true .
 
 <https://martial.is/entity/01M6EFJQBCPXCQG69VBFDX4WS7/image/imageAttribution>
         rdf:type                   martialis:Attribution;
@@ -186805,6 +187845,14 @@ dcat:Distribution  rdf:type  owl:Class .
         martialis:participant        <https://martial.is/entity/01M6C1ZABVJQHSFM6YXS0S2GWF>;
         martialis:participationRole  <https://w3id.org/martialis/vocab/event-role/competitor> .
 
+<https://martial.is/entity/01M9WKEK27ZE2WM9SYPB1KWKW2/hasInteraction/0/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M9WKEK27HTF7WE8AEYTF5M5J>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:primary;
+        martialis:quotation        "His future as a professional martial arts student and teacher took shape in his early twenties following the mentorship and instruction of Sensei W.M. Platt who was pentacle [sic] in his decision to dedicate his life to the study of martial arts";
+        martialis:supports         true .
+
 <https://martial.is/entity/01KYEY02EJDAF10TC75D1V8DX0/hasEvidence/2>
         rdf:type                   martialis:SourceAssertionRelation;
         schema:citation            "History of Muaythai (IFMA official website)";
@@ -187594,6 +188642,19 @@ dcat:Distribution  rdf:type  owl:Class .
         schema:givenName             "Pedro";
         martialis:contributorPerson  <https://martial.is/entity/01KZ42N27YCESZF00RVZKQWPP2>;
         martialis:contributorRole    "author" .
+
+<https://martial.is/entity/01M9V0X4X4ZVJG6DBN8GHM2A3M>
+        rdf:type                        martialis:Source;
+        schema:description              "Quarterly digest on the Filipino martial arts, published by Steven K. Dowd in Fallon, Nevada, with special issues on organizations, events and yearly recognitions. Its PDF archive is hosted by USAdojo."@en;
+        schema:inLanguage               "en";
+        schema:keywords                 "arnis";
+        schema:name                     "Filipino Martial Arts Digest";
+        schema:publisher                <https://martial.is/entity/01M9V0X4X4ZVJG6DBN8GHM2A3M/publisher>;
+        schema:url                      <https://www.fmadigest.com/>;
+        martialis:accessed              "2026-12-14";
+        martialis:peerReview            <https://w3id.org/martialis/vocab/peer-review/not_peer_reviewed>;
+        martialis:sourceClassification  srcclass:authored;
+        martialis:sourceType            "periodical" .
 
 <https://martial.is/entity/01KZQ5XKW31J9J520BFK4XZT2H/hasContributor/0>
         rdf:type                   martialis:Contributor;
@@ -189523,6 +190584,11 @@ dcat:Distribution  rdf:type  owl:Class .
         martialis:quotation        "Coached by Kanō Jigorō";
         martialis:supports         true .
 
+<https://martial.is/entity/01M9V0X4X4W828590ZPKE83NXT/nationality/0>
+        rdf:type               martialis:NationalityEntry;
+        schema:addressCountry  <http://publications.europa.eu/resource/authority/country/PHL>;
+        schema:sameAs          <http://www.wikidata.org/entity/Q928> .
+
 <https://martial.is/entity/01M3YH7N5G3879YEHJY78FX0JQ/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01KZBJ73N3NAN91P9EB0427C0V>;
@@ -189574,6 +190640,14 @@ dcat:Distribution  rdf:type  owl:Class .
         martialis:sourceLocation      "Chapter 7";
         martialis:sourceLocatorLabel  "chapter";
         martialis:supports            true .
+
+<https://martial.is/entity/01M9TJZMCXRVW6G96HKND3P85X/hasInteraction/0/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M9TJZMCX97929E9Q9B9196SW>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:undetermined;
+        martialis:quotation        "Among Bacon’s illustrious students were Jose Villasin, Teofilo Velez, Timoteo “Timor” Maranga";
+        martialis:supports         true .
 
 <https://martial.is/entity/01M1KSJ12QZ62MMRHX5D0BMQDV>
         rdf:type               martialis:Person;
@@ -190376,6 +191450,11 @@ dcat:Distribution  rdf:type  owl:Class .
         martialis:quotation        "The international body was inaugurated in April 1970, and to commemorate this event, the first WKC was held in the cities of Tokyo, for the team event, and Osaka, for the individual event";
         martialis:supports         true .
 
+<https://martial.is/entity/01M9TJZMCX7EEDZFX8WPCSPHTM/hasContributor/0>
+        rdf:type                   martialis:Contributor;
+        schema:name                "Wikipedia contributors";
+        martialis:contributorRole  "contributor" .
+
 <https://martial.is/entity/01M6BHSAXWENNPX8DGGYB1ZDC2/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01M6BHSAXWT300MA17MW5Z0F1Y>;
@@ -190405,6 +191484,14 @@ dcat:Distribution  rdf:type  owl:Class .
         martialis:informationType  infotype:secondary;
         martialis:quotation        "Dave Camarillo became a mainstream name as a coach after many of his students became big stars in the world of mixed martial arts (MMA), names such as Jon Fitch, Josh Koscheck, Mike Swick, and Cain Velazquez.";
         martialis:supports         true .
+
+<https://martial.is/entity/01M9WKEK27FDBESF40SDYPZ7SN>
+        rdf:type                  martialis:TeacherAssertion;
+        martialis:assertedStyle   <https://martial.is/entity/01M9TJZMCX3VMJRQGA29J2NVV3>;
+        martialis:hasConfidence   <https://martial.is/entity/01M9WKEK27FDBESF40SDYPZ7SN/hasConfidence>;
+        martialis:hasInteraction  <https://martial.is/entity/01M9WKEK27FDBESF40SDYPZ7SN/hasInteraction/0>;
+        martialis:role            <https://w3id.org/martialis/vocab/teacher-role/student>;
+        martialis:teacher         <https://martial.is/entity/01M9V0X4X4W828590ZPKE83NXT> .
 
 <https://martial.is/entity/01M8XNJBFKS9QKXFMNYC82Q0VM/hasEvidence/0>
         rdf:type                      martialis:SourceAssertionRelation;
@@ -195237,6 +196324,24 @@ dcterms:RightsStatement
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/CHN>;
         schema:sameAs          <http://www.wikidata.org/entity/Q148> .
 
+<https://martial.is/entity/01M9TJZMCXGVC7RT7XYQDVH798>
+        rdf:type                        martialis:Source;
+        schema:archivedAt               <https://web.archive.org/web/20230318165153/http://ctmaj.com/professor.html>;
+        schema:description              "Page of Connecticut Modern Arnis Jujitsu, a Modern Arnis school led by Frank Shekosky, on Remy Presas. Covers his training in the Presas family style under his grandfather, his study under Rodolfo Moncal, Timoteo Maranga and Venancio Bacon in Cebu, the founding of Modern Arnis and his teaching in the United States."@en;
+        schema:inLanguage               "en";
+        schema:keywords                 "biography";
+        schema:keywords                 "arnis";
+        schema:keywords                 "modern-arnis";
+        schema:name                     "Grandmaster Remy A. Presas \"The Professor\"";
+        schema:publisher                <https://martial.is/entity/01M9TJZMCXGVC7RT7XYQDVH798/publisher>;
+        schema:url                      <https://www.ctmaj.com/professor.html>;
+        martialis:accessed              "2026-12-14";
+        martialis:archiveDate           "2023-03-18";
+        martialis:lineageTradition      true;
+        martialis:sourceClassification  srcclass:authored;
+        martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/biography>;
+        martialis:sourceType            "webpage" .
+
 <https://martial.is/entity/01M4NFTR7JVX444C5BJ3JCZ9CM/foundedEvent/hasEvidence/1>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01M4NFTR7JXQNYB8GHNGDVRD8S>;
@@ -197959,6 +199064,14 @@ dcterms:RightsStatement
         martialis:endYear    1969;
         martialis:startYear  1954 .
 
+<https://martial.is/entity/01M9WKEK27SD5DYTJ5X9F4GE3S/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M9WKT62VPG2N5ESSSE1RYAMM>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:primary;
+        martialis:quotation        "He holds a Rokudan – 6º Black Belt in Goju Ryu Karate (the first five degrees earned through Classical Martial Arts Canada, the sixth through the Okinawa Koshiki Goju-Ryu Karate-Do Shirekan)";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M1CDQWCMTSX6NC3103AEMP59/deathEvent/deathPlace>
         rdf:type               martialis:GeoRef;
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/JPN>;
@@ -200212,6 +201325,25 @@ dcterms:RightsStatement
         martialis:informationType  infotype:primary;
         martialis:quotation        "Got my BB from @RenzoGracieBJJ n @MattSerraUFC So honored and blessed to have these guys by my side!";
         martialis:supports         true .
+
+<https://martial.is/entity/01M9TJZMCX5BHSZA1K75X3392F>
+        rdf:type                martialis:Person;
+        schema:alternateName    "Ernesto Amador Presas"@en;
+        schema:alternateName    "Ernesto A. Presas"@en;
+        schema:birthDate        "1945-05-20";
+        schema:birthPlace       <https://martial.is/entity/01M9TJZMCX5BHSZA1K75X3392F/birthEvent/birthPlace>;
+        schema:description      "Filipino martial artist and younger brother of Remy Presas. Founder of Kombatan, the name he gave from 1999 to his version of Modern Arnis. Founder of the International Philippine Martial Arts Federation (IPMAF) in 1975."@en;
+        schema:keywords         "arnis";
+        schema:keywords         "founder";
+        schema:name             "Ernesto Presas"@en;
+        schema:nationality      <https://martial.is/entity/01M9TJZMCX5BHSZA1K75X3392F/nationality/0>;
+        schema:sameAs           <http://www.wikidata.org/entity/Q4377401>;
+        martialis:birthEvent    <https://martial.is/entity/01M9TJZMCX5BHSZA1K75X3392F/birthEvent>;
+        martialis:hasEvidence   <https://martial.is/entity/01M9TJZMCX5BHSZA1K75X3392F/hasEvidence/1>;
+        martialis:hasEvidence   <https://martial.is/entity/01M9TJZMCX5BHSZA1K75X3392F/hasEvidence/0>;
+        martialis:primaryImage  <https://martial.is/entity/01M9TJZMCX5BHSZA1K75X3392F/image>;
+        martialis:teaches       <https://martial.is/entity/01M6C5JZZGMGB4KWEY3722R5PD>;
+        martialis:teaches       <https://martial.is/entity/01M9V0X4X4W828590ZPKE83NXT> .
 
 <https://martial.is/entity/01M3YH7N5G36VYXBQ0ER9Z4VZQ/hasConfidence>
         rdf:type                       martialis:Confidence;
@@ -203055,6 +204187,13 @@ dcterms:RightsStatement
         martialis:honorType      <https://w3id.org/martialis/vocab/honor-type/title>;
         martialis:honorValue     "Seventh-generation head of Ono-ha Ittō-ryū" .
 
+<https://martial.is/entity/01M9TJZMCXQMXYKH7ZEH1208NR/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M9TJZMCX394HQBCTP696P95H>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:supports         true .
+
 <https://martial.is/entity/01KZEFT5DBRM584NTXP777QFDA/birthEvent>
         rdf:type                martialis:BirthEvent;
         prov:wasDerivedFrom     <https://martial.is/entity/01KZEK9QGV7HGNB3JK3TKK57B6>;
@@ -204831,6 +205970,12 @@ dcterms:RightsStatement
         martialis:honorType      <https://w3id.org/martialis/vocab/honor-type/title>;
         martialis:honorValue     "Hanshi (範士), Dai-Nippon Butokukai";
         martialis:latestYear     1929 .
+
+<https://martial.is/entity/01M9WKEK27Z0PBX84EJD4Z5WJB/birthEvent/birthPlace>
+        rdf:type               martialis:GeoRef;
+        schema:addressCountry  <http://publications.europa.eu/resource/authority/country/CAN>;
+        schema:name            "Toronto";
+        schema:sameAs          <http://www.wikidata.org/entity/Q172> .
 
 <https://martial.is/entity/01KJJAWN29MA64W22606R3WD84/hasSite/3/location>
         rdf:type               martialis:GeoRef;
@@ -207177,6 +208322,10 @@ dcterms:RightsStatement
         martialis:informationType  infotype:secondary;
         martialis:supports         true .
 
+<https://martial.is/entity/01M9TJZMCXD6DTX2H2ZGY8CGPY/publisher>
+        rdf:type     martialis:Publisher;
+        schema:name  "Universidad de León" .
+
 <https://martial.is/entity/01M3YH7N5FWJGREF8QS9JC2MZ8/hasInteraction/0>
         rdf:type               martialis:TeacherInteraction;
         prov:wasDerivedFrom    <https://martial.is/entity/01KZXXSB6VWQ467ARN5179K098>;
@@ -208022,6 +209171,12 @@ dcterms:RightsStatement
         schema:name                "Ashura";
         martialis:contributorRole  "author" .
 
+<https://martial.is/entity/01M9V0X4X4YEFM2PA90JK6D4TR/hasContributor/1>
+        rdf:type                   martialis:Contributor;
+        schema:familyName          "de Leon";
+        schema:givenName           "Jay";
+        martialis:contributorRole  "translator" .
+
 <https://martial.is/entity/01M5HPEDHZWXPH3KMBPMZFDFY0/hasEvidence/0>
         rdf:type                      martialis:SourceAssertionRelation;
         martialis:basedOnSource       <https://martial.is/entity/01M5G930MN7DVCGK42EP9G1XK9>;
@@ -208158,6 +209313,14 @@ dcterms:RightsStatement
         rdf:type          martialis:Coordinates;
         schema:latitude   3.88108E1;
         schema:longitude  -7.6867E1 .
+
+<https://martial.is/entity/01M9TJZMCXVJS9DWR7DVX0WKQ4>
+        rdf:type                  martialis:TeacherAssertion;
+        martialis:assertedStyle   <https://martial.is/entity/01M9TJZMCXNJD9P95YKDWXD7C9>;
+        martialis:hasConfidence   <https://martial.is/entity/01M9TJZMCXVJS9DWR7DVX0WKQ4/hasConfidence>;
+        martialis:hasInteraction  <https://martial.is/entity/01M9TJZMCXVJS9DWR7DVX0WKQ4/hasInteraction/0>;
+        martialis:role            <https://w3id.org/martialis/vocab/teacher-role/student>;
+        martialis:teacher         <https://martial.is/entity/01M9TJZMCXWA84CW3YBXT8C3WY> .
 
 <https://martial.is/entity/01M5HN449VY9PG3G56Q8XWXPWP/nationality/0>
         rdf:type               martialis:NationalityEntry;
@@ -208855,6 +210018,12 @@ dcterms:RightsStatement
         martialis:quotation        "originally established in 1895 in Kyoto";
         martialis:supports         true .
 
+<https://martial.is/entity/01M9TJZMCXZ18F9DAW854NQFNW/birthEvent/birthPlace>
+        rdf:type               martialis:GeoRef;
+        schema:addressCountry  <http://publications.europa.eu/resource/authority/country/PHL>;
+        schema:name            "Hinigaran";
+        schema:sameAs          <http://www.wikidata.org/entity/Q195322> .
+
 <https://martial.is/entity/01M95N7AW21XEJ7VAE456NM8B0/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01M95N7AW2NC6JPJF42YCQ6CYP>;
@@ -209234,6 +210403,12 @@ dcterms:RightsStatement
         martialis:confidenceLevel      conflevel:probable;
         martialis:confidenceRationale  "Single source; contemporary usage questioned." .
 
+<https://martial.is/entity/01M9WKEK27Z0PBX84EJD4Z5WJB/image>
+        rdf:type                    martialis:Photo;
+        schema:contentUrl           <https://dapomartialarts.com/wp-content/uploads/2026/10/sensei-basselsj-dapo-martial-arts-edited.jpg>;
+        martialis:imageAttribution  <https://martial.is/entity/01M9WKEK27Z0PBX84EJD4Z5WJB/image/imageAttribution>;
+        martialis:mediaRights       <https://w3id.org/martialis/vocab/media-rights/in_copyright> .
+
 <https://martial.is/entity/01M69YCGCS0E47F5S814PQEZWQ/birthEvent/hasEvidence/1>
         rdf:type                      martialis:SourceAssertionRelation;
         martialis:basedOnSource       <https://martial.is/entity/01M69VJBQCHMMFMBTHKD733P9H>;
@@ -209429,6 +210604,30 @@ dcterms:RightsStatement
         martialis:assessedBy           <https://martial.is/agent/FSM>;
         martialis:confidenceLevel      conflevel:confirmed;
         martialis:confidenceRationale  "Sherdog and UFC.com agree." .
+
+<https://martial.is/entity/01M9WKEK27Z0PBX84EJD4Z5WJB>
+        rdf:type                       martialis:Person;
+        schema:alternateName           "Jason R P Bassels"@en;
+        schema:alternateName           "BasselsJ"@en;
+        schema:birthDate               "1972-10-12";
+        schema:birthPlace              <https://martial.is/entity/01M9WKEK27Z0PBX84EJD4Z5WJB/birthEvent/birthPlace>;
+        schema:description             "Canadian karate and arnis teacher, director of the Classical Martial Arts Centre (Dapo Martial Arts). Canadian head instructor of Modern Arnis Tapi Tapi (MATTI), IMAFP."@en;
+        schema:keywords                "arnis";
+        schema:keywords                "goju-ryu";
+        schema:keywords                "modern-arnis";
+        schema:keywords                "karate";
+        schema:name                    "Jason Bassels"@en;
+        schema:nationality             <https://martial.is/entity/01M9WKEK27Z0PBX84EJD4Z5WJB/nationality/0>;
+        martialis:birthEvent           <https://martial.is/entity/01M9WKEK27Z0PBX84EJD4Z5WJB/birthEvent>;
+        martialis:hasEvidence          <https://martial.is/entity/01M9WKEK27Z0PBX84EJD4Z5WJB/hasEvidence/1>;
+        martialis:hasEvidence          <https://martial.is/entity/01M9WKEK27Z0PBX84EJD4Z5WJB/hasEvidence/0>;
+        martialis:hasRankAssertion     <https://martial.is/entity/01M9WKEK27WWT0VJAZKJWRR0BK>;
+        martialis:hasRankAssertion     <https://martial.is/entity/01M9WKEK27SD5DYTJ5X9F4GE3S>;
+        martialis:hasTeacherAssertion  <https://martial.is/entity/01M9WKEK27ZE2WM9SYPB1KWKW2>;
+        martialis:hasTeacherAssertion  <https://martial.is/entity/01M9WKEK27FDBESF40SDYPZ7SN>;
+        martialis:primaryImage         <https://martial.is/entity/01M9WKEK27Z0PBX84EJD4Z5WJB/image>;
+        martialis:wasTaughtBy          <https://martial.is/entity/01M9V50GX60WFJ5BF33DAG7J17>;
+        martialis:wasTaughtBy          <https://martial.is/entity/01M9V0X4X4W828590ZPKE83NXT> .
 
 <https://martial.is/entity/01M3YH7N5G7KS9DJFEA6BBCE0Q/hasInteraction/0>
         rdf:type               martialis:TeacherInteraction;
@@ -209893,6 +211092,10 @@ dcterms:RightsStatement
         martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
         martialis:informationType  infotype:secondary;
         martialis:supports         true .
+
+<https://martial.is/entity/01M9TJZMCXGR13EG46MENVYJSG/publisher>
+        rdf:type     martialis:Publisher;
+        schema:name  "Wikimedia Foundation" .
 
 <https://martial.is/entity/01M5KQTRGX0Q0GRDVRJDD4VB9H/hasInteraction/0/hasEvidence/1>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -210515,6 +211718,11 @@ dcterms:RightsStatement
         martialis:instructorCapacity  <https://w3id.org/martialis/vocab/instructor-capacity/head_instructor>;
         martialis:instructorPeriod    <https://martial.is/entity/01M5JGQAC7SQ5BF9WX3FXGDG3N/instructorPeriod> .
 
+<https://martial.is/entity/01M9TJZMCX394HQBCTP696P95H/hasContributor/0>
+        rdf:type                   martialis:Contributor;
+        schema:name                "Wikipedia contributors";
+        martialis:contributorRole  "contributor" .
+
 <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1TZ/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
         schema:citation            "杉野嘉男 - ウィキペディア (Japanese Wikipedia)";
@@ -210607,6 +211815,28 @@ dcterms:RightsStatement
         rdf:type                martialis:Publisher;
         schema:name             "International Judo Federation";
         martialis:publisherOrg  <https://martial.is/entity/01KJJAWN29MA64W22606R3WD83> .
+
+<https://martial.is/entity/01M9TJZMCX507KM6CR64TZBGF0>
+        rdf:type                        martialis:Source;
+        schema:archivedAt               <https://web.archive.org/web/20260520015538/https://wmarnis.com/the-w-m-a-a/grandmaster-profiles/46-2/>;
+        schema:datePublished            "1998";
+        schema:description              "Profile of Remy Presas by Paul O'Grady on the website of the World Modern Arnis Alliance, with quotations from Presas. Covers his training under his grandfather Leon Presas, his study of Balintawak in Cebu under Timor Maranga and then Anciong Bacon, and his later career."@en;
+        schema:inLanguage               "en";
+        schema:keywords                 "biography";
+        schema:keywords                 "arnis";
+        schema:keywords                 "modern-arnis";
+        schema:name                     "Who is Remy Presas?";
+        schema:publisher                <https://martial.is/entity/01M9TJZMCX507KM6CR64TZBGF0/publisher>;
+        schema:url                      <https://wmarnis.com/the-w-m-a-a/grandmaster-profiles/46-2/>;
+        martialis:accessed              "2026-12-14";
+        martialis:archiveDate           "2026-05-20";
+        martialis:earliestYear          1998;
+        martialis:hasContributor        <https://martial.is/entity/01M9TJZMCX507KM6CR64TZBGF0/hasContributor/0>;
+        martialis:latestYear            1998;
+        martialis:lineageTradition      true;
+        martialis:sourceClassification  srcclass:authored;
+        martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/biography>;
+        martialis:sourceType            "webpage" .
 
 <https://martial.is/entity/01M95F3PZJCCWBTCD968YE4R1G/hasConfidence>
         rdf:type                       martialis:Confidence;
@@ -211922,6 +213152,13 @@ dcterms:RightsStatement
         martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
         martialis:informationType  infotype:secondary;
         martialis:quotation        "He started kendo at the university's club and became a registered lawyer after graduating in 1911.";
+        martialis:supports         true .
+
+<https://martial.is/entity/01M9TJZMCXNJD9P95YKDWXD7C9/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M9TJZMCX7EEDZFX8WPCSPHTM>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
         martialis:supports         true .
 
 <https://martial.is/entity/01M5MFZ126633G0X2S0ZREQN2J/hasSite/0/location/geo>
@@ -214469,6 +215706,14 @@ dcterms:RightsStatement
         martialis:quotation        "when in 1954 Chan Hak Fu of Macau faced off against Hong Kong's recently arrived Wu Gongyi (吳公儀) in a popular public match organized for charity and held in Macau.";
         martialis:supports         true .
 
+<https://martial.is/entity/01M9TJZMCXZ18F9DAW854NQFNW/birthEvent/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M9TJZMCX394HQBCTP696P95H>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Presas was born in the town of Hinigaran, Negros Occidental, Philippines";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M5HMHN7XK6NV9KVP8XWB3ASK/hasInteraction/0/hasEvidence/0>
         rdf:type                      martialis:SourceAssertionRelation;
         martialis:basedOnSource       <https://martial.is/entity/01M5G930MNABWTVH5Y4WR93H2B>;
@@ -214859,6 +216104,10 @@ dcterms:RightsStatement
         martialis:sourceLocatorLabel  "page";
         martialis:supports            true .
 
+<https://martial.is/entity/01M9V0X4X4YEFM2PA90JK6D4TR/publisher>
+        rdf:type     martialis:Publisher;
+        schema:name  "FMAdigest" .
+
 <https://martial.is/entity/01M8XNJBFK42DJ2CT4S6RKQ0TQ/hasConfidence>
         rdf:type                       martialis:Confidence;
         prov:wasAttributedTo           <https://martial.is/agent/FSM>;
@@ -215097,6 +216346,13 @@ dcterms:RightsStatement
         schema:citation            "Jack de Nijs for Anefo, Wikimedia Commons";
         schema:url                 <https://commons.wikimedia.org/wiki/File:Judoka_Anton_Geesink_als_Mo_in_een_rol_op_de_televisie_portret,_Bestanddeelnr_918-5288_(cropped).jpg>;
         martialis:informationType  infotype:secondary .
+
+<https://martial.is/entity/01M9WKEK27WWT0VJAZKJWRR0BK/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:probable;
+        martialis:confidenceRationale  "Festival biography and school page." .
 
 <https://martial.is/entity/01M95F3PZJX1QENAQ7Z2FXCD17/hasEvidence/1>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -216840,6 +218096,14 @@ dcterms:RightsStatement
         schema:givenName           "Mark I.";
         martialis:contributorRole  "author" .
 
+<https://martial.is/entity/01M9V50GX65C3DGSP3A85V1TF6/hasInteraction/0/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M9WKEK27HTF7WE8AEYTF5M5J>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Through Hanshi R. Kim, one of Sensei Platt’s main mentors and teachers, C.M.A.C. was established in Canada.";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M3YH7N5GMJFW8A6X2YV47VZB/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01KYZ31HT3VGMEEH0NT1C337JN>;
@@ -217480,6 +218744,24 @@ dcterms:RightsStatement
         schema:givenName           "Joseph R.";
         martialis:contributorRole  "author" .
 
+<https://martial.is/entity/01M9TJZMCXWA84CW3YBXT8C3WY>
+        rdf:type               martialis:Person;
+        schema:alternateName   "Anciong Bacon"@en;
+        schema:alternateName   "Venancio \"Anciong\" Bacon"@en;
+        schema:birthDate       "1912-10-15";
+        schema:birthPlace      <https://martial.is/entity/01M9TJZMCXWA84CW3YBXT8C3WY/birthEvent/birthPlace>;
+        schema:description     "Cebuano eskrimador, one of the early fighters of the Doce Pares club. Founder of Balintawak Eskrima in the 1950s."@en;
+        schema:keywords        "arnis";
+        schema:keywords        "balintawak";
+        schema:keywords        "founder";
+        schema:name            "Venancio Bacon"@en;
+        schema:nationality     <https://martial.is/entity/01M9TJZMCXWA84CW3YBXT8C3WY/nationality/0>;
+        martialis:birthEvent   <https://martial.is/entity/01M9TJZMCXWA84CW3YBXT8C3WY/birthEvent>;
+        martialis:hasEvidence  <https://martial.is/entity/01M9TJZMCXWA84CW3YBXT8C3WY/hasEvidence/1>;
+        martialis:hasEvidence  <https://martial.is/entity/01M9TJZMCXWA84CW3YBXT8C3WY/hasEvidence/0>;
+        martialis:teaches      <https://martial.is/entity/01M9TJZMCXHPBH1TZ1SJ4MZ2K4>;
+        martialis:teaches      <https://martial.is/entity/01M9TJZMCXZ18F9DAW854NQFNW> .
+
 <https://martial.is/entity/01M3M3T743B01NXEHG1NSBN9NR/publisher>
         rdf:type     martialis:Publisher;
         schema:name  "Instituto Português de Artes Tradicionais Japonesas (Facebook)" .
@@ -218103,6 +219385,13 @@ dcterms:RightsStatement
         martialis:basedOnSource    <https://martial.is/entity/01KZ6D9E8QSENEZ3VQSXK7KX1E>;
         martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
         martialis:informationType  infotype:primary;
+        martialis:supports         true .
+
+<https://martial.is/entity/01M9V0X4X4W828590ZPKE83NXT/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M9V0X4X4805PMJMGE8B47JRP>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
         martialis:supports         true .
 
 <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9G>
@@ -226017,6 +227306,10 @@ dcterms:RightsStatement
         martialis:quotation        "In October 2008, Takayoshi was promoted to the rank of Hanshisei 10th Dan in Matsubayashi-ryu.";
         martialis:supports         true .
 
+<https://martial.is/entity/01M9WKEK27HTF7WE8AEYTF5M5J/publisher>
+        rdf:type     martialis:Publisher;
+        schema:name  "FMA World Festival" .
+
 <https://martial.is/entity/01KZ0ZT8VBE0SPQ15SKE2H7Q29>
         rdf:type                        martialis:Source;
         schema:archivedAt               <http://web.archive.org/web/20260416001407/https://zenbei.org/richard_kim/richard_kim.htm>;
@@ -228088,6 +229381,31 @@ dcterms:RightsStatement
         martialis:quotation        "Catch wrestling legend Billy Robinson has died at the age of 74. [...] Robinson was living in Little Rock, Ark.";
         martialis:supports         true .
 
+<https://martial.is/entity/01M9TJZMCXD6DTX2H2ZGY8CGPY>
+        rdf:type                        martialis:Source;
+        <http://purl.org/ontology/bibo/issue>  "2";
+        <http://purl.org/ontology/bibo/pages>  "54-63";
+        <http://purl.org/ontology/bibo/volume>  "2";
+        schema:datePublished            "2007";
+        schema:description              "Artículo de Peter Hobart sobre Remy Presas, fundador del Arnis Moderno, a partir de los recuerdos de quienes le conocieron, en particular sus colegas de la alianza de cuatro maestros formada en Norteamérica en los años 80."@es;
+        schema:inLanguage               "es";
+        schema:keywords                 "biography";
+        schema:keywords                 "arnis";
+        schema:keywords                 "modern-arnis";
+        schema:name                     "Recordando a Remy Presas: Una perspectiva vital en las artes marciales";
+        schema:publisher                <https://martial.is/entity/01M9TJZMCXD6DTX2H2ZGY8CGPY/publisher>;
+        schema:url                      <https://revpubli.unileon.es/index.php/artesmarciales/article/view/301>;
+        martialis:accessed              "2026-12-14";
+        martialis:doi                   "10.18002/rama.v2i2.301";
+        martialis:earliestYear          2007;
+        martialis:hasContributor        <https://martial.is/entity/01M9TJZMCXD6DTX2H2ZGY8CGPY/hasContributor/0>;
+        martialis:latestYear            2007;
+        martialis:partOf                <https://martial.is/entity/01M0DKSTDEXG5HZDKMA5XEB0QG>;
+        martialis:peerReview            <https://w3id.org/martialis/vocab/peer-review/peer_reviewed>;
+        martialis:sourceClassification  srcclass:authored;
+        martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/biography>;
+        martialis:sourceType            "article-journal" .
+
 <https://martial.is/entity/01M8SA0X7H03QVJ70KQHKME8D3>
         rdf:type                       martialis:Person;
         schema:birthDate               "1983-08-02";
@@ -228675,6 +229993,15 @@ dcterms:RightsStatement
         martialis:confidenceLevel      conflevel:probable;
         martialis:confidenceRationale  "Two kenshi247 articles by one author." .
 
+<https://martial.is/entity/01M9V0X4X4Q9SVDN8DA4THZTRH/hasInteraction/0/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M9V0X4X4805PMJMGE8B47JRP>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Master Samuel “Bambit” Dulay’s lineage of teachers and styles: [...] Grandmaster Remy Presas: Dumog, Mano-Mano, Classical Arnis (Abaniko, Palis-Palis, Close Quarter of Balintawak and Ifugao, Crusada), Dumog/Mano-Mano, and the Tapi-tapi \"the way of the flow\" concept.";
+        martialis:sourceLocation   "6";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M6EFJQBDJZY0AW5B8EC890ZT>
         rdf:type                  martialis:TeacherAssertion;
         martialis:assertedStyle   <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9W>;
@@ -228856,6 +230183,11 @@ dcterms:RightsStatement
         martialis:wasTaughtBy          <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1SC>;
         martialis:wasTaughtBy          <https://martial.is/entity/01KJJAWN29MA64W22606R3WD7K>;
         martialis:wasTaughtBy          <https://martial.is/entity/01KZMEB6EEGNN58328J45YXA9T> .
+
+<https://martial.is/entity/01M9TJZMCXGR13EG46MENVYJSG/hasContributor/0>
+        rdf:type                   martialis:Contributor;
+        schema:name                "Wikipedia contributors";
+        martialis:contributorRole  "contributor" .
 
 <https://martial.is/entity/01M6BFF6ZQQH7D4ZA6DVSHFTME/hasInteraction/0>
         rdf:type               martialis:TeacherInteraction;
@@ -229575,6 +230907,14 @@ dcterms:RightsStatement
         martialis:lineageTradition      false;
         martialis:sourceClassification  srcclass:authored;
         martialis:sourceType            "webpage" .
+
+<https://martial.is/entity/01M9TJZMCXVJS9DWR7DVX0WKQ4/hasInteraction/0/hasEvidence/2>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M9TJZMCX7EEDZFX8WPCSPHTM>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/indirect>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "founded by Remy Presas who studied Balintawak under Arnulfo Mongcal, who also introduced him to Anciong Bacon.";
+        martialis:supports         true .
 
 <https://martial.is/entity/01M8NP2TCVFJJ42J2VVV2Q8K92/birthEvent/birthPlace>
         rdf:type               martialis:GeoRef;
@@ -230683,6 +232023,11 @@ dcterms:RightsStatement
         schema:url                 <https://commons.wikimedia.org/wiki/File:Yuen_Kay_Shan_in_China_profile_photo.jpg>;
         martialis:informationType  infotype:secondary .
 
+<https://martial.is/entity/01M9WKEK27Z0PBX84EJD4Z5WJB/nationality/0>
+        rdf:type               martialis:NationalityEntry;
+        schema:addressCountry  <http://publications.europa.eu/resource/authority/country/CAN>;
+        schema:sameAs          <http://www.wikidata.org/entity/Q16> .
+
 <https://martial.is/entity/01M3YH7N5GNWX7X3KQ6VC48SJ5>
         rdf:type                 martialis:RankAssertion;
         prov:wasDerivedFrom      <https://martial.is/entity/01M01BRGEBCYBZJWTPVFCWMEZ0>;
@@ -230764,6 +232109,14 @@ dcterms:RightsStatement
         martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
         martialis:informationType  infotype:secondary;
         martialis:quotation        "Then he would immediately drive back to Boston to do the evening Judo workout under the great Jimmy Pedro.";
+        martialis:supports         true .
+
+<https://martial.is/entity/01M9TJZMCXSX080HBH53H8CRK4/hasInteraction/0/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M9TJZMCX507KM6CR64TZBGF0>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Everyday for four years, Remy’s grandfather, Leon Presas, would teach him the intricacies of Ochoo, the figure eight style and Palis Palis, the arts of the pass.";
         martialis:supports         true .
 
 <https://martial.is/entity/01M3YH7N5FPYKDQQN5SWK167EQ/hasInteraction/0/interactionPeriod>
@@ -232018,6 +233371,15 @@ dcterms:RightsStatement
         martialis:endYear    1945;
         martialis:startYear  1944 .
 
+<https://martial.is/entity/01M9TJZMCXSX080HBH53H8CRK4/hasInteraction/0>
+        rdf:type               martialis:TeacherInteraction;
+        prov:wasDerivedFrom    <https://martial.is/entity/01M9TJZMCX394HQBCTP696P95H>;
+        prov:wasDerivedFrom    <https://martial.is/entity/01M9TJZMCXGVC7RT7XYQDVH798>;
+        prov:wasDerivedFrom    <https://martial.is/entity/01M9TJZMCX507KM6CR64TZBGF0>;
+        martialis:hasEvidence  <https://martial.is/entity/01M9TJZMCXSX080HBH53H8CRK4/hasInteraction/0/hasEvidence/2>;
+        martialis:hasEvidence  <https://martial.is/entity/01M9TJZMCXSX080HBH53H8CRK4/hasInteraction/0/hasEvidence/1>;
+        martialis:hasEvidence  <https://martial.is/entity/01M9TJZMCXSX080HBH53H8CRK4/hasInteraction/0/hasEvidence/0> .
+
 <https://martial.is/entity/01M4R9845W667VDK3J2FHJYTP5/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01M0AZQ3TJ40Z0WJJD8T706CQB>;
@@ -232207,6 +233569,13 @@ dcterms:RightsStatement
         martialis:assessedBy           <https://martial.is/agent/FSM>;
         martialis:confidenceLevel      conflevel:probable;
         martialis:confidenceRationale  "Single source." .
+
+<https://martial.is/entity/01M9V50GX65C3DGSP3A85V1TF6/hasInteraction/0>
+        rdf:type               martialis:TeacherInteraction;
+        prov:wasDerivedFrom    <https://martial.is/entity/01M9WKEK27HTF7WE8AEYTF5M5J>;
+        prov:wasDerivedFrom    <https://martial.is/entity/01M9V50GX60GW0MQCFH65JN5J4>;
+        martialis:hasEvidence  <https://martial.is/entity/01M9V50GX65C3DGSP3A85V1TF6/hasInteraction/0/hasEvidence/0>;
+        martialis:hasEvidence  <https://martial.is/entity/01M9V50GX65C3DGSP3A85V1TF6/hasInteraction/0/hasEvidence/1> .
 
 <https://martial.is/entity/01M96EY0AQ7NYF08F07T52ZE7K/hasConfidence>
         rdf:type                       martialis:Confidence;
@@ -233187,6 +234556,15 @@ dcterms:RightsStatement
         martialis:assessedBy           <https://martial.is/agent/FSM>;
         martialis:confidenceLevel      conflevel:confirmed;
         martialis:confidenceRationale  "Received aikido teaching license from Morihei Ueshiba in 1935 and opened Aikikai-affiliated dojo, documented in multiple sources" .
+
+<https://martial.is/entity/01M9TJZMCX5BHSZA1K75X3392F/birthEvent>
+        rdf:type                martialis:BirthEvent;
+        prov:wasDerivedFrom     <https://martial.is/entity/01M9TJZMCXGR13EG46MENVYJSG>;
+        schema:location         <https://martial.is/entity/01M9TJZMCX5BHSZA1K75X3392F/birthEvent/birthPlace>;
+        schema:startDate        "1945-05-20";
+        martialis:earliestYear  1945;
+        martialis:hasEvidence   <https://martial.is/entity/01M9TJZMCX5BHSZA1K75X3392F/birthEvent/hasEvidence/0>;
+        martialis:latestYear    1945 .
 
 <https://martial.is/entity/01M7TD2BTKGP6SQFTYEE8D849N/hasContributor/0>
         rdf:type                   martialis:Contributor;
@@ -235131,6 +236509,14 @@ dcterms:RightsStatement
         martialis:quotation        "帰郷後、回国修行中の内藤高治が鹿沼に立ち寄ったので、短期間ではあるが下江は内藤に稽古をつけたという。";
         martialis:supports         true .
 
+<https://martial.is/entity/01M9TJZMCX1BWMP3GZ940F0BQ2/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M9TJZMCX97929E9Q9B9196SW>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/indirect>;
+        martialis:informationType  infotype:undetermined;
+        martialis:quotation        "many have remained true to the essence of Anciong Bacon’s Balintawak Eskrima.";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M0TVMGJVP7A46XX9P8WFSBTV>
         rdf:type                martialis:Style;
         schema:alternateName    "Flower Fist"@en;
@@ -235489,6 +236875,14 @@ dcterms:RightsStatement
         schema:url                 <https://en.wikipedia.org/wiki/Keiko_Fukuda>;
         martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
         martialis:informationType  infotype:secondary;
+        martialis:supports         true .
+
+<https://martial.is/entity/01M9TJZMCXA2ARR96PVBBYWWCM/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M9TJZMCXGVC7RT7XYQDVH798>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Balintawak and Presas Family Arnis are the foundations of Modern Arnis.";
         martialis:supports         true .
 
 <https://martial.is/entity/01M34S2PJYYCXDEC08S2GFDB50/hasContributor/0>
@@ -236399,6 +237793,14 @@ dcterms:RightsStatement
         schema:name            "Paris";
         schema:sameAs          <http://www.wikidata.org/entity/Q90> .
 
+<https://martial.is/entity/01M9V50GX60WFJ5BF33DAG7J17/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M9V50GX65W6C2NFP6HKVB62M>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Classical Martial Arts Canada was founded by Hanshi Wallace Platt, in Burlington, ON, in 1983.";
+        martialis:supports         true .
+
 <https://martial.is/entity/01KZ6D9E8QNRKR39QAE2HQ9J9E/birthEvent/hasEvidence/1>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01KZ6XT5DSGB6D7VN4YD81R7JV>;
@@ -236455,6 +237857,10 @@ dcterms:RightsStatement
         martialis:peerReview            <https://w3id.org/martialis/vocab/peer-review/not_peer_reviewed>;
         martialis:sourceClassification  srcclass:authored;
         martialis:sourceType            "webpage" .
+
+<https://martial.is/entity/01M9TJZMCXGVC7RT7XYQDVH798/publisher>
+        rdf:type     martialis:Publisher;
+        schema:name  "Connecticut Modern Arnis Jujitsu (CTMAJ)" .
 
 <https://martial.is/entity/01M8SA0X7HTFS14GHTWE2KSQME/birthEvent/birthPlace>
         rdf:type               martialis:GeoRef;
@@ -236700,6 +238106,10 @@ dcterms:RightsStatement
         martialis:sourceClassification  srcclass:original;
         martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/roster>;
         martialis:sourceType            "webpage" .
+
+<https://martial.is/entity/01M9WKEK27FDBESF40SDYPZ7SN/hasInteraction/0/interactionPeriod>
+        rdf:type             martialis:TimeInterval;
+        martialis:startYear  2007 .
 
 <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1TP>
         rdf:type                       martialis:Person;
@@ -237139,6 +238549,11 @@ dcterms:RightsStatement
         rdf:type     martialis:Publisher;
         schema:name  "JKF Renbukai (jkfrenbukai.com)" .
 
+<https://martial.is/entity/01M9TJZMCX3R836AVRZR7CRGCW/hasContributor/0>
+        rdf:type                   martialis:Contributor;
+        schema:name                "Wikipedia contributors";
+        martialis:contributorRole  "contributor" .
+
 <https://martial.is/entity/01M5JPYGXJT7D93TZXATXBEQ5C/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01M5JPY6FNQFQ8KJC0YEQ1ZPSY>;
@@ -237322,6 +238737,13 @@ dcterms:RightsStatement
         martialis:informationType  infotype:primary;
         martialis:quotation        "Traité de fusion signé le 18 juin à Lormont par les trois anciens Présidents de ligue, Philippe Said (président de la ligue d'Aquitaine), Gerard Bayle (président de la ligue du Limousin) et Jean-Pierre Rault (président de la ligue Poitou- Charentes), et du Président de la FFJDA, Jean Luc Rougé, officialisant ainsi la création de la nouvelle grande ligue Aquitaine-Limousin Poitou-Charentes de Judo.";
         martialis:supports         true .
+
+<https://martial.is/entity/01M9WKEK27ZE2WM9SYPB1KWKW2/hasInteraction/0>
+        rdf:type               martialis:TeacherInteraction;
+        prov:wasDerivedFrom    <https://martial.is/entity/01M9WKT62VPG2N5ESSSE1RYAMM>;
+        prov:wasDerivedFrom    <https://martial.is/entity/01M9WKEK27HTF7WE8AEYTF5M5J>;
+        martialis:hasEvidence  <https://martial.is/entity/01M9WKEK27ZE2WM9SYPB1KWKW2/hasInteraction/0/hasEvidence/1>;
+        martialis:hasEvidence  <https://martial.is/entity/01M9WKEK27ZE2WM9SYPB1KWKW2/hasInteraction/0/hasEvidence/0> .
 
 <https://martial.is/entity/01M3YH7N5GQ3F2TCNXY2XA0CVP/hasInteraction/0/hasEvidence/1>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -238002,6 +239424,15 @@ dcterms:RightsStatement
         martialis:hasEvidence          <https://martial.is/entity/01M7DRBMCWMWWBM44F2DVWZ3H1/hasEvidence/0>;
         martialis:relatedOrganization  <https://martial.is/entity/01M7DRBMCW8S69QZ829CJEHDVQ> .
 
+<https://martial.is/entity/01M9TJZMCXHBBJYFM2D3KRZSA3>
+        rdf:type                  martialis:TraditionOnlyAssertion;
+        rdf:type                  martialis:TeacherAssertion;
+        martialis:assertedStyle   <https://martial.is/entity/01M9TJZMCXNJD9P95YKDWXD7C9>;
+        martialis:hasConfidence   <https://martial.is/entity/01M9TJZMCXHBBJYFM2D3KRZSA3/hasConfidence>;
+        martialis:hasInteraction  <https://martial.is/entity/01M9TJZMCXHBBJYFM2D3KRZSA3/hasInteraction/0>;
+        martialis:role            <https://w3id.org/martialis/vocab/teacher-role/student>;
+        martialis:teacher         <https://martial.is/entity/01M9TJZMCXHPBH1TZ1SJ4MZ2K4> .
+
 <https://martial.is/entity/01M5JSGG50F450X1DNSYHTR26M/birthEvent/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01M5JSGG5064MNG2985B290TNW>;
@@ -238375,6 +239806,12 @@ dcterms:RightsStatement
         martialis:hasEvidence  <https://martial.is/entity/01M1KSV6WRG8Z2AM9KV5X85B8K/hasEvidence/0>;
         martialis:taughtAt     <https://martial.is/entity/01KJJAWN29MA64W22606R3WD97>;
         martialis:teaches      <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1T3> .
+
+<https://martial.is/entity/01M9TJZMCXNJD9P95YKDWXD7C9/foundedEvent/location>
+        rdf:type               martialis:GeoRef;
+        schema:addressCountry  <http://publications.europa.eu/resource/authority/country/PHL>;
+        schema:name            "Cebu City";
+        schema:sameAs          <http://www.wikidata.org/entity/Q1467> .
 
 <https://martial.is/entity/01M8PT9RM2MB9XJHDD16FXFMJR/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -240328,12 +241765,49 @@ dcterms:RightsStatement
         rdf:type             martialis:TimeInterval;
         martialis:startYear  1989 .
 
+<https://martial.is/entity/01M9TJZMCXHPBH1TZ1SJ4MZ2K4/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M9TJZMCX97929E9Q9B9196SW>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:undetermined;
+        martialis:supports         true .
+
 <https://martial.is/entity/01M8EYTMF3DS7EJ39WANDC5BYA/hasContributor/0>
         rdf:type                     martialis:Contributor;
         schema:familyName            "Morotti";
         schema:givenName             "Philippe";
         martialis:contributorPerson  <https://martial.is/entity/01M8EYTMF3J9W8V3KVEHNZH4HV>;
         martialis:contributorRole    "guest" .
+
+<https://martial.is/entity/01M9TJZMCXZ18F9DAW854NQFNW>
+        rdf:type                       martialis:Person;
+        schema:alternateName           "Remy Amador Presas"@en;
+        schema:alternateName           "Remy A. Presas"@en;
+        schema:alternateName           "The Professor"@en;
+        schema:birthDate               "1936-12-19";
+        schema:birthPlace              <https://martial.is/entity/01M9TJZMCXZ18F9DAW854NQFNW/birthEvent/birthPlace>;
+        schema:deathDate               "2001-08-28";
+        schema:deathPlace              <https://martial.is/entity/01M9TJZMCXZ18F9DAW854NQFNW/deathEvent/deathPlace>;
+        schema:description             "Filipino martial artist and founder of Modern Arnis. From 1974 he taught in the United States and worldwide through seminars and camps."@en;
+        schema:keywords                "arnis";
+        schema:keywords                "founder";
+        schema:keywords                "modern-arnis";
+        schema:name                    "Remy Presas"@en;
+        schema:nationality             <https://martial.is/entity/01M9TJZMCXZ18F9DAW854NQFNW/nationality/0>;
+        schema:sameAs                  <http://www.wikidata.org/entity/Q926454>;
+        martialis:birthEvent           <https://martial.is/entity/01M9TJZMCXZ18F9DAW854NQFNW/birthEvent>;
+        martialis:deathEvent           <https://martial.is/entity/01M9TJZMCXZ18F9DAW854NQFNW/deathEvent>;
+        martialis:hasEvidence          <https://martial.is/entity/01M9TJZMCXZ18F9DAW854NQFNW/hasEvidence/2>;
+        martialis:hasEvidence          <https://martial.is/entity/01M9TJZMCXZ18F9DAW854NQFNW/hasEvidence/0>;
+        martialis:hasEvidence          <https://martial.is/entity/01M9TJZMCXZ18F9DAW854NQFNW/hasEvidence/1>;
+        martialis:hasTeacherAssertion  <https://martial.is/entity/01M9TJZMCXSX080HBH53H8CRK4>;
+        martialis:hasTeacherAssertion  <https://martial.is/entity/01M9TJZMCXVJS9DWR7DVX0WKQ4>;
+        martialis:hasTeacherAssertion  <https://martial.is/entity/01M9TJZMCXHBBJYFM2D3KRZSA3>;
+        martialis:primaryImage         <https://martial.is/entity/01M9TJZMCXZ18F9DAW854NQFNW/image>;
+        martialis:teaches              <https://martial.is/entity/01M9V0X4X4W828590ZPKE83NXT>;
+        martialis:wasTaughtBy          <https://martial.is/entity/01M9TJZMCXHPBH1TZ1SJ4MZ2K4>;
+        martialis:wasTaughtBy          <https://martial.is/entity/01M9TJZMCXQMXYKH7ZEH1208NR>;
+        martialis:wasTaughtBy          <https://martial.is/entity/01M9TJZMCXWA84CW3YBXT8C3WY> .
 
 <https://martial.is/entity/01M61REWPVHBPNPP179Y45GJWX/deathEvent/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -241059,6 +242533,13 @@ dcterms:RightsStatement
         schema:nationality     <https://martial.is/entity/01M1KSJ12Q9GAXRF2QTSST28B4/nationality/0>;
         martialis:hasEvidence  <https://martial.is/entity/01M1KSJ12Q9GAXRF2QTSST28B4/hasEvidence/0>;
         martialis:teaches      <https://martial.is/entity/01KYYVEV2M51X3PGZ78QFDZBRZ> .
+
+<https://martial.is/entity/01M9TJZMCX3VMJRQGA29J2NVV3/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M9TJZMCX3R836AVRZR7CRGCW>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:supports         true .
 
 <https://martial.is/entity/01KZC7XZB0V0GYM0GAF9KATY8W/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -241802,6 +243283,15 @@ dcterms:RightsStatement
         martialis:quotation        "Takuma Hisa (久 琢磨 Hisa Takuma, c.1895 – October 31, 1980) [...]";
         martialis:supports         true .
 
+<https://martial.is/entity/01M9TJZMCXVJS9DWR7DVX0WKQ4/hasInteraction/0>
+        rdf:type               martialis:TeacherInteraction;
+        prov:wasDerivedFrom    <https://martial.is/entity/01M9TJZMCX7EEDZFX8WPCSPHTM>;
+        prov:wasDerivedFrom    <https://martial.is/entity/01M9TJZMCXGVC7RT7XYQDVH798>;
+        prov:wasDerivedFrom    <https://martial.is/entity/01M9TJZMCX507KM6CR64TZBGF0>;
+        martialis:hasEvidence  <https://martial.is/entity/01M9TJZMCXVJS9DWR7DVX0WKQ4/hasInteraction/0/hasEvidence/0>;
+        martialis:hasEvidence  <https://martial.is/entity/01M9TJZMCXVJS9DWR7DVX0WKQ4/hasInteraction/0/hasEvidence/1>;
+        martialis:hasEvidence  <https://martial.is/entity/01M9TJZMCXVJS9DWR7DVX0WKQ4/hasInteraction/0/hasEvidence/2> .
+
 <https://martial.is/entity/01M3YH7N5GG4WYS1ZYAV448TGY/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01KZEK9QGVY1HMQ3XHAQAZP6Y3>;
@@ -242034,6 +243524,10 @@ dcterms:RightsStatement
         martialis:hasEvidence          <https://martial.is/entity/01M7PYA3HBR24PR9T0TWSYA9V6/hasEvidence/0>;
         martialis:relatedOrganization  <https://martial.is/entity/01KZ45S0STZS9WKJ0JC5PPD8KP>;
         martialis:validDuring          <https://martial.is/entity/01M7PYA3HBR24PR9T0TWSYA9V6/validDuring> .
+
+<https://martial.is/entity/01M9TJZMCX3R836AVRZR7CRGCW/publisher>
+        rdf:type     martialis:Publisher;
+        schema:name  "Wikimedia Foundation" .
 
 <https://martial.is/entity/01M5KV9GA7NBXAWP0BY15DZPPQ>
         rdf:type                       martialis:Person;
@@ -242774,6 +244268,14 @@ dcterms:RightsStatement
         martialis:quotation        "父朝扶は、琉球王朝末期から明治にかけて活躍した著名な政治家であり、松村宗棍の門下生としても知られる空手家でもあった。";
         martialis:supports         true .
 
+<https://martial.is/entity/01M9TJZMCXHBBJYFM2D3KRZSA3/hasInteraction/0/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M9TJZMCX507KM6CR64TZBGF0>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "While there he stayed with his uncle Fredo, who introduced him the Balintawak style. [...] Remy began to learn the art under one of the top ranked practitioners, Timor Maranga.";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M6A30S40CC4HW87WNW9RETRG/hasEvidence/1>
         rdf:type                      martialis:SourceAssertionRelation;
         martialis:basedOnSource       <https://martial.is/entity/01M6A208ZNPSHKF5VJ6T8GGKH5>;
@@ -243309,6 +244811,13 @@ dcterms:RightsStatement
         martialis:quotation        "John also teaches at MJÖLNIR in Iceland and he's Gunnar's main MMA coach.";
         martialis:supports         true .
 
+<https://martial.is/entity/01M9TJZMCXYST3ZR7K2EGJSRV4/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:probable;
+        martialis:confidenceRationale  "Tong's interview introduction says he studied arnis in the Philippines under Ernesto Presas before going to Japan; single source." .
+
 <https://martial.is/entity/01M5JVVMHMBNN4KBXW5164ED5R/foundedEvent/hasEvidence/0>
         rdf:type                      martialis:SourceAssertionRelation;
         martialis:basedOnSource       <https://martial.is/entity/01M5G930MN1VM84DEZNGEZP48E>;
@@ -243672,6 +245181,13 @@ dcterms:RightsStatement
         martialis:assessedBy           <https://martial.is/agent/FSM>;
         martialis:confidenceLevel      conflevel:confirmed;
         martialis:confidenceRationale  "Both the FPA's own institutional history (Duclos) and its 2024 practitioner survey report state that the FPADA dissolved itself and that the FPAA negotiated the integration of the remaining Portuguese aikido associations, being renamed FPA in 1995" .
+
+<https://martial.is/entity/01M9WKEK27ZE2WM9SYPB1KWKW2/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:probable;
+        martialis:confidenceRationale  "Festival biography and school page document it." .
 
 <https://martial.is/entity/01M69YCGCPYFDY1R2B3XAA19HK/hasEvidence/0>
         rdf:type                      martialis:SourceAssertionRelation;
@@ -244842,6 +246358,13 @@ dcterms:RightsStatement
         martialis:role            <https://w3id.org/martialis/vocab/teacher-role/student>;
         martialis:teacher         <https://martial.is/entity/01M5H3WJ4FFYW21VZ36306373H> .
 
+<https://martial.is/entity/01M9TJZMCX5BHSZA1K75X3392F/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M9TJZMCXGR13EG46MENVYJSG>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:supports         true .
+
 <https://martial.is/entity/01KJJAWN29MA64W22606R3WD7J/hasEvidence/2>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01KXTSQXW6P83R31HCRY2PRTC8>;
@@ -244906,6 +246429,10 @@ dcterms:RightsStatement
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/SWE>;
         schema:name            "Stockholm";
         schema:sameAs          <http://www.wikidata.org/entity/Q1754> .
+
+<https://martial.is/entity/01M9V50GX60GW0MQCFH65JN5J4/publisher>
+        rdf:type     martialis:Publisher;
+        schema:name  "Classical Martial Arts Centre, Toronto Central Region" .
 
 <https://martial.is/entity/01M5CCAS69X3466MW90TE1X95K/publisher>
         rdf:type                martialis:Publisher;
@@ -245550,6 +247077,17 @@ dcterms:RightsStatement
         martialis:assessedBy           <https://martial.is/agent/FSM>;
         martialis:confidenceLevel      conflevel:probable;
         martialis:confidenceRationale  "USEJC's own site describes Nihon Jujutsu as partly based on pre-WWII Aikijujutsu of Ueshiba and Tomiki; no independent corroboration was found" .
+
+<https://martial.is/entity/01M9TJZMCXZ18F9DAW854NQFNW/birthEvent>
+        rdf:type                martialis:BirthEvent;
+        prov:wasDerivedFrom     <https://martial.is/entity/01M9TJZMCX394HQBCTP696P95H>;
+        prov:wasDerivedFrom     <https://martial.is/entity/01M9TJZMCXD6DTX2H2ZGY8CGPY>;
+        schema:location         <https://martial.is/entity/01M9TJZMCXZ18F9DAW854NQFNW/birthEvent/birthPlace>;
+        schema:startDate        "1936-12-19";
+        martialis:earliestYear  1936;
+        martialis:hasEvidence   <https://martial.is/entity/01M9TJZMCXZ18F9DAW854NQFNW/birthEvent/hasEvidence/0>;
+        martialis:hasEvidence   <https://martial.is/entity/01M9TJZMCXZ18F9DAW854NQFNW/birthEvent/hasEvidence/1>;
+        martialis:latestYear    1936 .
 
 <https://martial.is/entity/01M5JG4Y253BQHXMGZ77JZMSAN>
         rdf:type                  martialis:TeacherAssertion;
@@ -248560,6 +250098,12 @@ void:vocabulary  rdf:type  owl:ObjectProperty .
         martialis:quotation        "Who do you think were the greatest judo teachers you ever got to learn from? Gene Lebell: In the U.S. Shig Tashma, Larry Coughran, Kenneth Kinyuki, Fuji Nazawa (who just died 2 days ago), and of course I learned a lot from training in Japan (Ishikawa)";
         martialis:supports         true .
 
+<https://martial.is/entity/01M9V0X4X40QXXBJAASBZ2XKHD/hasInteraction/0>
+        rdf:type               martialis:TeacherInteraction;
+        prov:wasDerivedFrom    <https://martial.is/entity/01M9V0X4X4805PMJMGE8B47JRP>;
+        martialis:hasEvidence  <https://martial.is/entity/01M9V0X4X40QXXBJAASBZ2XKHD/hasInteraction/0/hasEvidence/1>;
+        martialis:hasEvidence  <https://martial.is/entity/01M9V0X4X40QXXBJAASBZ2XKHD/hasInteraction/0/hasEvidence/0> .
+
 <https://martial.is/entity/01M5H45XTYC7KSZ5CZ9WKV4T0D/foundedEvent/hasEvidence/0>
         rdf:type                      martialis:SourceAssertionRelation;
         martialis:basedOnSource       <https://martial.is/entity/01M5G930MN1VM84DEZNGEZP48E>;
@@ -249526,6 +251070,13 @@ void:vocabulary  rdf:type  owl:ObjectProperty .
         schema:latitude   3.75314E1;
         schema:longitude  1.269685E2 .
 
+<https://martial.is/entity/01M9TJZMCXZ18F9DAW854NQFNW/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M9TJZMCX507KM6CR64TZBGF0>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:supports         true .
+
 <https://martial.is/entity/01M3YH7N5G133MGNPDEHYGAZCX/hasInteraction/0/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
         schema:citation            "Yoshio Sugino - Wikipedia";
@@ -249573,6 +251124,14 @@ void:vocabulary  rdf:type  owl:ObjectProperty .
         martialis:rankStyle      <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9B>;
         martialis:rankSystem     <https://martial.is/entity/01M11K25NF0E7HG8HWVWM2P3FG>;
         martialis:rankType       <https://w3id.org/martialis/vocab/rank-type/dan> .
+
+<https://martial.is/entity/01M9WKEK27FDBESF40SDYPZ7SN/hasInteraction/0>
+        rdf:type                     martialis:TeacherInteraction;
+        prov:wasDerivedFrom          <https://martial.is/entity/01M9WKT62VPG2N5ESSSE1RYAMM>;
+        prov:wasDerivedFrom          <https://martial.is/entity/01M9WKEK27HTF7WE8AEYTF5M5J>;
+        martialis:hasEvidence        <https://martial.is/entity/01M9WKEK27FDBESF40SDYPZ7SN/hasInteraction/0/hasEvidence/1>;
+        martialis:hasEvidence        <https://martial.is/entity/01M9WKEK27FDBESF40SDYPZ7SN/hasInteraction/0/hasEvidence/0>;
+        martialis:interactionPeriod  <https://martial.is/entity/01M9WKEK27FDBESF40SDYPZ7SN/hasInteraction/0/interactionPeriod> .
 
 void:uriSpace  rdf:type  owl:DatatypeProperty .
 
@@ -249719,6 +251278,13 @@ void:uriSpace  rdf:type  owl:DatatypeProperty .
         prov:wasDerivedFrom    <https://martial.is/entity/01M6C5JZZGEDZ1Y9BPX0MNM79D>;
         martialis:hasEvidence  <https://martial.is/entity/01M6C5MBP39PTHR5BC9G5JFDH3/hasInteraction/0/hasEvidence/1>;
         martialis:hasEvidence  <https://martial.is/entity/01M6C5MBP39PTHR5BC9G5JFDH3/hasInteraction/0/hasEvidence/0> .
+
+<https://martial.is/entity/01M9V0X4X4Q9SVDN8DA4THZTRH/hasInteraction/0>
+        rdf:type               martialis:TeacherInteraction;
+        prov:wasDerivedFrom    <https://martial.is/entity/01M9V0X4X4805PMJMGE8B47JRP>;
+        prov:wasDerivedFrom    <https://martial.is/entity/01M9V0X4X4YEFM2PA90JK6D4TR>;
+        martialis:hasEvidence  <https://martial.is/entity/01M9V0X4X4Q9SVDN8DA4THZTRH/hasInteraction/0/hasEvidence/1>;
+        martialis:hasEvidence  <https://martial.is/entity/01M9V0X4X4Q9SVDN8DA4THZTRH/hasInteraction/0/hasEvidence/0> .
 
 <https://martial.is/entity/01KZW2JNB8DM1V6FDVBXVVXH7C/hasSite/0/location/geo>
         rdf:type          martialis:Coordinates;
