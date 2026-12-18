@@ -4394,6 +4394,13 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         martialis:quotation        "The Tenyokai International is the official representative of the Tenyokai Japan.";
         martialis:supports         true .
 
+<https://martial.is/entity/01MA524HF66NWJ6FG6NZHKZS2X/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:probable;
+        martialis:confidenceRationale  "Like Water gives the black belt and the year. EN Wikipedia, without a footnote, says it came from Okazaki." .
+
 <https://martial.is/entity/01M84FERQJFTWDJ3G4KFZR04B1>
         rdf:type                       martialis:Person;
         schema:alternateName           "Hideo Oba"@en;
@@ -5256,6 +5263,14 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
         martialis:informationType  infotype:secondary .
 
+<https://martial.is/entity/01MA52T9APK0RKJJGNYY31NCTG/hasEvidence/2>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01MA52T9APXW73BR5E12HNKW46>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Dissatisfied with certain limitations in classical jujitsu, he began integrating concepts from various disciplines, particularly leveraging judo techniques learned from Sensei Ken Kawachi.";
+        martialis:supports         true .
+
 <https://martial.is/entity/01KZ9TQS3VJAGB2K76GHG8FWSX/foundedEvent/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01KZ9TQS3VGPBASF3Z1Q0AVHJF>;
@@ -5471,6 +5486,16 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         martialis:peerReview            <https://w3id.org/martialis/vocab/peer-review/not_peer_reviewed>;
         martialis:sourceClassification  srcclass:authored;
         martialis:sourceType            "entry-encyclopedia" .
+
+<https://martial.is/entity/01MA52T9APK0RKJJGNYY31NCTG/hasEvidence/0>
+        rdf:type                      martialis:SourceAssertionRelation;
+        martialis:basedOnSource       <https://martial.is/entity/01KYD5XMNMC3D3DST96C876VKM>;
+        martialis:evidenceType        <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType     infotype:secondary;
+        martialis:quotation           "He incorporated Kawachi’s insights on how to gain and use leverage to break holds and throw opponents more effectively into his own creation, Small Circle Theory";
+        martialis:sourceLocation      "128";
+        martialis:sourceLocatorLabel  "page";
+        martialis:supports            true .
 
 <https://martial.is/entity/01M5JG4Y25RRS9QK2ZWHRM1H3T/hasInteraction/0/hasEvidence/1>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -6252,6 +6277,14 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         schema:url                 <https://www.bjjee.com/articles/ivanka-trump-my-whole-family-myself-train-jiu-jitsu/>;
         martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
         martialis:informationType  infotype:secondary;
+        martialis:supports         true .
+
+<https://martial.is/entity/01MA4S818QMTCVPDV78P50PCEN/foundedEvent/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01MA4S818QZFET6BG8P3JNV0N7>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Date founded c. 1925";
         martialis:supports         true .
 
 <https://martial.is/entity/01M0TT32BHF8214X79XW68K673/image>
@@ -11038,8 +11071,8 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         void:classPartition   <https://martial.is/data.ttl#dataset/class/Organization>;
         void:classPartition   <https://martial.is/data.ttl#dataset/class/Event>;
         void:dataDump         <https://martial.is/data.ttl>;
-        void:entities         3480;
-        void:triples          197087;
+        void:entities         3490;
+        void:triples          197926;
         void:uriSpace         "https://martial.is/entity/";
         void:vocabulary       <http://purl.org/ontology/bibo/>;
         void:vocabulary       prov:;
@@ -11786,6 +11819,13 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         martialis:informationType  infotype:secondary;
         martialis:quotation        "段位は八段（没後追贈）";
         martialis:supports         true .
+
+<https://martial.is/entity/01MA4SYN3Y48JQ9BBBGW04XPFH/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:probable;
+        martialis:confidenceRationale  "The AJI history lists Kodokan Judo among Okazaki's studies and Judo in his system. \"Like Water\" says he taught judo and jujitsu. The lineage's own account names the Kodokan as the source." .
 
 <https://martial.is/entity/01M8W6J445W1HRFWXQRZ1TBTWB>
         rdf:type                     martialis:Participation;
@@ -12832,6 +12872,14 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         martialis:role            <https://w3id.org/martialis/vocab/teacher-role/student>;
         martialis:teacher         <https://martial.is/entity/01KZC4PN01Y3PH3HRWWJPAH82A> .
 
+<https://martial.is/entity/01MA4S818QMTCVPDV78P50PCEN/foundedEvent/hasEvidence/2>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M5CTXKSPGX6VTA9SBAVANA90>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "From 1927 to 1928, Okazaki developed a complete, integrated martial arts system: Danzan Ryu Jujutsu.";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M8SA0X7HJTXYKYT9B7HDMQJ3/hasConfidence>
         rdf:type                       martialis:Confidence;
         prov:wasAttributedTo           <https://martial.is/agent/FSM>;
@@ -12952,6 +13000,14 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 <https://martial.is/entity/01KYJDMKWDWBJBK07YVKCAQKMW/publisher>
         rdf:type     martialis:Publisher;
         schema:name  "Ido Movement for Culture Journal of Martial Arts Anthropology" .
+
+<https://martial.is/entity/01MA52T9APBSVCH94NJ6CC1AJM/foundedEvent/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01MA52T9APXW73BR5E12HNKW46>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "By 1987, Small Circle Jujitsu™ was formally recognized as a distinct martial art style, gaining prominence following coverage in Black Belt Magazine.";
+        martialis:supports         true .
 
 <https://martial.is/entity/01M7QBSXNASH7GN3KGXTBH1CQ1>
         rdf:type                 martialis:RankAssertion;
@@ -13740,6 +13796,11 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         martialis:basedOnSource    <https://martial.is/entity/01M5JSGG5064MNG2985B290TNW>;
         martialis:informationType  infotype:secondary;
         martialis:supports         true .
+
+<https://martial.is/entity/01MA52T9APXW73BR5E12HNKW46/hasContributor/0>
+        rdf:type                   martialis:Contributor;
+        schema:name                "Small Circle Jujitsu";
+        martialis:contributorRole  "author" .
 
 <https://martial.is/entity/01M00NPBTPWWBSJZRMYXBESJ97>
         rdf:type                        martialis:Source;
@@ -14927,6 +14988,14 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         rdf:type               martialis:NationalityEntry;
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/JPN>;
         schema:sameAs          <http://www.wikidata.org/entity/Q17> .
+
+<https://martial.is/entity/01MA524HF6VE4C97QF6GM62SDW/birthEvent/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01MA524HF65WCHYP4D7VV4H5H1>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Born [...] June 15, 1917 Honolulu, Territory of Hawaii";
+        martialis:supports         true .
 
 <https://martial.is/entity/01KJJAWN29MA64W22606R3WD97>
         rdf:type               martialis:Place;
@@ -16891,6 +16960,12 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         martialis:quotation        "in 1920 the Nippon Butokukai awarded Hakudo the title of Hanshi in both Kendo and Iaido.";
         martialis:supports         true .
 
+<https://martial.is/entity/01MA4S818QMTCVPDV78P50PCEN/foundedEvent/location>
+        rdf:type               martialis:GeoRef;
+        schema:addressCountry  <http://publications.europa.eu/resource/authority/country/USA>;
+        schema:name            "Hawaii";
+        schema:sameAs          <http://www.wikidata.org/entity/Q782> .
+
 <https://martial.is/entity/01M0TVMGJVP7A46XX9P8WFSBV4/hasContributor/0>
         rdf:type                   martialis:Contributor;
         schema:name                "Wikipedia contributors";
@@ -17590,6 +17665,10 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         martialis:hasEvidence        <https://martial.is/entity/01M3YH7N5GM6R8Y90VGQQGQK2N/hasEvidence/0>;
         martialis:relatedStyle       <https://martial.is/entity/01KYFXCETR9R1BNFD5T82H1G8P>;
         martialis:styleRelationType  stylerel:derived_from .
+
+<https://martial.is/entity/01MA4S818QZFET6BG8P3JNV0N7/publisher>
+        rdf:type     martialis:Publisher;
+        schema:name  "Wikimedia Foundation" .
 
 <https://martial.is/entity/01M5HN1CX5QT46EF6W5MBTMHCC/hasConfidence>
         rdf:type                       martialis:Confidence;
@@ -20370,6 +20449,11 @@ void:class  rdf:type  owl:ObjectProperty .
         martialis:informationType  infotype:secondary;
         martialis:quotation        "however, Nakama also studied with Chomo Hanashiro, Chōtoku Kyan, Kenwa Mabuni, Choki Motobu, and Kentsu Yabu.";
         martialis:supports         true .
+
+<https://martial.is/entity/01MA52T9APBSVCH94NJ6CC1AJM/photos/0>
+        rdf:type                    martialis:Photo;
+        schema:contentUrl           <https://smallcirclejujitsu.com/wp-content/uploads/2025/03/SCJ-Logo-3D-400px.png>;
+        martialis:imageAttribution  <https://martial.is/entity/01MA52T9APBSVCH94NJ6CC1AJM/photos/0/imageAttribution> .
 
 <https://martial.is/entity/01KYDKY8XN9P32ENREK9WXX86Q/publisher>
         rdf:type     martialis:Publisher;
@@ -24596,6 +24680,14 @@ void:classPartition  rdf:type  owl:ObjectProperty .
         martialis:quotation        "For many years Leandro Vieira was responsible for sharpening the jiu-jitsu of American Kickboxing Academy athletes, but in 2018, that partnership came to an end.";
         martialis:supports         true .
 
+<https://martial.is/entity/01MA524HF667FHT7ZJ3WMXXMY6/hasInteraction/0/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01MA4S818QRMRCWDMTDPMJV5F9>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "several of Okazaki's original students are still affiliated with the American Jujitsu Institute. They include Professor Jack Wheat, Director and Professor Wally Jay, Life & Charter Member.";
+        martialis:supports         true .
+
 <https://martial.is/entity/01KZEERF0MFVCAD71XEHSP8VSH/image>
         rdf:type                    martialis:Photo;
         schema:contentUrl           <https://villagekarate.com/wp-content/uploads/2025/01/Seikichi-Iha-Hanshi-10th-Dan.webp>;
@@ -25477,6 +25569,10 @@ void:classPartition  rdf:type  owl:ObjectProperty .
         martialis:rankSystem     <https://martial.is/entity/01M11K25NF0E7HG8HWVWM2P3FG>;
         martialis:rankType       <https://w3id.org/martialis/vocab/rank-type/dan> .
 
+<https://martial.is/entity/01MA4S818QRMRCWDMTDPMJV5F9/publisher>
+        rdf:type     martialis:Publisher;
+        schema:name  "American Jujitsu Institute" .
+
 <https://martial.is/entity/01M5JPY6FNZ219F9GMWP2YDSQ3/nationality/0>
         rdf:type               martialis:NationalityEntry;
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/GBR>;
@@ -25834,6 +25930,23 @@ void:classPartition  rdf:type  owl:ObjectProperty .
         martialis:hasInteraction  <https://martial.is/entity/01M3YH7N5GBA6QA8FG4MARAY6M/hasInteraction/0>;
         martialis:role            <https://w3id.org/martialis/vocab/teacher-role/student>;
         martialis:teacher         <https://martial.is/entity/01KJJAWN29MA64W22606R3WD7J> .
+
+<https://martial.is/entity/01MA524HF65WCHYP4D7VV4H5H1>
+        rdf:type                        martialis:Source;
+        schema:archivedAt               <https://en.wikipedia.org/w/index.php?title=Wally_Jay&oldid=1380862530>;
+        schema:description              "English Wikipedia article on Wally Jay (1917-2011), founder of Small Circle Jujitsu: his teachers in Hawaii, the 1948 certificate from Okazaki, his Alameda club, honours, and death."@en;
+        schema:inLanguage               "en";
+        schema:keywords                 "secondary-source";
+        schema:name                     "Wally Jay";
+        schema:publisher                <https://martial.is/entity/01MA524HF65WCHYP4D7VV4H5H1/publisher>;
+        schema:url                      <https://en.wikipedia.org/wiki/Wally_Jay>;
+        martialis:accessed              "2026-12-18";
+        martialis:archiveDate           "2026-10-18";
+        martialis:hasContributor        <https://martial.is/entity/01MA524HF65WCHYP4D7VV4H5H1/hasContributor/0>;
+        martialis:partOf                <https://martial.is/entity/01M0DAPE2TQH2MRBECJBV2VK35>;
+        martialis:peerReview            <https://w3id.org/martialis/vocab/peer-review/not_peer_reviewed>;
+        martialis:sourceClassification  srcclass:authored;
+        martialis:sourceType            "entry-encyclopedia" .
 
 <https://martial.is/entity/01M040GCQ9PBVZ7808T4QP14FJ/image>
         rdf:type                    martialis:Photo;
@@ -30530,6 +30643,11 @@ void:classPartition  rdf:type  owl:ObjectProperty .
         rdf:type     martialis:Publisher;
         schema:name  "Jits Magazine" .
 
+<https://martial.is/entity/01MA4S818QZFET6BG8P3JNV0N7/hasContributor/0>
+        rdf:type                   martialis:Contributor;
+        schema:name                "Wikipedia contributors";
+        martialis:contributorRole  "contributor" .
+
 <https://martial.is/entity/01M1F0B3712KTW5YTPYS6S24B0/hasEvidence/1>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01M1F08EA9161RYHDRMF2DW5AP>;
@@ -33178,6 +33296,16 @@ void:classPartition  rdf:type  owl:ObjectProperty .
         schema:name            "Rio de Janeiro";
         schema:sameAs          <http://www.wikidata.org/entity/Q8678> .
 
+<https://martial.is/entity/01MA4SYN3YM19G131W7FYD56RQ/hasEvidence/0>
+        rdf:type                      martialis:SourceAssertionRelation;
+        martialis:basedOnSource       <https://martial.is/entity/01KYD5XMNMC3D3DST96C876VKM>;
+        martialis:evidenceType        <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType     infotype:secondary;
+        martialis:quotation           "His catholic appetite drove him further to study Chinese kung fu, Okinawan karate, “Filipino knife fighting, Western wrestling, and the native Hawaiian martial art of lua.” [...] In Okazaki’s quest for perfection, he developed his own style of jujitsu, drawing on all of the arts he had studied.";
+        martialis:sourceLocation      "127-128";
+        martialis:sourceLocatorLabel  "page";
+        martialis:supports            true .
+
 <https://martial.is/entity/01KZBSKM8JX1YBJ2T2V9BF2FEC/hasEvidence/3>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01KZH6AA1PBR5EVSWHMWSA39QT>;
@@ -33958,6 +34086,26 @@ void:classPartition  rdf:type  owl:ObjectProperty .
         martialis:peerReview            <https://w3id.org/martialis/vocab/peer-review/not_peer_reviewed>;
         martialis:sourceClassification  srcclass:authored;
         martialis:sourceType            "website" .
+
+<https://martial.is/entity/01MA52T9APBSVCH94NJ6CC1AJM>
+        rdf:type                martialis:Style;
+        schema:alternateName    "Small Circle JuJitsu"@en;
+        schema:alternateName    "Small-Circle Jujitsu"@en;
+        schema:description      "Jujutsu style developed by Wally Jay in Alameda, California, based on Danzan-ryū and the Judo of Ken Kawachi. It stresses wrist leverage and smooth transitions between locks and throws."@en;
+        schema:image            <https://martial.is/entity/01MA52T9APBSVCH94NJ6CC1AJM/photos/0>;
+        schema:keywords         "small-circle-jujitsu";
+        schema:keywords         "jujutsu";
+        schema:name             "Small Circle Jujitsu"@en;
+        schema:sameAs           <http://www.wikidata.org/entity/Q7542737>;
+        martialis:foundedEvent  <https://martial.is/entity/01MA52T9APBSVCH94NJ6CC1AJM/foundedEvent>;
+        martialis:hasEvidence   <https://martial.is/entity/01MA52T9APBSVCH94NJ6CC1AJM/hasEvidence/0>;
+        martialis:hasStyleRelationAssertion  <https://martial.is/entity/01MA52T9APN9434GADHWWSRBRJ>;
+        martialis:hasStyleRelationAssertion  <https://martial.is/entity/01MA52T9APPF6EVK24HG1XENV1>;
+        martialis:hasStyleRelationAssertion  <https://martial.is/entity/01MA52T9APQ6RY7DH51DXWHAS0>;
+        martialis:hasStyleRelationAssertion  <https://martial.is/entity/01MA52T9APK0RKJJGNYY31NCTG>;
+        martialis:styleForm     <https://w3id.org/martialis/vocab/style-form/hybrid>;
+        martialis:styleType     <https://w3id.org/martialis/vocab/style-classification/modern>;
+        martialis:variantOf     <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9G> .
 
 <https://martial.is/entity/01M3YH7N5GTGP5KEFWTKG7X4EV/hasConfidence>
         rdf:type                       martialis:Confidence;
@@ -40130,6 +40278,15 @@ void:classPartition  rdf:type  owl:ObjectProperty .
         martialis:quotation        "After his victory over Hicken, Foley opened a boxing academy at his White Horse Hotel on George Street, though he likely held matches there earlier.";
         martialis:supports         true .
 
+<https://martial.is/entity/01MA524HF667FHT7ZJ3WMXXMY6/hasInteraction/0>
+        rdf:type               martialis:TeacherInteraction;
+        prov:wasDerivedFrom    <https://martial.is/entity/01MA524HF65WCHYP4D7VV4H5H1>;
+        prov:wasDerivedFrom    <https://martial.is/entity/01KYD5XMNMC3D3DST96C876VKM>;
+        prov:wasDerivedFrom    <https://martial.is/entity/01MA4S818QRMRCWDMTDPMJV5F9>;
+        martialis:hasEvidence  <https://martial.is/entity/01MA524HF667FHT7ZJ3WMXXMY6/hasInteraction/0/hasEvidence/1>;
+        martialis:hasEvidence  <https://martial.is/entity/01MA524HF667FHT7ZJ3WMXXMY6/hasInteraction/0/hasEvidence/2>;
+        martialis:hasEvidence  <https://martial.is/entity/01MA524HF667FHT7ZJ3WMXXMY6/hasInteraction/0/hasEvidence/0> .
+
 <https://martial.is/entity/01KYZFG5QVJD0573TSS37AH5ZK/image/imageAttribution>
         rdf:type                   martialis:Attribution;
         schema:citation            "Memórias do Judô em Santos";
@@ -40716,6 +40873,12 @@ void:classPartition  rdf:type  owl:ObjectProperty .
         martialis:sourceClassification  srcclass:authored;
         martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/news>;
         martialis:sourceType            "article" .
+
+<https://martial.is/entity/01MA524HF6VE4C97QF6GM62SDW/birthEvent/birthPlace>
+        rdf:type               martialis:GeoRef;
+        schema:addressCountry  <http://publications.europa.eu/resource/authority/country/USA>;
+        schema:name            "Honolulu";
+        schema:sameAs          <http://www.wikidata.org/entity/Q18094> .
 
 <https://martial.is/entity/01M9TJZMCXA2ARR96PVBBYWWCM>
         rdf:type                     martialis:StyleRelationAssertion;
@@ -51748,6 +51911,14 @@ void:Dataset  rdf:type  owl:Class .
         martialis:confidenceLevel      conflevel:possible;
         martialis:confidenceRationale  "The Wikipedia infobox lists it, unsourced; Carlson himself credited only his father." .
 
+<https://martial.is/entity/01MA4SYN3Y48JQ9BBBGW04XPFH/hasEvidence/2>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M5CTXKSPGX6VTA9SBAVANA90>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "A synthesis of several older styles of jujutsu, Okazaki included in the system elements of his studies of Judo, Okinawan karate, Chinese kung-fu, Hawaiian Lua, Filipino knife fighting (escrima), boxing and wrestling, as well as traditional Japanese restorative massage and healing techniques (Seifukujutsu).";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M4R9845W20EM3DJTCQM494A7/instructorPeriod>
         rdf:type             martialis:TimeInterval;
         martialis:endYear    1994;
@@ -55238,6 +55409,13 @@ dcat:landingPage  rdf:type  owl:ObjectProperty .
         schema:latitude   2.62168E1;
         schema:longitude  1.276958E2 .
 
+<https://martial.is/entity/01MA52T9APQ6RY7DH51DXWHAS0/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:confirmed;
+        martialis:confidenceRationale  "The SCJ history roots it in Kodenkan Jujitsu; Like Water has Jay build it on his jujitsu training under Okazaki." .
+
 <https://martial.is/entity/01KJJAWN29MA64W22606R3WD8P/foundedEvent>
         rdf:type                martialis:FoundingEvent;
         prov:hadPrimarySource   <https://martial.is/entity/01KZ6D9E8QSENEZ3VQSXK7KX1E>;
@@ -56213,6 +56391,16 @@ dcat:landingPage  rdf:type  owl:ObjectProperty .
         martialis:quotation        "Elder Kuba Chōjin, who was doing karate in the neighborhood, taught me in the garden of his house. This was in the summer of my 17th year, in the 12th year of the Taishō era (1923).";
         martialis:supports         true .
 
+<https://martial.is/entity/01MA52T9APQ6RY7DH51DXWHAS0/hasEvidence/1>
+        rdf:type                      martialis:SourceAssertionRelation;
+        martialis:basedOnSource       <https://martial.is/entity/01KYD5XMNMC3D3DST96C876VKM>;
+        martialis:evidenceType        <https://w3id.org/martialis/vocab/evidence-type/indirect>;
+        martialis:informationType     infotype:secondary;
+        martialis:quotation           "Jay had trained as a boxer during high school and college before studying jujitsu under Okazaki and earning his black belt in 1944. He combined his boxing and jujitsu training with instruction in judo from Ken Kawachi, the islands’ reigning judo champion.";
+        martialis:sourceLocation      "128";
+        martialis:sourceLocatorLabel  "page";
+        martialis:supports            true .
+
 <https://martial.is/entity/01M6C5JZZGXS61AQ2DNAVKFZJS/hasContributor/0>
         rdf:type                   martialis:Contributor;
         schema:familyName          "Taylor";
@@ -56558,6 +56746,14 @@ dcat:landingPage  rdf:type  owl:ObjectProperty .
         schema:url                 <https://www.usadojo.com/emilio-mel-bruno/>;
         martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
         martialis:informationType  infotype:secondary;
+        martialis:supports         true .
+
+<https://martial.is/entity/01MA52T9APK0RKJJGNYY31NCTG/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01MA52T9AP1K7ZDM93V51HEWSE>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Ultimately, it was during his two years of training under the Hawaiian Judo Champion, Ken Kawachi, which gave him the principles he needed to formulate his system of Small Circle JuJitsu.";
         martialis:supports         true .
 
 <https://martial.is/entity/01M3YH7N5G7W4X7P7V4FQEX5ZM/hasInteraction/0/hasEvidence/1>
@@ -57924,6 +58120,16 @@ dcat:landingPage  rdf:type  owl:ObjectProperty .
         martialis:assessedBy           <https://martial.is/agent/FSM>;
         martialis:confidenceLevel      conflevel:probable;
         martialis:confidenceRationale  "Both the English and Japanese Wikipedia articles on Toku Sanpo record that after his 1917 reinstatement he taught the younger generation including Hayashi Iwazo" .
+
+<https://martial.is/entity/01MA538E4H10X94T9C9FBCP1D4>
+        rdf:type                     martialis:StyleRelationAssertion;
+        prov:wasDerivedFrom          <https://martial.is/entity/01MA52T9AP1K7ZDM93V51HEWSE>;
+        prov:wasDerivedFrom          <https://martial.is/entity/01MA538E4H5AC3CMVGYDC7ZW8K>;
+        martialis:hasConfidence      <https://martial.is/entity/01MA538E4H10X94T9C9FBCP1D4/hasConfidence>;
+        martialis:hasEvidence        <https://martial.is/entity/01MA538E4H10X94T9C9FBCP1D4/hasEvidence/0>;
+        martialis:hasEvidence        <https://martial.is/entity/01MA538E4H10X94T9C9FBCP1D4/hasEvidence/1>;
+        martialis:relatedStyle       <https://martial.is/entity/01MA52T9APBSVCH94NJ6CC1AJM>;
+        martialis:styleRelationType  stylerel:influenced_by .
 
 <https://martial.is/entity/01M3YH7N5G1AWB5HBR9G4QJBCX/hasInteraction/0>
         rdf:type                     martialis:TeacherInteraction;
@@ -62690,6 +62896,14 @@ void:entities  rdf:type  owl:DatatypeProperty .
         martialis:quotation        "Masaji Taira (平良 正次, Taira Masaji; born 1 December 1952) [...] was raised on Kume Island.";
         martialis:supports         true .
 
+<https://martial.is/entity/01MA4SYN3YCYPHBHVEKWABK96D/hasEvidence/2>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01MA4S818QRMRCWDMTDPMJV5F9>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "This system included Judo, Jujitsu, Hawaiian Lua, Okinawan Karate, Chinese Kung-Fu, and American Wrestling.";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M1PEBA9E5D3T6W0728WT9E5B>
         rdf:type                       martialis:Person;
         schema:birthDate               "1905-01-07";
@@ -65906,6 +66120,13 @@ void:entities  rdf:type  owl:DatatypeProperty .
         martialis:role            <https://w3id.org/martialis/vocab/teacher-role/uchi_deshi>;
         martialis:teacher         <https://martial.is/entity/01KJJAWN29MA64W22606R3WD6B> .
 
+<https://martial.is/entity/01MA52T9APK0RKJJGNYY31NCTG/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:confirmed;
+        martialis:confidenceRationale  "Like Water, EN Wikipedia (citing Black Belt) and the SCJ history each put Ken Kawachi's judo at the base of Small Circle Theory." .
+
 <https://martial.is/entity/01M3YH7N5FWHZCTCXH4FA5G616/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01KZQ7BS7K99582XYHK9GCGA2V>;
@@ -66711,6 +66932,13 @@ void:entities  rdf:type  owl:DatatypeProperty .
         schema:familyName          "Daniell";
         schema:givenName           "George";
         martialis:contributorRole  "contributor" .
+
+<https://martial.is/entity/01MA4TY4XH05WSYHNYDPY5PRR7>
+        rdf:type                  martialis:TeacherAssertion;
+        martialis:hasConfidence   <https://martial.is/entity/01MA4TY4XH05WSYHNYDPY5PRR7/hasConfidence>;
+        martialis:hasInteraction  <https://martial.is/entity/01MA4TY4XH05WSYHNYDPY5PRR7/hasInteraction/0>;
+        martialis:role            <https://w3id.org/martialis/vocab/teacher-role/student>;
+        martialis:teacher         <https://martial.is/entity/01MA4TY4XHF11DY6ZSMDG9C6EG> .
 
 <https://martial.is/entity/01M3YH7N5GDY7RD80QH3EHE42B/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -68360,6 +68588,16 @@ dcat:mediaType  rdf:type  owl:ObjectProperty .
         martialis:peerReview            <https://w3id.org/martialis/vocab/peer-review/not_peer_reviewed>;
         martialis:sourceClassification  srcclass:authored;
         martialis:sourceType            "article" .
+
+<https://martial.is/entity/01MA4SYN3YS24KPY0XG6GHHV9G/hasEvidence/0>
+        rdf:type                      martialis:SourceAssertionRelation;
+        martialis:basedOnSource       <https://martial.is/entity/01KYD5XMNMC3D3DST96C876VKM>;
+        martialis:evidenceType        <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType     infotype:secondary;
+        martialis:quotation           "His catholic appetite drove him further to study Chinese kung fu, Okinawan karate, “Filipino knife fighting, Western wrestling, and the native Hawaiian martial art of lua.” [...] In Okazaki’s quest for perfection, he developed his own style of jujitsu, drawing on all of the arts he had studied.";
+        martialis:sourceLocation      "127-128";
+        martialis:sourceLocatorLabel  "page";
+        martialis:supports            true .
 
 <https://martial.is/entity/01M3YH7N5G3YY063XKVNMW0CDK/validDuring>
         rdf:type             martialis:TimeInterval;
@@ -74332,6 +74570,14 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         rdf:type               martialis:GeoRef;
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/JPN> .
 
+<https://martial.is/entity/01MA4S818QMTCVPDV78P50PCEN/foundedEvent/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01MA4S818QZFET6BG8P3JNV0N7>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Danzan-ryū (檀山流) is a ryū of jujutsu founded by Seishiro Okazaki (1890–1951) in Hawaii.";
+        martialis:supports         true .
+
 <https://martial.is/entity/01KJJAWN29MA64W22606R3WD70/hasEvidence/2>
         rdf:type                   martialis:SourceAssertionRelation;
         schema:archivedAt          <https://web.archive.org/web/20210614030412/https://www.fcmjudo.pt/visitantes.html>;
@@ -74636,6 +74882,13 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:sourceClassification  srcclass:authored;
         martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/biography>;
         martialis:sourceType            "webpage" .
+
+<https://martial.is/entity/01MA4S818Q2BNRZQ6535C33QXF/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:confirmed;
+        martialis:confidenceRationale  "\"Like Water\" calls it Okazaki's own style of jujitsu, and EN Wikipedia calls it a \"ryū of jujutsu\"." .
 
 <https://martial.is/entity/01M3YH7N5GJFDWVNFRF26YNK6K/hasEvidence/1>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -84758,6 +85011,14 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:quotation        "Kimura Tokutarō was appointed as the first president of the IKF (now referred to as the FIK).";
         martialis:supports         true .
 
+<https://martial.is/entity/01MA524HF667FHT7ZJ3WMXXMY6/hasInteraction/0/hasEvidence/2>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01MA524HF65WCHYP4D7VV4H5H1>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Teachers Seishiro Okazaki, Juan Gomez, Ken Kawachi";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M3YH7N5GYD950V1AG7Z0M9YZ/hasConfidence>
         rdf:type                       martialis:Confidence;
         prov:wasAttributedTo           <https://martial.is/agent/FSM>;
@@ -84824,9 +85085,21 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:informationType  infotype:primary;
         martialis:supports         true .
 
+<https://martial.is/entity/01MA52T9APXW73BR5E12HNKW46/publisher>
+        rdf:type     martialis:Publisher;
+        schema:name  "Small Circle Jujitsu" .
+
 <https://martial.is/entity/01KXTSQXW6P83R31HCRY2PRTCV/publisher>
         rdf:type     martialis:Publisher;
         schema:name  "Olympedia" .
+
+<https://martial.is/entity/01MA524HF6VE4C97QF6GM62SDW/deathEvent/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01MA524HF65WCHYP4D7VV4H5H1>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Died May 29, 2011 [...] Redwood City, California";
+        martialis:supports         true .
 
 <https://martial.is/entity/01M6EHHZQ6PA40JPGRDMFZCH5V/hasInteraction/0/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -84899,6 +85172,13 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
         martialis:informationType  infotype:secondary;
         martialis:quotation        "James Yimm Lee (January 31, 1920 – December 30, 1972)";
+        martialis:supports         true .
+
+<https://martial.is/entity/01MA524HF6VE4C97QF6GM62SDW/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01MA524HF65WCHYP4D7VV4H5H1>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
         martialis:supports         true .
 
 <https://martial.is/entity/01M5HNGWYJZJ8XQ0YPJ1QM532R/hasInteraction/0>
@@ -85565,6 +85845,11 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:assessedBy           <https://martial.is/agent/FSM>;
         martialis:confidenceLevel      conflevel:probable;
         martialis:confidenceRationale  "Direct student of Takino Yūken according to academic paper by Carl De Crée (2019)" .
+
+<https://martial.is/entity/01MA524HF6VE4C97QF6GM62SDW/image>
+        rdf:type                    martialis:Photo;
+        schema:contentUrl           <https://www.danzan.com/images/People/WallyJay/JayDragon.jpg>;
+        martialis:imageAttribution  <https://martial.is/entity/01MA524HF6VE4C97QF6GM62SDW/image/imageAttribution> .
 
 <https://martial.is/entity/01KZXKNZTBJ1X56JQKTNE94J1N/birthEvent/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -89547,6 +89832,16 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
         martialis:informationType  infotype:secondary;
         martialis:supports         true .
+
+<https://martial.is/entity/01MA4S818QMTCVPDV78P50PCEN/foundedEvent/hasEvidence/3>
+        rdf:type                      martialis:SourceAssertionRelation;
+        martialis:basedOnSource       <https://martial.is/entity/01KYD5XMNMC3D3DST96C876VKM>;
+        martialis:evidenceType        <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType     infotype:secondary;
+        martialis:quotation           "In Okazaki’s quest for perfection, he developed his own style of jujitsu, drawing on all of the arts he had studied.";
+        martialis:sourceLocation      "128";
+        martialis:sourceLocatorLabel  "page";
+        martialis:supports            true .
 
 <https://martial.is/entity/01M8PCJ05FRV8WPP06NG5STW7V/birthEvent>
         rdf:type                martialis:BirthEvent;
@@ -93806,6 +94101,10 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:quotation        "In 1719, Figg opened an amphitheatre and fighting school in London adjoining the City of Oxford tavern in Oxford Road, Marylebone, where he taught bare-knuckle boxing, fencing, quarterstaff, and cudgel combat.";
         martialis:supports         true .
 
+<https://martial.is/entity/01MA524HF65WCHYP4D7VV4H5H1/publisher>
+        rdf:type     martialis:Publisher;
+        schema:name  "Wikimedia Foundation" .
+
 <https://martial.is/entity/01KYG003XD92NPCBEN0M2JF8Y4/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
         schema:citation            "Carlos Machado (Wikipedia EN)";
@@ -96481,6 +96780,17 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
 <https://martial.is/entity/01M8V43DYW8973W2WC7X5XXR4T/hasSite/1/sitePeriod>
         rdf:type             martialis:TimeInterval;
         martialis:startYear  2017 .
+
+<https://martial.is/entity/01MA524HF6YJ18DR8EE03PV7G1>
+        rdf:type                 martialis:RankAssertion;
+        rdf:type                 martialis:TraditionOnlyAssertion;
+        prov:wasDerivedFrom      <https://martial.is/entity/01MA4S818QRMRCWDMTDPMJV5F9>;
+        martialis:hasConfidence  <https://martial.is/entity/01MA524HF6YJ18DR8EE03PV7G1/hasConfidence>;
+        martialis:hasEvidence    <https://martial.is/entity/01MA524HF6YJ18DR8EE03PV7G1/hasEvidence/0>;
+        martialis:rankOrdinal    10;
+        martialis:rankStyle      <https://martial.is/entity/01MA4S818QMTCVPDV78P50PCEN>;
+        martialis:rankSystem     <https://martial.is/entity/01M11K25NF0E7HG8HWVWM2P3FG>;
+        martialis:rankType       <https://w3id.org/martialis/vocab/rank-type/dan> .
 
 <https://martial.is/entity/01M3YH7N5G4R83YCKBNAKKR683>
         rdf:type                 martialis:RankAssertion;
@@ -99975,6 +100285,12 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:rankSystem     <https://martial.is/entity/01M11K25NF0E7HG8HWVWM2P3FG>;
         martialis:rankType       <https://w3id.org/martialis/vocab/rank-type/dan> .
 
+<https://martial.is/entity/01MA52T9APBSVCH94NJ6CC1AJM/foundedEvent/location>
+        rdf:type               martialis:GeoRef;
+        schema:addressCountry  <http://publications.europa.eu/resource/authority/country/USA>;
+        schema:name            "Alameda, California";
+        schema:sameAs          <http://www.wikidata.org/entity/Q490744> .
+
 <https://martial.is/entity/01M3YH7N5GB1PQES9VBSVC3YQR>
         rdf:type                  martialis:TeacherAssertion;
         martialis:assertedStyle   <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9P>;
@@ -100155,6 +100471,13 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
         martialis:informationType  infotype:secondary;
         martialis:quotation        "他自小跟随北京武术队训练，武打明星李连杰是他的同门师兄";
+        martialis:supports         true .
+
+<https://martial.is/entity/01MA4S818QMTCVPDV78P50PCEN/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01MA4S818QZFET6BG8P3JNV0N7>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
         martialis:supports         true .
 
 <https://martial.is/entity/01M6ERRV5GFHV399NB0T4T5NQ4>
@@ -100641,6 +100964,14 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:hasTeacherAssertion  <https://martial.is/entity/01M5KV9GA7YSFZKFMXH5ZSDJCX>;
         martialis:primaryImage         <https://martial.is/entity/01M5KV9GA7FP985CZA362G37WW/image>;
         martialis:wasTaughtBy          <https://martial.is/entity/01M07J1EESSEPR2TSJWV1FWBG5> .
+
+<https://martial.is/entity/01MA538E4H10X94T9C9FBCP1D4/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01MA52T9AP1K7ZDM93V51HEWSE>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Through Remy Presas elements of Small Circle JuJitsu have been integrated into Modern Arnis.";
+        martialis:supports         true .
 
 <https://martial.is/entity/01M3YH7N5GWDGY300A8MPG1CAH/hasConfidence>
         rdf:type                       martialis:Confidence;
@@ -102991,6 +103322,14 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:basedOnSource    <https://martial.is/entity/01KY52HE43YW6GXDPGPTRD08ZB>;
         martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
         martialis:informationType  infotype:secondary;
+        martialis:supports         true .
+
+<https://martial.is/entity/01MA4SYN3Y48JQ9BBBGW04XPFH/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01MA4S818QRMRCWDMTDPMJV5F9>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "This system included Judo, Jujitsu, Hawaiian Lua, Okinawan Karate, Chinese Kung-Fu, and American Wrestling.";
         martialis:supports         true .
 
 <https://martial.is/entity/01M3YH7N5G7S8J97MBBX6J4BK3/hasConfidence>
@@ -105940,6 +106279,14 @@ void:dataDump  rdf:type  owl:ObjectProperty .
         martialis:confidenceLevel      conflevel:confirmed;
         martialis:confidenceRationale  "Sherdog and UFC.com agree." .
 
+<https://martial.is/entity/01MA52T9APN9434GADHWWSRBRJ/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01MA52T9AP1K7ZDM93V51HEWSE>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Parenthood Danzan-ryū Jujutsu, Judo, Boxing";
+        martialis:supports         true .
+
 <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1TJ/hasEvidence/3>
         rdf:type                   martialis:SourceAssertionRelation;
         schema:citation            "Mitsuyo Maeda e o Judô Kodokan (Judo Tradicional Goshinjutsukan)";
@@ -106330,6 +106677,12 @@ void:dataDump  rdf:type  owl:ObjectProperty .
         martialis:confidenceLevel      conflevel:probable;
         martialis:confidenceRationale  "Single source." .
 
+<https://martial.is/entity/01MA538E4H5AC3CMVGYDC7ZW8K/hasContributor/0>
+        rdf:type                   martialis:Contributor;
+        schema:familyName          "Hobart";
+        schema:givenName           "Peter";
+        martialis:contributorRole  "author" .
+
 <https://martial.is/entity/01M3YH7N5G56SDDKFX0BRZ7T61/hasInteraction/0/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01KZ6DKWJVPE75F5Y89HN5AYNS>;
@@ -106337,6 +106690,13 @@ void:dataDump  rdf:type  owl:ObjectProperty .
         martialis:informationType  infotype:primary;
         martialis:quotation        "Mestre Hassan Iddedir e o seu aluno Jean-Marc Duclos, Casablanca, Marrocos, 1970(?)";
         martialis:supports         true .
+
+<https://martial.is/entity/01MA4SYN3YCYPHBHVEKWABK96D/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:confirmed;
+        martialis:confidenceRationale  "Like Water, English Wikipedia and the AJI history each say Okazaki studied Okinawan karate and put it in his system." .
 
 <https://martial.is/entity/01M5JPY6FNWZ6NQTYR1RV1DMX8>
         rdf:type                  martialis:TeacherAssertion;
@@ -106443,6 +106803,15 @@ void:dataDump  rdf:type  owl:ObjectProperty .
         rdf:type               martialis:NationalityEntry;
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/KOR>;
         schema:sameAs          <http://www.wikidata.org/entity/Q884> .
+
+<https://martial.is/entity/01MA524HF6VE4C97QF6GM62SDW/deathEvent>
+        rdf:type                martialis:DeathEvent;
+        prov:wasDerivedFrom     <https://martial.is/entity/01MA524HF65WCHYP4D7VV4H5H1>;
+        schema:location         <https://martial.is/entity/01MA524HF6VE4C97QF6GM62SDW/deathEvent/deathPlace>;
+        schema:startDate        "2011-05-29";
+        martialis:earliestYear  2011;
+        martialis:hasEvidence   <https://martial.is/entity/01MA524HF6VE4C97QF6GM62SDW/deathEvent/hasEvidence/0>;
+        martialis:latestYear    2011 .
 
 <https://martial.is/entity/01KYHKHAR4H9M5YM0BRM47V835/publisher>
         rdf:type     martialis:Publisher;
@@ -107757,6 +108126,19 @@ void:dataDump  rdf:type  owl:ObjectProperty .
         schema:givenName           "Thomas";
         martialis:contributorRole  "author" .
 
+<https://martial.is/entity/01MA4TY4XHF11DY6ZSMDG9C6EG>
+        rdf:type               martialis:Person;
+        schema:alternateName   "Yoshimatsu Tanaka"@en;
+        schema:alternateName   "Kichimatsu Tanaka"@en;
+        schema:alternateName   "Tanaka Kichimatsu"@ja-Latn;
+        schema:description     "Judo and jujutsu teacher at the Shinyu Kai dojo in Hilo, Hawaii."@en;
+        schema:keywords        "danzan-ryu";
+        schema:keywords        "jujutsu";
+        schema:keywords        "judo";
+        schema:name            "Tanaka Yoshimatsu"@ja-Latn;
+        martialis:hasEvidence  <https://martial.is/entity/01MA4TY4XHF11DY6ZSMDG9C6EG/hasEvidence/0>;
+        martialis:teaches      <https://martial.is/entity/01M5CTXKSPQ3955CRBE2MH0X09> .
+
 <https://martial.is/entity/01M5H542JFNJHTKSG93RZFT29K>
         rdf:type                 martialis:OfficerRole;
         prov:wasDerivedFrom      <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9Y>;
@@ -108270,6 +108652,15 @@ void:dataDump  rdf:type  owl:ObjectProperty .
         martialis:sourceLocation      "358";
         martialis:sourceLocatorLabel  "page";
         martialis:supports            true .
+
+<https://martial.is/entity/01MA524HF6VE4C97QF6GM62SDW/birthEvent>
+        rdf:type                martialis:BirthEvent;
+        prov:wasDerivedFrom     <https://martial.is/entity/01MA524HF65WCHYP4D7VV4H5H1>;
+        schema:location         <https://martial.is/entity/01MA524HF6VE4C97QF6GM62SDW/birthEvent/birthPlace>;
+        schema:startDate        "1917-06-15";
+        martialis:earliestYear  1917;
+        martialis:hasEvidence   <https://martial.is/entity/01MA524HF6VE4C97QF6GM62SDW/birthEvent/hasEvidence/0>;
+        martialis:latestYear    1917 .
 
 <https://martial.is/entity/01M6C5JZZG5YXV79WXGWDM87DF/image>
         rdf:type                    martialis:Photo;
@@ -108910,24 +109301,27 @@ void:dataDump  rdf:type  owl:ObjectProperty .
         schema:sameAs          <http://www.wikidata.org/entity/Q174> .
 
 <https://martial.is/entity/01M5CTXKSPQ3955CRBE2MH0X09>
-        rdf:type                martialis:Person;
-        schema:alternateName    "Henry Okazaki"@en;
-        schema:birthDate        "1890-01-28";
-        schema:birthPlace       <https://martial.is/entity/01M5CTXKSPQ3955CRBE2MH0X09/birthEvent/birthPlace>;
-        schema:deathDate        "1951-07-12";
-        schema:deathPlace       <https://martial.is/entity/01M5CTXKSPQ3955CRBE2MH0X09/deathEvent/deathPlace>;
-        schema:description      "Japanese healer and martial artist who immigrated to Hawaii in 1906 and founded Danzan-ryū jujitsu. His students included Wally Jay and James Yimm Lee."@en;
-        schema:keywords         "jujitsu";
-        schema:keywords         "danzan-ryu";
-        schema:name             "Seishiro Okazaki"@en;
-        schema:name             "岡崎星史郎"@ja;
-        schema:nationality      <https://martial.is/entity/01M5CTXKSPQ3955CRBE2MH0X09/nationality/0>;
-        schema:sameAs           <http://www.wikidata.org/entity/Q769867>;
-        martialis:birthEvent    <https://martial.is/entity/01M5CTXKSPQ3955CRBE2MH0X09/birthEvent>;
-        martialis:deathEvent    <https://martial.is/entity/01M5CTXKSPQ3955CRBE2MH0X09/deathEvent>;
-        martialis:hasEvidence   <https://martial.is/entity/01M5CTXKSPQ3955CRBE2MH0X09/hasEvidence/0>;
-        martialis:primaryImage  <https://martial.is/entity/01M5CTXKSPQ3955CRBE2MH0X09/image>;
-        martialis:teaches       <https://martial.is/entity/01KYDB2SWEEF9ECH5JCW95ZN6B> .
+        rdf:type                       martialis:Person;
+        schema:alternateName           "Henry Okazaki"@en;
+        schema:birthDate               "1890-01-28";
+        schema:birthPlace              <https://martial.is/entity/01M5CTXKSPQ3955CRBE2MH0X09/birthEvent/birthPlace>;
+        schema:deathDate               "1951-07-12";
+        schema:deathPlace              <https://martial.is/entity/01M5CTXKSPQ3955CRBE2MH0X09/deathEvent/deathPlace>;
+        schema:description             "Japanese healer and martial artist who immigrated to Hawaii in 1906 and founded Danzan-ryū jujitsu. His students included Wally Jay and James Yimm Lee."@en;
+        schema:keywords                "jujitsu";
+        schema:keywords                "danzan-ryu";
+        schema:name                    "Seishiro Okazaki"@en;
+        schema:name                    "岡崎星史郎"@ja;
+        schema:nationality             <https://martial.is/entity/01M5CTXKSPQ3955CRBE2MH0X09/nationality/0>;
+        schema:sameAs                  <http://www.wikidata.org/entity/Q769867>;
+        martialis:birthEvent           <https://martial.is/entity/01M5CTXKSPQ3955CRBE2MH0X09/birthEvent>;
+        martialis:deathEvent           <https://martial.is/entity/01M5CTXKSPQ3955CRBE2MH0X09/deathEvent>;
+        martialis:hasEvidence          <https://martial.is/entity/01M5CTXKSPQ3955CRBE2MH0X09/hasEvidence/0>;
+        martialis:hasTeacherAssertion  <https://martial.is/entity/01MA4TY4XH05WSYHNYDPY5PRR7>;
+        martialis:primaryImage         <https://martial.is/entity/01M5CTXKSPQ3955CRBE2MH0X09/image>;
+        martialis:teaches              <https://martial.is/entity/01MA524HF6VE4C97QF6GM62SDW>;
+        martialis:teaches              <https://martial.is/entity/01KYDB2SWEEF9ECH5JCW95ZN6B>;
+        martialis:wasTaughtBy          <https://martial.is/entity/01MA4TY4XHF11DY6ZSMDG9C6EG> .
 
 <https://martial.is/entity/01KZ4TQWK85T5NXJ23Y5SHNKT7/hasEvidence/5>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -112691,6 +113085,24 @@ void:dataDump  rdf:type  owl:ObjectProperty .
 <https://martial.is/entity/01KZ3QDN0Y5ND8GB6QYGF7Y41D/publisher>
         rdf:type     martialis:Publisher;
         schema:name  "Aikido Takemusu - Taku Ma Dojo" .
+
+<https://martial.is/entity/01MA4S818QZFET6BG8P3JNV0N7>
+        rdf:type                        martialis:Source;
+        schema:archivedAt               <https://en.wikipedia.org/w/index.php?title=Danzan-ry%C5%AB&oldid=1386947853>;
+        schema:description              "English Wikipedia article on Danzan-ryū, the jujutsu system founded by Seishiro Okazaki in Hawaii: his training in Hilo, the 1924 study trip to Japan, the name, the Kodenkan school, and the descendant organizations. Carries multiple-issues, more-citations and promotional-content banners; most statements have no footnote."@en;
+        schema:inLanguage               "en";
+        schema:keywords                 "secondary-source";
+        schema:keywords                 "style";
+        schema:name                     "Danzan-ryū";
+        schema:publisher                <https://martial.is/entity/01MA4S818QZFET6BG8P3JNV0N7/publisher>;
+        schema:url                      <https://en.wikipedia.org/wiki/Danzan-ry%C5%AB>;
+        martialis:accessed              "2026-12-18";
+        martialis:archiveDate           "2026-11-21";
+        martialis:hasContributor        <https://martial.is/entity/01MA4S818QZFET6BG8P3JNV0N7/hasContributor/0>;
+        martialis:partOf                <https://martial.is/entity/01M0DAPE2TQH2MRBECJBV2VK35>;
+        martialis:peerReview            <https://w3id.org/martialis/vocab/peer-review/not_peer_reviewed>;
+        martialis:sourceClassification  srcclass:authored;
+        martialis:sourceType            "entry-encyclopedia" .
 
 <https://martial.is/entity/01M3YH7N5G7QNDP3ZSHE1JCDQ7/hasInteraction/0/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -117015,6 +117427,14 @@ void:dataDump  rdf:type  owl:ObjectProperty .
         martialis:sourceLocatorLabel  "page";
         martialis:supports            true .
 
+<https://martial.is/entity/01MA52T9APQ6RY7DH51DXWHAS0/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01MA52T9APXW73BR5E12HNKW46>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Small Circle Jujitsu™ finds its roots in Kodenkan Jujitsu, developed by Professor Henry S. Okazaki in Hawaii.";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M34T0D16MWY3ZQD5MWRBNTX0/publisher>
         rdf:type     martialis:Publisher;
         schema:name  "Shotokai Portugal" .
@@ -117222,7 +117642,7 @@ void:dataDump  rdf:type  owl:ObjectProperty .
 
 <https://martial.is/data.ttl#dataset/class/Person>
         void:class     martialis:Person;
-        void:entities  1110 .
+        void:entities  1112 .
 
 <https://martial.is/entity/01M5HMRGB7WN9HHYCGJYQZPTAB/hasEvidence/1>
         rdf:type                      martialis:SourceAssertionRelation;
@@ -118120,6 +118540,12 @@ void:dataDump  rdf:type  owl:ObjectProperty .
 <https://martial.is/entity/01KZ1BZ2EHFQKP0CMDXKX667S3/publisher>
         rdf:type     martialis:Publisher;
         schema:name  "okinawankarate.org" .
+
+<https://martial.is/entity/01MA524HF6VE4C97QF6GM62SDW/image/imageAttribution>
+        rdf:type                   martialis:Attribution;
+        schema:citation            "Danzan.com, Professor Wally Jay";
+        schema:url                 <https://www.danzan.com/HTML/PEOPLE/wally.html>;
+        martialis:informationType  infotype:secondary .
 
 <https://martial.is/entity/01M3YH7N5G1D2DPVTSXHSST65R/hasInteraction/0/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -120883,6 +121309,13 @@ dcat:Dataset  rdf:type  owl:Class .
         martialis:quotation        "Royce Gracie is famed for winning the first-ever UFC Tournament in November 1993.";
         martialis:supports         true .
 
+<https://martial.is/entity/01MA524HF6YJ18DR8EE03PV7G1/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:probable;
+        martialis:confidenceRationale  "The AJI history lists him among its Judan. No date." .
+
 <https://martial.is/entity/01KJJAWN29MA64W22606R3WD77/birthEvent/birthPlace>
         rdf:type               martialis:GeoRef;
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/PRT>;
@@ -123026,6 +123459,13 @@ dcat:Dataset  rdf:type  owl:Class .
         martialis:informationType  infotype:secondary;
         martialis:quotation        "After two years he caught the eye of Anciong Bacon, the Grandmaster of Balintawak. Bacon asked Presas to become one of his personal students.";
         martialis:supports         true .
+
+<https://martial.is/entity/01MA4SYN3YKK7Q976VK8EW2DRM/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:possible;
+        martialis:confidenceRationale  "The AJI history lists Yoshin Ryu among Okazaki's studies; English Wikipedia, but _without_ a footnote, names his Yōshin-ryū teacher in Hilo and his 1924 Yōshin-ryū study. No source outside the lineage, none names the Yōshin-ryū line, and none says it shaped Danzan-ryū." .
 
 <https://martial.is/entity/01M95N7AW2XVYHF7AV73D35G8E/hasEvidence/1>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -126231,6 +126671,12 @@ dcat:Dataset  rdf:type  owl:Class .
         martialis:hasInteraction  <https://martial.is/entity/01M3YH7N5G3KF1T30TZY88KPAQ/hasInteraction/0>;
         martialis:role            <https://w3id.org/martialis/vocab/teacher-role/student>;
         martialis:teacher         <https://martial.is/entity/01KZW2JNB8NH2ZZDYW1RNPGE52> .
+
+<https://martial.is/entity/01MA52T9APBSVCH94NJ6CC1AJM/photos/0/imageAttribution>
+        rdf:type                   martialis:Attribution;
+        schema:citation            "Small Circle Jujitsu logo, smallcirclejujitsu.com";
+        schema:url                 <https://smallcirclejujitsu.com/>;
+        martialis:informationType  infotype:secondary .
 
 <https://martial.is/entity/01M5H4AFG2ZRRQ0T4STJDTFRAR/image/imageAttribution>
         rdf:type                   martialis:Attribution;
@@ -130489,6 +130935,14 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         rdf:type     martialis:Publisher;
         schema:name  "jonbluming.nl (official Jon Bluming site)" .
 
+<https://martial.is/entity/01MA4SYN3YKK7Q976VK8EW2DRM/hasEvidence/2>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01MA4S818QZFET6BG8P3JNV0N7>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/indirect>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "In 1924, Okazaki returned to Japan and undertook a study of the various schools, or ryū-ha, of the then most popular Jūjutsu styles of Yōshin-ryū, Namba-Shoshin Ryū, Iwaga Ryū, Kosogabe Ryū, Kōdōkan Jūdō, and several others.";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M6A2A5ZE57AHTE440KYW560X/hasInteraction/0/hasEvidence/0>
         rdf:type                      martialis:SourceAssertionRelation;
         martialis:basedOnSource       <https://martial.is/entity/01M6A208ZNPSHKF5VJ6T8GGKH5>;
@@ -132214,6 +132668,14 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         martialis:participant        <https://martial.is/entity/01M6C1FR4AT9P5ZAYZS2V0X2VJ>;
         martialis:participationRole  <https://w3id.org/martialis/vocab/event-role/competitor> .
 
+<https://martial.is/entity/01MA4SYN3YCYPHBHVEKWABK96D/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M5CTXKSPGX6VTA9SBAVANA90>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "A synthesis of several older styles of jujutsu, Okazaki included in the system elements of his studies of Judo, Okinawan karate, Chinese kung-fu, Hawaiian Lua, Filipino knife fighting (escrima), boxing and wrestling, as well as traditional Japanese restorative massage and healing techniques (Seifukujutsu).";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M0QPYHH1Y9SVXGBXC36J89Z3/hasSite/0/location>
         rdf:type               martialis:GeoRef;
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/CHN>;
@@ -133028,6 +133490,16 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         martialis:hasEvidence  <https://martial.is/entity/01M2Z6TY1PR5DSFPQFPGRY6BQX/hasEvidence/0>;
         martialis:hasEvidence  <https://martial.is/entity/01M2Z6TY1PR5DSFPQFPGRY6BQX/hasEvidence/1>;
         martialis:teaches      <https://martial.is/entity/01M2Z6TY1PD3RHPKEB6543X6D1> .
+
+<https://martial.is/entity/01MA4S818Q2BNRZQ6535C33QXF>
+        rdf:type                     martialis:StyleRelationAssertion;
+        prov:wasDerivedFrom          <https://martial.is/entity/01KYD5XMNMC3D3DST96C876VKM>;
+        prov:wasDerivedFrom          <https://martial.is/entity/01MA4S818QZFET6BG8P3JNV0N7>;
+        martialis:hasConfidence      <https://martial.is/entity/01MA4S818Q2BNRZQ6535C33QXF/hasConfidence>;
+        martialis:hasEvidence        <https://martial.is/entity/01MA4S818Q2BNRZQ6535C33QXF/hasEvidence/0>;
+        martialis:hasEvidence        <https://martial.is/entity/01MA4S818Q2BNRZQ6535C33QXF/hasEvidence/1>;
+        martialis:relatedStyle       <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9G>;
+        martialis:styleRelationType  stylerel:variant_of .
 
 <https://martial.is/entity/01M3YH7N5GTNAEP0FC33R9HDHV/hasConfidence>
         rdf:type                       martialis:Confidence;
@@ -136455,6 +136927,14 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         martialis:interactionPeriod  <https://martial.is/entity/01M3YH7N5G59VDWH68E5P0A8A5/hasInteraction/0/interactionPeriod>;
         martialis:interactionPlace   <https://martial.is/entity/01KJJAWN29MA64W22606R3WD84> .
 
+<https://martial.is/entity/01MA524HF6YJ18DR8EE03PV7G1/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01MA4S818QRMRCWDMTDPMJV5F9>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "They include Professor Jack Wheat, Director and Professor Wally Jay, Life & Charter Member. These Professors are of the rank of Judan.";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M5JPY6FNTKTM2JF4AX1NTAWJ>
         rdf:type                 martialis:HonorAssertion;
         prov:wasDerivedFrom      <https://martial.is/entity/01M5G930MN1VM84DEZNGEZP48E>;
@@ -138633,6 +139113,7 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         martialis:hasEvidence   <https://martial.is/entity/01M9TJZMCX3VMJRQGA29J2NVV3/hasEvidence/1>;
         martialis:hasEvidence   <https://martial.is/entity/01M9TJZMCX3VMJRQGA29J2NVV3/hasEvidence/0>;
         martialis:hasStyleRelationAssertion  <https://martial.is/entity/01M9TJZMCXA2ARR96PVBBYWWCM>;
+        martialis:hasStyleRelationAssertion  <https://martial.is/entity/01MA538E4H10X94T9C9FBCP1D4>;
         martialis:hasStyleRelationAssertion  <https://martial.is/entity/01M9TJZMCX9ZXBR3RZGC8NXRSJ>;
         martialis:styleType     <https://w3id.org/martialis/vocab/style-classification/modern>;
         martialis:variantOf     <https://martial.is/entity/01KYEY02EKTWX5K8ZBVZ9SQHYS> .
@@ -138917,6 +139398,14 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         martialis:assessedBy           <https://martial.is/agent/FSM>;
         martialis:confidenceLevel      conflevel:probable;
         martialis:confidenceRationale  "Multiple well-sourced references about this link" .
+
+<https://martial.is/entity/01MA524HF66NWJ6FG6NZHKZS2X/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01MA4S818QZFET6BG8P3JNV0N7>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Wally Jay had studied boxing, weightlifting, judo and jujitsu from various instructors before 1944, when he received his black belt in Kodenkan Danzan Ryu Jujitsu from Okazaki.";
+        martialis:supports         true .
 
 <https://martial.is/entity/01KJJAWN29MA64W22606R3WD84/hasSite/4/sitePeriod>
         rdf:type             martialis:TimeInterval;
@@ -142976,6 +143465,16 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         martialis:sourceClassification  srcclass:authored;
         martialis:sourceType            "entry-encyclopedia" .
 
+<https://martial.is/entity/01MA4SYN3YS24KPY0XG6GHHV9G>
+        rdf:type                     martialis:StyleRelationAssertion;
+        prov:wasDerivedFrom          <https://martial.is/entity/01KYD5XMNMC3D3DST96C876VKM>;
+        prov:wasDerivedFrom          <https://martial.is/entity/01M5CTXKSPGX6VTA9SBAVANA90>;
+        martialis:hasConfidence      <https://martial.is/entity/01MA4SYN3YS24KPY0XG6GHHV9G/hasConfidence>;
+        martialis:hasEvidence        <https://martial.is/entity/01MA4SYN3YS24KPY0XG6GHHV9G/hasEvidence/0>;
+        martialis:hasEvidence        <https://martial.is/entity/01MA4SYN3YS24KPY0XG6GHHV9G/hasEvidence/1>;
+        martialis:relatedStyle       <https://martial.is/entity/01KYEY02EKTWX5K8ZBVZ9SQHYS>;
+        martialis:styleRelationType  stylerel:influenced_by .
+
 <https://martial.is/entity/01M64QW2FNWYQQAF1MZAMM9PDA/publisher>
         rdf:type     martialis:Publisher;
         schema:name  "E-Judo Forum" .
@@ -144433,6 +144932,10 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         martialis:quotation        "天正年間に大野将監によって創始され、林崎甚助、その後の伝承は不明なところがあるが、幕末から明治にかけて、十四代金子助三郎、直参旗本の十五代、柴田衛守がこの流派の中興の祖といわれている。";
         martialis:supports         true .
 
+<https://martial.is/entity/01MA52T9AP1K7ZDM93V51HEWSE/publisher>
+        rdf:type     martialis:Publisher;
+        schema:name  "Wikimedia Foundation" .
+
 <https://martial.is/entity/01M3YH7N5GN6Z0NGDQQRPB00FE/hasConfidence>
         rdf:type                       martialis:Confidence;
         prov:wasAttributedTo           <https://martial.is/agent/FSM>;
@@ -144757,6 +145260,14 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         martialis:sourceLocation      "174";
         martialis:sourceLocatorLabel  "page";
         martialis:supports            true .
+
+<https://martial.is/entity/01MA4SYN3YS24KPY0XG6GHHV9G/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M5CTXKSPGX6VTA9SBAVANA90>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "A synthesis of several older styles of jujutsu, Okazaki included in the system elements of his studies of Judo, Okinawan karate, Chinese kung-fu, Hawaiian Lua, Filipino knife fighting (escrima), boxing and wrestling, as well as traditional Japanese restorative massage and healing techniques (Seifukujutsu).";
+        martialis:supports         true .
 
 <https://martial.is/entity/01M3YH7N5G7XR1KA105W7WFFTY/hasInteraction/0/hasEvidence/1>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -146943,6 +147454,11 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/history>;
         martialis:sourceType            "article" .
 
+<https://martial.is/entity/01MA524HF6VE4C97QF6GM62SDW/nationality/0>
+        rdf:type               martialis:NationalityEntry;
+        schema:addressCountry  <http://publications.europa.eu/resource/authority/country/USA>;
+        schema:sameAs          <http://www.wikidata.org/entity/Q30> .
+
 <https://martial.is/entity/01M5HN1CX5JXNXYDMJN4V36KW6>
         rdf:type                martialis:Style;
         schema:description      "Family style of taijiquan originated by Wu Quanyou and taught by his son Wu Jianquan and grandsons Wu Gongyi and Wu Gongzao; it evolved from Yang style and is known for smaller movements and a leaning posture."@en;
@@ -148393,6 +148909,13 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         martialis:quotation        "Fortunately, the prominent swordsman and master of kendo Nakayama Hakudo offered Funakoshi the use of his own dojo in Hongo-Yumi-cho during the times when it was unoccupied.";
         martialis:supports         true .
 
+<https://martial.is/entity/01MA4TY4XH05WSYHNYDPY5PRR7/hasInteraction/0>
+        rdf:type               martialis:TeacherInteraction;
+        prov:wasDerivedFrom    <https://martial.is/entity/01MA4S818QZFET6BG8P3JNV0N7>;
+        prov:wasDerivedFrom    <https://martial.is/entity/01MA4S818QRMRCWDMTDPMJV5F9>;
+        martialis:hasEvidence  <https://martial.is/entity/01MA4TY4XH05WSYHNYDPY5PRR7/hasInteraction/0/hasEvidence/0>;
+        martialis:hasEvidence  <https://martial.is/entity/01MA4TY4XH05WSYHNYDPY5PRR7/hasInteraction/0/hasEvidence/1> .
+
 <https://martial.is/entity/01KZ687R9NNAW51ZDJJSC21QVY/hasEvidence/3>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01M3M37BCNGFVTWCX3CERQFWTH>;
@@ -149346,6 +149869,13 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         rdf:type     martialis:Publisher;
         schema:name  "Wikimedia Foundation" .
 
+<https://martial.is/entity/01MA52T9APPF6EVK24HG1XENV1/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:confirmed;
+        martialis:confidenceRationale  "EN Wikipedia, citing the Alameda Sun and Black Belt, calls it a style of jujutsu; the SCJ history says the same." .
+
 <https://martial.is/entity/01M5H4HK029D1V10947VZ9VYEC/hasConfidence>
         rdf:type                       martialis:Confidence;
         prov:wasAttributedTo           <https://martial.is/agent/FSM>;
@@ -149637,6 +150167,14 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         rdf:type               martialis:NationalityEntry;
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/GRC>;
         schema:sameAs          <http://www.wikidata.org/entity/Q41> .
+
+<https://martial.is/entity/01MA4S818QMTCVPDV78P50PCEN/foundedEvent/hasEvidence/4>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01MA4S818QRMRCWDMTDPMJV5F9>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Professor Okazaki eventually returned to Hawaii and formed an eclectic system called \"Kodenkan\". [...] He gave the name Danzan Ryu to his school of Jujitsu.";
+        martialis:supports         true .
 
 <https://martial.is/entity/01M3YH7N5G3P2NK0QK4F3TY817/hasInteraction/0>
         rdf:type                     martialis:TeacherInteraction;
@@ -150369,6 +150907,24 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:informationType  infotype:secondary;
         martialis:quotation        "天明6年（1786年）、文化元年（1804年）という説もあるが寛政2年4月4日が正しい。";
         martialis:supports         true .
+
+<https://martial.is/entity/01MA52T9AP1K7ZDM93V51HEWSE>
+        rdf:type                        martialis:Source;
+        schema:archivedAt               <https://en.wikipedia.org/w/index.php?title=Small_Circle_JuJitsu&oldid=1347440090>;
+        schema:description              "English Wikipedia article on Small Circle Jujitsu, Wally Jay's style: its roots in Danzan-ryū and Ken Kawachi's judo, its principles, and its spread through Remy Presas and Jack Hogan. Carries a more-citations banner (April 2026)."@en;
+        schema:inLanguage               "en";
+        schema:keywords                 "secondary-source";
+        schema:keywords                 "style";
+        schema:name                     "Small Circle JuJitsu";
+        schema:publisher                <https://martial.is/entity/01MA52T9AP1K7ZDM93V51HEWSE/publisher>;
+        schema:url                      <https://en.wikipedia.org/wiki/Small_Circle_JuJitsu>;
+        martialis:accessed              "2026-12-18";
+        martialis:archiveDate           "2026-04-06";
+        martialis:hasContributor        <https://martial.is/entity/01MA52T9AP1K7ZDM93V51HEWSE/hasContributor/0>;
+        martialis:partOf                <https://martial.is/entity/01M0DAPE2TQH2MRBECJBV2VK35>;
+        martialis:peerReview            <https://w3id.org/martialis/vocab/peer-review/not_peer_reviewed>;
+        martialis:sourceClassification  srcclass:authored;
+        martialis:sourceType            "entry-encyclopedia" .
 
 <https://martial.is/entity/01M3YH7N5GW4JKZ61K1MS4ZNVQ/hasInteraction/0/hasEvidence/1>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -151337,6 +151893,16 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:sourceClassification  srcclass:authored;
         martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/history>;
         martialis:sourceType            "webpage" .
+
+<https://martial.is/entity/01MA538E4H10X94T9C9FBCP1D4/hasEvidence/1>
+        rdf:type                      martialis:SourceAssertionRelation;
+        martialis:basedOnSource       <https://martial.is/entity/01MA538E4H5AC3CMVGYDC7ZW8K>;
+        martialis:evidenceType        <https://w3id.org/martialis/vocab/evidence-type/indirect>;
+        martialis:informationType     infotype:primary;
+        martialis:quotation           "Nosotros [Remy Presas, George Dillman y Wally Jay] sentíamos que podíamos aprender algo unos de otros, y esto fue justamente lo que pasó.";
+        martialis:sourceLocation      "72";
+        martialis:sourceLocatorLabel  "page";
+        martialis:supports            true .
 
 <https://martial.is/entity/01M5H483CZDTVBZWJS6HPZMBCW/hasConfidence>
         rdf:type                       martialis:Confidence;
@@ -153916,7 +154482,7 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
 
 <https://martial.is/data.ttl#dataset/class/Source>
         void:class     martialis:Source;
-        void:entities  1854 .
+        void:entities  1860 .
 
 <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1SC/nationality/0>
         rdf:type               martialis:NationalityEntry;
@@ -154504,6 +155070,31 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/BRA>;
         schema:name            "Salvador";
         schema:sameAs          <http://www.wikidata.org/entity/Q36947> .
+
+<https://martial.is/entity/01MA524HF6VE4C97QF6GM62SDW>
+        rdf:type                       martialis:Person;
+        schema:alternateName           "Wallace Jay"@en;
+        schema:alternateName           "Wah-leong Jay"@en;
+        schema:birthDate               "1917-06-15";
+        schema:birthPlace              <https://martial.is/entity/01MA524HF6VE4C97QF6GM62SDW/birthEvent/birthPlace>;
+        schema:deathDate               "2011-05-29";
+        schema:deathPlace              <https://martial.is/entity/01MA524HF6VE4C97QF6GM62SDW/deathEvent/deathPlace>;
+        schema:description             "Jujitsu and judo teacher, and founder of Small Circle Jujitsu."@en;
+        schema:keywords                "jujitsu";
+        schema:keywords                "danzan-ryu";
+        schema:keywords                "judo";
+        schema:name                    "Wally Jay"@en;
+        schema:nationality             <https://martial.is/entity/01MA524HF6VE4C97QF6GM62SDW/nationality/0>;
+        schema:sameAs                  <http://www.wikidata.org/entity/Q10834319>;
+        martialis:birthEvent           <https://martial.is/entity/01MA524HF6VE4C97QF6GM62SDW/birthEvent>;
+        martialis:deathEvent           <https://martial.is/entity/01MA524HF6VE4C97QF6GM62SDW/deathEvent>;
+        martialis:hasEvidence          <https://martial.is/entity/01MA524HF6VE4C97QF6GM62SDW/hasEvidence/1>;
+        martialis:hasEvidence          <https://martial.is/entity/01MA524HF6VE4C97QF6GM62SDW/hasEvidence/0>;
+        martialis:hasRankAssertion     <https://martial.is/entity/01MA524HF6YJ18DR8EE03PV7G1>;
+        martialis:hasRankAssertion     <https://martial.is/entity/01MA524HF66NWJ6FG6NZHKZS2X>;
+        martialis:hasTeacherAssertion  <https://martial.is/entity/01MA524HF667FHT7ZJ3WMXXMY6>;
+        martialis:primaryImage         <https://martial.is/entity/01MA524HF6VE4C97QF6GM62SDW/image>;
+        martialis:wasTaughtBy          <https://martial.is/entity/01M5CTXKSPQ3955CRBE2MH0X09> .
 
 <https://martial.is/entity/01M5JG4Y25H3040ABEHRCYZW4M/foundedEvent/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -155775,6 +156366,23 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:informationType  infotype:secondary;
         martialis:quotation        "関口新心流の他に、山名新九郎から天神真楊流、竹中勇から澁川流を学んだ。";
         martialis:supports         true .
+
+<https://martial.is/entity/01MA4S818QMTCVPDV78P50PCEN/foundedEvent>
+        rdf:type                martialis:FoundingEvent;
+        prov:wasDerivedFrom     <https://martial.is/entity/01KYD5XMNMC3D3DST96C876VKM>;
+        prov:wasDerivedFrom     <https://martial.is/entity/01MA4S818QZFET6BG8P3JNV0N7>;
+        prov:wasDerivedFrom     <https://martial.is/entity/01M5CTXKSPGX6VTA9SBAVANA90>;
+        prov:wasDerivedFrom     <https://martial.is/entity/01MA4S818QRMRCWDMTDPMJV5F9>;
+        schema:location         <https://martial.is/entity/01MA4S818QMTCVPDV78P50PCEN/foundedEvent/location>;
+        schema:startDate        "192X";
+        martialis:earliestYear  1920;
+        martialis:founder       <https://martial.is/entity/01M5CTXKSPQ3955CRBE2MH0X09>;
+        martialis:hasEvidence   <https://martial.is/entity/01MA4S818QMTCVPDV78P50PCEN/foundedEvent/hasEvidence/1>;
+        martialis:hasEvidence   <https://martial.is/entity/01MA4S818QMTCVPDV78P50PCEN/foundedEvent/hasEvidence/2>;
+        martialis:hasEvidence   <https://martial.is/entity/01MA4S818QMTCVPDV78P50PCEN/foundedEvent/hasEvidence/0>;
+        martialis:hasEvidence   <https://martial.is/entity/01MA4S818QMTCVPDV78P50PCEN/foundedEvent/hasEvidence/3>;
+        martialis:hasEvidence   <https://martial.is/entity/01MA4S818QMTCVPDV78P50PCEN/foundedEvent/hasEvidence/4>;
+        martialis:latestYear    1929 .
 
 <https://martial.is/entity/01KJJAWN29MA64W22606R3WD68/nationality/0>
         rdf:type               martialis:NationalityEntry;
@@ -157712,6 +158320,18 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:role            <https://w3id.org/martialis/vocab/teacher-role/student>;
         martialis:teacher         <https://martial.is/entity/01KZQ7BS7KE7CA2V6JEWMWZ7SW> .
 
+<https://martial.is/entity/01MA4SYN3YCYPHBHVEKWABK96D>
+        rdf:type                     martialis:StyleRelationAssertion;
+        prov:wasDerivedFrom          <https://martial.is/entity/01KYD5XMNMC3D3DST96C876VKM>;
+        prov:wasDerivedFrom          <https://martial.is/entity/01M5CTXKSPGX6VTA9SBAVANA90>;
+        prov:wasDerivedFrom          <https://martial.is/entity/01MA4S818QRMRCWDMTDPMJV5F9>;
+        martialis:hasConfidence      <https://martial.is/entity/01MA4SYN3YCYPHBHVEKWABK96D/hasConfidence>;
+        martialis:hasEvidence        <https://martial.is/entity/01MA4SYN3YCYPHBHVEKWABK96D/hasEvidence/2>;
+        martialis:hasEvidence        <https://martial.is/entity/01MA4SYN3YCYPHBHVEKWABK96D/hasEvidence/1>;
+        martialis:hasEvidence        <https://martial.is/entity/01MA4SYN3YCYPHBHVEKWABK96D/hasEvidence/0>;
+        martialis:relatedStyle       <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9S>;
+        martialis:styleRelationType  stylerel:influenced_by .
+
 <https://martial.is/entity/01M6EF8Y2KH217V5NS8E5CQZX9/hasInteraction/0/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01M6EF6KKAT03B1XNQZJ147MMK>;
@@ -158017,6 +158637,13 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:sourceLocation      "Kashima Shinden Jikishinkage-ryu Kenjutsu";
         martialis:sourceLocatorLabel  "section";
         martialis:supports            true .
+
+<https://martial.is/entity/01MA52T9APN9434GADHWWSRBRJ/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:probable;
+        martialis:confidenceRationale  "Like Water says Jay combined his boxing with jujitsu and judo; EN Wikipedia lists boxing as a parent art, without a footnote. Neither says what boxing gave the style." .
 
 <https://martial.is/entity/01M8PT9RM2J3P7PZ897KQAKX5T/image/imageAttribution>
         rdf:type                   martialis:Attribution;
@@ -163413,6 +164040,13 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
         martialis:informationType  infotype:secondary;
         martialis:supports         true .
+
+<https://martial.is/entity/01MA4TY4XH05WSYHNYDPY5PRR7/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:probable;
+        martialis:confidenceRationale  "The AJI history, the lineage's own account, and EN Wikipedia, without a footnote, both state it. No outside source. Style not set: the AJI says Judo, Wikipedia Yōshin-ryū jujutsu." .
 
 <https://martial.is/entity/01KZBS9WCMQ58J7VRHTDQJN9HE/deathEvent/hasEvidence/1>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -171528,6 +172162,14 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         rdf:type             martialis:TimeInterval;
         martialis:startYear  1956 .
 
+<https://martial.is/entity/01MA4TY4XH05WSYHNYDPY5PRR7/hasInteraction/0/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01MA4S818QRMRCWDMTDPMJV5F9>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "he began his study of Judo under the tutoralage [sic] of Master Yoshimatsu (Kichimatsu) Tanaka at the Shinyu Kai Dojo in Hilo.";
+        martialis:supports         true .
+
 <https://martial.is/entity/01KJJAWN29MA64W22606R3WD63/birthEvent>
         rdf:type                martialis:BirthEvent;
         schema:location         <https://martial.is/entity/01KJJAWN29MA64W22606R3WD63/birthEvent/birthPlace>;
@@ -172763,6 +173405,21 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:rankStyle      <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9B>;
         martialis:rankSystem     <https://martial.is/entity/01M11K25NF0E7HG8HWVWM2P3FG>;
         martialis:rankType       <https://w3id.org/martialis/vocab/rank-type/dan> .
+
+<https://martial.is/entity/01MA4S818QRMRCWDMTDPMJV5F9>
+        rdf:type                        martialis:Source;
+        schema:archivedAt               <http://web.archive.org/web/20261217163414/https://americanjujitsuinstitute.org/pages/organization/history>;
+        schema:description              "History page of the American Jujitsu Institute: a biography of its founder Henry Seishiro Okazaki (training under Tanaka in Hilo, the 1924 trip to Japan, the Kodenkan system and the Danzan Ryu name) and the organization's background from the 1939 American Jujitsu Guild, with its 1947 officers."@en;
+        schema:inLanguage               "en";
+        schema:name                     "American Jujitsu Institute :: History";
+        schema:publisher                <https://martial.is/entity/01MA4S818QRMRCWDMTDPMJV5F9/publisher>;
+        schema:url                      <https://americanjujitsuinstitute.org/pages/organization/history>;
+        martialis:accessed              "2026-12-18";
+        martialis:archiveDate           "2026-12-17";
+        martialis:hasContributor        <https://martial.is/entity/01MA4S818QRMRCWDMTDPMJV5F9/hasContributor/0>;
+        martialis:lineageTradition      true;
+        martialis:sourceClassification  srcclass:authored;
+        martialis:sourceType            "webpage" .
 
 <https://martial.is/entity/01M69YKDGQV5QWC0851EBDBF8P/birthEvent>
         rdf:type                martialis:BirthEvent;
@@ -176339,6 +176996,19 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:relatedStyle       <https://martial.is/entity/01KZ6XT5DSFQG9TRGDK9AQFZCW>;
         martialis:styleRelationType  stylerel:variant_of .
 
+<https://martial.is/entity/01MA4SYN3Y48JQ9BBBGW04XPFH>
+        rdf:type                     martialis:StyleRelationAssertion;
+        prov:wasDerivedFrom          <https://martial.is/entity/01KYD5XMNMC3D3DST96C876VKM>;
+        prov:wasDerivedFrom          <https://martial.is/entity/01M5CTXKSPGX6VTA9SBAVANA90>;
+        prov:wasDerivedFrom          <https://martial.is/entity/01MA4S818QRMRCWDMTDPMJV5F9>;
+        martialis:hasConfidence      <https://martial.is/entity/01MA4SYN3Y48JQ9BBBGW04XPFH/hasConfidence>;
+        martialis:hasEvidence        <https://martial.is/entity/01MA4SYN3Y48JQ9BBBGW04XPFH/hasEvidence/2>;
+        martialis:hasEvidence        <https://martial.is/entity/01MA4SYN3Y48JQ9BBBGW04XPFH/hasEvidence/1>;
+        martialis:hasEvidence        <https://martial.is/entity/01MA4SYN3Y48JQ9BBBGW04XPFH/hasEvidence/3>;
+        martialis:hasEvidence        <https://martial.is/entity/01MA4SYN3Y48JQ9BBBGW04XPFH/hasEvidence/0>;
+        martialis:relatedStyle       <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9B>;
+        martialis:styleRelationType  stylerel:derived_from .
+
 <https://martial.is/entity/01M6C1FR4A27WCH1YTX7PEKVYV/nationality/0>
         rdf:type               martialis:NationalityEntry;
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/USA>;
@@ -176486,6 +177156,16 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:informationType  infotype:secondary;
         martialis:quotation        "In 1856, prior to the restoration, the shogunate had attempted to strengthen its defensive capabilities by establishing the Kōbusho [...], a military academy that was based on maintaining traditional values of civil and martial arts (bun-bu).";
         martialis:supports         true .
+
+<https://martial.is/entity/01MA52T9APBSVCH94NJ6CC1AJM/foundedEvent/hasEvidence/0>
+        rdf:type                      martialis:SourceAssertionRelation;
+        martialis:basedOnSource       <https://martial.is/entity/01KYD5XMNMC3D3DST96C876VKM>;
+        martialis:evidenceType        <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType     infotype:secondary;
+        martialis:quotation           "After Jay and his family moved to the Bay Area in 1950, he formed the Island Judo Jujitsu Club, which trained in a gym he built behind his house in Alameda. [...] He incorporated Kawachi’s insights on how to gain and use leverage to break holds and throw opponents more effectively into his own creation, Small Circle Theory, which eventually yielded national championships for members of the club.";
+        martialis:sourceLocation      "128";
+        martialis:sourceLocatorLabel  "page";
+        martialis:supports            true .
 
 <https://martial.is/entity/01M3YH7N5GA0F4KZ8V9ES2AWZK/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -177533,6 +178213,16 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:basedOnSource    <https://martial.is/entity/01M5G930MN1VM84DEZNGEZP48E>;
         martialis:informationType  infotype:secondary;
         martialis:supports         true .
+
+<https://martial.is/entity/01MA4S818Q2BNRZQ6535C33QXF/hasEvidence/0>
+        rdf:type                      martialis:SourceAssertionRelation;
+        martialis:basedOnSource       <https://martial.is/entity/01KYD5XMNMC3D3DST96C876VKM>;
+        martialis:evidenceType        <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType     infotype:secondary;
+        martialis:quotation           "In Okazaki’s quest for perfection, he developed his own style of jujitsu, drawing on all of the arts he had studied.";
+        martialis:sourceLocation      "128";
+        martialis:sourceLocatorLabel  "page";
+        martialis:supports            true .
 
 <https://martial.is/entity/01M4X6GT6AV5YV71V8YX4WZWF4/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -178607,6 +179297,16 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:informationType  infotype:secondary;
         martialis:quotation        "They studied under Japanese jujutsu masters Yukio Tani and Sadakazu Uyenishi and later opened their own London dojo.";
         martialis:supports         true .
+
+<https://martial.is/entity/01MA52T9APN9434GADHWWSRBRJ>
+        rdf:type                     martialis:StyleRelationAssertion;
+        prov:wasDerivedFrom          <https://martial.is/entity/01KYD5XMNMC3D3DST96C876VKM>;
+        prov:wasDerivedFrom          <https://martial.is/entity/01MA52T9AP1K7ZDM93V51HEWSE>;
+        martialis:hasConfidence      <https://martial.is/entity/01MA52T9APN9434GADHWWSRBRJ/hasConfidence>;
+        martialis:hasEvidence        <https://martial.is/entity/01MA52T9APN9434GADHWWSRBRJ/hasEvidence/1>;
+        martialis:hasEvidence        <https://martial.is/entity/01MA52T9APN9434GADHWWSRBRJ/hasEvidence/0>;
+        martialis:relatedStyle       <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9N>;
+        martialis:styleRelationType  stylerel:influenced_by .
 
 <https://martial.is/entity/01M8SA0X7H0Q9KWJWZ3232YV3S/hasConfidence>
         rdf:type                       martialis:Confidence;
@@ -179768,6 +180468,16 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         rdf:type                martialis:Publisher;
         schema:name             "UFC";
         martialis:publisherOrg  <https://martial.is/entity/01M8V43DYW8973W2WC7X5XXR4T> .
+
+<https://martial.is/entity/01MA4SYN3Y48JQ9BBBGW04XPFH/hasEvidence/3>
+        rdf:type                      martialis:SourceAssertionRelation;
+        martialis:basedOnSource       <https://martial.is/entity/01KYD5XMNMC3D3DST96C876VKM>;
+        martialis:evidenceType        <https://w3id.org/martialis/vocab/evidence-type/indirect>;
+        martialis:informationType     infotype:secondary;
+        martialis:quotation           "in his off-hours trained rigorously in judo and jujitsu with Seishiro Okazaki, a prominent Japanese American teacher in Honolulu.";
+        martialis:sourceLocation      "121";
+        martialis:sourceLocatorLabel  "page";
+        martialis:supports            true .
 
 <https://martial.is/entity/01KZ1Y9KD1X90AH5XMY9P6T3X6/foundedEvent/hasEvidence/1>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -184752,6 +185462,15 @@ dcat:Distribution  rdf:type  owl:Class .
         prov:wasDerivedFrom    <https://martial.is/entity/01M00NPBTPWWBSJZRMYXBESJ97>;
         martialis:hasEvidence  <https://martial.is/entity/01M3YH7N5GSVAM1PW8KKDPPDMR/hasInteraction/0/hasEvidence/0> .
 
+<https://martial.is/entity/01MA524HF6VE4C97QF6GM62SDW/hasEvidence/0>
+        rdf:type                      martialis:SourceAssertionRelation;
+        martialis:basedOnSource       <https://martial.is/entity/01KYD5XMNMC3D3DST96C876VKM>;
+        martialis:evidenceType        <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType     infotype:secondary;
+        martialis:sourceLocation      "128";
+        martialis:sourceLocatorLabel  "page";
+        martialis:supports            true .
+
 <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9K/videos/0>
         rdf:type                    martialis:Video;
         schema:contentUrl           <https://www.youtube.com/watch?v=0E_mVfFfsPU>;
@@ -185599,6 +186318,14 @@ dcat:Distribution  rdf:type  owl:Class .
         martialis:rankStyle      <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9J>;
         martialis:rankSystem     <https://martial.is/entity/01M11YJ1XMX79NAEPJ09NWKC1S> .
 
+<https://martial.is/entity/01MA4SYN3YM19G131W7FYD56RQ/hasEvidence/2>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01MA4S818QRMRCWDMTDPMJV5F9>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "This system included Judo, Jujitsu, Hawaiian Lua, Okinawan Karate, Chinese Kung-Fu, and American Wrestling.";
+        martialis:supports         true .
+
 <https://martial.is/entity/01KZBSKM8JX1YBJ2T2V9BF2FEC/hasEvidence/1>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01KZE1G0S8W0KM9MVTE2T2FCSE>;
@@ -186353,7 +187080,7 @@ dcat:Distribution  rdf:type  owl:Class .
 
 <https://martial.is/data.ttl#dataset/class/Style>
         void:class     martialis:Style;
-        void:entities  166 .
+        void:entities  168 .
 
 <https://martial.is/entity/01M7Q2SSTBKZ9C6JAGYK3M9T58/hasSite/0/location/geo>
         rdf:type          martialis:Coordinates;
@@ -187383,6 +188110,16 @@ dcat:Distribution  rdf:type  owl:Class .
         martialis:informationType  infotype:secondary;
         martialis:quotation        "In 1922, he met Gichin Funakoshi and began to train under him.";
         martialis:supports         true .
+
+<https://martial.is/entity/01MA52T9APPF6EVK24HG1XENV1>
+        rdf:type                     martialis:StyleRelationAssertion;
+        prov:wasDerivedFrom          <https://martial.is/entity/01MA52T9AP1K7ZDM93V51HEWSE>;
+        prov:wasDerivedFrom          <https://martial.is/entity/01MA52T9APXW73BR5E12HNKW46>;
+        martialis:hasConfidence      <https://martial.is/entity/01MA52T9APPF6EVK24HG1XENV1/hasConfidence>;
+        martialis:hasEvidence        <https://martial.is/entity/01MA52T9APPF6EVK24HG1XENV1/hasEvidence/1>;
+        martialis:hasEvidence        <https://martial.is/entity/01MA52T9APPF6EVK24HG1XENV1/hasEvidence/0>;
+        martialis:relatedStyle       <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9G>;
+        martialis:styleRelationType  stylerel:variant_of .
 
 <https://martial.is/entity/01M6ACM2JZ8RAAWCJG43PMXGRG/hasContributor/0>
         rdf:type                   martialis:Contributor;
@@ -192596,6 +193333,10 @@ dcat:Distribution  rdf:type  owl:Class .
         martialis:hasTeacherAssertion  <https://martial.is/entity/01M3YH7N5GZTNSA0PPHDF7ZKYS>;
         martialis:teaches              <https://martial.is/entity/01KYFZEGYNYWWK97CXKCACKHNS>;
         martialis:wasTaughtBy          <https://martial.is/entity/01KYJCSK3HM7WV1EJPH94Q18T2> .
+
+<https://martial.is/entity/01MA538E4H5AC3CMVGYDC7ZW8K/publisher>
+        rdf:type     martialis:Publisher;
+        schema:name  "Universidad de León" .
 
 <https://martial.is/entity/01M5JG4Y259ZBY4V9XPJQ111DJ/birthEvent/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -198153,6 +198894,17 @@ dcterms:RightsStatement
         martialis:instructorCapacity  <https://w3id.org/martialis/vocab/instructor-capacity/head_instructor>;
         martialis:instructorPeriod    <https://martial.is/entity/01M4R9845W2G1V9570EWRZA9KN/instructorPeriod> .
 
+<https://martial.is/entity/01MA4SYN3YKK7Q976VK8EW2DRM>
+        rdf:type                     martialis:StyleRelationAssertion;
+        prov:wasDerivedFrom          <https://martial.is/entity/01MA4S818QZFET6BG8P3JNV0N7>;
+        prov:wasDerivedFrom          <https://martial.is/entity/01MA4S818QRMRCWDMTDPMJV5F9>;
+        martialis:hasConfidence      <https://martial.is/entity/01MA4SYN3YKK7Q976VK8EW2DRM/hasConfidence>;
+        martialis:hasEvidence        <https://martial.is/entity/01MA4SYN3YKK7Q976VK8EW2DRM/hasEvidence/2>;
+        martialis:hasEvidence        <https://martial.is/entity/01MA4SYN3YKK7Q976VK8EW2DRM/hasEvidence/1>;
+        martialis:hasEvidence        <https://martial.is/entity/01MA4SYN3YKK7Q976VK8EW2DRM/hasEvidence/0>;
+        martialis:relatedStyle       <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9V>;
+        martialis:styleRelationType  stylerel:influenced_by .
+
 <https://martial.is/entity/01KZQ5XKW3QGJSCHCJKAH6SPZG/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01KZQ5XKW3HDGP48R88PEG8HG1>;
@@ -199255,6 +200007,21 @@ dcterms:RightsStatement
         martialis:informationType  infotype:primary;
         martialis:quotation        "um estágio de Aikido do Mestre Nobuyoshi Tamura, em Casablanca, Marrocos, onde eu vivia nessa altura, quando de repente Mestre Stobbaerts me interpelou [...] Isto aconteceu em 1968.";
         martialis:supports         true .
+
+<https://martial.is/entity/01MA524HF66NWJ6FG6NZHKZS2X>
+        rdf:type                 martialis:RankAssertion;
+        prov:wasDerivedFrom      <https://martial.is/entity/01KYD5XMNMC3D3DST96C876VKM>;
+        prov:wasDerivedFrom      <https://martial.is/entity/01MA4S818QZFET6BG8P3JNV0N7>;
+        martialis:dateConferred  "1944";
+        martialis:earliestYear   1944;
+        martialis:grantedBy      <https://martial.is/entity/01M5CTXKSPQ3955CRBE2MH0X09>;
+        martialis:hasConfidence  <https://martial.is/entity/01MA524HF66NWJ6FG6NZHKZS2X/hasConfidence>;
+        martialis:hasEvidence    <https://martial.is/entity/01MA524HF66NWJ6FG6NZHKZS2X/hasEvidence/1>;
+        martialis:hasEvidence    <https://martial.is/entity/01MA524HF66NWJ6FG6NZHKZS2X/hasEvidence/0>;
+        martialis:latestYear     1944;
+        martialis:rankStyle      <https://martial.is/entity/01MA4S818QMTCVPDV78P50PCEN>;
+        martialis:rankSystem     <https://martial.is/entity/01M11K25NF0E7HG8HWVWM2P3FG>;
+        martialis:rankType       <https://w3id.org/martialis/vocab/rank-type/dan_unspecified> .
 
 <https://martial.is/entity/01M5H4ANTVSQT4841CK379K2YQ/hasInteraction/0/hasEvidence/0>
         rdf:type                      martialis:SourceAssertionRelation;
@@ -201248,6 +202015,11 @@ dcterms:RightsStatement
         schema:givenName           "Manuel de Magalhães e Silva";
         martialis:contributorRole  "author" .
 
+<https://martial.is/entity/01MA524HF65WCHYP4D7VV4H5H1/hasContributor/0>
+        rdf:type                   martialis:Contributor;
+        schema:name                "Wikipedia contributors";
+        martialis:contributorRole  "contributor" .
+
 <https://martial.is/entity/01M8SHPQBH1ZCABJBNAPKBPPZQ/birthEvent/birthPlace>
         rdf:type               martialis:GeoRef;
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/BRA>;
@@ -202274,6 +203046,14 @@ dcterms:RightsStatement
 <https://martial.is/entity/01M6BJ6H8F2BK0DX9BRTZJ7S5W/foundedEvent/location>
         rdf:type               martialis:GeoRef;
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/JPN> .
+
+<https://martial.is/entity/01MA4SYN3Y48JQ9BBBGW04XPFH/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01MA4S818QRMRCWDMTDPMJV5F9>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/indirect>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Okazaki studied various arts including Namba-Shoshin Ryu, Tenshin-Shinyo Ryu, Yoshin Ryu, Kodokan Judo, Iwaga Ryu, Kosogabe Ryu, Ryukyu Karate Jutsu etc.";
+        martialis:supports         true .
 
 <https://martial.is/entity/01KZBXVRR5RPNVM6SREDJRC72K/hasEvidence/1>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -204860,6 +205640,13 @@ dcterms:RightsStatement
         martialis:imageAttribution  <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1TH/image/imageAttribution>;
         martialis:mediaRights       <https://w3id.org/martialis/vocab/media-rights/public_domain_mark> .
 
+<https://martial.is/entity/01MA538E4H10X94T9C9FBCP1D4/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:probable;
+        martialis:confidenceRationale  "EN Wikipedia, citing Wiley's Arnis (2001), says Presas took elements of Small Circle Jujitsu into Modern Arnis. Jay (Hobart 2006) says he and Presas learned from each other, but not what Modern Arnis took." .
+
 <https://martial.is/entity/01M3YH7N5GD2JY6P6GAR845S6Q/hasInteraction/0>
         rdf:type                     martialis:TeacherInteraction;
         prov:wasDerivedFrom          <https://martial.is/entity/01KY52HE43YW6GXDPGPTRD08ZB>;
@@ -205532,6 +206319,14 @@ dcterms:RightsStatement
         martialis:hasEvidence  <https://martial.is/entity/01KJJAWN29MA64W22606R3WD84/hasSite/5/hasEvidence/0>;
         martialis:hasEvidence  <https://martial.is/entity/01KJJAWN29MA64W22606R3WD84/hasSite/5/hasEvidence/1>;
         martialis:sitePeriod   <https://martial.is/entity/01KJJAWN29MA64W22606R3WD84/hasSite/5/sitePeriod> .
+
+<https://martial.is/entity/01MA52T9APQ6RY7DH51DXWHAS0/hasEvidence/2>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01MA52T9AP1K7ZDM93V51HEWSE>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Parenthood Danzan-ryū Jujutsu, Judo, Boxing";
+        martialis:supports         true .
 
 <https://martial.is/entity/01KYHNJKQDBKZF8YHQ20PHPMRD/publisher>
         rdf:type     martialis:Publisher;
@@ -206763,6 +207558,21 @@ dcterms:RightsStatement
         martialis:quotation        "Lee Won-kuk was born on April 13, 1907, in Hanseong (now Seoul, the capital of South Korea)";
         martialis:supports         true .
 
+<https://martial.is/entity/01MA52T9APXW73BR5E12HNKW46>
+        rdf:type                        martialis:Source;
+        schema:archivedAt               <http://web.archive.org/web/20261217162223/https://smallcirclejujitsu.com/history/>;
+        schema:description              "History page of the Small Circle Jujitsu organization: its roots in Okazaki's Kodenkan Jujitsu, Wally Jay's training and Small Circle Theory, Jujitsu America (1978), recognition as a style by 1987, and the 2002 handover to Leon Jay."@en;
+        schema:inLanguage               "en";
+        schema:name                     "HISTORY – Small Circle Jujitsu™";
+        schema:publisher                <https://martial.is/entity/01MA52T9APXW73BR5E12HNKW46/publisher>;
+        schema:url                      <https://smallcirclejujitsu.com/history/>;
+        martialis:accessed              "2026-12-18";
+        martialis:archiveDate           "2026-12-17";
+        martialis:hasContributor        <https://martial.is/entity/01MA52T9APXW73BR5E12HNKW46/hasContributor/0>;
+        martialis:lineageTradition      true;
+        martialis:sourceClassification  srcclass:authored;
+        martialis:sourceType            "webpage" .
+
 <https://martial.is/entity/01KJJAWN29MA64W22606R3WDAP>
         rdf:type                        martialis:Source;
         schema:archivedAt               <https://web.archive.org/web/20081021194517/http://www.cao.pt/surya/pe_18_1.htm>;
@@ -206825,6 +207635,14 @@ dcterms:RightsStatement
         rdf:type               martialis:NationalityEntry;
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/USA>;
         schema:sameAs          <http://www.wikidata.org/entity/Q30> .
+
+<https://martial.is/entity/01MA4SYN3YKK7Q976VK8EW2DRM/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01MA4S818QZFET6BG8P3JNV0N7>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/indirect>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "young Okazaki began studying under a Yōshin-ryū jujutsu sensei by the name of Yoshimatsu Tanaka in Hilo, Hawaii.";
+        martialis:supports         true .
 
 <https://martial.is/entity/01M3YH7N5G34EEMV8VQ6HFY6A2/hasInteraction/0/interactionPeriod>
         rdf:type             martialis:TimeInterval;
@@ -206897,6 +207715,16 @@ dcterms:RightsStatement
         martialis:earliestYear  1913;
         martialis:hasEvidence   <https://martial.is/entity/01M377JZDNQKVFMBVVNAWRV64T/deathEvent/hasEvidence/0>;
         martialis:latestYear    1913 .
+
+<https://martial.is/entity/01MA524HF66NWJ6FG6NZHKZS2X/hasEvidence/0>
+        rdf:type                      martialis:SourceAssertionRelation;
+        martialis:basedOnSource       <https://martial.is/entity/01KYD5XMNMC3D3DST96C876VKM>;
+        martialis:evidenceType        <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType     infotype:secondary;
+        martialis:quotation           "studying jujitsu under Okazaki and earning his black belt in 1944.";
+        martialis:sourceLocation      "128";
+        martialis:sourceLocatorLabel  "page";
+        martialis:supports            true .
 
 <https://martial.is/entity/01M5G9535XR521QXR6KRPS6GB1/birthEvent>
         rdf:type                martialis:BirthEvent;
@@ -209255,6 +210083,14 @@ dcterms:RightsStatement
         martialis:quotation        "Shorin-ryū Shorinkan school founded by Chibana's student Shūgorō Nakazato, Hanshi, 10th Dan.";
         martialis:supports         true .
 
+<https://martial.is/entity/01MA52T9APBSVCH94NJ6CC1AJM/foundedEvent/hasEvidence/2>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01MA52T9AP1K7ZDM93V51HEWSE>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Small Circle Jujitsu is a style of jujutsu developed by Wally Jay that focuses on employing dual simultaneous push/pull actions and smooth transitions.";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M5CHSP0GXFWH5DQTK69CVWFM>
         rdf:type               martialis:Organization;
         schema:alternateName   "World Taekwondo Headquarters"@en;
@@ -209326,6 +210162,12 @@ dcterms:RightsStatement
         rdf:type               martialis:NationalityEntry;
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/KOR>;
         schema:sameAs          <http://www.wikidata.org/entity/Q884> .
+
+<https://martial.is/entity/01MA524HF6VE4C97QF6GM62SDW/deathEvent/deathPlace>
+        rdf:type               martialis:GeoRef;
+        schema:addressCountry  <http://publications.europa.eu/resource/authority/country/USA>;
+        schema:name            "Redwood City, California";
+        schema:sameAs          <http://www.wikidata.org/entity/Q505549> .
 
 <https://martial.is/entity/01M5H4KQ09Q2GWXTADS2GH5VGJ/hasConfidence>
         rdf:type                       martialis:Confidence;
@@ -219051,6 +219893,16 @@ dcterms:RightsStatement
         martialis:role            <https://w3id.org/martialis/vocab/teacher-role/student>;
         martialis:teacher         <https://martial.is/entity/01M5HNCED8T44ER7ADPP9C2MZC> .
 
+<https://martial.is/entity/01MA52T9APN9434GADHWWSRBRJ/hasEvidence/0>
+        rdf:type                      martialis:SourceAssertionRelation;
+        martialis:basedOnSource       <https://martial.is/entity/01KYD5XMNMC3D3DST96C876VKM>;
+        martialis:evidenceType        <https://w3id.org/martialis/vocab/evidence-type/indirect>;
+        martialis:informationType     infotype:secondary;
+        martialis:quotation           "He combined his boxing and jujitsu training with instruction in judo from Ken Kawachi, the islands’ reigning judo champion.";
+        martialis:sourceLocation      "128";
+        martialis:sourceLocatorLabel  "page";
+        martialis:supports            true .
+
 <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9R/hasEvidence/1>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01M764AMRB4TX3N3P0RNGHN0HB>;
@@ -219405,6 +220257,7 @@ dcterms:RightsStatement
         schema:video            <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9G/videos/0>;
         martialis:foundedEvent  <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9G/foundedEvent>;
         martialis:hasEvidence   <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9G/hasEvidence/0>;
+        martialis:hasVariant    <https://martial.is/entity/01MA52T9APBSVCH94NJ6CC1AJM>;
         martialis:hasVariant    <https://martial.is/entity/01M6BEFR8F9K4JJQ3TCF4K9N42>;
         martialis:hasVariant    <https://martial.is/entity/01M0BCX1Y1CTS4C6ZP1RJ6DN89>;
         martialis:hasVariant    <https://martial.is/entity/01M61T316BD3QTG0BQ5V83R4P5>;
@@ -219420,6 +220273,7 @@ dcterms:RightsStatement
         martialis:hasVariant    <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9D>;
         martialis:hasVariant    <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9C>;
         martialis:hasVariant    <https://martial.is/entity/01M0AAFQFVW0M9K10ERYBCKH8H>;
+        martialis:hasVariant    <https://martial.is/entity/01MA4S818QMTCVPDV78P50PCEN>;
         martialis:hasVariant    <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9X>;
         martialis:styleType     <https://w3id.org/martialis/vocab/style-classification/traditional> .
 
@@ -220090,6 +220944,16 @@ dcterms:RightsStatement
         martialis:rankStyle      <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9B>;
         martialis:rankSystem     <https://martial.is/entity/01M11K25NF0E7HG8HWVWM2P3FG>;
         martialis:rankType       <https://w3id.org/martialis/vocab/rank-type/dan> .
+
+<https://martial.is/entity/01MA524HF667FHT7ZJ3WMXXMY6/hasInteraction/0/hasEvidence/0>
+        rdf:type                      martialis:SourceAssertionRelation;
+        martialis:basedOnSource       <https://martial.is/entity/01KYD5XMNMC3D3DST96C876VKM>;
+        martialis:evidenceType        <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType     infotype:secondary;
+        martialis:quotation           "Okazaki also taught civilian students, one of whom was Jay, a Chinese American born in Hawaii to immigrant parents. Jay had trained as a boxer during high school and college before studying jujitsu under Okazaki and earning his black belt in 1944.";
+        martialis:sourceLocation      "128";
+        martialis:sourceLocatorLabel  "page";
+        martialis:supports            true .
 
 <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1T7/birthEvent/birthPlace>
         rdf:type               martialis:GeoRef;
@@ -223288,6 +224152,16 @@ dcterms:RightsStatement
         rdf:type               martialis:GeoRef;
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/JPN> .
 
+<https://martial.is/entity/01MA4SYN3YCYPHBHVEKWABK96D/hasEvidence/0>
+        rdf:type                      martialis:SourceAssertionRelation;
+        martialis:basedOnSource       <https://martial.is/entity/01KYD5XMNMC3D3DST96C876VKM>;
+        martialis:evidenceType        <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType     infotype:secondary;
+        martialis:quotation           "His catholic appetite drove him further to study Chinese kung fu, Okinawan karate, “Filipino knife fighting, Western wrestling, and the native Hawaiian martial art of lua.” [...] In Okazaki’s quest for perfection, he developed his own style of jujitsu, drawing on all of the arts he had studied.";
+        martialis:sourceLocation      "127-128";
+        martialis:sourceLocatorLabel  "page";
+        martialis:supports            true .
+
 <https://martial.is/entity/01KJJAWN29MA64W22606R3WD64/nationality/0>
         rdf:type               martialis:NationalityEntry;
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/JPN>;
@@ -223358,6 +224232,14 @@ dcterms:RightsStatement
         martialis:assessedBy           <https://martial.is/agent/FSM>;
         martialis:confidenceLevel      conflevel:probable;
         martialis:confidenceRationale  "Skoss (the Kubota line) and Japanese Wikipedia agree." .
+
+<https://martial.is/entity/01MA52T9APPF6EVK24HG1XENV1/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01MA52T9APXW73BR5E12HNKW46>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Combining his multi-disciplinary experience, Prof. Jay refined traditional jujitsu into a more fluid, adaptable style, emphasizing biomechanics and practical application.";
+        martialis:supports         true .
 
 <https://martial.is/entity/01M6A2VG2QJBJVT9A5JGM8M24H>
         rdf:type                martialis:Person;
@@ -223772,6 +224654,14 @@ dcterms:RightsStatement
         rdf:type     martialis:Publisher;
         schema:name  "Wikimedia Foundation" .
 
+<https://martial.is/entity/01MA4SYN3YKK7Q976VK8EW2DRM/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01MA4S818QRMRCWDMTDPMJV5F9>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/indirect>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Okazaki studied various arts including Namba-Shoshin Ryu, Tenshin-Shinyo Ryu, Yoshin Ryu, Kodokan Judo, Iwaga Ryu, Kosogabe Ryu, Ryukyu Karate Jutsu etc.";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M3YH7N5FWJVE563VV05ZFMYQ>
         rdf:type                  martialis:TeacherAssertion;
         martialis:assertedStyle   <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9B>;
@@ -223815,6 +224705,32 @@ dcterms:RightsStatement
         rdf:type             martialis:TimeInterval;
         martialis:endYear    1906;
         martialis:startYear  1906 .
+
+<https://martial.is/entity/01MA4S818QMTCVPDV78P50PCEN>
+        rdf:type                martialis:Style;
+        schema:alternateName    "Danzan Ryu"@en;
+        schema:alternateName    "Kodenkan Danzan-Ryū"@en;
+        schema:alternateName    "Danzan Ryu Jujitsu"@en;
+        schema:alternateName    "Kodenkan Jujitsu"@en;
+        schema:description      "Eclectic jujutsu system formed in Hawaii in the 1920s by Seishiro \"Henry\" Okazaki, also called Kodenkan jujitsu after his school. It joins several Japanese jujutsu schools and Judo with elements of Okinawan karate, Chinese martial arts, Hawaiian lua, Filipino escrima, boxing and wrestling, and a restorative massage practice. The name (檀山, \"sandalwood mountain\", Chinese name for Hawaii) honours his Chinese teacher. Okazaki's' students spread it to the US mainland after the Second World War."@en;
+        schema:keywords         "danzan-ryu";
+        schema:keywords         "jujutsu";
+        schema:name             "檀山流"@ja;
+        schema:name             "Danzan-ryu"@en;
+        schema:name             "Danzan-ryū"@ja-Latn;
+        schema:sameAs           <http://www.wikidata.org/entity/Q5221457>;
+        martialis:foundedEvent  <https://martial.is/entity/01MA4S818QMTCVPDV78P50PCEN/foundedEvent>;
+        martialis:hasEvidence   <https://martial.is/entity/01MA4S818QMTCVPDV78P50PCEN/hasEvidence/0>;
+        martialis:hasStyleRelationAssertion  <https://martial.is/entity/01MA4S818Q2BNRZQ6535C33QXF>;
+        martialis:hasStyleRelationAssertion  <https://martial.is/entity/01MA4SYN3YS24KPY0XG6GHHV9G>;
+        martialis:hasStyleRelationAssertion  <https://martial.is/entity/01MA4SYN3YCYPHBHVEKWABK96D>;
+        martialis:hasStyleRelationAssertion  <https://martial.is/entity/01MA4SYN3Y48JQ9BBBGW04XPFH>;
+        martialis:hasStyleRelationAssertion  <https://martial.is/entity/01MA4SYN3YKK7Q976VK8EW2DRM>;
+        martialis:hasStyleRelationAssertion  <https://martial.is/entity/01MA4SYN3YM19G131W7FYD56RQ>;
+        martialis:rankSystem    <https://martial.is/entity/01M11K25NF0E7HG8HWVWM2P3FG>;
+        martialis:styleForm     <https://w3id.org/martialis/vocab/style-form/hybrid>;
+        martialis:styleType     <https://w3id.org/martialis/vocab/style-classification/modern>;
+        martialis:variantOf     <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9G> .
 
 <https://martial.is/entity/01M5JGQAC7HJJY411GHJJNGGQE>
         rdf:type                  martialis:TeacherAssertion;
@@ -224593,6 +225509,21 @@ dcterms:RightsStatement
         martialis:informationType  infotype:secondary;
         martialis:quotation        "JUA was formed in 1956 in Tokyo (Japan), with Chinese Taipei, Cambodia, Indonesia, Japan, South Korea, Philippines and Thailand being the founder members.";
         martialis:supports         true .
+
+<https://martial.is/entity/01MA4TY4XHF11DY6ZSMDG9C6EG/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01MA4S818QRMRCWDMTDPMJV5F9>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "he began his study of Judo under the tutoralage [sic] of Master Yoshimatsu (Kichimatsu) Tanaka at the Shinyu Kai Dojo in Hilo.";
+        martialis:supports         true .
+
+<https://martial.is/entity/01MA524HF667FHT7ZJ3WMXXMY6/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:confirmed;
+        martialis:confidenceRationale  "Like Water and the AJI history, Okazaki's own organisation, both state it; EN Wikipedia lists Okazaki as a teacher, citing Black Belt." .
 
 <https://martial.is/entity/01KYQM3M5CWFJJBA8W502KD2TP/hasEvidence/2>
         rdf:type                      martialis:SourceAssertionRelation;
@@ -227674,6 +228605,13 @@ dcterms:RightsStatement
         martialis:sourceClassification  srcclass:original;
         martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/interview>;
         martialis:sourceType            "interview" .
+
+<https://martial.is/entity/01MA52T9APBSVCH94NJ6CC1AJM/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01MA52T9AP1K7ZDM93V51HEWSE>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:supports         true .
 
 <https://martial.is/entity/01M7DSJ2Y12FM440R0K96HMB9T/hasContributor/1>
         rdf:type                     martialis:Contributor;
@@ -231551,6 +232489,14 @@ dcterms:RightsStatement
         martialis:quotation        "直心影流剣術（じきしんかげりゅうけんじゅつ）は、日本の剣術の流派。正式名称は鹿島神傳直心影流（かじましんでんじきしんかげりゅう）。";
         martialis:supports         true .
 
+<https://martial.is/entity/01MA4TY4XH05WSYHNYDPY5PRR7/hasInteraction/0/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01MA4S818QZFET6BG8P3JNV0N7>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "young Okazaki began studying under a Yōshin-ryū jujutsu sensei by the name of Yoshimatsu Tanaka in Hilo, Hawaii.";
+        martialis:supports         true .
+
 <https://martial.is/entity/01KZBVW8NFCS8PS3RR0PDQ1936/nationality/0>
         rdf:type               martialis:NationalityEntry;
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/JPN>;
@@ -231770,6 +232716,14 @@ dcterms:RightsStatement
         rdf:type                martialis:Publisher;
         schema:name             "International Judo Federation";
         martialis:publisherOrg  <https://martial.is/entity/01KJJAWN29MA64W22606R3WD83> .
+
+<https://martial.is/entity/01MA52T9APPF6EVK24HG1XENV1/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01MA52T9AP1K7ZDM93V51HEWSE>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Small Circle Jujitsu is a style of jujutsu developed by Wally Jay that focuses on employing dual simultaneous push/pull actions and smooth transitions.";
+        martialis:supports         true .
 
 <https://martial.is/entity/01M7G9JYQJTKYR7YB5BWKK29BK/officerPeriod>
         rdf:type             martialis:TimeInterval;
@@ -232782,6 +233736,31 @@ dcterms:RightsStatement
         martialis:informationType  infotype:secondary;
         martialis:quotation        "In the early 1950s Murakami started learning Aikido at the Yoseikan under the leadership of Minoru Mochizuki";
         martialis:supports         true .
+
+<https://martial.is/entity/01MA538E4H5AC3CMVGYDC7ZW8K>
+        rdf:type                        martialis:Source;
+        <http://purl.org/ontology/bibo/issue>  "4";
+        <http://purl.org/ontology/bibo/pages>  "66-75";
+        <http://purl.org/ontology/bibo/volume>  "1";
+        schema:datePublished            "2006";
+        schema:description              "Peter Hobart's interview with Wally Jay (\"Teaching Nicely: Wally Jay on Sharing Martial Principles\"): his teachers, Small Circle principles, healing arts, and teaching with Remy Presas and George Dillman."@en;
+        schema:inLanguage               "es";
+        schema:keywords                 "interview";
+        schema:keywords                 "small-circle-jujitsu";
+        schema:keywords                 "jujutsu";
+        schema:name                     "Enseñando agradablemente: Wally Jay compartiendo los principios marciales";
+        schema:publisher                <https://martial.is/entity/01MA538E4H5AC3CMVGYDC7ZW8K/publisher>;
+        schema:url                      <https://revpubli.unileon.es/index.php/artesmarciales/article/view/270>;
+        martialis:accessed              "2026-12-18";
+        martialis:doi                   "10.18002/rama.v1i4.270";
+        martialis:earliestYear          2006;
+        martialis:hasContributor        <https://martial.is/entity/01MA538E4H5AC3CMVGYDC7ZW8K/hasContributor/0>;
+        martialis:latestYear            2006;
+        martialis:partOf                <https://martial.is/entity/01M0DKSTDEXG5HZDKMA5XEB0QG>;
+        martialis:peerReview            <https://w3id.org/martialis/vocab/peer-review/peer_reviewed>;
+        martialis:sourceClassification  srcclass:authored;
+        martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/interview>;
+        martialis:sourceType            "article-journal" .
 
 <https://martial.is/entity/01KJJAWN29MA64W22606R3WD7V/birthEvent/birthPlace>
         rdf:type               martialis:GeoRef;
@@ -233833,6 +234812,11 @@ dcterms:RightsStatement
         martialis:hasEvidence        <https://martial.is/entity/01M3YH7N5G88FG4TT1FR72MKY3/hasInteraction/0/hasEvidence/0>;
         martialis:interactionPeriod  <https://martial.is/entity/01M3YH7N5G88FG4TT1FR72MKY3/hasInteraction/0/interactionPeriod> .
 
+<https://martial.is/entity/01MA4S818QRMRCWDMTDPMJV5F9/hasContributor/0>
+        rdf:type                   martialis:Contributor;
+        schema:name                "American Jujitsu Institute";
+        martialis:contributorRole  "author" .
+
 <https://martial.is/entity/01M8MKSK6ZM34TPF33MJX6JEVS/hasConfidence>
         rdf:type                       martialis:Confidence;
         prov:wasAttributedTo           <https://martial.is/agent/FSM>;
@@ -234377,6 +235361,18 @@ dcterms:RightsStatement
         martialis:informationType  infotype:secondary;
         martialis:supports         true .
 
+<https://martial.is/entity/01MA52T9APQ6RY7DH51DXWHAS0>
+        rdf:type                     martialis:StyleRelationAssertion;
+        prov:wasDerivedFrom          <https://martial.is/entity/01KYD5XMNMC3D3DST96C876VKM>;
+        prov:wasDerivedFrom          <https://martial.is/entity/01MA52T9AP1K7ZDM93V51HEWSE>;
+        prov:wasDerivedFrom          <https://martial.is/entity/01MA52T9APXW73BR5E12HNKW46>;
+        martialis:hasConfidence      <https://martial.is/entity/01MA52T9APQ6RY7DH51DXWHAS0/hasConfidence>;
+        martialis:hasEvidence        <https://martial.is/entity/01MA52T9APQ6RY7DH51DXWHAS0/hasEvidence/1>;
+        martialis:hasEvidence        <https://martial.is/entity/01MA52T9APQ6RY7DH51DXWHAS0/hasEvidence/0>;
+        martialis:hasEvidence        <https://martial.is/entity/01MA52T9APQ6RY7DH51DXWHAS0/hasEvidence/2>;
+        martialis:relatedStyle       <https://martial.is/entity/01MA4S818QMTCVPDV78P50PCEN>;
+        martialis:styleRelationType  stylerel:derived_from .
+
 <https://martial.is/entity/01M7TD2BTKJJ2GGAE0P4YD180N/hasEvidence/2>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01M7TD2BTKTPCSFBKVJP7Y7W52>;
@@ -234735,6 +235731,14 @@ dcterms:RightsStatement
         martialis:sourceLocation      "535";
         martialis:sourceLocatorLabel  "page";
         martialis:supports            true .
+
+<https://martial.is/entity/01MA524HF667FHT7ZJ3WMXXMY6>
+        rdf:type                  martialis:TeacherAssertion;
+        martialis:assertedStyle   <https://martial.is/entity/01MA4S818QMTCVPDV78P50PCEN>;
+        martialis:hasConfidence   <https://martial.is/entity/01MA524HF667FHT7ZJ3WMXXMY6/hasConfidence>;
+        martialis:hasInteraction  <https://martial.is/entity/01MA524HF667FHT7ZJ3WMXXMY6/hasInteraction/0>;
+        martialis:role            <https://w3id.org/martialis/vocab/teacher-role/student>;
+        martialis:teacher         <https://martial.is/entity/01M5CTXKSPQ3955CRBE2MH0X09> .
 
 <https://martial.is/entity/01M3YH7N5G1H9W056NM7YX7K50/hasInteraction/0/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -238695,6 +239699,20 @@ dcterms:RightsStatement
         martialis:hasTeacherAssertion  <https://martial.is/entity/01M5JG4Y253BQHXMGZ77JZMSAN>;
         martialis:wasTaughtBy          <https://martial.is/entity/01M5JG4Y25WZEYTQ2DBFQFW26C> .
 
+<https://martial.is/entity/01MA52T9APBSVCH94NJ6CC1AJM/foundedEvent>
+        rdf:type                martialis:FoundingEvent;
+        prov:wasDerivedFrom     <https://martial.is/entity/01KYD5XMNMC3D3DST96C876VKM>;
+        prov:wasDerivedFrom     <https://martial.is/entity/01MA52T9AP1K7ZDM93V51HEWSE>;
+        prov:wasDerivedFrom     <https://martial.is/entity/01MA52T9APXW73BR5E12HNKW46>;
+        schema:location         <https://martial.is/entity/01MA52T9APBSVCH94NJ6CC1AJM/foundedEvent/location>;
+        schema:startDate        "1950/1987";
+        martialis:earliestYear  1950;
+        martialis:founder       <https://martial.is/entity/01MA524HF6VE4C97QF6GM62SDW>;
+        martialis:hasEvidence   <https://martial.is/entity/01MA52T9APBSVCH94NJ6CC1AJM/foundedEvent/hasEvidence/1>;
+        martialis:hasEvidence   <https://martial.is/entity/01MA52T9APBSVCH94NJ6CC1AJM/foundedEvent/hasEvidence/0>;
+        martialis:hasEvidence   <https://martial.is/entity/01MA52T9APBSVCH94NJ6CC1AJM/foundedEvent/hasEvidence/2>;
+        martialis:latestYear    1987 .
+
 <https://martial.is/entity/01M0R2X2ACRA40SK61QWSERG02>
         rdf:type                        martialis:Source;
         schema:archivedAt               <https://ja.wikipedia.org/w/index.php?title=%E4%B8%89%E5%B3%B6%E7%94%B1%E7%B4%80%E5%A4%AB&oldid=111404924>;
@@ -239013,6 +240031,13 @@ dcterms:RightsStatement
         schema:startDate        "1848";
         martialis:earliestYear  1848;
         martialis:latestYear    1848 .
+
+<https://martial.is/entity/01MA4SYN3YS24KPY0XG6GHHV9G/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:confirmed;
+        martialis:confidenceRationale  "Like Water and English Wikipedia each say Okazaki studied Filipino knife fighting and drew on it in his system. Independent sources. The AJI history does not list it." .
 
 <https://martial.is/entity/01M2Z6TY1P7PDXGSJGZ333DJ0G>
         rdf:type               martialis:Person;
@@ -242294,6 +243319,18 @@ dcterms:RightsStatement
         schema:citation            "Wikimedia Commons";
         schema:url                 <https://commons.wikimedia.org/wiki/File:Uchida_Ryohei.jpg>;
         martialis:informationType  infotype:secondary .
+
+<https://martial.is/entity/01MA4SYN3YM19G131W7FYD56RQ>
+        rdf:type                     martialis:StyleRelationAssertion;
+        prov:wasDerivedFrom          <https://martial.is/entity/01KYD5XMNMC3D3DST96C876VKM>;
+        prov:wasDerivedFrom          <https://martial.is/entity/01M5CTXKSPGX6VTA9SBAVANA90>;
+        prov:wasDerivedFrom          <https://martial.is/entity/01MA4S818QRMRCWDMTDPMJV5F9>;
+        martialis:hasConfidence      <https://martial.is/entity/01MA4SYN3YM19G131W7FYD56RQ/hasConfidence>;
+        martialis:hasEvidence        <https://martial.is/entity/01MA4SYN3YM19G131W7FYD56RQ/hasEvidence/0>;
+        martialis:hasEvidence        <https://martial.is/entity/01MA4SYN3YM19G131W7FYD56RQ/hasEvidence/2>;
+        martialis:hasEvidence        <https://martial.is/entity/01MA4SYN3YM19G131W7FYD56RQ/hasEvidence/1>;
+        martialis:relatedStyle       <https://martial.is/entity/01KYHQNWJF0CZFH1SXM9J40XEJ>;
+        martialis:styleRelationType  stylerel:influenced_by .
 
 <https://martial.is/entity/01M6ETAT0TZDF2XHB3Y2KAYEF4/publisher>
         rdf:type     martialis:Publisher;
@@ -246223,6 +247260,14 @@ dcterms:RightsStatement
         martialis:hasEvidence        <https://martial.is/entity/01M3YH7N5GJB0Y5CVTS85V4YNX/hasInteraction/0/hasEvidence/0>;
         martialis:interactionPeriod  <https://martial.is/entity/01M3YH7N5GJB0Y5CVTS85V4YNX/hasInteraction/0/interactionPeriod> .
 
+<https://martial.is/entity/01MA4S818Q2BNRZQ6535C33QXF/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01MA4S818QZFET6BG8P3JNV0N7>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Danzan-ryū (檀山流) is a ryū of jujutsu founded by Seishiro Okazaki (1890–1951) in Hawaii.";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M69YCGCPYFDY1R2B3XAA19HK/birthEvent>
         rdf:type                martialis:BirthEvent;
         prov:wasDerivedFrom     <https://martial.is/entity/01M69VJBQCHMMFMBTHKD733P9H>;
@@ -246405,6 +247450,11 @@ dcterms:RightsStatement
         martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
         martialis:informationType  infotype:secondary;
         martialis:supports         true .
+
+<https://martial.is/entity/01MA52T9AP1K7ZDM93V51HEWSE/hasContributor/0>
+        rdf:type                   martialis:Contributor;
+        schema:name                "Wikipedia contributors";
+        martialis:contributorRole  "contributor" .
 
 <https://martial.is/entity/01KZC8XAP86MM6TS84S5BRB27Y/publisher>
         rdf:type     martialis:Publisher;
@@ -247077,6 +248127,13 @@ dcterms:RightsStatement
         martialis:assessedBy           <https://martial.is/agent/FSM>;
         martialis:confidenceLevel      conflevel:probable;
         martialis:confidenceRationale  "USEJC's own site describes Nihon Jujutsu as partly based on pre-WWII Aikijujutsu of Ueshiba and Tomiki; no independent corroboration was found" .
+
+<https://martial.is/entity/01MA4SYN3YM19G131W7FYD56RQ/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:confirmed;
+        martialis:confidenceRationale  "Like Water, English Wikipedia and the AJI history each say Okazaki studied Chinese kung fu and put it in his system. " .
 
 <https://martial.is/entity/01M9TJZMCXZ18F9DAW854NQFNW/birthEvent>
         rdf:type                martialis:BirthEvent;
@@ -253335,6 +254392,14 @@ dcterms:identifier  rdf:type  owl:AnnotationProperty .
         martialis:quotation        "I devoted myself to training technical fighters like Wanderlei Silva, Mauricio Shogun, Cris Santos, Anderson Silva, among others.";
         martialis:supports         true .
 
+<https://martial.is/entity/01MA4SYN3YM19G131W7FYD56RQ/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M5CTXKSPGX6VTA9SBAVANA90>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "A synthesis of several older styles of jujutsu, Okazaki included in the system elements of his studies of Judo, Okinawan karate, Chinese kung-fu, Hawaiian Lua, Filipino knife fighting (escrima), boxing and wrestling, as well as traditional Japanese restorative massage and healing techniques (Seifukujutsu).";
+        martialis:supports         true .
+
 <https://martial.is/entity/01KYQB8J2N20VJ665SPN1RF325/photos/0>
         rdf:type                    martialis:Photo;
         schema:contentUrl           <https://upload.wikimedia.org/wikipedia/en/b/be/10th_Planet_Jiu-Jitsu_%28logo%29.jpg>;
@@ -256374,6 +257439,18 @@ dcterms:identifier  rdf:type  owl:AnnotationProperty .
         martialis:informationType  infotype:secondary;
         martialis:quotation        "Sakakibara Tadashi (middle) from Aichi Prefecture, winner of the first All Japan Kendo Championship title on November 8, 1953.";
         martialis:supports         true .
+
+<https://martial.is/entity/01MA52T9APK0RKJJGNYY31NCTG>
+        rdf:type                     martialis:StyleRelationAssertion;
+        prov:wasDerivedFrom          <https://martial.is/entity/01KYD5XMNMC3D3DST96C876VKM>;
+        prov:wasDerivedFrom          <https://martial.is/entity/01MA52T9AP1K7ZDM93V51HEWSE>;
+        prov:wasDerivedFrom          <https://martial.is/entity/01MA52T9APXW73BR5E12HNKW46>;
+        martialis:hasConfidence      <https://martial.is/entity/01MA52T9APK0RKJJGNYY31NCTG/hasConfidence>;
+        martialis:hasEvidence        <https://martial.is/entity/01MA52T9APK0RKJJGNYY31NCTG/hasEvidence/2>;
+        martialis:hasEvidence        <https://martial.is/entity/01MA52T9APK0RKJJGNYY31NCTG/hasEvidence/0>;
+        martialis:hasEvidence        <https://martial.is/entity/01MA52T9APK0RKJJGNYY31NCTG/hasEvidence/1>;
+        martialis:relatedStyle       <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9B>;
+        martialis:styleRelationType  stylerel:influenced_by .
 
 <https://martial.is/entity/01M5MG468EP2DRGCMHYHJ3M5H1>
         rdf:type                       martialis:Person;
