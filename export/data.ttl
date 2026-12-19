@@ -2422,6 +2422,14 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/JPN>;
         schema:sameAs          <http://www.wikidata.org/entity/Q17> .
 
+<https://martial.is/entity/01MA7HD68CWR8G1MF5S03HJX0X/hasInteraction/0>
+        rdf:type                     martialis:TeacherInteraction;
+        prov:wasDerivedFrom          <https://martial.is/entity/01MA7HD68CS76CD87EYZBPDBAF>;
+        martialis:hasEvidence        <https://martial.is/entity/01MA7HD68CWR8G1MF5S03HJX0X/hasInteraction/0/hasEvidence/1>;
+        martialis:hasEvidence        <https://martial.is/entity/01MA7HD68CWR8G1MF5S03HJX0X/hasInteraction/0/hasEvidence/0>;
+        martialis:interactionPeriod  <https://martial.is/entity/01MA7HD68CWR8G1MF5S03HJX0X/hasInteraction/0/interactionPeriod>;
+        martialis:interactionPlace   <https://martial.is/entity/01KJJAWN29MA64W22606R3WD8V> .
+
 <https://martial.is/entity/01KZ6V67A5JH2GFJJBACQ4E739>
         rdf:type                        martialis:Source;
         schema:archivedAt               <https://web.archive.org/web/20260309055016/https://aiki-wiki.eu/interview-mbarek-alaoui-2011/>;
@@ -2642,6 +2650,14 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         martialis:informationType  infotype:primary;
         martialis:quotation        "Birthdate October 21, 1912";
         martialis:supports         true .
+
+<https://martial.is/entity/01MA7EXZSF0W84BGZHCZ859TQF>
+        rdf:type                  martialis:TeacherAssertion;
+        martialis:assertedStyle   <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9J>;
+        martialis:hasConfidence   <https://martial.is/entity/01MA7EXZSF0W84BGZHCZ859TQF/hasConfidence>;
+        martialis:hasInteraction  <https://martial.is/entity/01MA7EXZSF0W84BGZHCZ859TQF/hasInteraction/0>;
+        martialis:role            <https://w3id.org/martialis/vocab/teacher-role/student>;
+        martialis:teacher         <https://martial.is/entity/01KYZ31HT3D978KY5GPZAGKV5G> .
 
 <https://martial.is/entity/01KZ1Y9KD1XVWDH5MWHBPWC25B/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -3429,6 +3445,14 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         rdf:type                   martialis:Contributor;
         schema:name                "BJJ Heroes";
         martialis:contributorRole  "author" .
+
+<https://martial.is/entity/01MA7KRY8GAW6C15P8MX72NZJF/foundedEvent/hasEvidence/3>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01MA7EXZSFEAPX72HQM5A5HSG6>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:primary;
+        martialis:quotation        "In the early 1980’s besides teaching at the Gracie Ipanema academy, he was a founding member of the Gracie JJ School in the Barra da Tijuca neighborhood of Rio de Janeiro, along with his older brothers Crolin and Carlos Jr.";
+        martialis:supports         true .
 
 <https://martial.is/entity/01M4R9845WED3AD3NJ8DTE6XC2>
         rdf:type                 martialis:OfficerRole;
@@ -8188,6 +8212,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         martialis:teaches              <https://martial.is/entity/01KZR1M7T51S10DM56FKM4N7P2>;
         martialis:teaches              <https://martial.is/entity/01KZ1TRSW0VJJTMCJ7NK8WWRF0>;
         martialis:teaches              <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1TM>;
+        martialis:teaches              <https://martial.is/entity/01MA7HD68C2ZQ53W88PZD3F86Y>;
         martialis:teaches              <https://martial.is/entity/01KYJEGSZ65B6S3VDF94T845V8>;
         martialis:teaches              <https://martial.is/entity/01KYQB8J2NN336ZJWGQW3YH95E>;
         martialis:teaches              <https://martial.is/entity/01KYS8C0AF6DD44239NY1DZ286>;
@@ -11071,8 +11096,8 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         void:classPartition   <https://martial.is/data.ttl#dataset/class/Organization>;
         void:classPartition   <https://martial.is/data.ttl#dataset/class/Event>;
         void:dataDump         <https://martial.is/data.ttl>;
-        void:entities         3490;
-        void:triples          197926;
+        void:entities         3503;
+        void:triples          198584;
         void:uriSpace         "https://martial.is/entity/";
         void:vocabulary       <http://purl.org/ontology/bibo/>;
         void:vocabulary       prov:;
@@ -12116,6 +12141,13 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
         martialis:informationType  infotype:secondary;
         martialis:supports         true .
+
+<https://martial.is/entity/01MA7HD68C10ADEPRKGKQSFPRX/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:probable;
+        martialis:confidenceRationale  "The BJJ Heroes profile states that Hélio trained him at the Gracie Academy after his move to Rio." .
 
 <https://martial.is/entity/01M8XNJBFK658KWR6SD4R70ZS8>
         rdf:type                     martialis:Participation;
@@ -13614,6 +13646,14 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         martialis:basedOnSource    <https://martial.is/entity/01M00NPBTPEC1QP41G4FSVJWK7>;
         martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
         martialis:informationType  infotype:secondary;
+        martialis:supports         true .
+
+<https://martial.is/entity/01MA7KRY8GAW6C15P8MX72NZJF/foundedEvent/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01MA7KRY8G87NV1DM2PF3VS4V0>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Every close friend of Carlos advised him that moving to the “Barra” was a bad idea, still, Carlinhos went along with the project giving birth to Gracie-Barra in 1986.";
         martialis:supports         true .
 
 <https://martial.is/entity/01KYHRZE605BS2BGB5TX1XEWPR>
@@ -16503,6 +16543,11 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         martialis:assessedBy           <https://martial.is/agent/FSM>;
         martialis:confidenceLevel      conflevel:probable;
         martialis:confidenceRationale  "Single report (Graciemag 2012), with dos Santos's own words. The day is \"this Saturday\" before the 2012-12-09 article." .
+
+<https://martial.is/entity/01MA7HD68C2ZQ53W88PZD3F86Y/image>
+        rdf:type                    martialis:Photo;
+        schema:contentUrl           <https://www.graciemag.com/wp-content/uploads/2026/10/crolin-gracie2.jpg>;
+        martialis:imageAttribution  <https://martial.is/entity/01MA7HD68C2ZQ53W88PZD3F86Y/image/imageAttribution> .
 
 <https://martial.is/entity/01M377JZDNHAZZ4GJ8YCB6B8WH/hasSite/0>
         rdf:type              martialis:Site;
@@ -20638,6 +20683,12 @@ void:class  rdf:type  owl:ObjectProperty .
         martialis:role            <https://w3id.org/martialis/vocab/teacher-role/student>;
         martialis:teacher         <https://martial.is/entity/01KJJAWN29MA64W22606R3WD7N> .
 
+<https://martial.is/entity/01MA7EXZSFG7P65BFJKZQS0VY8/hasContributor/0>
+        rdf:type                   martialis:Contributor;
+        schema:familyName          "Rodriguez";
+        schema:givenName           "Felix";
+        martialis:contributorRole  "author" .
+
 <https://martial.is/entity/01M6C1R00544AGT9R4VEHP95E0/hasConfidence>
         rdf:type                       martialis:Confidence;
         prov:wasAttributedTo           <https://martial.is/agent/FSM>;
@@ -22666,6 +22717,10 @@ void:class  rdf:type  owl:ObjectProperty .
         martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
         martialis:informationType  infotype:primary;
         martialis:supports         true .
+
+<https://martial.is/entity/01MA7KRY8G87NV1DM2PF3VS4V0/publisher>
+        rdf:type     martialis:Publisher;
+        schema:name  "BJJ Heroes" .
 
 <https://martial.is/entity/01KZ6QKPB7H6299TEHRE9ZQVBV/hasSite/0/location/geo>
         rdf:type          martialis:Coordinates;
@@ -33673,6 +33728,14 @@ void:classPartition  rdf:type  owl:ObjectProperty .
         martialis:hasEvidence  <https://martial.is/entity/01M5JVVMHM4Z1X75XV3Y3TSRCC/hasInteraction/0/hasEvidence/0>;
         martialis:hasEvidence  <https://martial.is/entity/01M5JVVMHM4Z1X75XV3Y3TSRCC/hasInteraction/0/hasEvidence/1> .
 
+<https://martial.is/entity/01MA7HD68C2ZQ53W88PZD3F86Y/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01MA7HD68CN8CZ7JWP14TYRP7H>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:primary;
+        martialis:quotation        "“Aprendi com meu pai, Carlos Gracie, que o caminho fácil quase nunca é o melhor caminho. O que a gente deve sempre é perseguir o caminho do bem”, disse o irmão mais novo de Carlos Gracie Junior.";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M98XV5GACK064W63PQZWRXJN>
         rdf:type                        martialis:Source;
         schema:archivedAt               <https://web.archive.org/web/20260616120321/https://www.ufc.com/news/crown-pride-cain-regains-heavyweight-title-ufc-155-main-event-results>;
@@ -35457,6 +35520,21 @@ void:classPartition  rdf:type  owl:ObjectProperty .
         martialis:quotation        "the police held a kendo tournament in 1946, and all police instructors, including the renowned Saimura Gorō (1887-1969) and Mochida Moriji (1885-1974), were allowed to retain their posts.";
         martialis:supports         true .
 
+<https://martial.is/entity/01MA7EXZSFC2X27BX3FRZ3CQWC>
+        rdf:type                 martialis:RankAssertion;
+        prov:wasDerivedFrom      <https://martial.is/entity/01MA7EY4KADP48SSB3PTXA8V64>;
+        martialis:dateConferred  "2015-07-11";
+        martialis:earliestYear   2015;
+        martialis:grantedBy      <https://martial.is/entity/01KYZFG5QVZEAAZGT4947RHWEX>;
+        martialis:hasConfidence  <https://martial.is/entity/01MA7EXZSFC2X27BX3FRZ3CQWC/hasConfidence>;
+        martialis:hasEvidence    <https://martial.is/entity/01MA7EXZSFC2X27BX3FRZ3CQWC/hasEvidence/1>;
+        martialis:hasEvidence    <https://martial.is/entity/01MA7EXZSFC2X27BX3FRZ3CQWC/hasEvidence/0>;
+        martialis:latestYear     2015;
+        martialis:rankGrade      <https://w3id.org/martialis/vocab/rank-grade/bjj_red_black>;
+        martialis:rankOrdinal    7;
+        martialis:rankStyle      <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9J>;
+        martialis:rankSystem     <https://martial.is/entity/01M11YJ1XMX79NAEPJ09NWKC1S> .
+
 <https://martial.is/entity/01M5JSGG50RQFF2F4FH7BAGM7G>
         rdf:type                  martialis:TeacherAssertion;
         martialis:assertedStyle   <https://martial.is/entity/01M5JSGG50KYXNMCB38XCKHKMF>;
@@ -35695,6 +35773,14 @@ void:classPartition  rdf:type  owl:ObjectProperty .
         schema:nationality     <https://martial.is/entity/01M5JRHX02CKE3F0VCZPN2J855/nationality/0>;
         martialis:hasEvidence  <https://martial.is/entity/01M5JRHX02CKE3F0VCZPN2J855/hasEvidence/0>;
         martialis:memberOf     <https://martial.is/entity/01M5JRHX02G2KWHX61AFRF2ZVM> .
+
+<https://martial.is/entity/01MA7HD68C2ZQ53W88PZD3F86Y/birthEvent/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01MA7HD68CS76CD87EYZBPDBAF>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Crolin Gracie was born on the 17th of November 1957, being one of the youngest sons of Carlos Gracie Senior.";
+        martialis:supports         true .
 
 <https://martial.is/entity/01KZBJ73N38EN6MTDDQC8F0J2X>
         rdf:type                martialis:Style;
@@ -36210,6 +36296,14 @@ void:classPartition  rdf:type  owl:ObjectProperty .
         martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
         martialis:informationType  infotype:secondary;
         martialis:quotation        "MMA gyms serve as specialized training centers where fighters develop their skills across various martial arts disciplines, such as Brazilian jiu-jitsu, wrestling, Muay Thai, and boxing.";
+        martialis:supports         true .
+
+<https://martial.is/entity/01MA7KRY8GNR3YYW9F1Z3S77TH/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01MA7KRY8G87NV1DM2PF3VS4V0>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Carlinhos maintained his coaching position at the academy for a few years before deciding it was time to open his own gym in Barra da Tijuca.";
         martialis:supports         true .
 
 <https://martial.is/entity/01M5JTMYPERG8M89P8A1XNNH1C/hasInteraction/0>
@@ -40333,6 +40427,13 @@ void:classPartition  rdf:type  owl:ObjectProperty .
         martialis:sourceClassification  srcclass:authored;
         martialis:sourceType            "entry-encyclopedia" .
 
+<https://martial.is/entity/01MA7EXZSF0W84BGZHCZ859TQF/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:probable;
+        martialis:confidenceRationale  "Rilion's own site and his 2013 TXMMA interview name his brother Rolls as his main instructor." .
+
 <https://martial.is/entity/01KZGGMSWVVRBVDH77YPT4F4HT/publisher>
         rdf:type     martialis:Publisher;
         schema:name  "Shorinkan Family Karate (Canon City, Colorado)" .
@@ -41839,6 +41940,10 @@ void:classPartition  rdf:type  owl:ObjectProperty .
         schema:familyName          "Alexander";
         schema:givenName           "George W.";
         martialis:contributorRole  "author" .
+
+<https://martial.is/entity/01MA7M8307FYNHEPRK22Q25Q3A/hasSite/1/sitePeriod>
+        rdf:type             martialis:TimeInterval;
+        martialis:startYear  2005 .
 
 <https://martial.is/entity/01M3287E2ATMVCEVXM1K1Y2860/hasContributor/0>
         rdf:type                   martialis:Contributor;
@@ -45420,6 +45525,15 @@ dcat:downloadURL  rdf:type  owl:ObjectProperty .
         rdf:type               martialis:NationalityEntry;
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/GBR>;
         schema:sameAs          <http://www.wikidata.org/entity/Q145> .
+
+<https://martial.is/entity/01MA7KRY8GNR3YYW9F1Z3S77TH>
+        rdf:type                      martialis:InstructorRole;
+        prov:wasDerivedFrom           <https://martial.is/entity/01MA7KRY8G87NV1DM2PF3VS4V0>;
+        martialis:hasConfidence       <https://martial.is/entity/01MA7KRY8GNR3YYW9F1Z3S77TH/hasConfidence>;
+        martialis:hasEvidence         <https://martial.is/entity/01MA7KRY8GNR3YYW9F1Z3S77TH/hasEvidence/0>;
+        martialis:instructor          <https://martial.is/entity/01KYZ31HT367V25Z6764RZXNGZ>;
+        martialis:instructorCapacity  <https://w3id.org/martialis/vocab/instructor-capacity/head_instructor>;
+        martialis:instructorPeriod    <https://martial.is/entity/01MA7KRY8GNR3YYW9F1Z3S77TH/instructorPeriod> .
 
 <https://martial.is/entity/01M4NFTR7JJYA96PAJNYRZTJHK/publisher>
         rdf:type                martialis:Publisher;
@@ -51048,6 +51162,10 @@ void:Dataset  rdf:type  owl:Class .
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/FRA>;
         schema:name            "France" .
 
+<https://martial.is/entity/01MA7KRY8GAW6C15P8MX72NZJF/hasSite/0/sitePeriod>
+        rdf:type             martialis:TimeInterval;
+        martialis:startYear  1986 .
+
 <https://martial.is/entity/01M3YH7N5G09YFH64X7JMF311W/hasEvidence/1>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01M0AAFQFF2D8V7QYZ152KG8C8>;
@@ -52435,6 +52553,12 @@ void:Dataset  rdf:type  owl:Class .
         martialis:assessedBy           <https://martial.is/agent/FSM>;
         martialis:confidenceLevel      conflevel:probable;
         martialis:confidenceRationale  "The Kubota line (Skoss) and Tenyokai International; one tradition." .
+
+<https://martial.is/entity/01MA7KRY8GAW6C15P8MX72NZJF/logo>
+        rdf:type                    martialis:Photo;
+        schema:contentUrl           <https://upload.wikimedia.org/wikipedia/commons/6/6c/Gracie_Barra.png>;
+        martialis:imageAttribution  <https://martial.is/entity/01MA7KRY8GAW6C15P8MX72NZJF/logo/imageAttribution>;
+        martialis:mediaRights       <https://w3id.org/martialis/vocab/media-rights/public_domain_mark> .
 
 <https://martial.is/entity/01M4NFTR7JJYA96PAJNYRZTJHK>
         rdf:type                        martialis:Source;
@@ -54136,6 +54260,14 @@ dcat:landingPage  rdf:type  owl:ObjectProperty .
         martialis:quotation        "Sensei Orlando Marques Fundador, 6ºDan Aikikai";
         martialis:supports         true .
 
+<https://martial.is/entity/01MA7HD68C2ZQ53W88PZD3F86Y/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01MA7HD68CS76CD87EYZBPDBAF>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Crolin Gracie is a Brazilian Jiu Jitsu coral belt and the son of Gracie Jiu Jitsu founder, Carlos Gracie (Senior).";
+        martialis:supports         true .
+
 <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1TJ/birthEvent/birthPlace>
         rdf:type               martialis:GeoRef;
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/BRA>;
@@ -55038,6 +55170,12 @@ dcat:landingPage  rdf:type  owl:ObjectProperty .
         prov:wasDerivedFrom          <https://martial.is/entity/01KZ1E1WE6AXMTCDWWTC6RAD9M>;
         martialis:hasEvidence        <https://martial.is/entity/01M3YH7N5GMTHJRZ89E9EF6CM1/hasInteraction/0/hasEvidence/0>;
         martialis:interactionPeriod  <https://martial.is/entity/01M3YH7N5GMTHJRZ89E9EF6CM1/hasInteraction/0/interactionPeriod> .
+
+<https://martial.is/entity/01MA7HD68CN8CZ7JWP14TYRP7H/hasContributor/0>
+        rdf:type                   martialis:Contributor;
+        schema:familyName          "Dunlop";
+        schema:givenName           "Marcelo";
+        martialis:contributorRole  "author" .
 
 <https://martial.is/entity/01M69YRP0Z8E43Y2P0FGMR1CC4>
         rdf:type                martialis:Organization;
@@ -60535,6 +60673,14 @@ void:triples  rdf:type  owl:DatatypeProperty .
         martialis:quotation        "The international body was inaugurated in April 1970, and to commemorate this event, the first WKC was held in the cities of Tokyo, for the team event, and Osaka, for the individual event";
         martialis:supports         true .
 
+<https://martial.is/entity/01MA7M8307FYNHEPRK22Q25Q3A/hasSite/1>
+        rdf:type               martialis:Site;
+        prov:wasDerivedFrom    <https://martial.is/entity/01MA7M8307YXZWMAJXTYND13XW>;
+        schema:address         "14988 Sand Canyon Avenue, Studio 1, Irvine, CA 92618, United States";
+        schema:location        <https://martial.is/entity/01MA7M8307FYNHEPRK22Q25Q3A/hasSite/1/location>;
+        martialis:hasEvidence  <https://martial.is/entity/01MA7M8307FYNHEPRK22Q25Q3A/hasSite/1/hasEvidence/0>;
+        martialis:sitePeriod   <https://martial.is/entity/01MA7M8307FYNHEPRK22Q25Q3A/hasSite/1/sitePeriod> .
+
 <https://martial.is/entity/01M8W58ZTYJJWXSVXKGAQ0A4TZ/hasEvidence/1>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01M8MKSK6Z15AKNCM35HKPXBT0>;
@@ -64061,6 +64207,11 @@ void:entities  rdf:type  owl:DatatypeProperty .
         martialis:sourceLocatorLabel  "page";
         martialis:supports            true .
 
+<https://martial.is/entity/01MA7HD68C2ZQ53W88PZD3F86Y/nationality/0>
+        rdf:type               martialis:NationalityEntry;
+        schema:addressCountry  <http://publications.europa.eu/resource/authority/country/BRA>;
+        schema:sameAs          <http://www.wikidata.org/entity/Q155> .
+
 <https://martial.is/entity/01M52RT3EHCEEDNGKJJAJEQKBQ/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01M4R8589M0V9C3XZMSYYVJ42S>;
@@ -66126,6 +66277,11 @@ void:entities  rdf:type  owl:DatatypeProperty .
         martialis:assessedBy           <https://martial.is/agent/FSM>;
         martialis:confidenceLevel      conflevel:confirmed;
         martialis:confidenceRationale  "Like Water, EN Wikipedia (citing Black Belt) and the SCJ history each put Ken Kawachi's judo at the base of Small Circle Theory." .
+
+<https://martial.is/entity/01MA7EY4KADP48SSB3PTXA8V64/hasContributor/0>
+        rdf:type                   martialis:Contributor;
+        schema:name                "Redação Graciemag";
+        martialis:contributorRole  "author" .
 
 <https://martial.is/entity/01M3YH7N5FWHZCTCXH4FA5G616/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -71427,6 +71583,11 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:confidenceLevel      conflevel:confirmed;
         martialis:confidenceRationale  "Nakakura married Ueshiba's daughter Matsuko in 1932, was adopted into the Ueshiba family as Morihiro Ueshiba, and lived and trained at the Kobukan until leaving the family in 1937; documented in both the Aikido Journal interviews and the Wikipedia articles." .
 
+<https://martial.is/entity/01MA7HD68CWR8G1MF5S03HJX0X/hasInteraction/0/interactionPeriod>
+        rdf:type             martialis:TimeInterval;
+        martialis:endYear    1982;
+        martialis:startYear  1969 .
+
 <https://martial.is/entity/01M3YH7N5FTEG7R4RD9YGAF44R/hasConfidence>
         rdf:type                       martialis:Confidence;
         prov:wasAttributedTo           <https://martial.is/agent/FSM>;
@@ -73030,6 +73191,12 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         schema:name                "Wikipedia contributors";
         martialis:contributorRole  "contributor" .
 
+<https://martial.is/entity/01MA7M8307FYNHEPRK22Q25Q3A/hasSite/1/location>
+        rdf:type               martialis:GeoRef;
+        schema:addressCountry  <http://publications.europa.eu/resource/authority/country/USA>;
+        schema:name            "Irvine, California";
+        schema:sameAs          <http://www.wikidata.org/entity/Q49219> .
+
 <https://martial.is/entity/01M5JGQAC72Z882KHZV6F69DYG/hasEvidence/0>
         rdf:type                      martialis:SourceAssertionRelation;
         martialis:basedOnSource       <https://martial.is/entity/01M5G930MN1VM84DEZNGEZP48E>;
@@ -73755,6 +73922,28 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
 <https://martial.is/entity/01M8SA0X7HMDMYHQDHKNYTRAR2/publisher>
         rdf:type     martialis:Publisher;
         schema:name  "Graciemag" .
+
+<https://martial.is/entity/01MA7KRY8G87NV1DM2PF3VS4V0>
+        rdf:type                        martialis:Source;
+        schema:archivedAt               <https://web.archive.org/web/20261019165643/https://www.bjjheroes.com/bjj-fighters/carlos-carlinhos-gracie-jr>;
+        schema:description              "BJJ Heroes fighter database profile of Carlos Gracie Jr., covering his years at Rolls Gracie's Copacabana academy, the founding of Gracie Barra in 1986 and the Associação de Jiu Jitsu da Barra in 1992."@en;
+        schema:inLanguage               "en";
+        schema:keywords                 "biography";
+        schema:keywords                 "bjj";
+        schema:keywords                 "gracie-family";
+        schema:keywords                 "website";
+        schema:keywords                 "bjj-heroes";
+        schema:name                     "Carlos \"Carlinhos\" Gracie Jr.";
+        schema:publisher                <https://martial.is/entity/01MA7KRY8G87NV1DM2PF3VS4V0/publisher>;
+        schema:url                      <https://www.bjjheroes.com/bjj-fighters/carlos-carlinhos-gracie-jr>;
+        martialis:accessed              "2026-12-19";
+        martialis:archiveDate           "2026-10-19";
+        martialis:hasContributor        <https://martial.is/entity/01MA7KRY8G87NV1DM2PF3VS4V0/hasContributor/0>;
+        martialis:partOf                <https://martial.is/entity/01M0DCY9PE06MWSKCK1ABQG4DB>;
+        martialis:peerReview            <https://w3id.org/martialis/vocab/peer-review/not_peer_reviewed>;
+        martialis:sourceClassification  srcclass:authored;
+        martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/biography>;
+        martialis:sourceType            "entry-encyclopedia" .
 
 <https://martial.is/entity/01M3YH7N5GXR3JGXY9S0BACBAV/hasInteraction/0/interactionPeriod>
         rdf:type             martialis:TimeInterval;
@@ -75039,6 +75228,17 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
         martialis:informationType  infotype:primary;
         martialis:supports         true .
+
+<https://martial.is/entity/01MA7M8307FYNHEPRK22Q25Q3A/foundedEvent>
+        rdf:type                martialis:FoundingEvent;
+        prov:wasDerivedFrom     <https://martial.is/entity/01MA7KRY8G87NV1DM2PF3VS4V0>;
+        prov:wasDerivedFrom     <https://martial.is/entity/01MA7M8307YZK8CV6ZYF6V730V>;
+        schema:startDate        "1986";
+        martialis:earliestYear  1986;
+        martialis:founder       <https://martial.is/entity/01KYZ31HT367V25Z6764RZXNGZ>;
+        martialis:hasEvidence   <https://martial.is/entity/01MA7M8307FYNHEPRK22Q25Q3A/foundedEvent/hasEvidence/0>;
+        martialis:hasEvidence   <https://martial.is/entity/01MA7M8307FYNHEPRK22Q25Q3A/foundedEvent/hasEvidence/1>;
+        martialis:latestYear    1986 .
 
 <https://martial.is/entity/01M3788RSRSPEK54YD52RZ520J/image/imageAttribution>
         rdf:type                   martialis:Attribution;
@@ -77091,6 +77291,28 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
         martialis:informationType  infotype:secondary;
         martialis:supports         true .
+
+<https://martial.is/entity/01MA7HD68CN8CZ7JWP14TYRP7H>
+        rdf:type                        martialis:Source;
+        schema:archivedAt               <https://web.archive.org/web/20261118004539/https://www.graciemag.com/saude-jiu-jitsu-e-ensinamentos-mestre-gracie-explica-por-que-jamais-abriria-uma-sorveteria-para-ganhar-a-vida/>;
+        schema:datePublished            "2026-10-09";
+        schema:description              "Artigo da Graciemag com declarações de Crolin Gracie, faixa vermelha-e-branca, sobre os ensinamentos do pai, Carlos Gracie."@pt;
+        schema:inLanguage               "pt";
+        schema:keywords                 "bjj";
+        schema:keywords                 "gracie-family";
+        schema:name                     "Saúde, Jiu-Jitsu e ensinamentos: mestre Gracie explica por que jamais abriria uma sorveteria para ganhar a vida";
+        schema:publisher                <https://martial.is/entity/01MA7HD68CN8CZ7JWP14TYRP7H/publisher>;
+        schema:url                      <https://www.graciemag.com/saude-jiu-jitsu-e-ensinamentos-mestre-gracie-explica-por-que-jamais-abriria-uma-sorveteria-para-ganhar-a-vida/>;
+        martialis:accessed              "2026-12-19";
+        martialis:archiveDate           "2026-11-18";
+        martialis:earliestYear          2026;
+        martialis:hasContributor        <https://martial.is/entity/01MA7HD68CN8CZ7JWP14TYRP7H/hasContributor/0>;
+        martialis:latestYear            2026;
+        martialis:partOf                <https://martial.is/entity/01M64QW2FNSAZHFMQE4X94FC9H>;
+        martialis:peerReview            <https://w3id.org/martialis/vocab/peer-review/not_peer_reviewed>;
+        martialis:sourceClassification  srcclass:authored;
+        martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/news>;
+        martialis:sourceType            "article" .
 
 <https://martial.is/entity/01M8H526XCJC77XYKYWDSPVD8X>
         rdf:type               martialis:Person;
@@ -79927,6 +80149,10 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:primaryImage         <https://martial.is/entity/01M5JVVMHMWG9E5WZ70FHEJDTN/image>;
         martialis:wasTaughtBy          <https://martial.is/entity/01M5JVVMHMCDZR22V3Y9J8DG7A> .
 
+<https://martial.is/entity/01MA7EXZSFEAPX72HQM5A5HSG6/publisher>
+        rdf:type     martialis:Publisher;
+        schema:name  "Rilion Gracie Jiu-Jitsu" .
+
 <https://martial.is/entity/01M93VMY3NJQJ0981THDXEVX3X/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01M93VMY3NFV46FEWPEV5JWN2H>;
@@ -81054,6 +81280,14 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:trainedAt            <https://martial.is/entity/01M7NXN3MGT530KM1JHS4HZS16>;
         martialis:wasTaughtBy          <https://martial.is/entity/01M7Q9PPT711RX9RE4W7E5TJJT> .
 
+<https://martial.is/entity/01MA7HD68CWR8G1MF5S03HJX0X/hasInteraction/0/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01MA7HD68CS76CD87EYZBPDBAF>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "With this situation, Crolin started losing faith in his uncle’s teachings and sought Rolls’ guidance.";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M8FAVMHMNKJ6284A3DNMR2PE/hasConfidence>
         rdf:type                       martialis:Confidence;
         prov:wasAttributedTo           <https://martial.is/agent/FSM>;
@@ -81927,6 +82161,14 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:hasMembership   <https://martial.is/entity/01M5JCH27MS0ZE9JQKV84Y1Z79>;
         martialis:hasSite         <https://martial.is/entity/01M5JCH27MKCNHEWTBJVVPR0PQ/hasSite/0>;
         martialis:orgType         <https://w3id.org/martialis/vocab/org-classification/association> .
+
+<https://martial.is/entity/01MA7M8307FYNHEPRK22Q25Q3A/foundedEvent/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01MA7M8307YZK8CV6ZYF6V730V>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:primary;
+        martialis:quotation        "Founded in 1986 by Master Carlos Gracie Jr., Gracie Barra has grown to over 1,000 schools worldwide, empowering hundreds of thousands of students - including numerous World Champions.";
+        martialis:supports         true .
 
 <https://martial.is/entity/01KZXXSBAWR1Q0NH6D512D90FB/hasEvidence/1>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -83309,6 +83551,12 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:quotation        "C’est là qu’il met au point une nouvelle méthode apprise de Charles Lecour et de Louis Vigneron.";
         martialis:supports         true .
 
+<https://martial.is/entity/01MA7M8307FYNHEPRK22Q25Q3A/logo/imageAttribution>
+        rdf:type                   martialis:Attribution;
+        schema:citation            "Gracie Barra logo - Wikimedia Commons";
+        schema:url                 <https://commons.wikimedia.org/wiki/File:Gracie_Barra.png>;
+        martialis:informationType  infotype:secondary .
+
 <https://martial.is/entity/01M0E9KP2BA4HY9PW5Q4SKQRN4/foundedEvent/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01M0E9KP2BX2WXX8VRCNZPD7XJ>;
@@ -84258,6 +84506,22 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:peerReview            <https://w3id.org/martialis/vocab/peer-review/not_peer_reviewed>;
         martialis:sourceClassification  srcclass:authored;
         martialis:sourceType            "entry-encyclopedia" .
+
+<https://martial.is/entity/01MA7HD68CYJ5TK5RG0PXTJWTR>
+        rdf:type                        martialis:Source;
+        schema:datePublished            "2017-06-09";
+        schema:description              "Instagram photograph and bilingual caption of Crolin Gracie receiving the 8th-degree red and white belt from Renzo Gracie, Rigan Machado and Demian Maia at Costão do Santinho."@en;
+        schema:inLanguage               "en";
+        schema:keywords                 "bjj";
+        schema:keywords                 "gracie-family";
+        schema:name                     "Crolin Gracie 8th degree (gallerrapp Instagram)";
+        schema:publisher                <https://martial.is/entity/01MA7HD68CYJ5TK5RG0PXTJWTR/publisher>;
+        schema:url                      <https://www.instagram.com/p/BVGaFMqArc8/>;
+        martialis:accessed              "2026-12-19";
+        martialis:earliestYear          2017;
+        martialis:latestYear            2017;
+        martialis:sourceClassification  srcclass:authored;
+        martialis:sourceType            "graphic" .
 
 <https://martial.is/entity/01M84286VD0QZFYS9GS9SM41AS/birthEvent>
         rdf:type                martialis:BirthEvent;
@@ -93565,6 +93829,10 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:honorValue     "UFC Interim Featherweight Champion";
         martialis:latestYear     2015 .
 
+<https://martial.is/entity/01MA7M8307YZK8CV6ZYF6V730V/publisher>
+        rdf:type     martialis:Publisher;
+        schema:name  "Gracie Barra" .
+
 <https://martial.is/entity/01KYDB2SWBBPQW5ZGCQ05BA848/publisher>
         rdf:type     martialis:Publisher;
         schema:name  "Wikimedia Foundation" .
@@ -93824,6 +94092,11 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:sourceLocation      "33";
         martialis:sourceLocatorLabel  "page";
         martialis:supports            true .
+
+<https://martial.is/entity/01MA7M8307FYNHEPRK22Q25Q3A/hasSite/0/sitePeriod>
+        rdf:type             martialis:TimeInterval;
+        martialis:endYear    2005;
+        martialis:startYear  1986 .
 
 <https://martial.is/entity/01M1PEBA9E6DYAJRX0R2QTY7DW/hasSite/0>
         rdf:type         martialis:Site;
@@ -99907,6 +100180,22 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         schema:givenName           "Tim";
         martialis:contributorRole  "author" .
 
+<https://martial.is/entity/01MA7EXZSFVT968T53SMTDCSMD>
+        rdf:type                       martialis:Person;
+        schema:description             "Brazilian jiu-jitsu master and youngest son of Carlos Gracie. A founding member of the Gracie school in Barra da Tijuca with his brothers Crolin and Carlos Jr."@en;
+        schema:keywords                "gracie-family";
+        schema:keywords                "brazilian-jiu-jitsu";
+        schema:name                    "Rilion Gracie"@pt;
+        schema:name                    "Rilion Gracie"@en;
+        schema:nationality             <https://martial.is/entity/01MA7EXZSFVT968T53SMTDCSMD/nationality/0>;
+        martialis:hasEvidence          <https://martial.is/entity/01MA7EXZSFVT968T53SMTDCSMD/hasEvidence/0>;
+        martialis:hasRankAssertion     <https://martial.is/entity/01MA7EXZSFC2X27BX3FRZ3CQWC>;
+        martialis:hasTeacherAssertion  <https://martial.is/entity/01MA7EXZSF0W84BGZHCZ859TQF>;
+        martialis:hasTeacherAssertion  <https://martial.is/entity/01MA7EXZSFM9HF7Q2JNQ8QTKD9>;
+        martialis:primaryImage         <https://martial.is/entity/01MA7EXZSFVT968T53SMTDCSMD/image>;
+        martialis:wasTaughtBy          <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1TN>;
+        martialis:wasTaughtBy          <https://martial.is/entity/01KYZ31HT3D978KY5GPZAGKV5G> .
+
 <https://martial.is/entity/01KZ6XT5DSFQG9TRGDK9AQFZCW/foundedEvent/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01KZ6XT5DS3B4WD16YM3B0VK1M>;
@@ -102933,6 +103222,13 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/biography>;
         martialis:sourceType            "entry-encyclopedia" .
 
+<https://martial.is/entity/01MA7EXZSFM9HF7Q2JNQ8QTKD9/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:probable;
+        martialis:confidenceRationale  "Rilion's own site and his 2013 TXMMA interview name his father as his teacher." .
+
 <https://martial.is/entity/01M4R9845WK5BVY16D94QGAJY0/hasEvidence/1>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01M4R8589M0V9C3XZMSYYVJ42S>;
@@ -103452,6 +103748,21 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:informationType  infotype:secondary;
         martialis:quotation        "Começou a praticar Aikido em 1 de Agosto de 1970 num estágio em França, com Hirokazu Kobayashi em Castel-Jaloux";
         martialis:supports         true .
+
+<https://martial.is/entity/01MA7EXZSFEAPX72HQM5A5HSG6>
+        rdf:type                        martialis:Source;
+        schema:archivedAt               <https://web.archive.org/web/20260113142844/https://www.riliongracie.com/rilion-gracie/>;
+        schema:description              "Biography page on Rilion Gracie's academy site, naming his father Carlos Gracie and his brother Rolls as his teachers."@en;
+        schema:inLanguage               "en";
+        schema:keywords                 "bjj";
+        schema:keywords                 "gracie-family";
+        schema:name                     "Rilion Gracie";
+        schema:publisher                <https://martial.is/entity/01MA7EXZSFEAPX72HQM5A5HSG6/publisher>;
+        schema:url                      <https://riliongracie.com/rilion-gracie/>;
+        martialis:accessed              "2026-12-19";
+        martialis:archiveDate           "2026-01-13";
+        martialis:sourceClassification  srcclass:authored;
+        martialis:sourceType            "webpage" .
 
 <https://martial.is/entity/01M5HN921CTZZ7G8Z9B1J5Q55Y/foundedEvent>
         rdf:type                martialis:FoundingEvent;
@@ -104336,6 +104647,12 @@ void:dataDump  rdf:type  owl:ObjectProperty .
         martialis:confidenceLevel      conflevel:probable;
         martialis:confidenceRationale  "Listed on the dojo's affiliations page, and the USJA lists Hollywood Judo as Morotti's club (2023). No membership date." .
 
+<https://martial.is/entity/01MA7M8307FYNHEPRK22Q25Q3A/hasSite/0/location>
+        rdf:type               martialis:GeoRef;
+        schema:addressCountry  <http://publications.europa.eu/resource/authority/country/BRA>;
+        schema:name            "Barra da Tijuca, Rio de Janeiro";
+        schema:sameAs          <http://www.wikidata.org/entity/Q808789> .
+
 <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1TS/deathEvent>
         rdf:type                martialis:DeathEvent;
         schema:location         <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1TS/deathEvent/deathPlace>;
@@ -104814,6 +105131,26 @@ void:dataDump  rdf:type  owl:ObjectProperty .
         martialis:informationType  infotype:secondary;
         martialis:quotation        "Hachidan (8th degree black belt) in Matsumura Seito Hakutsuru Shorin Ryu Karatedo & Kobudo awarded 1977";
         martialis:supports         true .
+
+<https://martial.is/entity/01MA7HD68C2ZQ53W88PZD3F86Y>
+        rdf:type                       martialis:Person;
+        schema:birthDate               "1957-11-17";
+        schema:description             "Brazilian jiu-jitsu master and son of Carlos Gracie. He co-founded the Gracie Barra academy in 1986 and later built a team in Florianópolis."@en;
+        schema:keywords                "gracie-family";
+        schema:keywords                "brazilian-jiu-jitsu";
+        schema:name                    "Crolin Gracie"@pt;
+        schema:name                    "Crolin Gracie"@en;
+        schema:nationality             <https://martial.is/entity/01MA7HD68C2ZQ53W88PZD3F86Y/nationality/0>;
+        martialis:birthEvent           <https://martial.is/entity/01MA7HD68C2ZQ53W88PZD3F86Y/birthEvent>;
+        martialis:hasEvidence          <https://martial.is/entity/01MA7HD68C2ZQ53W88PZD3F86Y/hasEvidence/1>;
+        martialis:hasEvidence          <https://martial.is/entity/01MA7HD68C2ZQ53W88PZD3F86Y/hasEvidence/0>;
+        martialis:hasRankAssertion     <https://martial.is/entity/01MA7HD68C4KBRZ9K1M0DBN3FB>;
+        martialis:hasTeacherAssertion  <https://martial.is/entity/01MA7HD68CWR8G1MF5S03HJX0X>;
+        martialis:hasTeacherAssertion  <https://martial.is/entity/01MA7HD68C10ADEPRKGKQSFPRX>;
+        martialis:primaryImage         <https://martial.is/entity/01MA7HD68C2ZQ53W88PZD3F86Y/image>;
+        martialis:trainedAt            <https://martial.is/entity/01KJJAWN29MA64W22606R3WD8V>;
+        martialis:wasTaughtBy          <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1S5>;
+        martialis:wasTaughtBy          <https://martial.is/entity/01KYZ31HT3D978KY5GPZAGKV5G> .
 
 <https://martial.is/entity/01KZ9TQS3VCE0D7V65S6JVC5JD/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -110771,6 +111108,14 @@ void:dataDump  rdf:type  owl:ObjectProperty .
         martialis:informationType  infotype:secondary;
         martialis:supports         true .
 
+<https://martial.is/entity/01MA7EXZSF0W84BGZHCZ859TQF/hasInteraction/0/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01MA7EXZSFG7P65BFJKZQS0VY8>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:primary;
+        martialis:quotation        "the traditional no time limit jiu-jitsu I learned with my dad, Carlos Gracie and with my brother Rolls Gracie.";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M9433HBE6AFNMZMHBBJS4FED>
         rdf:type                     martialis:Participation;
         prov:wasDerivedFrom          <https://martial.is/entity/01M9433HBEEJ05PCXTC2A9MKVC>;
@@ -111940,6 +112285,14 @@ void:dataDump  rdf:type  owl:ObjectProperty .
         martialis:rankStyle      <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9R>;
         martialis:rankSystem     <https://martial.is/entity/01M11K25NF0E7HG8HWVWM2P3FG>;
         martialis:rankType       <https://w3id.org/martialis/vocab/rank-type/dan> .
+
+<https://martial.is/entity/01MA7HD68CWR8G1MF5S03HJX0X>
+        rdf:type                  martialis:TeacherAssertion;
+        martialis:assertedStyle   <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9J>;
+        martialis:hasConfidence   <https://martial.is/entity/01MA7HD68CWR8G1MF5S03HJX0X/hasConfidence>;
+        martialis:hasInteraction  <https://martial.is/entity/01MA7HD68CWR8G1MF5S03HJX0X/hasInteraction/0>;
+        martialis:role            <https://w3id.org/martialis/vocab/teacher-role/student>;
+        martialis:teacher         <https://martial.is/entity/01KYZ31HT3D978KY5GPZAGKV5G> .
 
 <https://martial.is/entity/01KZ6654E3XN0AG9T7JYAC921C/hasEvidence/2>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -116919,6 +117272,12 @@ void:dataDump  rdf:type  owl:ObjectProperty .
         martialis:hasEvidence        <https://martial.is/entity/01M69YCGD9EN3GYA2P11P6JXS5/hasInteraction/0/hasEvidence/0>;
         martialis:interactionPeriod  <https://martial.is/entity/01M69YCGD9EN3GYA2P11P6JXS5/hasInteraction/0/interactionPeriod> .
 
+<https://martial.is/entity/01MA7EXZSFVT968T53SMTDCSMD/image/imageAttribution>
+        rdf:type                   martialis:Attribution;
+        schema:citation            "Rilion Gracie Jiu-Jitsu";
+        schema:url                 <https://riliongracie.com/rilion-gracie/>;
+        martialis:informationType  infotype:primary .
+
 <https://martial.is/entity/01M5HP66GEED4494MJXWMYAJKA/hasSite/0/sitePeriod>
         rdf:type             martialis:TimeInterval;
         martialis:endYear    1942;
@@ -117167,6 +117526,14 @@ void:dataDump  rdf:type  owl:ObjectProperty .
         rdf:type              martialis:Site;
         schema:location       <https://martial.is/entity/01M7SP7A80C885XSN2X0GGT088/hasSite/0/location>;
         martialis:sitePeriod  <https://martial.is/entity/01M7SP7A80C885XSN2X0GGT088/hasSite/0/sitePeriod> .
+
+<https://martial.is/entity/01MA7EXZSF0W84BGZHCZ859TQF/hasInteraction/0>
+        rdf:type               martialis:TeacherInteraction;
+        prov:hadPrimarySource  <https://martial.is/entity/01MA7EXZSFG7P65BFJKZQS0VY8>;
+        prov:wasDerivedFrom    <https://martial.is/entity/01MA7EXZSFEAPX72HQM5A5HSG6>;
+        prov:wasDerivedFrom    <https://martial.is/entity/01MA7EXZSFG7P65BFJKZQS0VY8>;
+        martialis:hasEvidence  <https://martial.is/entity/01MA7EXZSF0W84BGZHCZ859TQF/hasInteraction/0/hasEvidence/1>;
+        martialis:hasEvidence  <https://martial.is/entity/01MA7EXZSF0W84BGZHCZ859TQF/hasInteraction/0/hasEvidence/0> .
 
 <https://martial.is/entity/01M3YH7N5G56SDDKFX0BRZ7T61/hasInteraction/0/interactionPeriod>
         rdf:type             martialis:TimeInterval;
@@ -117642,7 +118009,7 @@ void:dataDump  rdf:type  owl:ObjectProperty .
 
 <https://martial.is/data.ttl#dataset/class/Person>
         void:class     martialis:Person;
-        void:entities  1112 .
+        void:entities  1114 .
 
 <https://martial.is/entity/01M5HMRGB7WN9HHYCGJYQZPTAB/hasEvidence/1>
         rdf:type                      martialis:SourceAssertionRelation;
@@ -120807,6 +121174,14 @@ dcat:Dataset  rdf:type  owl:Class .
         martialis:quotation        "Le 18° Soke (descendant du fondateur et chef d'école), Morisada lizasa, mort en 1897, n'avait pas laissé d'héritier mâle.";
         martialis:supports         true .
 
+<https://martial.is/entity/01MA7EXZSFC2X27BX3FRZ3CQWC/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01MA7EY4KADP48SSB3PTXA8V64>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Rilion received the new belt from the hands of Grandmaster Reyson Gracie.";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M6431FANE1MYE8MFC5D3MSQD/hasInteraction/0/hasEvidence/1>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01M5JSGG5064MNG2985B290TNW>;
@@ -123558,6 +123933,10 @@ dcat:Dataset  rdf:type  owl:Class .
         martialis:quotation        "After receiving his shihan license from Chibana in 1955, Nakazato opened his dojo at Aja, near Naha, calling it Nakazato Dojo.";
         martialis:supports         true .
 
+<https://martial.is/entity/01MA7HD68CYJ5TK5RG0PXTJWTR/publisher>
+        rdf:type     martialis:Publisher;
+        schema:name  "gallerrapp (Instagram)" .
+
 <https://martial.is/entity/01M7PYA3HB1Q04SZ8MHZRA8X4C/hasSite/0/location>
         rdf:type               martialis:GeoRef;
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/ISL>;
@@ -125355,6 +125734,13 @@ dcat:Dataset  rdf:type  owl:Class .
 <https://martial.is/entity/01M8SA0X7HT0Y6PFK6PG8GF5T3/publisher>
         rdf:type     martialis:Publisher;
         schema:name  "BJJ Eastern Europe (BJJEE)" .
+
+<https://martial.is/entity/01MA7HD68CWR8G1MF5S03HJX0X/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:probable;
+        martialis:confidenceRationale  "The BJJ Heroes profile states that Rolls trained him at the Gracie Academy and that he later sought Rolls' guidance over Hélio's." .
 
 <https://martial.is/entity/01M8XNJBFKNYXA8GYW1VAFSTMB/hasEvidence/1>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -127264,6 +127650,14 @@ dcat:Dataset  rdf:type  owl:Class .
         martialis:quotation        "水府流（すいふりゅう）とは、幕末の水戸藩主・徳川斉昭の武術流派統合政策によって成立した武術流派。複数ある。";
         martialis:supports         true .
 
+<https://martial.is/entity/01MA7KRY8GAW6C15P8MX72NZJF/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01MA7KRY8G87NV1DM2PF3VS4V0>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "The project was started in a combined effort between Carlos Junior, Crolin Gracie, Rilion as well as their good friend “Zé Beleza”, using the name Gracie-Barra to differentiate Carlinhos’ Academy from that of his uncles/cousins.";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M82KCXFRXCH7YSVR8K1AMC4S>
         rdf:type                        martialis:Source;
         schema:archivedAt               <https://web.archive.org/web/20261013172630/https://aikidojournal.com/2002/11/28/interview-with-robert-nadeau/>;
@@ -127382,6 +127776,14 @@ dcat:Dataset  rdf:type  owl:Class .
         martialis:hasInteraction  <https://martial.is/entity/01M8S72E7Y78EYKNCYNAQPKA19/hasInteraction/0>;
         martialis:role            <https://w3id.org/martialis/vocab/teacher-role/student>;
         martialis:teacher         <https://martial.is/entity/01M8S72E7YT87FGJV346ZFE62S> .
+
+<https://martial.is/entity/01MA7HD68C10ADEPRKGKQSFPRX/hasInteraction/0/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01MA7HD68CS76CD87EYZBPDBAF>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Though Jiu Jitsu was a part of Crolin’s life since he was a toddler, it wasn’t until he moved to Rio de Janeiro that he started getting a structured and regular workout from both his uncle Helio Gracie and his brother Rolls at the Gracie Academy in the city center.";
+        martialis:supports         true .
 
 <https://martial.is/entity/01M5JWHXPXCW03E2N034C9A9JN>
         rdf:type                     martialis:Person;
@@ -128271,6 +128673,10 @@ dcat:Dataset  rdf:type  owl:Class .
         martialis:sourceLocation      "506";
         martialis:sourceLocatorLabel  "page";
         martialis:supports            true .
+
+<https://martial.is/entity/01MA7HD68CS76CD87EYZBPDBAF/publisher>
+        rdf:type     martialis:Publisher;
+        schema:name  "BJJ Heroes" .
 
 <https://martial.is/entity/01M3YH7N5G77194FY9HEMTKQYH/hasConfidence>
         rdf:type                       martialis:Confidence;
@@ -130126,6 +130532,10 @@ dcat:Dataset  rdf:type  owl:Class .
         martialis:quotation        "1930-May Entranced into the Yushinnkan of Hakudo Nakayama sen sei";
         martialis:supports         true .
 
+<https://martial.is/entity/01MA7M830766EZ2F4MB0FVN0QE/validDuring>
+        rdf:type             martialis:TimeInterval;
+        martialis:startYear  1986 .
+
 <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1TB/image/imageAttribution>
         rdf:type                   martialis:Attribution;
         schema:citation            "Kodansha, Wikimedia Commons";
@@ -130195,6 +130605,14 @@ dcat:Dataset  rdf:type  owl:Class .
         martialis:basedOnSource    <https://martial.is/entity/01M55WK0XZ72RVHAYHKST7MJG1>;
         martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
         martialis:informationType  infotype:primary;
+        martialis:supports         true .
+
+<https://martial.is/entity/01MA7EXZSFC2X27BX3FRZ3CQWC/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01MA7EY4KADP48SSB3PTXA8V64>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "The 20th son of Carlos Gracie completed 31 years as a black belt and was awarded the 7th degree and the new color.";
         martialis:supports         true .
 
 <https://martial.is/entity/01M8EW1KJA76FEF860QZ0CSMAT/hasConfidence>
@@ -130279,6 +130697,10 @@ dcat:Dataset  rdf:type  owl:Class .
         martialis:hasEvidence          <https://martial.is/entity/01M5HP2J2CQ8MKJJEH95G2BNSG/hasEvidence/0>;
         martialis:hasTeacherAssertion  <https://martial.is/entity/01M5HP2J2CCCPZGCPNFB5G7EKP>;
         martialis:wasTaughtBy          <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1S1> .
+
+<https://martial.is/entity/01MA7EXZSFG7P65BFJKZQS0VY8/publisher>
+        rdf:type     martialis:Publisher;
+        schema:name  "TXMMA" .
 
 <https://martial.is/entity/01KJJAWN29MA64W22606R3WD73/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -131742,6 +132164,11 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         martialis:contributorPerson  <https://martial.is/entity/01M8EYTMF3J9W8V3KVEHNZH4HV>;
         martialis:contributorRole    "guest" .
 
+<https://martial.is/entity/01MA7KRY8G87NV1DM2PF3VS4V0/hasContributor/0>
+        rdf:type                   martialis:Contributor;
+        schema:name                "BJJ Heroes";
+        martialis:contributorRole  "author" .
+
 <https://martial.is/entity/01M6A2JTJ5T30HXFQWCGJFMDQC/nationality/0>
         rdf:type               martialis:NationalityEntry;
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/BRA>;
@@ -132206,6 +132633,14 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         rdf:type               martialis:NationalityEntry;
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/JPN>;
         schema:sameAs          <http://www.wikidata.org/entity/Q17> .
+
+<https://martial.is/entity/01MA7HD68CWR8G1MF5S03HJX0X/hasInteraction/0/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01MA7HD68CS76CD87EYZBPDBAF>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Though Jiu Jitsu was a part of Crolin’s life since he was a toddler, it wasn’t until he moved to Rio de Janeiro that he started getting a structured and regular workout from both his uncle Helio Gracie and his brother Rolls at the Gracie Academy in the city center.";
+        martialis:supports         true .
 
 <https://martial.is/entity/01M3YH7N5GJTHZ7Q6PP33C76X3/hasConfidence>
         rdf:type                       martialis:Confidence;
@@ -133274,6 +133709,12 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         rdf:type             martialis:TimeInterval;
         martialis:endYear    1957;
         martialis:startYear  1948 .
+
+<https://martial.is/entity/01MA7M8307FYNHEPRK22Q25Q3A/hasSite/0>
+        rdf:type               martialis:Site;
+        schema:location        <https://martial.is/entity/01MA7M8307FYNHEPRK22Q25Q3A/hasSite/0/location>;
+        martialis:sitePeriod   <https://martial.is/entity/01MA7M8307FYNHEPRK22Q25Q3A/hasSite/0/sitePeriod>;
+        martialis:withinPlace  <https://martial.is/entity/01MA7KRY8GAW6C15P8MX72NZJF> .
 
 <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1VD/birthEvent/birthPlace>
         rdf:type               martialis:GeoRef;
@@ -137469,6 +137910,14 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         schema:citation  "Neil, Wikimedia Commons";
         schema:url       <https://commons.wikimedia.org/wiki/File:Kenjutsu_at_the_Japanese_Garden_04.jpg> .
 
+<https://martial.is/entity/01MA7EXZSFM9HF7Q2JNQ8QTKD9/hasInteraction/0/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01MA7EXZSFG7P65BFJKZQS0VY8>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Master Rilion learned the art directly from his father Grand Master Carlos Gracie and his other main instructor, Rolls Gracie who was his older brother and family champion until his untimely passing.";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M4R9845WEW30GV89376JZNS0/instructorPeriod>
         rdf:type             martialis:TimeInterval;
         martialis:endYear    1981;
@@ -137991,6 +138440,24 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         martialis:informationType  infotype:secondary;
         martialis:supports         true .
 
+<https://martial.is/entity/01MA7HD68C4KBRZ9K1M0DBN3FB>
+        rdf:type                 martialis:RankAssertion;
+        prov:wasDerivedFrom      <https://martial.is/entity/01MA7HD68CN8CZ7JWP14TYRP7H>;
+        prov:wasDerivedFrom      <https://martial.is/entity/01MA7HD68CYJ5TK5RG0PXTJWTR>;
+        martialis:dateConferred  "2017";
+        martialis:earliestYear   2017;
+        martialis:grantedBy      <https://martial.is/entity/01KYG003XD811EK3DSJRJCQHSE>;
+        martialis:grantedBy      <https://martial.is/entity/01M8SHPQBH1ZCABJBNAPKBPPZQ>;
+        martialis:grantedBy      <https://martial.is/entity/01KYSNKBSAAS27TBVHR0EBZ059>;
+        martialis:hasConfidence  <https://martial.is/entity/01MA7HD68C4KBRZ9K1M0DBN3FB/hasConfidence>;
+        martialis:hasEvidence    <https://martial.is/entity/01MA7HD68C4KBRZ9K1M0DBN3FB/hasEvidence/1>;
+        martialis:hasEvidence    <https://martial.is/entity/01MA7HD68C4KBRZ9K1M0DBN3FB/hasEvidence/0>;
+        martialis:latestYear     2017;
+        martialis:rankGrade      <https://w3id.org/martialis/vocab/rank-grade/bjj_red_white>;
+        martialis:rankOrdinal    8;
+        martialis:rankStyle      <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9J>;
+        martialis:rankSystem     <https://martial.is/entity/01M11YJ1XMX79NAEPJ09NWKC1S> .
+
 <https://martial.is/entity/01M3YH7N5GM503C7PD2MEGK4P4>
         rdf:type                  martialis:TeacherAssertion;
         martialis:hasConfidence   <https://martial.is/entity/01M3YH7N5GM503C7PD2MEGK4P4/hasConfidence>;
@@ -138052,6 +138519,7 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         martialis:teaches              <https://martial.is/entity/01M5HMKR97MPJ2TVCETKKF0W9A>;
         martialis:teaches              <https://martial.is/entity/01KYZFG5QVZEAAZGT4947RHWEX>;
         martialis:teaches              <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1SB>;
+        martialis:teaches              <https://martial.is/entity/01MA7EXZSFVT968T53SMTDCSMD>;
         martialis:teaches              <https://martial.is/entity/01KYQB8J2NN336ZJWGQW3YH95E>;
         martialis:teaches              <https://martial.is/entity/01KYZ31HT367V25Z6764RZXNGZ>;
         martialis:trainedAt            <https://martial.is/entity/01KJJAWN29MA64W22606R3WD8Z>;
@@ -141632,6 +142100,27 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         martialis:confidenceLevel      conflevel:confirmed;
         martialis:confidenceRationale  "The IJF, the conferring body, reports that its President gave Adams his 9th dan; the certificate in the article's photograph is dated 05.11.2018 (IJF news, 2019). There's a video of it as well. Confirmed." .
 
+<https://martial.is/entity/01MA7M8307YXZWMAJXTYND13XW>
+        rdf:type                        martialis:Source;
+        schema:archivedAt               <https://pt.wikipedia.org/w/index.php?title=Gracie_Barra&oldid=73038495>;
+        schema:datePublished            "2026";
+        schema:description              "Artigo da Wikipédia em português sobre a academia e equipe Gracie Barra, fundada em 1986 por Carlos Gracie Jr., com a mudança da sede para Irvine em 2005."@pt;
+        schema:inLanguage               "pt";
+        schema:keywords                 "bjj";
+        schema:keywords                 "secondary-source";
+        schema:name                     "Gracie Barra";
+        schema:publisher                <https://martial.is/entity/01MA7M8307YXZWMAJXTYND13XW/publisher>;
+        schema:url                      <https://pt.wikipedia.org/wiki/Gracie_Barra>;
+        martialis:accessed              "2026-12-19";
+        martialis:archiveDate           "2026-12-19";
+        martialis:earliestYear          2026;
+        martialis:hasContributor        <https://martial.is/entity/01MA7M8307YXZWMAJXTYND13XW/hasContributor/0>;
+        martialis:latestYear            2026;
+        martialis:partOf                <https://martial.is/entity/01M0DAPE2T2QVQJ3NJVSSA4F8N>;
+        martialis:peerReview            <https://w3id.org/martialis/vocab/peer-review/not_peer_reviewed>;
+        martialis:sourceClassification  srcclass:authored;
+        martialis:sourceType            "entry-encyclopedia" .
+
 <https://martial.is/entity/01M3YH7N5GQANZ77240Q29PHKY/hasInteraction/0/interactionPeriod>
         rdf:type             martialis:TimeInterval;
         martialis:startYear  1989 .
@@ -142249,7 +142738,7 @@ dcat:version  rdf:type  owl:DatatypeProperty .
 
 <https://martial.is/data.ttl#dataset/class/Place>
         void:class     martialis:Place;
-        void:entities  151 .
+        void:entities  152 .
 
 <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1VC/birthEvent/birthPlace>
         rdf:type               martialis:GeoRef;
@@ -146016,6 +146505,10 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         martialis:confidenceLevel      conflevel:confirmed;
         martialis:confidenceRationale  "Lex Fridman's own Instagram post, quoted by Jiu-Jitsu Times and Jits Magazine, names Phil and Rick Migliarese as the instructors who guided him from white belt to black belt; Wikipedia corroborates that Ricardo Migliarese awarded a black belt to Lex Fridman" .
 
+<https://martial.is/entity/01MA7HD68CN8CZ7JWP14TYRP7H/publisher>
+        rdf:type     martialis:Publisher;
+        schema:name  "Graciemag" .
+
 <https://martial.is/entity/01M1KR4J6E3HXQWCNFWN7FDGZ4/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01KZC8XAP8845R63MX3AMHQ3YX>;
@@ -148664,6 +149157,31 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         martialis:hasEvidence        <https://martial.is/entity/01M3YH7N5GNHNH5QE1QZFG99AJ/hasInteraction/0/hasEvidence/0>;
         martialis:interactionPeriod  <https://martial.is/entity/01M3YH7N5GNHNH5QE1QZFG99AJ/hasInteraction/0/interactionPeriod> .
 
+<https://martial.is/entity/01MA7HD68CS76CD87EYZBPDBAF>
+        rdf:type                        martialis:Source;
+        schema:archivedAt               <https://web.archive.org/web/20251225102050/https://www.bjjheroes.com/bjj-fighters/crolin-gracie>;
+        schema:datePublished            "2014-04-09";
+        schema:description              "BJJ Heroes fighter database profile of Crolin Gracie, covering his birth in 1957, his training under Helio and Rolls Gracie, the founding of Gracie Barra in 1986 and his later work in Florianópolis."@en;
+        schema:inLanguage               "en";
+        schema:keywords                 "biography";
+        schema:keywords                 "bjj";
+        schema:keywords                 "gracie-family";
+        schema:keywords                 "website";
+        schema:keywords                 "bjj-heroes";
+        schema:name                     "Crolin Gracie";
+        schema:publisher                <https://martial.is/entity/01MA7HD68CS76CD87EYZBPDBAF/publisher>;
+        schema:url                      <https://www.bjjheroes.com/bjj-fighters/crolin-gracie>;
+        martialis:accessed              "2026-12-19";
+        martialis:archiveDate           "2025-12-25";
+        martialis:earliestYear          2014;
+        martialis:hasContributor        <https://martial.is/entity/01MA7HD68CS76CD87EYZBPDBAF/hasContributor/0>;
+        martialis:latestYear            2014;
+        martialis:partOf                <https://martial.is/entity/01M0DCY9PE06MWSKCK1ABQG4DB>;
+        martialis:peerReview            <https://w3id.org/martialis/vocab/peer-review/not_peer_reviewed>;
+        martialis:sourceClassification  srcclass:authored;
+        martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/biography>;
+        martialis:sourceType            "entry-encyclopedia" .
+
 <https://martial.is/entity/01M3YH7N5GZ5XB9RW7NBW1RBSV/hasConfidence>
         rdf:type                       martialis:Confidence;
         prov:wasAttributedTo           <https://martial.is/agent/FSM>;
@@ -148950,6 +149468,11 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         martialis:informationType  infotype:secondary;
         martialis:quotation        "in 1938, the prominent nationalist Ishii Saburō (1880-1948) of the Kodō Gikai, together with renowned kendo instructors of the day, such as Takano Sasaburō and Naitō Takaharu, were involved in the establishment of the Kendo Deliberation Council (Kendō Shingikai), a consulting body to the MOE.";
         martialis:supports         true .
+
+<https://martial.is/entity/01MA7EXZSFVT968T53SMTDCSMD/nationality/0>
+        rdf:type               martialis:NationalityEntry;
+        schema:addressCountry  <http://publications.europa.eu/resource/authority/country/BRA>;
+        schema:sameAs          <http://www.wikidata.org/entity/Q155> .
 
 <https://martial.is/entity/01KYYYW4R6J7NHNACF097XGZS4>
         rdf:type                        martialis:Source;
@@ -154482,7 +155005,7 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
 
 <https://martial.is/data.ttl#dataset/class/Source>
         void:class     martialis:Source;
-        void:entities  1860 .
+        void:entities  1869 .
 
 <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1SC/nationality/0>
         rdf:type               martialis:NationalityEntry;
@@ -161060,6 +161583,15 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:quotation        "UFC fighter Josh Koscheck got promotted to BJJ black belt by Dave Camarillo 4 months ago.";
         martialis:supports         true .
 
+<https://martial.is/entity/01MA7M830766EZ2F4MB0FVN0QE>
+        rdf:type                       martialis:AffiliationAssertion;
+        prov:wasDerivedFrom            <https://martial.is/entity/01MA7M8307YXZWMAJXTYND13XW>;
+        martialis:affiliationRelation  affrel:branch_of;
+        martialis:hasConfidence        <https://martial.is/entity/01MA7M830766EZ2F4MB0FVN0QE/hasConfidence>;
+        martialis:hasEvidence          <https://martial.is/entity/01MA7M830766EZ2F4MB0FVN0QE/hasEvidence/0>;
+        martialis:relatedOrganization  <https://martial.is/entity/01MA7M8307FYNHEPRK22Q25Q3A>;
+        martialis:validDuring          <https://martial.is/entity/01MA7M830766EZ2F4MB0FVN0QE/validDuring> .
+
 <https://martial.is/entity/01KZ9TQS3VWBPTDPR59EH06R58/hasEvidence/3>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01KZ9TQS3VGPBASF3Z1Q0AVHJF>;
@@ -161725,6 +162257,12 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:role            <https://w3id.org/martialis/vocab/teacher-role/student>;
         martialis:teacher         <https://martial.is/entity/01M69ZB9CH22ZDC49Z7FK9AHW1> .
 
+<https://martial.is/entity/01MA7KRY8GAW6C15P8MX72NZJF/logo/imageAttribution>
+        rdf:type                   martialis:Attribution;
+        schema:citation            "Gracie Barra logo - Wikimedia Commons";
+        schema:url                 <https://commons.wikimedia.org/wiki/File:Gracie_Barra.png>;
+        martialis:informationType  infotype:secondary .
+
 <https://martial.is/entity/01M6EHHZQ630H4W9GG5BW8S1R1/birthEvent>
         rdf:type                martialis:BirthEvent;
         prov:wasDerivedFrom     <https://martial.is/entity/01M6EHHZQ6WV1H9F3TTNVCWDE1>;
@@ -162051,6 +162589,13 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:rankGrade      <https://w3id.org/martialis/vocab/rank-grade/bjj_black>;
         martialis:rankStyle      <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9J>;
         martialis:rankSystem     <https://martial.is/entity/01M11YJ1XMX79NAEPJ09NWKC1S> .
+
+<https://martial.is/entity/01MA7HD68C10ADEPRKGKQSFPRX/hasInteraction/0>
+        rdf:type                     martialis:TeacherInteraction;
+        prov:wasDerivedFrom          <https://martial.is/entity/01MA7HD68CS76CD87EYZBPDBAF>;
+        martialis:hasEvidence        <https://martial.is/entity/01MA7HD68C10ADEPRKGKQSFPRX/hasInteraction/0/hasEvidence/0>;
+        martialis:interactionPeriod  <https://martial.is/entity/01MA7HD68C10ADEPRKGKQSFPRX/hasInteraction/0/interactionPeriod>;
+        martialis:interactionPlace   <https://martial.is/entity/01KJJAWN29MA64W22606R3WD8V> .
 
 <https://martial.is/entity/01M95F3PZJZD44YNVSXR1GFP4D/hasConfidence>
         rdf:type                       martialis:Confidence;
@@ -175731,11 +176276,14 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:hasTeacherAssertion  <https://martial.is/entity/01M3YH7N5GYM56Y7M7V1HPC5SN>;
         martialis:hasTeacherAssertion  <https://martial.is/entity/01M5H40EZXTYC2MNCJGCBA7T1P>;
         martialis:primaryImage         <https://martial.is/entity/01KYZ31HT3D978KY5GPZAGKV5G/image>;
+        martialis:taughtAt             <https://martial.is/entity/01KJJAWN29MA64W22606R3WD8V>;
         martialis:taughtAt             <https://martial.is/entity/01M5MG190F2PY1F8K7W63MHP1Y>;
         martialis:teaches              <https://martial.is/entity/01M5H6E6RGJ04ZPZ38ABQSBVR5>;
         martialis:teaches              <https://martial.is/entity/01M5H6JAFS9KGBBV499VG8XW4W>;
         martialis:teaches              <https://martial.is/entity/01KZR1M7T51S10DM56FKM4N7P2>;
         martialis:teaches              <https://martial.is/entity/01KYG003XD92NPCBEN0M2JF8Y4>;
+        martialis:teaches              <https://martial.is/entity/01MA7EXZSFVT968T53SMTDCSMD>;
+        martialis:teaches              <https://martial.is/entity/01MA7HD68C2ZQ53W88PZD3F86Y>;
         martialis:teaches              <https://martial.is/entity/01KYG003XD811EK3DSJRJCQHSE>;
         martialis:teaches              <https://martial.is/entity/01M5H6E6RGTSGJ8F214RWY9MF1>;
         martialis:teaches              <https://martial.is/entity/01KYSNKBSAAS27TBVHR0EBZ059>;
@@ -178758,6 +179306,28 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         rdf:type     martialis:Publisher;
         schema:name  "Aikido Journal" .
 
+<https://martial.is/entity/01MA7EY4KADP48SSB3PTXA8V64>
+        rdf:type                        martialis:Source;
+        schema:archivedAt               <https://web.archive.org/web/20250716022914/https://www.graciemag.com/rilion-gracie-awarded-the-red-and-black-belt-on-ceremony-in-brazil/>;
+        schema:datePublished            "2015-07-14";
+        schema:description              "News report of Reyson Gracie giving Rilion Gracie the 7th-degree red and black belt at a ceremony in São José, Santa Catarina."@en;
+        schema:inLanguage               "en";
+        schema:keywords                 "bjj";
+        schema:keywords                 "gracie-family";
+        schema:name                     "Rilion Gracie awarded the red and black belt on ceremony in Brazil";
+        schema:publisher                <https://martial.is/entity/01MA7EY4KADP48SSB3PTXA8V64/publisher>;
+        schema:url                      <https://www.graciemag.com/rilion-gracie-awarded-the-red-and-black-belt-on-ceremony-in-brazil/>;
+        martialis:accessed              "2026-12-19";
+        martialis:archiveDate           "2025-07-16";
+        martialis:earliestYear          2015;
+        martialis:hasContributor        <https://martial.is/entity/01MA7EY4KADP48SSB3PTXA8V64/hasContributor/0>;
+        martialis:latestYear            2015;
+        martialis:partOf                <https://martial.is/entity/01M64QW2FNSAZHFMQE4X94FC9H>;
+        martialis:peerReview            <https://w3id.org/martialis/vocab/peer-review/not_peer_reviewed>;
+        martialis:sourceClassification  srcclass:authored;
+        martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/news>;
+        martialis:sourceType            "article" .
+
 <https://martial.is/entity/01M8HGQG6PKBHAZRJZHR6CVX4F/hasEvidence/0>
         rdf:type                      martialis:SourceAssertionRelation;
         martialis:basedOnSource       <https://martial.is/entity/01M8GYATAXRCJTMR455GPCZX9Q>;
@@ -179297,6 +179867,22 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:informationType  infotype:secondary;
         martialis:quotation        "They studied under Japanese jujutsu masters Yukio Tani and Sadakazu Uyenishi and later opened their own London dojo.";
         martialis:supports         true .
+
+<https://martial.is/entity/01MA7KRY8GAW6C15P8MX72NZJF/foundedEvent>
+        rdf:type                martialis:FoundingEvent;
+        prov:wasDerivedFrom     <https://martial.is/entity/01MA7KRY8G87NV1DM2PF3VS4V0>;
+        prov:wasDerivedFrom     <https://martial.is/entity/01MA7EXZSFEAPX72HQM5A5HSG6>;
+        prov:wasDerivedFrom     <https://martial.is/entity/01MA7HD68CS76CD87EYZBPDBAF>;
+        schema:startDate        "1986";
+        martialis:earliestYear  1986;
+        martialis:founder       <https://martial.is/entity/01MA7EXZSFVT968T53SMTDCSMD>;
+        martialis:founder       <https://martial.is/entity/01MA7HD68C2ZQ53W88PZD3F86Y>;
+        martialis:founder       <https://martial.is/entity/01KYZ31HT367V25Z6764RZXNGZ>;
+        martialis:hasEvidence   <https://martial.is/entity/01MA7KRY8GAW6C15P8MX72NZJF/foundedEvent/hasEvidence/3>;
+        martialis:hasEvidence   <https://martial.is/entity/01MA7KRY8GAW6C15P8MX72NZJF/foundedEvent/hasEvidence/0>;
+        martialis:hasEvidence   <https://martial.is/entity/01MA7KRY8GAW6C15P8MX72NZJF/foundedEvent/hasEvidence/1>;
+        martialis:hasEvidence   <https://martial.is/entity/01MA7KRY8GAW6C15P8MX72NZJF/foundedEvent/hasEvidence/2>;
+        martialis:latestYear    1986 .
 
 <https://martial.is/entity/01MA52T9APN9434GADHWWSRBRJ>
         rdf:type                     martialis:StyleRelationAssertion;
@@ -180513,6 +181099,11 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/obituary>;
         martialis:sourceType            "article" .
 
+<https://martial.is/entity/01MA7M8307YXZWMAJXTYND13XW/hasContributor/0>
+        rdf:type                   martialis:Contributor;
+        schema:name                "Wikipedia contributors";
+        martialis:contributorRole  "contributor" .
+
 <https://martial.is/entity/01M6ENVCFA3YJCVEJ05SBX9JG2/hasInteraction/0/hasEvidence/2>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01M6ENPY5WZJV6YTQA6F17T186>;
@@ -181438,6 +182029,10 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:quotation        "同年8月には剣道五段に合格し";
         martialis:supports         true .
 
+<https://martial.is/entity/01MA7HD68C10ADEPRKGKQSFPRX/hasInteraction/0/interactionPeriod>
+        rdf:type             martialis:TimeInterval;
+        martialis:startYear  1969 .
+
 <https://martial.is/entity/01M00NPBTP18V8842XM1DP7K4Z/deathEvent/hasEvidence/1>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01M00NPBTPEC1QP41G4FSVJWK7>;
@@ -182184,6 +182779,14 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
         martialis:informationType  infotype:secondary;
         martialis:quotation        "Shizuya Sato • Nihon Jujutsu Meijin 10th dan (1929 – 2011)";
+        martialis:supports         true .
+
+<https://martial.is/entity/01MA7EXZSFVT968T53SMTDCSMD/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01MA7EXZSFEAPX72HQM5A5HSG6>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:primary;
+        martialis:quotation        "Rilion Gracie is the youngest male son of the Grand Master Carlos Gracie Sr.";
         martialis:supports         true .
 
 <https://martial.is/entity/01M6A2JTHYK05PCDXN55G9G5MA/foundedEvent>
@@ -186625,6 +187228,14 @@ dcat:Distribution  rdf:type  owl:Class .
         martialis:interactionPeriod  <https://martial.is/entity/01M3YH7N5GR6462V5M1AE0M5CS/hasInteraction/0/interactionPeriod>;
         martialis:interactionPlace   <https://martial.is/entity/01KZBXVRR5RPNVM6SREDJRC72K> .
 
+<https://martial.is/entity/01MA7EXZSF0W84BGZHCZ859TQF/hasInteraction/0/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01MA7EXZSFEAPX72HQM5A5HSG6>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:primary;
+        martialis:quotation        "Rilion is proud to have had his father Carlos Sr. and his brother Rolls (the forefather of modern Jiu Jitsu) as his mentors and professors.";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M00J0E66YN5HQ7DQTZ0YY4CD/hasSite/0/location>
         rdf:type               martialis:GeoRef;
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/PRT>;
@@ -188939,6 +189550,10 @@ dcat:Distribution  rdf:type  owl:Class .
         martialis:sourceClassification  srcclass:authored;
         martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/biography>;
         martialis:sourceType            "webpage" .
+
+<https://martial.is/entity/01MA7M8307YXZWMAJXTYND13XW/publisher>
+        rdf:type     martialis:Publisher;
+        schema:name  "Wikimedia Foundation" .
 
 <https://martial.is/entity/01KYHF558ARZ926BRSVJNWCTGE/foundedEvent/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -194781,6 +195396,13 @@ dcat:Distribution  rdf:type  owl:Class .
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/CHN>;
         schema:sameAs          <http://www.wikidata.org/entity/Q148> .
 
+<https://martial.is/entity/01MA7M830766EZ2F4MB0FVN0QE/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:probable;
+        martialis:confidenceRationale  "Portuguese Wikipedia describes Gracie Barra as one academy and team founded in 1986; the team grew out of this academy." .
+
 <https://martial.is/entity/01M3YH7N5GB6WX6WK742PCR2HA/hasConfidence>
         rdf:type                       martialis:Confidence;
         prov:wasAttributedTo           <https://martial.is/agent/FSM>;
@@ -195789,6 +196411,13 @@ dcat:Distribution  rdf:type  owl:Class .
         martialis:quotation        "the UFC 112 lightweight title fight between BJ Penn and Frankie “The Answer” Edgar Saturday night at Yas Island in Abu Dhabi";
         martialis:supports         true .
 
+<https://martial.is/entity/01MA7EXZSFM9HF7Q2JNQ8QTKD9/hasInteraction/0>
+        rdf:type               martialis:TeacherInteraction;
+        prov:wasDerivedFrom    <https://martial.is/entity/01MA7EXZSFEAPX72HQM5A5HSG6>;
+        prov:wasDerivedFrom    <https://martial.is/entity/01MA7EXZSFG7P65BFJKZQS0VY8>;
+        martialis:hasEvidence  <https://martial.is/entity/01MA7EXZSFM9HF7Q2JNQ8QTKD9/hasInteraction/0/hasEvidence/1>;
+        martialis:hasEvidence  <https://martial.is/entity/01MA7EXZSFM9HF7Q2JNQ8QTKD9/hasInteraction/0/hasEvidence/0> .
+
 <https://martial.is/entity/01KYSNKBS7T4VMBNKEXV23RB0D/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
         schema:citation            "Firas Zahabi - Wikipedia (EN)";
@@ -196120,6 +196749,14 @@ dcat:Distribution  rdf:type  owl:Class .
         martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
         martialis:informationType  infotype:secondary;
         martialis:quotation        "Saitō Yakurō's (1798-1871) Renpeikan (Shintō Munen-ryū), started in 1826";
+        martialis:supports         true .
+
+<https://martial.is/entity/01MA7M830766EZ2F4MB0FVN0QE/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01MA7M8307YXZWMAJXTYND13XW>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Gracie Barra (GB) é uma academia e equipe de jiu-jítsu brasileiro cofundada em 1986 por Carlos Gracie Jr., filho de Carlos Gracie, um dos fundadores do jiu-jítsu brasileiro.";
         martialis:supports         true .
 
 <https://martial.is/entity/01KZC8XAP86JYAGPJNGHSQE5EY>
@@ -200456,6 +201093,26 @@ dcterms:RightsStatement
         martialis:role            <https://w3id.org/martialis/vocab/teacher-role/student>;
         martialis:teacher         <https://martial.is/entity/01M1KSJ12QK2KW1WPY96YY239W> .
 
+<https://martial.is/entity/01MA7EXZSFG7P65BFJKZQS0VY8>
+        rdf:type                        martialis:Source;
+        schema:archivedAt               <https://web.archive.org/web/20260316150432/https://txmma.com/2013/01/17/the-importance-of-respecting-tradition-a-conversation-with-rilion-gracie/>;
+        schema:datePublished            "2013-01-17";
+        schema:description              "Interview with Rilion Gracie on his training under his father Carlos Gracie and his brother Rolls, and on belt promotion standards."@en;
+        schema:inLanguage               "en";
+        schema:keywords                 "bjj";
+        schema:keywords                 "gracie-family";
+        schema:name                     "The Importance of Respecting Tradition: A Conversation with Rilion Gracie";
+        schema:publisher                <https://martial.is/entity/01MA7EXZSFG7P65BFJKZQS0VY8/publisher>;
+        schema:url                      <https://txmma.com/2013/01/17/the-importance-of-respecting-tradition-a-conversation-with-rilion-gracie/>;
+        martialis:accessed              "2026-12-19";
+        martialis:archiveDate           "2026-03-16";
+        martialis:earliestYear          2013;
+        martialis:hasContributor        <https://martial.is/entity/01MA7EXZSFG7P65BFJKZQS0VY8/hasContributor/0>;
+        martialis:latestYear            2013;
+        martialis:sourceClassification  srcclass:original;
+        martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/interview>;
+        martialis:sourceType            "interview" .
+
 <https://martial.is/entity/01M0A7YYEFNNVJ1W07NHA7XJHG/hasContributor/0>
         rdf:type                   martialis:Contributor;
         schema:familyName          "Brough";
@@ -201680,6 +202337,14 @@ dcterms:RightsStatement
         martialis:hasEvidence   <https://martial.is/entity/01M7NXN3MGT530KM1JHS4HZS16/foundedEvent/hasEvidence/0>;
         martialis:hasEvidence   <https://martial.is/entity/01M7NXN3MGT530KM1JHS4HZS16/foundedEvent/hasEvidence/1>;
         martialis:latestYear    1957 .
+
+<https://martial.is/entity/01MA7KRY8GAW6C15P8MX72NZJF/foundedEvent/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01MA7KRY8G87NV1DM2PF3VS4V0>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "The project was started in a combined effort between Carlos Junior, Crolin Gracie, Rilion as well as their good friend “Zé Beleza”, using the name Gracie-Barra to differentiate Carlinhos’ Academy from that of his uncles/cousins.";
+        martialis:supports         true .
 
 <https://martial.is/entity/01M3YH7N5GZENZW7HPR3VEYHZ6>
         rdf:type                 martialis:RankAssertion;
@@ -203532,6 +204197,10 @@ dcterms:RightsStatement
         rdf:type     martialis:Publisher;
         schema:name  "Budo éditions" .
 
+<https://martial.is/entity/01MA7KRY8GNR3YYW9F1Z3S77TH/instructorPeriod>
+        rdf:type             martialis:TimeInterval;
+        martialis:startYear  1986 .
+
 <https://martial.is/entity/01M3YH7N5GZD1W0BTH8326M8F8/hasInteraction/0/interactionPeriod>
         rdf:type             martialis:TimeInterval;
         martialis:startYear  2013 .
@@ -205036,6 +205705,14 @@ dcterms:RightsStatement
         martialis:sourceLocatorLabel  "page";
         martialis:supports            true .
 
+<https://martial.is/entity/01MA7HD68C10ADEPRKGKQSFPRX>
+        rdf:type                  martialis:TeacherAssertion;
+        martialis:assertedStyle   <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9J>;
+        martialis:hasConfidence   <https://martial.is/entity/01MA7HD68C10ADEPRKGKQSFPRX/hasConfidence>;
+        martialis:hasInteraction  <https://martial.is/entity/01MA7HD68C10ADEPRKGKQSFPRX/hasInteraction/0>;
+        martialis:role            <https://w3id.org/martialis/vocab/teacher-role/student>;
+        martialis:teacher         <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1S5> .
+
 <https://martial.is/entity/01M69YCY5PCBJ2S3JE360SQSEA/hasInteraction/0>
         rdf:type                     martialis:TeacherInteraction;
         prov:wasDerivedFrom          <https://martial.is/entity/01M69VJBQCHMMFMBTHKD733P9H>;
@@ -205524,6 +206201,13 @@ dcterms:RightsStatement
         martialis:role            <https://w3id.org/martialis/vocab/teacher-role/student>;
         martialis:teacher         <https://martial.is/entity/01KZC19BDCSRJKR7FM173MVWKB> .
 
+<https://martial.is/entity/01MA7HD68C4KBRZ9K1M0DBN3FB/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:probable;
+        martialis:confidenceRationale  "A 2017 Instagram post shows the ceremony and names the grade and the three who gave the belt - Graciemag (2026) confirms the grade only." .
+
 <https://martial.is/entity/01KYFXCETR9R1BNFD5T82H1G8P/photos/0/imageAttribution>
         rdf:type         martialis:Attribution;
         schema:citation  "Anass Sedrati, Wikimedia Commons";
@@ -205882,6 +206566,14 @@ dcterms:RightsStatement
         martialis:sourceClassification  srcclass:authored;
         martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/history>;
         martialis:sourceType            "entry-encyclopedia" .
+
+<https://martial.is/entity/01MA7EXZSFM9HF7Q2JNQ8QTKD9/hasInteraction/0/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01MA7EXZSFEAPX72HQM5A5HSG6>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:primary;
+        martialis:quotation        "Rilion is proud to have had his father Carlos Sr. and his brother Rolls (the forefather of modern Jiu Jitsu) as his mentors and professors.";
+        martialis:supports         true .
 
 <https://martial.is/entity/01M3YH7N5GSQWBS1FDB7JPE3X0/hasInteraction/0>
         rdf:type                     martialis:TeacherInteraction;
@@ -207804,6 +208496,11 @@ dcterms:RightsStatement
         martialis:quotation        "1895年、高知県安芸郡佐喜浜村（現・室戸市）出身。";
         martialis:supports         true .
 
+<https://martial.is/entity/01MA7EXZSFVT968T53SMTDCSMD/image>
+        rdf:type                    martialis:Photo;
+        schema:contentUrl           <https://cms.idxboostcdn.com/182ddd4748d28641fed61f9b923b4778/393a45eeabb6dff97daf4fcd21685d7f-2048x800.png>;
+        martialis:imageAttribution  <https://martial.is/entity/01MA7EXZSFVT968T53SMTDCSMD/image/imageAttribution> .
+
 <https://martial.is/entity/01M95ZBGW6Q7T5FXP34PZ5P0TQ/hasEvidence/1>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01M8W1D3X5J3Y9NWPPXTGMN0BR>;
@@ -207873,6 +208570,11 @@ dcterms:RightsStatement
         martialis:hasEvidence    <https://martial.is/entity/01M5CTXKSPKC885JXKA97C0ZPD/hasEvidence/0>;
         martialis:honorType      <https://w3id.org/martialis/vocab/honor-type/certificate>;
         martialis:honorValue     "Instructor certification in Bruce Lee's system" .
+
+<https://martial.is/entity/01MA7HD68CS76CD87EYZBPDBAF/hasContributor/0>
+        rdf:type                   martialis:Contributor;
+        schema:name                "BJJ Heroes";
+        martialis:contributorRole  "author" .
 
 <https://martial.is/entity/01M8PCJ05F782SEXD5N2YQGVZB/hasEvidence/1>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -208656,6 +209358,10 @@ dcterms:RightsStatement
         martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
         martialis:informationType  infotype:secondary;
         martialis:supports         true .
+
+<https://martial.is/entity/01MA7EY4KADP48SSB3PTXA8V64/publisher>
+        rdf:type     martialis:Publisher;
+        schema:name  "Graciemag" .
 
 <https://martial.is/entity/01M4R7G9S02Z1F15DMVMA1H880/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -209778,7 +210484,7 @@ dcterms:RightsStatement
 
 <https://martial.is/data.ttl#dataset/class/Organization>
         void:class     martialis:Organization;
-        void:entities  117 .
+        void:entities  118 .
 
 <https://martial.is/entity/01M8P9WFFM508XK70Z3Z5WSH17/foundedEvent/hasEvidence/2>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -215380,6 +216086,14 @@ dcterms:RightsStatement
         martialis:interactionPeriod  <https://martial.is/entity/01M3YH7N5GV6XDANZ07F0KAB6Q/hasInteraction/0/interactionPeriod>;
         martialis:interactionPlace   <https://martial.is/entity/01M06FKBQ1K6KP86BRFQR0JB7G> .
 
+<https://martial.is/entity/01MA7HD68C4KBRZ9K1M0DBN3FB/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01MA7HD68CN8CZ7JWP14TYRP7H>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Perto de completar 70 anos, o mestre faixa vermelha-e-branca Crolin Gracie costuma distribuir boas lições nas entrevistas, resenhas e podcasts de que participa, de sua casa em meio à natureza de Santa Catarina.";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M8EW1KJAAAX63FVBN1AH4FR2>
         rdf:type                        martialis:Source;
         <http://purl.org/ontology/bibo/issue>  "39";
@@ -216344,6 +217058,11 @@ dcterms:RightsStatement
         martialis:informationType  infotype:secondary;
         martialis:quotation        "Silver championed the native English martial arts while objecting on ethical and technical grounds to the fashionable continental rapier systems being taught at the time.";
         martialis:supports         true .
+
+<https://martial.is/entity/01MA7KRY8GAW6C15P8MX72NZJF/hasSite/0>
+        rdf:type              martialis:Site;
+        schema:location       <https://martial.is/entity/01MA7KRY8GAW6C15P8MX72NZJF/hasSite/0/location>;
+        martialis:sitePeriod  <https://martial.is/entity/01MA7KRY8GAW6C15P8MX72NZJF/hasSite/0/sitePeriod> .
 
 <https://martial.is/entity/01M06FKBQ1AB6FKXQBFBFKKDRH>
         rdf:type                       martialis:Person;
@@ -221909,6 +222628,22 @@ dcterms:RightsStatement
         martialis:informationType  infotype:secondary;
         martialis:supports         true .
 
+<https://martial.is/entity/01MA7M8307YZK8CV6ZYF6V730V>
+        rdf:type                        martialis:Source;
+        schema:archivedAt               <https://web.archive.org/web/20261110012634/https://graciebarra.com/about-us/>;
+        schema:description              "Gracie Barra's own About page, giving its founding in 1986 by Carlos Gracie Jr. and its network of over 1,000 schools."@en;
+        schema:inLanguage               "en";
+        schema:keywords                 "bjj";
+        schema:keywords                 "gracie-barra";
+        schema:name                     "About Us - Gracie Barra";
+        schema:publisher                <https://martial.is/entity/01MA7M8307YZK8CV6ZYF6V730V/publisher>;
+        schema:url                      <https://graciebarra.com/about-us/>;
+        martialis:accessed              "2026-12-19";
+        martialis:archiveDate           "2026-11-10";
+        martialis:lineageTradition      true;
+        martialis:sourceClassification  srcclass:authored;
+        martialis:sourceType            "webpage" .
+
 <https://martial.is/entity/01M3YH7N5FQXM1834M27WNBW3G/hasConfidence>
         rdf:type                       martialis:Confidence;
         prov:wasAttributedTo           <https://martial.is/agent/FSM>;
@@ -226846,6 +227581,14 @@ dcterms:RightsStatement
         martialis:quotation        "tendo sido o primeiro Mestre no ano de 1980 a formar em Portugal os primeiros dois yudansha (Cinto negro) com registo na Hombu Dojo Aikido Aikikai em Tóquio Japão.";
         martialis:supports         true .
 
+<https://martial.is/entity/01MA7M8307FYNHEPRK22Q25Q3A/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01MA7M8307YXZWMAJXTYND13XW>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Gracie Barra (GB) é uma academia e equipe de jiu-jítsu brasileiro cofundada em 1986 por Carlos Gracie Jr., filho de Carlos Gracie, um dos fundadores do jiu-jítsu brasileiro.";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M3YH7N5GHFQYM5TX5MCD33QD/hasConfidence>
         rdf:type                       martialis:Confidence;
         prov:wasAttributedTo           <https://martial.is/agent/FSM>;
@@ -229551,6 +230294,14 @@ dcterms:RightsStatement
         martialis:confidenceLevel      conflevel:confirmed;
         martialis:confidenceRationale  "ACPA lists it among its dojos." .
 
+<https://martial.is/entity/01MA7HD68C4KBRZ9K1M0DBN3FB/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01MA7HD68CYJ5TK5RG0PXTJWTR>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Master Crolin Gracie received his 8th degree (red and white belt) from Renzo Gracie, Rigan Machado and Demian Maia.";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M9433HBEDXBM8AAK4R54S8QE/hasConfidence>
         rdf:type                       martialis:Confidence;
         prov:wasAttributedTo           <https://martial.is/agent/FSM>;
@@ -231414,6 +232165,14 @@ dcterms:RightsStatement
         martialis:earliestYear  1908;
         martialis:hasEvidence   <https://martial.is/entity/01M6EFJQBC5ZT7TSHD6H4DH797/birthEvent/hasEvidence/0>;
         martialis:latestYear    1908 .
+
+<https://martial.is/entity/01MA7M8307FYNHEPRK22Q25Q3A/hasSite/1/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01MA7M8307YXZWMAJXTYND13XW>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Em 2005, com o auxílio de Marcio Feitosa, Gracie transferiu a sede da equipe para Irvine, Califórnia, nos Estados Unidos.";
+        martialis:supports         true .
 
 <https://martial.is/entity/01KYFXCETR9R1BNFD5T82H1G8P/foundedEvent/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -233374,6 +234133,25 @@ dcterms:RightsStatement
         martialis:sourceClassification  srcclass:authored;
         martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/biography>;
         martialis:sourceType            "webpage" .
+
+<https://martial.is/entity/01MA7M8307FYNHEPRK22Q25Q3A>
+        rdf:type                martialis:Organization;
+        schema:alternateName    "GB"@en;
+        schema:description      "Brazilian jiu-jitsu team and school network founded in 1986 by Carlos Gracie Jr. in Barra da Tijuca, Rio de Janeiro. Its headquarters moved to California in 2005, and it reports over 1,000 schools worldwide."@en;
+        schema:foundingDate     "1986";
+        schema:keywords         "gracie-family";
+        schema:keywords         "brazilian-jiu-jitsu";
+        schema:keywords         "gracie-barra";
+        schema:logo             <https://martial.is/entity/01MA7M8307FYNHEPRK22Q25Q3A/logo>;
+        schema:name             "Gracie Barra"@en;
+        schema:name             "Gracie Barra"@pt;
+        schema:sameAs           <http://www.wikidata.org/entity/Q5591531>;
+        schema:url              <https://graciebarra.com>;
+        martialis:foundedEvent  <https://martial.is/entity/01MA7M8307FYNHEPRK22Q25Q3A/foundedEvent>;
+        martialis:hasEvidence   <https://martial.is/entity/01MA7M8307FYNHEPRK22Q25Q3A/hasEvidence/0>;
+        martialis:hasSite       <https://martial.is/entity/01MA7M8307FYNHEPRK22Q25Q3A/hasSite/1>;
+        martialis:hasSite       <https://martial.is/entity/01MA7M8307FYNHEPRK22Q25Q3A/hasSite/0>;
+        martialis:orgType       <https://w3id.org/martialis/vocab/org-classification/association> .
 
 <https://martial.is/entity/01M3YH7N5G6EPJ958EHRB5ZQ23/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -238130,6 +238908,12 @@ dcterms:RightsStatement
         rdf:type                    martialis:Photo;
         schema:contentUrl           <https://ia601505.us.archive.org/5/items/taky_kimura/taky_kimura.jpeg>;
         martialis:imageAttribution  <https://martial.is/entity/01KYDB2SWEC7SJWY366NY1APN7/image/imageAttribution> .
+
+<https://martial.is/entity/01MA7KRY8GAW6C15P8MX72NZJF/hasSite/0/location>
+        rdf:type               martialis:GeoRef;
+        schema:addressCountry  <http://publications.europa.eu/resource/authority/country/BRA>;
+        schema:name            "Barra da Tijuca, Rio de Janeiro";
+        schema:sameAs          <http://www.wikidata.org/entity/Q808789> .
 
 <https://martial.is/entity/01M3YH7N5GTFWG7GBZT701ZXFD/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -244385,6 +245169,13 @@ dcterms:RightsStatement
         martialis:confidenceLevel      conflevel:probable;
         martialis:confidenceRationale  "Baidu Baike's career-data table directly attributes this to Black Belt magazine, 2000; her own official biography and the Way of Martial Arts profile do not mention it, so only one independent source currently supports the claim" .
 
+<https://martial.is/entity/01MA7EXZSFC2X27BX3FRZ3CQWC/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:probable;
+        martialis:confidenceRationale  "A Graciemag news report of the ceremony names Reyson Gracie as the grantor." .
+
 <https://martial.is/entity/01KXTSQXW6P83R31HCRY2PRTBM>
         rdf:type                        martialis:Source;
         schema:alternateName            "大竹利典";
@@ -244888,6 +245679,22 @@ dcterms:RightsStatement
         martialis:quotation        "Paul Bonet-Maury, one of Feldenkrais's first jujustu students, became the head of the French Judo Federation.";
         martialis:supports         true .
 
+<https://martial.is/entity/01MA7KRY8GAW6C15P8MX72NZJF>
+        rdf:type                     martialis:Place;
+        schema:description           "Jiu-jitsu academy opened in 1986 in Barra da Tijuca, Rio de Janeiro, by Carlos Gracie Jr. with his brothers Crolin and Rilion. It was the first school of the Gracie Barra team."@en;
+        schema:keywords              "gracie-family";
+        schema:keywords              "brazilian-jiu-jitsu";
+        schema:keywords              "gracie-barra";
+        schema:logo                  <https://martial.is/entity/01MA7KRY8GAW6C15P8MX72NZJF/logo>;
+        schema:name                  "Gracie Barra Academy"@en;
+        schema:name                  "Academia Gracie Barra"@pt;
+        martialis:foundedEvent       <https://martial.is/entity/01MA7KRY8GAW6C15P8MX72NZJF/foundedEvent>;
+        martialis:hasAffiliationAssertion  <https://martial.is/entity/01MA7M830766EZ2F4MB0FVN0QE>;
+        martialis:hasEvidence        <https://martial.is/entity/01MA7KRY8GAW6C15P8MX72NZJF/hasEvidence/0>;
+        martialis:hasInstructorRole  <https://martial.is/entity/01MA7KRY8GNR3YYW9F1Z3S77TH>;
+        martialis:hasSite            <https://martial.is/entity/01MA7KRY8GAW6C15P8MX72NZJF/hasSite/0>;
+        martialis:placeType          <https://w3id.org/martialis/vocab/place-classification/academy> .
+
 <https://martial.is/entity/01M8W58ZTY4J6W1FTQH926YRPH>
         rdf:type                 martialis:HonorAssertion;
         prov:wasDerivedFrom      <https://martial.is/entity/01M6C13E8N9XJPMGPK31D6W0CX>;
@@ -245010,6 +245817,14 @@ dcterms:RightsStatement
         martialis:earliestYear  1910;
         martialis:hasEvidence   <https://martial.is/entity/01M5KQTRGX5YEF3ZQ1VS18V32G/deathEvent/hasEvidence/0>;
         martialis:latestYear    1910 .
+
+<https://martial.is/entity/01MA7EXZSFM9HF7Q2JNQ8QTKD9>
+        rdf:type                  martialis:TeacherAssertion;
+        martialis:assertedStyle   <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9J>;
+        martialis:hasConfidence   <https://martial.is/entity/01MA7EXZSFM9HF7Q2JNQ8QTKD9/hasConfidence>;
+        martialis:hasInteraction  <https://martial.is/entity/01MA7EXZSFM9HF7Q2JNQ8QTKD9/hasInteraction/0>;
+        martialis:role            <https://w3id.org/martialis/vocab/teacher-role/student>;
+        martialis:teacher         <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1TN> .
 
 <https://martial.is/entity/01M7NT0A8VNXR9PV8J9FQ58B51/birthEvent>
         rdf:type                martialis:BirthEvent;
@@ -247708,6 +248523,14 @@ dcterms:RightsStatement
         rdf:type               martialis:GeoRef;
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/JPN> .
 
+<https://martial.is/entity/01MA7HD68C2ZQ53W88PZD3F86Y/birthEvent>
+        rdf:type                martialis:BirthEvent;
+        prov:wasDerivedFrom     <https://martial.is/entity/01MA7HD68CS76CD87EYZBPDBAF>;
+        schema:startDate        "1957-11-17";
+        martialis:earliestYear  1957;
+        martialis:hasEvidence   <https://martial.is/entity/01MA7HD68C2ZQ53W88PZD3F86Y/birthEvent/hasEvidence/0>;
+        martialis:latestYear    1957 .
+
 <https://martial.is/entity/01M3YH7N5G03Q8CKF51SJ9H3J8>
         rdf:type                  martialis:TeacherAssertion;
         martialis:assertedStyle   <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9T>;
@@ -248971,6 +249794,12 @@ dcterms:RightsStatement
         martialis:quotation        "Maurice Smith (inducted 2017)";
         martialis:supports         true .
 
+<https://martial.is/entity/01MA7M8307FYNHEPRK22Q25Q3A/logo>
+        rdf:type                    martialis:Photo;
+        schema:contentUrl           <https://upload.wikimedia.org/wikipedia/commons/6/6c/Gracie_Barra.png>;
+        martialis:imageAttribution  <https://martial.is/entity/01MA7M8307FYNHEPRK22Q25Q3A/logo/imageAttribution>;
+        martialis:mediaRights       <https://w3id.org/martialis/vocab/media-rights/public_domain_mark> .
+
 <https://martial.is/entity/01M93VMY3NECPSKN90KZFZ9422/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01M93VMY3NFV46FEWPEV5JWN2H>;
@@ -249576,6 +250405,14 @@ void:vocabulary  rdf:type  owl:ObjectProperty .
 <https://martial.is/entity/01M6BHSAXWZCXE1HXP7ABCRYR2/publisher>
         rdf:type     martialis:Publisher;
         schema:name  "日本古武道協会" .
+
+<https://martial.is/entity/01MA7KRY8GAW6C15P8MX72NZJF/foundedEvent/hasEvidence/2>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01MA7HD68CS76CD87EYZBPDBAF>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "In 1986, Crolin joined his brothers Carlos Junior, Rilion as well as their good friend “Zé Beleza” to found the Gracie Barra Academy.";
+        martialis:supports         true .
 
 <https://martial.is/entity/01KZEDXRH5D5APZJW9C5TF5EGW/deathEvent/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -253153,6 +253990,12 @@ dcterms:identifier  rdf:type  owl:AnnotationProperty .
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/JPN>;
         schema:sameAs          <http://www.wikidata.org/entity/Q17> .
 
+<https://martial.is/entity/01MA7HD68C2ZQ53W88PZD3F86Y/image/imageAttribution>
+        rdf:type                   martialis:Attribution;
+        schema:citation            "Graciemag (arquivo pessoal)";
+        schema:url                 <https://www.graciemag.com/saude-jiu-jitsu-e-ensinamentos-mestre-gracie-explica-por-que-jamais-abriria-uma-sorveteria-para-ganhar-a-vida/>;
+        martialis:informationType  infotype:secondary .
+
 <https://martial.is/entity/01M3M3T743GCC4K39RW5JZDYGN/publisher>
         rdf:type     martialis:Publisher;
         schema:name  "Instagram" .
@@ -254104,6 +254947,14 @@ dcterms:identifier  rdf:type  owl:AnnotationProperty .
         rdf:type     martialis:Publisher;
         schema:name  "Wikimedia Foundation" .
 
+<https://martial.is/entity/01MA7M8307FYNHEPRK22Q25Q3A/foundedEvent/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01MA7KRY8G87NV1DM2PF3VS4V0>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Every close friend of Carlos advised him that moving to the “Barra” was a bad idea, still, Carlinhos went along with the project giving birth to Gracie-Barra in 1986.";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M3YH7N5G62DPDGBBPV98CYK3/hasInteraction/0>
         rdf:type               martialis:TeacherInteraction;
         prov:wasDerivedFrom    <https://martial.is/entity/01KJJAWN29MA64W22606R3WDA5>;
@@ -254508,6 +255359,13 @@ dcterms:identifier  rdf:type  owl:AnnotationProperty .
         martialis:informationType  infotype:primary;
         martialis:quotation        "Digamos que, sou cinto negro desde 1987.";
         martialis:supports         true .
+
+<https://martial.is/entity/01MA7KRY8GNR3YYW9F1Z3S77TH/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:probable;
+        martialis:confidenceRationale  "BJJ Heroes describes the academy as Carlinhos own gym, opened after he left the Copacabana academy." .
 
 <https://martial.is/entity/01M4R9845WYYJ538XD3ZADN141>
         rdf:type                 martialis:OfficerRole;
