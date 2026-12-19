@@ -327,6 +327,10 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         martialis:quotation        "March 1963 Kendo 2nd Dan";
         martialis:supports         true .
 
+<https://martial.is/entity/01MA7NJZNMX7REGZ0RYJ58R3W2/publisher>
+        rdf:type     martialis:Publisher;
+        schema:name  "Martial History Team (blog)" .
+
 <https://martial.is/entity/01M5JWHXPXCW03E2N034C9A9JN/deathEvent>
         rdf:type                martialis:DeathEvent;
         prov:wasDerivedFrom     <https://martial.is/entity/01M5JWHXPXMB2TE2W14HE1E225>;
@@ -5822,7 +5826,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         schema:birthPlace              <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1T3/birthEvent/birthPlace>;
         schema:deathDate               "1969-01-30";
         schema:deathPlace              <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1T3/deathEvent/deathPlace>;
-        schema:description             "Mikinosuke Kawaishi (川石 酒造之助, Kawaishi Mikinosuke, born 13 August 1899 – 30 January 1969) was a Japanese master of jujutsu and judo who achieved the rank of 7th Dan. He led the development of Judo in France, with Shozo Awazu, and much of Europe and is credited with introducing the colored belt system for differentiating early grades. However, written accounts from the archives of London's Budokwai judo club, founded in 1918, record the use of colored judo belts at the 1926 9th annual Budokwai Display, and a list of ranked colored judokas appears in the Budokwai Committee Minutes of June 1927. Kawaishi visited London and the Budokwai in 1928, and was probably inspired to bring the colored belt system to France. The Fédération Française posthumously awarded him 10th Dan in judo and jujutsu."@en;
+        schema:description             "Japanese judo and jujutsu teacher who led the growth of judo in France from 1935 (and thus known as \"the father of French Judo\"). He popularized the coloured-belt kyu grading approach. Author of several Judo books which were important references in France and beyond."@en;
         schema:name                    "川石 酒造之助"@ja;
         schema:name                    "Kawaishi Mikinosuke"@ja-Latn;
         schema:nationality             <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1T3/nationality/0>;
@@ -5832,6 +5836,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         martialis:deathEvent           <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1T3/deathEvent>;
         martialis:hasEvidence          <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1T3/hasEvidence/2>;
         martialis:hasEvidence          <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1T3/hasEvidence/1>;
+        martialis:hasEvidence          <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1T3/hasEvidence/5>;
         martialis:hasEvidence          <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1T3/hasEvidence/0>;
         martialis:hasEvidence          <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1T3/hasEvidence/3>;
         martialis:hasEvidence          <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1T3/hasEvidence/4>;
@@ -11096,8 +11101,8 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         void:classPartition   <https://martial.is/data.ttl#dataset/class/Organization>;
         void:classPartition   <https://martial.is/data.ttl#dataset/class/Event>;
         void:dataDump         <https://martial.is/data.ttl>;
-        void:entities         3503;
-        void:triples          198584;
+        void:entities         3506;
+        void:triples          198780;
         void:uriSpace         "https://martial.is/entity/";
         void:vocabulary       <http://purl.org/ontology/bibo/>;
         void:vocabulary       prov:;
@@ -23385,6 +23390,24 @@ void:class  rdf:type  owl:ObjectProperty .
         schema:name             "International Nihon Jujutsu Association";
         martialis:publisherOrg  <https://martial.is/entity/01KYND6715C390ARTWR9ZY72HY> .
 
+<https://martial.is/entity/01MA7NJZNM1574RPP60J053N02>
+        rdf:type                    martialis:Event;
+        schema:about                <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9Q>;
+        schema:description          "Jujutsu display that Shibusawa Eiichi held at his house at Asukayama for the former US president Ulysses S. Grant during his world tour. Tenjin Shin'yō-ryū masters took part, and the young Kanō Jigorō and Godai Ryūsaku gave a randori exhibition. Fukuda Hachinosuke died nine days later."@en;
+        schema:keywords             "tenjin-shinyo-ryu";
+        schema:keywords             "jujutsu";
+        schema:location             <https://martial.is/entity/01MA7NJZNM1574RPP60J053N02/location>;
+        schema:name                 "Jujutsu demonstration for Ulysses S. Grant (1879)"@en;
+        schema:startDate            "1879-08-05";
+        martialis:earliestYear      1879;
+        martialis:eventType         <https://w3id.org/martialis/vocab/event-classification/demonstration>;
+        martialis:hasEvidence       <https://martial.is/entity/01MA7NJZNM1574RPP60J053N02/hasEvidence/0>;
+        martialis:hasEvidence       <https://martial.is/entity/01MA7NJZNM1574RPP60J053N02/hasEvidence/1>;
+        martialis:hasParticipation  <https://martial.is/entity/01MA7NJZNMJB0J0F994VAZ9WVX>;
+        martialis:hasParticipation  <https://martial.is/entity/01MA7NJZNMTMBNGHN9N25K2B0J>;
+        martialis:hasParticipation  <https://martial.is/entity/01MA7NJZNMGA53N1W3XX88FYYH>;
+        martialis:latestYear        1879 .
+
 <https://martial.is/entity/01KYSPMS1DCZRWP3YDMN8TPA1N/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01KYT2PETX8NG5243D55DYB4JC>;
@@ -28685,6 +28708,23 @@ void:classPartition  rdf:type  owl:ObjectProperty .
         martialis:quotation        "By 1903 Watts had developed a strong interest in jujitsu and joined the Golden Square dojo of Sadakazu Uyenishi and Akitaro Ono.";
         martialis:supports         true .
 
+<https://martial.is/entity/01MA7NJZNMH0EV9Z1F39E56GPY>
+        rdf:type                 martialis:RankAssertion;
+        prov:wasDerivedFrom      <https://martial.is/entity/01M5CSC4Z2HSC5PJ2YEBC0DZX5>;
+        prov:wasDerivedFrom      <https://martial.is/entity/01MA7NJZNMNX3C0MJRFP3PN2JZ>;
+        martialis:conferredBy    <https://martial.is/entity/01KJJAWN29MA64W22606R3WD7X>;
+        martialis:dateConferred  "1883-08";
+        martialis:earliestYear   1883;
+        martialis:grantedBy      <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1S1>;
+        martialis:hasConfidence  <https://martial.is/entity/01MA7NJZNMH0EV9Z1F39E56GPY/hasConfidence>;
+        martialis:hasEvidence    <https://martial.is/entity/01MA7NJZNMH0EV9Z1F39E56GPY/hasEvidence/1>;
+        martialis:hasEvidence    <https://martial.is/entity/01MA7NJZNMH0EV9Z1F39E56GPY/hasEvidence/0>;
+        martialis:latestYear     1883;
+        martialis:rankOrdinal    1;
+        martialis:rankStyle      <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9B>;
+        martialis:rankSystem     <https://martial.is/entity/01M11K25NF0E7HG8HWVWM2P3FG>;
+        martialis:rankType       <https://w3id.org/martialis/vocab/rank-type/dan> .
+
 <https://martial.is/entity/01KZXXSBA3FJP0S8FFBH3972MP/image>
         rdf:type                    martialis:Photo;
         schema:contentUrl           <https://web.archive.org/web/20130929132740im_/http://www.judo-karatemechelen.be/felix>;
@@ -30103,6 +30143,14 @@ void:classPartition  rdf:type  owl:ObjectProperty .
         martialis:hasInteraction  <https://martial.is/entity/01M5H62JEMJM86DX9HGHJPQHX4/hasInteraction/0>;
         martialis:role            <https://w3id.org/martialis/vocab/teacher-role/student>;
         martialis:teacher         <https://martial.is/entity/01M5H62JEMF5XHERGKPH5AE128> .
+
+<https://martial.is/entity/01MA7NJZNMH0EV9Z1F39E56GPY/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M5CSC4Z2HSC5PJ2YEBC0DZX5>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "The first yudansha, or shodan grade, were two famous students in the Kodokan at that time, named Tsunejiro Tomita and Shiro Saigo.";
+        martialis:supports         true .
 
 <https://martial.is/entity/01M350JZGTW9DWTVHDX63VG4W6/hasContributor/0>
         rdf:type                   martialis:Contributor;
@@ -42282,6 +42330,14 @@ void:classPartition  rdf:type  owl:ObjectProperty .
         martialis:informationType  infotype:secondary;
         martialis:supports         true .
 
+<https://martial.is/entity/01MA7NJZNM1574RPP60J053N02/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01MA7NJZNMX7REGZ0RYJ58R3W2>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:primary;
+        martialis:quotation        "On the 5th instant, General Grant and suite visited the Paper Manufactory at Oji, and Mr. Shibusawa entertained them in his house, which is situated in the neighborhood.";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M8PQVXFV0XMEPYX6TXGSB6BC/hasEvidence/1>
         rdf:type                      martialis:SourceAssertionRelation;
         martialis:basedOnSource       <https://martial.is/entity/01M5G930MN1VM84DEZNGEZP48E>;
@@ -43140,10 +43196,10 @@ void:classPartition  rdf:type  owl:ObjectProperty .
 
 <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1T3/hasEvidence/2>
         rdf:type                   martialis:SourceAssertionRelation;
-        schema:citation            "Kawaishi Mikinosuke. JudoInfo.com.";
-        schema:url                 <https://judoinfo.com/kawaishi/>;
+        schema:citation            "Groenen, H. (2013). Aux origines de la méthode française d’enseignement du judo (1936-1967): acculturation, enjeux sportifs internationaux et gaullisme. Social and Education History, 2(3), 235–260.";
+        schema:url                 <https://doi.org/10.4471/hse.2013.15>;
         martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
-        martialis:informationType  infotype:secondary;
+        martialis:informationType  infotype:primary;
         martialis:supports         true .
 
 <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1SR/hasEvidence/2>
@@ -45569,6 +45625,14 @@ dcat:downloadURL  rdf:type  owl:ObjectProperty .
         martialis:assessedBy           <https://martial.is/agent/FSM>;
         martialis:confidenceLevel      conflevel:probable;
         martialis:confidenceRationale  "Graciemag quotes from Almeida's own post." .
+
+<https://martial.is/entity/01MA7NJZNM1574RPP60J053N02/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01MA7NJZNMX7REGZ0RYJ58R3W2>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "The Shibusawa lead confirms August 5, 1879 as the date of the event.";
+        martialis:supports         true .
 
 <https://martial.is/entity/01KZEDDCFCG0PFJGWZ9DNGK637/image/imageAttribution>
         rdf:type                   martialis:Attribution;
@@ -55998,6 +56062,12 @@ dcat:landingPage  rdf:type  owl:ObjectProperty .
         martialis:assessedBy           <https://martial.is/agent/FSM>;
         martialis:confidenceLevel      conflevel:confirmed;
         martialis:confidenceRationale  "A journal article and Wikipedia agree." .
+
+<https://martial.is/entity/01MA7NJZNMX7REGZ0RYJ58R3W2/hasContributor/0>
+        rdf:type                   martialis:Contributor;
+        schema:familyName          "Bejtlich";
+        schema:givenName           "Richard";
+        martialis:contributorRole  "author" .
 
 <https://martial.is/entity/01KZF1F5JRRK8YSMSS4RK2CKWF/publisher>
         rdf:type     martialis:Publisher;
@@ -69449,7 +69519,7 @@ dcat:mediaType  rdf:type  owl:ObjectProperty .
 <https://martial.is/entity/01KXTSQXW6P83R31HCRY2PRTAT>
         rdf:type                        martialis:Source;
         schema:archivedAt               <https://web.archive.org/web/20241208134942/https://martialhistoryteam.blogspot.com/2020/04/when-was-professor-kano-born.html>;
-        schema:datePublished            "2020";
+        schema:datePublished            "2020-04-15";
         schema:description              "Clarifies that Jigoro Kano's birthday is October 28, 1860 (Gregorian), correcting the commonly cited December 10, 1860 lunar-calendar date."@en;
         schema:inLanguage               "en";
         schema:keywords                 "article";
@@ -69459,6 +69529,7 @@ dcat:mediaType  rdf:type  owl:ObjectProperty .
         martialis:accessed              "2026-10-18";
         martialis:archiveDate           "2024-12-08";
         martialis:earliestYear          2020;
+        martialis:hasContributor        <https://martial.is/entity/01KXTSQXW6P83R31HCRY2PRTAT/hasContributor/0>;
         martialis:latestYear            2020;
         martialis:sourceClassification  srcclass:authored;
         martialis:sourceType            "article" .
@@ -74380,6 +74451,14 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
 <https://martial.is/entity/01M5G2ZHDTZF80JN1FZAT6CJ6E/publisher>
         rdf:type     martialis:Publisher;
         schema:name  "Arab News" .
+
+<https://martial.is/entity/01MA7NJZNMZ1J1V66SYXXJKJRM/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M5CSC4Z2HSC5PJ2YEBC0DZX5>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "The first yudansha, or shodan grade, were two famous students in the Kodokan at that time, named Tsunejiro Tomita and Shiro Saigo.";
+        martialis:supports         true .
 
 <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1SZ/birthEvent/birthPlace>
         rdf:type               martialis:GeoRef;
@@ -91664,6 +91743,14 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:hasEvidence   <https://martial.is/entity/01KYQB8J2N2PBYQS90QCT8VS1Q/birthEvent/hasEvidence/0>;
         martialis:latestYear    1957 .
 
+<https://martial.is/entity/01MA7NJZNMJB0J0F994VAZ9WVX>
+        rdf:type                     martialis:Participation;
+        prov:wasDerivedFrom          <https://martial.is/entity/01MA7NJZNMX7REGZ0RYJ58R3W2>;
+        martialis:hasConfidence      <https://martial.is/entity/01MA7NJZNMJB0J0F994VAZ9WVX/hasConfidence>;
+        martialis:hasEvidence        <https://martial.is/entity/01MA7NJZNMJB0J0F994VAZ9WVX/hasEvidence/0>;
+        martialis:participant        <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1V9>;
+        martialis:participationRole  <https://w3id.org/martialis/vocab/event-role/demonstrator> .
+
 <https://martial.is/entity/01M5H542JFKTXTXRK23PH8RHFF/hasSite/0>
         rdf:type               martialis:Site;
         schema:address         "46-2 Shōgoin Entonmi-chō, Sakyō-ku, Kyoto 606-8323, Japan (〒606-8323 京都府京都市左京区聖護院円頓美町46-2)";
@@ -96459,6 +96546,14 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:role            <https://w3id.org/martialis/vocab/teacher-role/student>;
         martialis:teacher         <https://martial.is/entity/01KZBS9WCMQ58J7VRHTDQJN9HE> .
 
+<https://martial.is/entity/01MA7NJZNMGA53N1W3XX88FYYH/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01MA7NJZNMX7REGZ0RYJ58R3W2>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "On hand to assist Fukuda were Kano and fellow student Godai Ryusaku.";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M8W6J445R6WBT2SG7D0K668H>
         rdf:type                     martialis:Participation;
         prov:wasDerivedFrom          <https://martial.is/entity/01M8W6J445X60HSFREHACJHQEX>;
@@ -96746,6 +96841,14 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:hasEvidence        <https://martial.is/entity/01M3YH7N5GQ3F2TCNXY2XA0CVP/hasInteraction/0/hasEvidence/2>;
         martialis:interactionPeriod  <https://martial.is/entity/01M3YH7N5GQ3F2TCNXY2XA0CVP/hasInteraction/0/interactionPeriod>;
         martialis:interactionPlace   <https://martial.is/entity/01KJJAWN29MA64W22606R3WD96> .
+
+<https://martial.is/entity/01MA7NJZNMTMBNGHN9N25K2B0J/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01MA7NJZNMX7REGZ0RYJ58R3W2>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:primary;
+        martialis:quotation        "Godai [Ryusaku, Kano's fellow Tenjin Shin'yō-ryū student under Fukuda] and I were called upon to give an exhibition of randori.";
+        martialis:supports         true .
 
 <https://martial.is/entity/01KZC8XAP828CXHAR74DRM2QZG>
         rdf:type                        martialis:Source;
@@ -102923,6 +103026,24 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:sourceLocation      "638-639";
         martialis:sourceLocatorLabel  "page";
         martialis:supports            true .
+
+<https://martial.is/entity/01MA7NJZNMX7REGZ0RYJ58R3W2>
+        rdf:type                        martialis:Source;
+        schema:archivedAt               <http://web.archive.org/web/20260206072909/https://martialhistoryteam.blogspot.com/2020/11/five-facts-about-1879-encounter-between.html>;
+        schema:datePublished            "2020-11-15";
+        schema:description              "Collects the English sources on the 1879 jujutsu demonstration for Ulysses S. Grant at Shibusawa Eiichi's house, and dates it to 5 August 1879 from The Japan Mail."@en;
+        schema:inLanguage               "en";
+        schema:keywords                 "article";
+        schema:name                     "Five Facts about the 1879 Encounter Between Ulysses S. Grant and Kano Jigoro";
+        schema:publisher                <https://martial.is/entity/01MA7NJZNMX7REGZ0RYJ58R3W2/publisher>;
+        schema:url                      <https://martialhistoryteam.blogspot.com/2020/11/five-facts-about-1879-encounter-between.html>;
+        martialis:accessed              "2026-12-19";
+        martialis:archiveDate           "2026-02-06";
+        martialis:earliestYear          2020;
+        martialis:hasContributor        <https://martial.is/entity/01MA7NJZNMX7REGZ0RYJ58R3W2/hasContributor/0>;
+        martialis:latestYear            2020;
+        martialis:sourceClassification  srcclass:authored;
+        martialis:sourceType            "article" .
 
 <https://martial.is/entity/01KY4XTGWFWR904ETDSKBJ7FAC/hasSite/0>
         rdf:type         martialis:Site;
@@ -119545,6 +119666,14 @@ void:dataDump  rdf:type  owl:ObjectProperty .
         schema:contentUrl           <https://bjjfanatics.com.br/cdn/shop/articles/romero_jacare_1024x1024.JPG>;
         martialis:imageAttribution  <https://martial.is/entity/01KZR1M7T51S10DM56FKM4N7P2/image/imageAttribution> .
 
+<https://martial.is/entity/01MA7NJZNMTMBNGHN9N25K2B0J>
+        rdf:type                     martialis:Participation;
+        prov:wasDerivedFrom          <https://martial.is/entity/01MA7NJZNMX7REGZ0RYJ58R3W2>;
+        martialis:hasConfidence      <https://martial.is/entity/01MA7NJZNMTMBNGHN9N25K2B0J/hasConfidence>;
+        martialis:hasEvidence        <https://martial.is/entity/01MA7NJZNMTMBNGHN9N25K2B0J/hasEvidence/0>;
+        martialis:participant        <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1S1>;
+        martialis:participationRole  <https://w3id.org/martialis/vocab/event-role/demonstrator> .
+
 <https://martial.is/entity/01M8FAVMHM4Q96QE74VKMW4C7P/deathEvent/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01M8FA6QA42CSK74PJSXW2Z3WB>;
@@ -120854,8 +120983,8 @@ dcat:Dataset  rdf:type  owl:Class .
 
 <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1T3/hasEvidence/1>
         rdf:type                   martialis:SourceAssertionRelation;
-        schema:citation            "Groenen, H. (2013). Aux origines de la méthode française d’enseignement du judo (1936-1967): acculturation, enjeux sportifs internationaux et gaullisme. Social and Education History, 2(3), 235–260.";
-        schema:url                 <https://doi.org/10.4471/hse.2013.15>;
+        schema:citation            "DE CRÉE, Carl. Kodokan Judo's three orphaned forms of counter techniques - Part 1: The gonosen-no-kata - Forms of post-attack initiative counter throws. ResearchGate, 2015.";
+        schema:url                 <https://www.researchgate.net/publication/277665808_Kodokan_Judo's_three_orphaned_forms_of_counter_techniques_-_Part_1_The_gonosen-no-kata_-_Forms_of_post-attack_initiative_counter_throws>;
         martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
         martialis:informationType  infotype:primary;
         martialis:supports         true .
@@ -138495,6 +138624,10 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         rdf:type             martialis:TimeInterval;
         martialis:startYear  1968 .
 
+<https://martial.is/entity/01MA7NJZNMNX3C0MJRFP3PN2JZ/publisher>
+        rdf:type     martialis:Publisher;
+        schema:name  "Martial History Team (blog)" .
+
 <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1TN>
         rdf:type                       martialis:Person;
         schema:birthDate               "1902-09-14";
@@ -141441,6 +141574,14 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
         martialis:informationType  infotype:primary;
         martialis:quotation        "Nobuyoshi Tamura was a direct student of Morihei Ueshiba. [...] Tamura entered the Aikikai Hombu Dojo in 1953 as an uchi-deshi (live-in student) of aikido founder Morihei Ueshiba.";
+        martialis:supports         true .
+
+<https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1T3/hasEvidence/5>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M36JXD2E86THVD07XB90Q3K6>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:primary;
+        martialis:quotation        "According to oral reports, the only Judo Club existing in the San Diego area prior to World War II was one located upstairs in Taiikukai Hall [...] The first Sensei was Mikonosake Kawaishi (unable to discover his grade at that time) who instructed there for two years (sic).";
         martialis:supports         true .
 
 <https://martial.is/entity/01M5H3WJ4F9R45AWHKXJ34XPYE/foundedEvent>
@@ -147776,6 +147917,13 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         martialis:sourceLocatorLabel  "page";
         martialis:supports            true .
 
+<https://martial.is/entity/01MA7NJZNMTMBNGHN9N25K2B0J/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:probable;
+        martialis:confidenceRationale  "Kanō's own account; Legacy and Hoare agree." .
+
 <https://martial.is/entity/01KXTSQXW6P83R31HCRY2PRTB3/publisher>
         rdf:type     martialis:Publisher;
         schema:name  "Wikimedia Foundation" .
@@ -150836,6 +150984,7 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         martialis:birthEvent           <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1TG/birthEvent>;
         martialis:deathEvent           <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1TG/deathEvent>;
         martialis:hasEvidence          <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1TG/hasEvidence/0>;
+        martialis:hasRankAssertion     <https://martial.is/entity/01MA7NJZNMH0EV9Z1F39E56GPY>;
         martialis:hasRankAssertion     <https://martial.is/entity/01M3YH7N5G52PDYCFF11M5H5DR>;
         martialis:hasTeacherAssertion  <https://martial.is/entity/01M3YH7N5GM3Y2RSWAN7NN7Q8Y>;
         martialis:primaryImage         <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1TG/image>;
@@ -153456,6 +153605,14 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:sourceClassification  srcclass:authored;
         martialis:sourceType            "webpage" .
 
+<https://martial.is/entity/01MA7NJZNMGA53N1W3XX88FYYH>
+        rdf:type                     martialis:Participation;
+        prov:wasDerivedFrom          <https://martial.is/entity/01MA7NJZNMX7REGZ0RYJ58R3W2>;
+        martialis:hasConfidence      <https://martial.is/entity/01MA7NJZNMGA53N1W3XX88FYYH/hasConfidence>;
+        martialis:hasEvidence        <https://martial.is/entity/01MA7NJZNMGA53N1W3XX88FYYH/hasEvidence/0>;
+        martialis:participant        <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1TK>;
+        martialis:participationRole  <https://w3id.org/martialis/vocab/event-role/demonstrator> .
+
 <https://martial.is/entity/01M3YH7N5G0MPGRS5K45G8TV94/hasEvidence/2>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01KZYBPHEFBRY6ADSE8BPFZTMH>;
@@ -155005,7 +155162,7 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
 
 <https://martial.is/data.ttl#dataset/class/Source>
         void:class     martialis:Source;
-        void:entities  1869 .
+        void:entities  1871 .
 
 <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1SC/nationality/0>
         rdf:type               martialis:NationalityEntry;
@@ -175272,6 +175429,7 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:hasEvidence          <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1ST/hasEvidence/2>;
         martialis:hasEvidence          <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1ST/hasEvidence/1>;
         martialis:hasEvidence          <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1ST/hasEvidence/0>;
+        martialis:hasRankAssertion     <https://martial.is/entity/01MA7NJZNMZ1J1V66SYXXJKJRM>;
         martialis:hasRankAssertion     <https://martial.is/entity/01M3YH7N5GQ04TKEVAA98A4KC2>;
         martialis:hasTeacherAssertion  <https://martial.is/entity/01M3YH7N5G2R6RX6GAQ7PRSDMK>;
         martialis:primaryImage         <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1ST/image>;
@@ -189311,6 +189469,13 @@ dcat:Distribution  rdf:type  owl:Class .
         martialis:hasEvidence        <https://martial.is/entity/01M5JCH27MKCNHEWTBJVVPR0PQ/dissolvedEvent/hasEvidence/0>;
         martialis:latestYear         1930 .
 
+<https://martial.is/entity/01MA7NJZNMJB0J0F994VAZ9WVX/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:probable;
+        martialis:confidenceRationale  "Kanō and Hoare name Iso among the invited masters; neither describes his part." .
+
 <https://martial.is/entity/01KXTSQXW6P83R31HCRY2PRTE6/publisher>
         rdf:type     martialis:Publisher;
         schema:name  "Wikimedia Foundation" .
@@ -193786,6 +193951,23 @@ dcat:Distribution  rdf:type  owl:Class .
         martialis:confidenceLevel      conflevel:probable;
         martialis:confidenceRationale  "Dutch Wikipedia states Van der Horst was ultimately awarded the 9th dan for his services to judo, without giving a date or granting body." .
 
+<https://martial.is/entity/01MA7NJZNMZ1J1V66SYXXJKJRM>
+        rdf:type                 martialis:RankAssertion;
+        prov:wasDerivedFrom      <https://martial.is/entity/01M5CSC4Z2HSC5PJ2YEBC0DZX5>;
+        prov:wasDerivedFrom      <https://martial.is/entity/01MA7NJZNMNX3C0MJRFP3PN2JZ>;
+        martialis:conferredBy    <https://martial.is/entity/01KJJAWN29MA64W22606R3WD7X>;
+        martialis:dateConferred  "1883-08";
+        martialis:earliestYear   1883;
+        martialis:grantedBy      <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1S1>;
+        martialis:hasConfidence  <https://martial.is/entity/01MA7NJZNMZ1J1V66SYXXJKJRM/hasConfidence>;
+        martialis:hasEvidence    <https://martial.is/entity/01MA7NJZNMZ1J1V66SYXXJKJRM/hasEvidence/1>;
+        martialis:hasEvidence    <https://martial.is/entity/01MA7NJZNMZ1J1V66SYXXJKJRM/hasEvidence/0>;
+        martialis:latestYear     1883;
+        martialis:rankOrdinal    1;
+        martialis:rankStyle      <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9B>;
+        martialis:rankSystem     <https://martial.is/entity/01M11K25NF0E7HG8HWVWM2P3FG>;
+        martialis:rankType       <https://w3id.org/martialis/vocab/rank-type/dan> .
+
 <https://martial.is/entity/01KJJAWN29MA64W22606R3WD65/deathEvent>
         rdf:type                martialis:DeathEvent;
         schema:startDate        "1889";
@@ -195927,10 +196109,10 @@ dcat:Distribution  rdf:type  owl:Class .
 
 <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1T3/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
-        schema:citation            "DE CRÉE, Carl. Kodokan Judo's three orphaned forms of counter techniques - Part 1: The gonosen-no-kata - Forms of post-attack initiative counter throws. ResearchGate, 2015.";
-        schema:url                 <https://www.researchgate.net/publication/277665808_Kodokan_Judo's_three_orphaned_forms_of_counter_techniques_-_Part_1_The_gonosen-no-kata_-_Forms_of_post-attack_initiative_counter_throws>;
+        martialis:basedOnSource    <https://martial.is/entity/01MA7NJZNMNX3C0MJRFP3PN2JZ>;
         martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
-        martialis:informationType  infotype:primary;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Mikinosuke Kawaishi did not invent colored judo belts; he only brought the idea with him to France in 1935.";
         martialis:supports         true .
 
 <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1SR/hasEvidence/0>
@@ -198044,12 +198226,6 @@ dcterms:RightsStatement
 <https://martial.is/entity/01KXTSQXW6P83R31HCRY2PRTCH/publisher>
         rdf:type     martialis:Publisher;
         schema:name  "Wikimedia Foundation" .
-
-<https://martial.is/entity/01KJJAWN29MA64W22606R3WD6B/image>
-        rdf:type                    martialis:Photo;
-        schema:contentUrl           <https://upload.wikimedia.org/wikipedia/commons/7/7c/Itosu_Anko.jpg>;
-        martialis:imageAttribution  <https://martial.is/entity/01KJJAWN29MA64W22606R3WD6B/image/imageAttribution>;
-        martialis:mediaRights       <https://w3id.org/martialis/vocab/media-rights/public_domain_mark> .
 
 <https://martial.is/entity/01KJJAWN29MA64W22606R3WD7G/hasEvidence/2>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -203313,6 +203489,13 @@ dcterms:RightsStatement
         martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
         martialis:informationType  infotype:primary;
         martialis:supports         true .
+
+<https://martial.is/entity/01MA7NJZNMGA53N1W3XX88FYYH/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:probable;
+        martialis:confidenceRationale  "Named by Legacy and by Hoare." .
 
 <https://martial.is/entity/01M5JPY6FN315HECFACEE0SY04/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -211356,6 +211539,12 @@ dcterms:RightsStatement
         rdf:type     martialis:Publisher;
         schema:name  "Sherdog" .
 
+<https://martial.is/entity/01MA7NJZNMNX3C0MJRFP3PN2JZ/hasContributor/0>
+        rdf:type                   martialis:Contributor;
+        schema:familyName          "Bejtlich";
+        schema:givenName           "Richard";
+        martialis:contributorRole  "author" .
+
 <https://martial.is/entity/01M8NP2TCVZ97FWD6BSQPFXKFR/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01M8NP2TCVKCCA4D1DC8S0HMXJ>;
@@ -211586,6 +211775,14 @@ dcterms:RightsStatement
         martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
         martialis:informationType  infotype:secondary;
         martialis:quotation        "Jon Jones [...] win MAIN EVENT TITLE FIGHT Heavyweight VIEW PLAY-BY-PLAY Ciryl Gane";
+        martialis:supports         true .
+
+<https://martial.is/entity/01MA7NJZNMH0EV9Z1F39E56GPY/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01MA7NJZNMNX3C0MJRFP3PN2JZ>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Tomita Tsunejiro and Saigo Shiro became the world’s first yudansha in August 1883, when Kano awarded them the rank of shodan.";
         martialis:supports         true .
 
 <https://martial.is/entity/01M8SHPQBHB64P6HZ2CTWRZKMX/publisher>
@@ -214506,12 +214703,6 @@ dcterms:RightsStatement
         martialis:hasEvidence        <https://martial.is/entity/01M11YJ1XMX79NAEPJ09NWKC1S/hasEvidence/1>;
         martialis:hasEvidence        <https://martial.is/entity/01M11YJ1XMX79NAEPJ09NWKC1S/hasEvidence/0>;
         martialis:rankingSystemKind  "enumerated" .
-
-<https://martial.is/entity/01KJJAWN29MA64W22606R3WD6B/image/imageAttribution>
-        rdf:type                   martialis:Attribution;
-        schema:citation            "沖縄県立図書館(Okinawa prefectural library), Wikimedia Commons";
-        schema:url                 <https://commons.wikimedia.org/wiki/File:Itosu_Anko.jpg>;
-        martialis:informationType  infotype:secondary .
 
 <https://martial.is/entity/01M5HP829F4HM5XQXG7QXBW7GS/hasSite/1/sitePeriod>
         rdf:type             martialis:TimeInterval;
@@ -222844,6 +223035,12 @@ dcterms:RightsStatement
         martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
         martialis:informationType  infotype:primary .
 
+<https://martial.is/entity/01MA7NJZNM1574RPP60J053N02/location>
+        rdf:type               martialis:GeoRef;
+        schema:addressCountry  <http://publications.europa.eu/resource/authority/country/JPN>;
+        schema:name            "Shibusawa Eiichi's house, Asukayama, Tokyo";
+        schema:sameAs          <http://www.wikidata.org/entity/Q1490> .
+
 <https://martial.is/entity/01M3YH7N5GYV9C2HHETPQPYBNN/hasInteraction/0/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01KZE1G0S86JTXD8267RQWJJH5>;
@@ -226470,6 +226667,13 @@ dcterms:RightsStatement
         martialis:quotation        "Als bondscoach leidde hij Willem Ruska naar zijn eerste wereldtitel";
         martialis:supports         true .
 
+<https://martial.is/entity/01MA7NJZNMZ1J1V66SYXXJKJRM/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:confirmed;
+        martialis:confidenceRationale  "Kodokan curator and the Kodokan biography both name Saigo as one of the first two shodan." .
+
 <https://martial.is/entity/01M3YH7N5GJVYE0PMHZTZZ9F10/hasConfidence>
         rdf:type                       martialis:Confidence;
         prov:wasAttributedTo           <https://martial.is/agent/FSM>;
@@ -227316,7 +227520,6 @@ dcterms:RightsStatement
         martialis:hasEvidence          <https://martial.is/entity/01KJJAWN29MA64W22606R3WD6B/hasEvidence/0>;
         martialis:hasHonorAssertion    <https://martial.is/entity/01M3YH7N5GX2JS7V6X3F6Y4MW4>;
         martialis:hasTeacherAssertion  <https://martial.is/entity/01M3YH7N5GEXNS0W92ZR2NCEAC>;
-        martialis:primaryImage         <https://martial.is/entity/01KJJAWN29MA64W22606R3WD6B/image>;
         martialis:teaches              <https://martial.is/entity/01M1KSJ12QF7MHXYFK8GNKJKFR>;
         martialis:teaches              <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1VB>;
         martialis:teaches              <https://martial.is/entity/01KZC4PN01Y3PH3HRWWJPAH82A>;
@@ -236167,6 +236370,13 @@ dcterms:RightsStatement
         martialis:hasEvidence   <https://martial.is/entity/01KYEWRMWERM1HW12W53HE9G4A/foundedEvent/hasEvidence/0>;
         martialis:latestYear    1870 .
 
+<https://martial.is/entity/01MA7NJZNMH0EV9Z1F39E56GPY/hasConfidence>
+        rdf:type                       martialis:Confidence;
+        prov:wasAttributedTo           <https://martial.is/agent/FSM>;
+        martialis:assessedBy           <https://martial.is/agent/FSM>;
+        martialis:confidenceLevel      conflevel:confirmed;
+        martialis:confidenceRationale  "Kodokan curator and the Kodokan biography both name Tomita as one of the first two shodan." .
+
 <https://martial.is/entity/01M5JWHXPXZBTWCEHK91FTG196/hasEvidence/1>
         rdf:type                      martialis:SourceAssertionRelation;
         martialis:basedOnSource       <https://martial.is/entity/01M5G930MN1VM84DEZNGEZP48E>;
@@ -237833,6 +238043,12 @@ dcterms:RightsStatement
         martialis:sourceLocation      "72";
         martialis:sourceLocatorLabel  "page";
         martialis:supports            true .
+
+<https://martial.is/entity/01KXTSQXW6P83R31HCRY2PRTAT/hasContributor/0>
+        rdf:type                   martialis:Contributor;
+        schema:familyName          "Bejtlich";
+        schema:givenName           "Richard";
+        martialis:contributorRole  "author" .
 
 <https://martial.is/entity/01M3KPWDBRD2VMHSKN50ZT7KRK>
         rdf:type                        martialis:Source;
@@ -240337,6 +240553,14 @@ dcterms:RightsStatement
         rdf:type     martialis:Publisher;
         schema:name  "JKF Renbukai (jkfrenbukai.com)" .
 
+<https://martial.is/entity/01MA7NJZNMZ1J1V66SYXXJKJRM/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01MA7NJZNMNX3C0MJRFP3PN2JZ>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Tomita Tsunejiro and Saigo Shiro became the world’s first yudansha in August 1883, when Kano awarded them the rank of shodan.";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M9TJZMCX3R836AVRZR7CRGCW/hasContributor/0>
         rdf:type                   martialis:Contributor;
         schema:name                "Wikipedia contributors";
@@ -241795,9 +242019,8 @@ dcterms:RightsStatement
 
 <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1T3/hasEvidence/3>
         rdf:type                   martialis:SourceAssertionRelation;
-        schema:archivedAt          <http://web.archive.org/web/20260420093809/https://ja.wikipedia.org/wiki/%E5%B7%9D%E7%9F%B3%E9%85%92%E9%80%A0%E4%B9%8B%E5%8A%A9>;
-        schema:citation            "川石酒造之助. (2025, October 13). In Wikipedia. Retrieved from https://ja.wikipedia.org/wiki/%E5%B7%9D%E7%9F%B3%E9%85%92%E9%80%A0%E4%B9%8B%E5%8A%A9";
-        schema:url                 <https://ja.wikipedia.org/wiki/%E5%B7%9D%E7%9F%B3%E9%85%92%E9%80%A0%E4%B9%8B%E5%8A%A9>;
+        schema:citation            "Kawaishi Mikinosuke. JudoInfo.com.";
+        schema:url                 <https://judoinfo.com/kawaishi/>;
         martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
         martialis:informationType  infotype:secondary;
         martialis:supports         true .
@@ -248244,6 +248467,14 @@ dcterms:RightsStatement
         martialis:informationType  infotype:secondary;
         martialis:supports         true .
 
+<https://martial.is/entity/01MA7NJZNMJB0J0F994VAZ9WVX/hasEvidence/0>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01MA7NJZNMX7REGZ0RYJ58R3W2>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "jujitsu experts including Iso Masatomo and Fukuda Hachinosuke and students Fukushima and Kano Jigoro, were invited by industrialist and senior government official Shibusawa Eiichi to perform a demonstration of jujitsu before the former president";
+        martialis:supports         true .
+
 <https://martial.is/entity/01M6C5JZZGATS0MQB2WF5SP8BV/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
         martialis:basedOnSource    <https://martial.is/entity/01M6C5JZZGGKZVG5VVNGV0F0HD>;
@@ -248892,7 +249123,7 @@ dcterms:RightsStatement
 
 <https://martial.is/data.ttl#dataset/class/Event>
         void:class     martialis:Event;
-        void:entities  76 .
+        void:entities  77 .
 
 <https://martial.is/entity/01M6BQSYG62DDVKJEK49E83Y2K/birthEvent/hasEvidence/0>
         rdf:type                      martialis:SourceAssertionRelation;
@@ -254480,6 +254711,24 @@ dcterms:identifier  rdf:type  owl:AnnotationProperty .
         martialis:sourceLocatorLabel  "page";
         martialis:supports            true .
 
+<https://martial.is/entity/01MA7NJZNMNX3C0MJRFP3PN2JZ>
+        rdf:type                        martialis:Source;
+        schema:archivedAt               <http://web.archive.org/web/20260711230641/https://martialhistoryteam.blogspot.com/2020/05/martial-arts-ranks-clarifying-origins.html>;
+        schema:datePublished            "2020-05-09";
+        schema:description              "Traces the origin of Kodokan dan ranks and coloured belts. Shows that the Kodokan used coloured belts by 1923 and the Budokwai by 1926, so Kawaishi did not invent them, and that Kanō took grades into swimming rather than from it."@en;
+        schema:inLanguage               "en";
+        schema:keywords                 "article";
+        schema:name                     "Martial Arts Ranks: Clarifying Origins, Colors, and the Father of Japanese Swimming";
+        schema:publisher                <https://martial.is/entity/01MA7NJZNMNX3C0MJRFP3PN2JZ/publisher>;
+        schema:url                      <https://martialhistoryteam.blogspot.com/2020/05/martial-arts-ranks-clarifying-origins.html>;
+        martialis:accessed              "2026-12-19";
+        martialis:archiveDate           "2026-07-11";
+        martialis:earliestYear          2020;
+        martialis:hasContributor        <https://martial.is/entity/01MA7NJZNMNX3C0MJRFP3PN2JZ/hasContributor/0>;
+        martialis:latestYear            2020;
+        martialis:sourceClassification  srcclass:authored;
+        martialis:sourceType            "article" .
+
 <https://martial.is/entity/01M5G3Z7FXGTEEC2B2GG1T4T0T>
         rdf:type                        martialis:Source;
         schema:archivedAt               <https://web.archive.org/web/20260417020008/https://aikidojournal.com/2011/08/27/mitsugi-saotome/>;
@@ -258692,10 +258941,11 @@ dcterms:identifier  rdf:type  owl:AnnotationProperty .
 
 <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1T3/hasEvidence/4>
         rdf:type                   martialis:SourceAssertionRelation;
-        martialis:basedOnSource    <https://martial.is/entity/01M36JXD2E86THVD07XB90Q3K6>;
+        schema:archivedAt          <http://web.archive.org/web/20260420093809/https://ja.wikipedia.org/wiki/%E5%B7%9D%E7%9F%B3%E9%85%92%E9%80%A0%E4%B9%8B%E5%8A%A9>;
+        schema:citation            "川石酒造之助. (2025, October 13). In Wikipedia. Retrieved from https://ja.wikipedia.org/wiki/%E5%B7%9D%E7%9F%B3%E9%85%92%E9%80%A0%E4%B9%8B%E5%8A%A9";
+        schema:url                 <https://ja.wikipedia.org/wiki/%E5%B7%9D%E7%9F%B3%E9%85%92%E9%80%A0%E4%B9%8B%E5%8A%A9>;
         martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
-        martialis:informationType  infotype:primary;
-        martialis:quotation        "According to oral reports, the only Judo Club existing in the San Diego area prior to World War II was one located upstairs in Taiikukai Hall [...] The first Sensei was Mikonosake Kawaishi (unable to discover his grade at that time) who instructed there for two years (sic).";
+        martialis:informationType  infotype:secondary;
         martialis:supports         true .
 
 <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1SR/hasEvidence/4>
