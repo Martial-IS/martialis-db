@@ -11101,8 +11101,8 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         void:classPartition   <https://martial.is/data.ttl#dataset/class/Organization>;
         void:classPartition   <https://martial.is/data.ttl#dataset/class/Event>;
         void:dataDump         <https://martial.is/data.ttl>;
-        void:entities         3506;
-        void:triples          198780;
+        void:entities         3507;
+        void:triples          198814;
         void:uriSpace         "https://martial.is/entity/";
         void:vocabulary       <http://purl.org/ontology/bibo/>;
         void:vocabulary       prov:;
@@ -43846,6 +43846,11 @@ dcat:downloadURL  rdf:type  owl:ObjectProperty .
         martialis:quotation        "Upon CHIBANA Sensei's death in 1969, NAKAZATO Sensei became the president of the Okinawan Shorin-Ryu * ShorinKan Karate-do Kyokai and was promoted to 10thDan in 1980.";
         martialis:supports         true .
 
+<https://martial.is/entity/01MA7QPP2CQVNFKMXD16YEXDK8/image>
+        rdf:type                    martialis:Photo;
+        schema:contentUrl           <https://styles.redditmedia.com/t5_2dlupk/styles/communityIcon_0cxcciekpgc51.jpg>;
+        martialis:imageAttribution  <https://martial.is/entity/01MA7QPP2CQVNFKMXD16YEXDK8/image/imageAttribution> .
+
 <https://martial.is/entity/01M3YH7N5FX1187W0181XVHQ9M>
         rdf:type                  martialis:TeacherAssertion;
         martialis:assertedStyle   <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9J>;
@@ -64277,6 +64282,12 @@ void:entities  rdf:type  owl:DatatypeProperty .
         martialis:sourceLocatorLabel  "page";
         martialis:supports            true .
 
+<https://martial.is/entity/01MA7QPP2CQVNFKMXD16YEXDK8/hasContributor/0>
+        rdf:type                   martialis:Contributor;
+        schema:familyName          "Bejtlich";
+        schema:givenName           "Richard";
+        martialis:contributorRole  "author" .
+
 <https://martial.is/entity/01MA7HD68C2ZQ53W88PZD3F86Y/nationality/0>
         rdf:type               martialis:NationalityEntry;
         schema:addressCountry  <http://publications.europa.eu/resource/authority/country/BRA>;
@@ -69531,6 +69542,8 @@ dcat:mediaType  rdf:type  owl:ObjectProperty .
         martialis:earliestYear          2020;
         martialis:hasContributor        <https://martial.is/entity/01KXTSQXW6P83R31HCRY2PRTAT/hasContributor/0>;
         martialis:latestYear            2020;
+        martialis:partOf                <https://martial.is/entity/01MA7QPP2CQVNFKMXD16YEXDK8>;
+        martialis:peerReview            <https://w3id.org/martialis/vocab/peer-review/not_peer_reviewed>;
         martialis:sourceClassification  srcclass:authored;
         martialis:sourceType            "article" .
 
@@ -103042,6 +103055,8 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:earliestYear          2020;
         martialis:hasContributor        <https://martial.is/entity/01MA7NJZNMX7REGZ0RYJ58R3W2/hasContributor/0>;
         martialis:latestYear            2020;
+        martialis:partOf                <https://martial.is/entity/01MA7QPP2CQVNFKMXD16YEXDK8>;
+        martialis:peerReview            <https://w3id.org/martialis/vocab/peer-review/not_peer_reviewed>;
         martialis:sourceClassification  srcclass:authored;
         martialis:sourceType            "article" .
 
@@ -120048,6 +120063,10 @@ void:dataDump  rdf:type  owl:ObjectProperty .
         martialis:sourceLocation      "230";
         martialis:sourceLocatorLabel  "page";
         martialis:supports            true .
+
+<https://martial.is/entity/01MA7QPP2CQVNFKMXD16YEXDK8/publisher>
+        rdf:type     martialis:Publisher;
+        schema:name  "Martial History Team (blog)" .
 
 <https://martial.is/entity/01M3YH7N5GQS1TEQTMEEPM35JV/hasInteraction/0/interactionPeriod>
         rdf:type             martialis:TimeInterval;
@@ -148617,6 +148636,12 @@ dcat:version  rdf:type  owl:DatatypeProperty .
         martialis:wasTaughtBy          <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1T5>;
         martialis:wasTaughtBy          <https://martial.is/entity/01KZXXSBA3FJP0S8FFBH3972MP> .
 
+<https://martial.is/entity/01MA7QPP2CQVNFKMXD16YEXDK8/image/imageAttribution>
+        rdf:type                   martialis:Attribution;
+        schema:citation            "Martial History Team logo";
+        schema:url                 <https://martialhistoryteam.blogspot.com/>;
+        martialis:informationType  infotype:primary .
+
 <https://martial.is/entity/01M5JSGG50TY90D0WHMQE6P8F8/publisher>
         rdf:type     martialis:Publisher;
         schema:name  "Wiktenauer" .
@@ -155162,7 +155187,7 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
 
 <https://martial.is/data.ttl#dataset/class/Source>
         void:class     martialis:Source;
-        void:entities  1871 .
+        void:entities  1872 .
 
 <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1SC/nationality/0>
         rdf:type               martialis:NationalityEntry;
@@ -216557,6 +216582,23 @@ dcterms:RightsStatement
         martialis:founder      <https://martial.is/entity/01M5H3PSF457SXMCD5MVRJGV8A>;
         martialis:hasEvidence  <https://martial.is/entity/01M5H668X7FFH4YSCZ0CQE4B1T/foundedEvent/hasEvidence/0> .
 
+<https://martial.is/entity/01MA7QPP2CQVNFKMXD16YEXDK8>
+        rdf:type                        martialis:Source;
+        schema:archivedAt               <http://web.archive.org/web/20261011113102/https://martialhistoryteam.blogspot.com/>;
+        schema:description              "Blog by Richard Bejtlich on martial arts history, active 2020 to 2023: sourced articles that test popular claims, mostly on judo, jujutsu and Kanō Jigorō, and monthly surveys of martial arts books."@en;
+        schema:inLanguage               "en";
+        schema:name                     "Martial History Team";
+        schema:publisher                <https://martial.is/entity/01MA7QPP2CQVNFKMXD16YEXDK8/publisher>;
+        schema:url                      <https://martialhistoryteam.blogspot.com/>;
+        martialis:accessed              "2026-12-19";
+        martialis:archiveDate           "2026-10-11";
+        martialis:hasContributor        <https://martial.is/entity/01MA7QPP2CQVNFKMXD16YEXDK8/hasContributor/0>;
+        martialis:peerReview            <https://w3id.org/martialis/vocab/peer-review/not_peer_reviewed>;
+        martialis:primaryImage          <https://martial.is/entity/01MA7QPP2CQVNFKMXD16YEXDK8/image>;
+        martialis:selfPublished         true;
+        martialis:sourceClassification  srcclass:authored;
+        martialis:sourceType            "website" .
+
 <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1SA/birthEvent>
         rdf:type                martialis:BirthEvent;
         schema:location         <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1SA/birthEvent/birthPlace>;
@@ -254726,6 +254768,8 @@ dcterms:identifier  rdf:type  owl:AnnotationProperty .
         martialis:earliestYear          2020;
         martialis:hasContributor        <https://martial.is/entity/01MA7NJZNMNX3C0MJRFP3PN2JZ/hasContributor/0>;
         martialis:latestYear            2020;
+        martialis:partOf                <https://martial.is/entity/01MA7QPP2CQVNFKMXD16YEXDK8>;
+        martialis:peerReview            <https://w3id.org/martialis/vocab/peer-review/not_peer_reviewed>;
         martialis:sourceClassification  srcclass:authored;
         martialis:sourceType            "article" .
 
