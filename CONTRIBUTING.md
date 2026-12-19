@@ -6,7 +6,6 @@ data (see [Living persons](#living-persons)).
 
 Pull requests are not used, so do not open one.
 
-
 ## Scope of the database and inclusion criteria
 
 The goal of Martialis is ambitious: to create the most comprehensive, transparent, sourced database
@@ -73,9 +72,23 @@ sup@martial.is, the address given in the privacy policy, instead.
 
 ## How to contribute
 
-**Create or add to a Discussion**: follow the instructions there, but the short version is that
-discussion topics should have the ULID of the entity in the title, since that's how they get picked
-up by the web application. All discussions are public, so consider that when contributing.
+**Create or add to a [Discussion](https://github.com/Martial-IS/martialis-db/discussions)**: follow
+the instructions [in the pinned post](https://github.com/Martial-IS/martialis-db/discussions/5), but
+the short version is that 
+
+1) General discussion topics, including those about entries that do not currently exist, go into the
+[General Discussion &
+Investigation](https://github.com/Martial-IS/martialis-db/discussions/categories/general-discussion-investigation)
+category.
+
+2) Suggestions, corrections, or feedback about existing entries go into the
+[Investigations](https://github.com/Martial-IS/martialis-db/discussions/categories/investigations)
+category, and here the discussion topic (if new) must be in the `<ULID> - <Name>` format 
+
+
+All discussions are public, so consider that when contributing. Specifically for the entries under
+`Investigations`, not only are they public in GitHub, but they are shown in https://martial.is as
+well.
 
 ## What a good suggestion looks like
 
