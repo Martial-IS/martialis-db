@@ -10979,12 +10979,14 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://martial.is/entity/01M5HMKR97MPJ2TVCETKKF0W9A>
         rdf:type                       martialis:Person;
+        schema:alternateName           "Carlos Robson Gracie Sr."@pt;
         schema:description             "Brazilian jiu-jitsu grandmaster, second son of Carlos Gracie and father of Renzo, Ralph, Charles and Ryan Gracie; long-time president of the Guanabara jiu-jitsu federation, now FJJRio."@en;
         schema:keywords                "bjj";
         schema:keywords                "gracie-family";
         schema:name                    "Robson Gracie"@pt;
         schema:nationality             <https://martial.is/entity/01M5HMKR97MPJ2TVCETKKF0W9A/nationality/0>;
         schema:sameAs                  <http://www.wikidata.org/entity/Q19666558>;
+        martialis:hasEvidence          <https://martial.is/entity/01M5HMKR97MPJ2TVCETKKF0W9A/hasEvidence/1>;
         martialis:hasEvidence          <https://martial.is/entity/01M5HMKR97MPJ2TVCETKKF0W9A/hasEvidence/0>;
         martialis:hasTeacherAssertion  <https://martial.is/entity/01M61T316B5CAH9HHSPK2HG3K3>;
         martialis:hasTeacherAssertion  <https://martial.is/entity/01M61T316BJ6T55XABTR3GGJT2>;
@@ -11102,7 +11104,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         void:classPartition   <https://martial.is/data.ttl#dataset/class/Event>;
         void:dataDump         <https://martial.is/data.ttl>;
         void:entities         3507;
-        void:triples          198814;
+        void:triples          198822;
         void:uriSpace         "https://martial.is/entity/";
         void:vocabulary       <http://purl.org/ontology/bibo/>;
         void:vocabulary       prov:;
@@ -37351,6 +37353,14 @@ void:classPartition  rdf:type  owl:ObjectProperty .
         martialis:sourceLocation      "231";
         martialis:sourceLocatorLabel  "page";
         martialis:supports            true .
+
+<https://martial.is/entity/01M5HMKR97MPJ2TVCETKKF0W9A/hasEvidence/1>
+        rdf:type                   martialis:SourceAssertionRelation;
+        martialis:basedOnSource    <https://martial.is/entity/01M61T316B1DNSFGT9T8YYARKC>;
+        martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
+        martialis:informationType  infotype:secondary;
+        martialis:quotation        "Carlos Robson Gracie Sr.";
+        martialis:supports         true .
 
 <https://martial.is/entity/01M9TJZMCXSX080HBH53H8CRK4>
         rdf:type                  martialis:TeacherAssertion;
