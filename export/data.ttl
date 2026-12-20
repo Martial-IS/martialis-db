@@ -11103,8 +11103,8 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         void:classPartition   <https://martial.is/data.ttl#dataset/class/Organization>;
         void:classPartition   <https://martial.is/data.ttl#dataset/class/Event>;
         void:dataDump         <https://martial.is/data.ttl>;
-        void:entities         3507;
-        void:triples          198822;
+        void:entities         3508;
+        void:triples          198843;
         void:uriSpace         "https://martial.is/entity/";
         void:vocabulary       <http://purl.org/ontology/bibo/>;
         void:vocabulary       prov:;
@@ -28091,8 +28091,8 @@ void:classPartition  rdf:type  owl:ObjectProperty .
         rdf:type                       martialis:Confidence;
         prov:wasAttributedTo           <https://martial.is/agent/FSM>;
         martialis:assessedBy           <https://martial.is/agent/FSM>;
-        martialis:confidenceLevel      conflevel:probable;
-        martialis:confidenceRationale  "A judo forum post gives the exact date and grants the rank to the USJA; Geis's own resume corroborates only the resulting title (\"10th Dan Professor of Judo\"), not the date or grantor." .
+        martialis:confidenceLevel      conflevel:confirmed;
+        martialis:confidenceRationale  "USJA's' press release (2014) states that it promoted Geis to judan at his Houston dojo that day, confirming Geis's résumé." .
 
 <https://martial.is/entity/01M3YH7N5GB98XKYBCTSPCQE66/hasInteraction/0/hasEvidence/1>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -45172,11 +45172,10 @@ dcat:downloadURL  rdf:type  owl:ObjectProperty .
 
 <https://martial.is/entity/01M3YH7N5GPHCS5HFWPPKFNN4V/hasEvidence/1>
         rdf:type                   martialis:SourceAssertionRelation;
-        schema:citation            "Karl Geis Promoted to 10 Dan by USJA, judo.forumotion.com";
-        schema:url                 <https://judo.forumotion.com/t1743-karl-geis-promoted-to-10-dan-by-usja>;
+        martialis:basedOnSource    <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9Z>;
         martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
-        martialis:informationType  infotype:secondary;
-        martialis:quotation        "The United States Judo Association promoted Karl Geis to Judan (10th degree black belt) at a presentation in Houston dojo on March 12th, 2014.";
+        martialis:informationType  infotype:primary;
+        martialis:quotation        "Karl E. Geis, 10th Dan Professor of Aikido, 10th Dan Professor of Judo, and 9th Dan Professor of Jodo";
         martialis:supports         true .
 
 <https://martial.is/entity/01M3YH7N5G9E391HGQ8KBNBGXA>
@@ -46980,7 +46979,7 @@ dcat:downloadURL  rdf:type  owl:ObjectProperty .
         prov:wasAttributedTo           <https://martial.is/agent/FSM>;
         martialis:assessedBy           <https://martial.is/agent/FSM>;
         martialis:confidenceLevel      conflevel:probable;
-        martialis:confidenceRationale  "Geis's own resume states he was promoted to 10th dan in aikido in 1997 by the Fugakukai International Association, the association he headed." .
+        martialis:confidenceRationale  "Geis's résumé states he was promoted to 10th dan in aikido in 1997 by the Fugakukai International Association. It is published on the association's own site, in Geis's first person. Wikipedia mentions that it was given by the \"board of instructors\" of the Fugajukai." .
 
 <https://martial.is/entity/01M6BP392SZDCCDKFT6JEFNVEA>
         rdf:type                  martialis:TeacherAssertion;
@@ -93721,8 +93720,9 @@ dcat:distribution  rdf:type  owl:ObjectProperty .
         martialis:startYear  1976 .
 
 <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9Z/publisher>
-        rdf:type     martialis:Publisher;
-        schema:name  "karlgeis.com" .
+        rdf:type                martialis:Publisher;
+        schema:name             "karlgeis.com";
+        martialis:publisherOrg  <https://martial.is/entity/01M331J1AKP3D28W593568P40P> .
 
 <https://martial.is/entity/01M5H4KQ09Q2GWXTADS2GH5VGJ/hasInteraction/0/hasEvidence/0>
         rdf:type                      martialis:SourceAssertionRelation;
@@ -112984,7 +112984,9 @@ void:dataDump  rdf:type  owl:ObjectProperty .
 
 <https://martial.is/entity/01M3YH7N5GPHCS5HFWPPKFNN4V>
         rdf:type                 martialis:RankAssertion;
+        prov:hadPrimarySource    <https://martial.is/entity/01MAAD7K4R7T22X54Y80P0Z1GW>;
         prov:wasDerivedFrom      <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9Z>;
+        prov:wasDerivedFrom      <https://martial.is/entity/01MAAD7K4R7T22X54Y80P0Z1GW>;
         martialis:conferredBy    <https://martial.is/entity/01M331J1AK559MQJ4MSG3EVDX1>;
         martialis:dateConferred  "2014-03-12";
         martialis:earliestYear   2014;
@@ -124513,7 +124515,7 @@ dcat:Dataset  rdf:type  owl:Class .
 <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9Z>
         rdf:type                        martialis:Source;
         schema:archivedAt               <http://web.archive.org/web/20260517091552/https://www.karlgeis.com/his-resume>;
-        schema:description              "Biographical resume of Karl Geis, American judo and aikido teacher, on his personal website."@en;
+        schema:description              "Biographical resume of Karl Geis, American judo and aikido teacher, on the website of his Fugakukai International Association."@en;
         schema:inLanguage               "en";
         schema:name                     "Karl Geis - Resume";
         schema:publisher                <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9Z/publisher>;
@@ -138057,10 +138059,10 @@ dcat:version  rdf:type  owl:DatatypeProperty .
 
 <https://martial.is/entity/01M3YH7N5GPHCS5HFWPPKFNN4V/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
-        martialis:basedOnSource    <https://martial.is/entity/01KJJAWN29MA64W22606R3WD9Z>;
+        martialis:basedOnSource    <https://martial.is/entity/01MAAD7K4R7T22X54Y80P0Z1GW>;
         martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
         martialis:informationType  infotype:primary;
-        martialis:quotation        "Karl E. Geis, 10th Dan Professor of Aikido, 10th Dan Professor of Judo, and 9th Dan Professor of Jodo";
+        martialis:quotation        "The United States Judo Association promoted Karl Geis to Judan (10th degree black belt) at a presentation in Houston dojo on March 12th, 2014.";
         martialis:supports         true .
 
 <https://martial.is/entity/01KYHNJKQDTEJ1A5MQ5JYPHDTB/photos/0/imageAttribution>
@@ -155197,7 +155199,7 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
 
 <https://martial.is/data.ttl#dataset/class/Source>
         void:class     martialis:Source;
-        void:entities  1872 .
+        void:entities  1873 .
 
 <https://martial.is/entity/01KJJAWN28MWKKSN4J02MVY1SC/nationality/0>
         rdf:type               martialis:NationalityEntry;
@@ -162702,6 +162704,11 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         martialis:evidenceType     <https://w3id.org/martialis/vocab/evidence-type/direct>;
         martialis:informationType  infotype:undetermined;
         martialis:supports         true .
+
+<https://martial.is/entity/01MAAD7K4R7T22X54Y80P0Z1GW/publisher>
+        rdf:type                martialis:Publisher;
+        schema:name             "United States Judo Association";
+        martialis:publisherOrg  <https://martial.is/entity/01M331J1AK559MQJ4MSG3EVDX1> .
 
 <https://martial.is/entity/01M0QCH9A486Y0EP2962ACKDAM/hasEvidence/0>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -171721,7 +171728,7 @@ dcterms:rightsHolder  rdf:type  owl:AnnotationProperty .
         prov:wasAttributedTo           <https://martial.is/agent/FSM>;
         martialis:assessedBy           <https://martial.is/agent/FSM>;
         martialis:confidenceLevel      conflevel:probable;
-        martialis:confidenceRationale  "Geis's own resume states he was promoted to 8th dan in judo in 1996 by the United States Judo Association and United States Judo Inc; conferredBy records the USJA half of the joint grant." .
+        martialis:confidenceRationale  "Geis's own resume states he was promoted to 8th dan in judo in 1996 by the United States Judo Association and United States Judo Inc." .
 
 <https://martial.is/entity/01M9TJZMCXZ18F9DAW854NQFNW/deathEvent/hasEvidence/1>
         rdf:type                   martialis:SourceAssertionRelation;
@@ -215354,6 +215361,24 @@ dcterms:RightsStatement
         martialis:sourceLocation      "23";
         martialis:sourceLocatorLabel  "page";
         martialis:supports            true .
+
+<https://martial.is/entity/01MAAD7K4R7T22X54Y80P0Z1GW>
+        rdf:type                        martialis:Source;
+        schema:archivedAt               <http://web.archive.org/web/20240621192714/http://media.usja.net/2014/03/Karl-Geis-Promoted-to-Judan-3-14.pdf>;
+        schema:datePublished            "2014-03-12";
+        schema:description              "USJA press release announcing Karl Geis's promotion to judan on 12 March 2014, with the letters from Hal Sharp, Ernie Smith, Jimmy Wooley and Gene LeBell read at the ceremony."@en;
+        schema:inLanguage               "en";
+        schema:keywords                 "judo";
+        schema:name                     "Karl Geis Promoted to Judan";
+        schema:publisher                <https://martial.is/entity/01MAAD7K4R7T22X54Y80P0Z1GW/publisher>;
+        schema:url                      <http://media.usja.net/2014/03/Karl-Geis-Promoted-to-Judan-3-14.pdf>;
+        martialis:accessed              "2026-12-20";
+        martialis:archiveDate           "2024-06-21";
+        martialis:earliestYear          2014;
+        martialis:latestYear            2014;
+        martialis:sourceClassification  srcclass:original;
+        martialis:sourceGenre           <https://w3id.org/martialis/vocab/source-genre/news>;
+        martialis:sourceType            "document" .
 
 <https://martial.is/entity/01KYFZEGYNYWWK97CXKCACKHNS/deathEvent>
         rdf:type                martialis:DeathEvent;
