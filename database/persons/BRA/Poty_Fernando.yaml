@@ -1,0 +1,37 @@
+type: Person
+id: 01MAFD4D8MPDA7P60BKA9NKJ2S
+name:
+  pt: Poty Fernando
+description:
+  en: >-
+    Student at Maeda's academy in Belém, shown with him, Takeo Yano and two navy officers in a photograph
+    from Maeda's 1935 book.
+hasTeacherAssertion:
+  - id: 01MAFD4D8M8N1KTA73MB7FMP4X
+    teacher: 01KJJAWN28MWKKSN4J02MVY1TH
+    assertedStyle: 01KJJAWN29MA64W22606R3WD9B
+    role: teachrole:student
+    hasConfidence:
+      confidenceLevel: conflevel:probable
+      assessedBy: agent:FSM
+      confidenceRationale: >-
+        Known only from Silva and Corrêa's caption to a photograph of Maeda and his students in Belém. The
+        caption also lists Takeo Yano, who was an instructor there.
+    hasInteraction:
+      - hasEvidence:
+          - basedOnSource: 01KJJAWN29MA64W22606R3WDAH
+            locator: vol. 3, p. 104
+            quotation: >-
+              O Conde Koma e vários dos seus alunos em Belém. De pé, a partir da esquerda: Takeo Yano, Poty
+              Fernando, capitão Souto, comandante Luís Lins de Vasconcelos e o Conde Koma.
+            informationType: infotype:secondary
+            supports: true
+            evidenceType: evidencetype:direct
+hasEvidence:
+  - basedOnSource: 01KJJAWN29MA64W22606R3WDAH
+    locator: vol. 3, p. 104
+    informationType: infotype:secondary
+    supports: true
+    evidenceType: evidencetype:direct
+tags:
+  - jiu-jitsu

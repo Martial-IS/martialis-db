@@ -1,0 +1,78 @@
+type: Place
+id: 01MAF4Q4XGWPYGH7W9HE1WJRQB
+name:
+  pt: Gymnasio Brasileiro
+aka:
+  pt: Ginásio Brasileiro
+placeType: placeclass:gym
+hasSite:
+  - location:
+      label: Recife
+      countryCode: eucountry:BRA
+      wikidata: wd:Q48344
+    address: Rua Barão de São Borja, 331, Recife, PE, Brazil
+    notes: >-
+      Address in 1922. The gymnasium was already open in 1915, at an address the source does not give.
+    hasEvidence:
+      - basedOnSource: 01KJJAWN29MA64W22606R3WDAH
+        locator: vol. 3, p. 98
+        quotation: achando-se atualmente instalado à Rua Barão de São Borja, 331.
+        informationType: infotype:secondary
+        supports: true
+        evidenceType: evidencetype:direct
+dissolvedEvent:
+  endDate: '1934'
+  hasEvidence:
+    - basedOnSource: 01KJJAWN29MA64W22606R3WDAH
+      locator: vol. 3, p. 99
+      quotation: >-
+        Fechado em 1934, seu trabalho teve continuidade com o estabelecimento do grande Zeca Floriano em
+        Recife.
+      informationType: infotype:secondary
+      supports: true
+      evidenceType: evidencetype:direct
+description:
+  en: >-
+    Physical culture institute in Recife run by Bianor de Oliveira, teaching Swedish gymnastics,
+    Greco-Roman wrestling, fencing and jiu-jitsu; one of the main gymnasiums of north-east Brazil until it
+    closed in 1934.
+hasInstructorRole:
+  - id: 01MAF4Q4XG5D8507BNSGTRE88Y
+    instructor: 01MAF4Q4XGFZ64KF7QXE9CK72T
+    instructorCapacity: instrcap:head_instructor
+    instructorPeriod:
+      startYear: 1915
+      endYear: 1934
+    hasConfidence:
+      confidenceLevel: conflevel:probable
+      assessedBy: agent:FSM
+      confidenceRationale: >-
+        Silva and Corrêa, quoting a 1922 Diário de Pernambuco notice that calls him its director. The
+        period runs from the first dated mention of the gymnasium to its closing.
+    hasEvidence:
+      - basedOnSource: 01KJJAWN29MA64W22606R3WDAH
+        locator: vol. 3, p. 98
+        quotation: >-
+          O prof. Bianor de Oliveira, diretor do Gymnasio Brasileiro, enviou-nos um prospecto ilustrado
+          desse conceituado instituto de cultura physica que funciona há anos nesta cidade
+        informationType: infotype:secondary
+        supports: true
+        evidenceType: evidencetype:direct
+      - basedOnSource: 01KJJAWN29MA64W22606R3WDAH
+        locator: vol. 3, p. 99
+        quotation: >-
+          Em 1915, Bianor recebeu na sua academia a visita do grande lutador e atleta Zeca Floriano
+        informationType: infotype:secondary
+        supports: true
+        evidenceType: evidencetype:direct
+hasEvidence:
+  - basedOnSource: 01KJJAWN29MA64W22606R3WDAH
+    locator: vol. 3, p. 97
+    quotation: >-
+      No local, além do Jiu Jitsu, havia instrução de Ginástica Sueca, Luta Greco-romana, Esgrima,
+      Ginástica Olímpica e Halterofilismo.
+    informationType: infotype:secondary
+    supports: true
+    evidenceType: evidencetype:direct
+tags:
+  - jiu-jitsu

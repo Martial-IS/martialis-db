@@ -1,0 +1,84 @@
+type: Person
+id: 01MAF4Q4XGFZ64KF7QXE9CK72T
+name:
+  pt: Bianor de Oliveira
+nationality:
+  - countryCode: eucountry:BRA
+    wikidata: wd:Q155
+birthEvent:
+  birthDate: '1864'
+  hasEvidence:
+    - basedOnSource: 01KJJAWN29MA64W22606R3WDAH
+      locator: vol. 3, p. 97
+      quotation: Bianor de Oliveira (1864-1936) foi um grande promotor da Educação Física no Recife.
+      informationType: infotype:secondary
+      supports: true
+      evidenceType: evidencetype:direct
+deathEvent:
+  deathDate: '1936'
+  hasEvidence:
+    - basedOnSource: 01KJJAWN29MA64W22606R3WDAH
+      locator: vol. 3, p. 97
+      quotation: Bianor de Oliveira (1864-1936) foi um grande promotor da Educação Física no Recife.
+      informationType: infotype:secondary
+      supports: true
+      evidenceType: evidencetype:direct
+description:
+  en: >-
+    Gymnastics teacher of Recife and director of its Gymnasio Brasileiro, where jiu-jitsu, wrestling and
+    fencing were taught beside Swedish gymnastics. He fought Jinkichi Okura of Conde Koma's troupe at the
+    Theatro Moderno in September 1915.
+hasTeacherAssertion:
+  - id: 01MAF4Q4XGCMWWCPKWTAMF12Q9
+    teacher: 01KJJAWN28MWKKSN4J02MVY1TH
+    assertedStyle: 01KJJAWN29MA64W22606R3WD9B
+    role: teachrole:student
+    hasConfidence:
+      confidenceLevel: conflevel:probable
+      assessedBy: agent:FSM
+      confidenceRationale: >-
+        The bout was advertised in 1915 with him as Koma's student; Silva and Corrêa infer that he took
+        lessons while the troupe was in Recife. No account of the lessons themselves.
+    hasInteraction:
+      - interactionPeriod:
+          startYear: 1915
+          endYear: 1915
+        hasEvidence:
+          - basedOnSource: 01KJJAWN29MA64W22606R3WDAH
+            locator: vol. 3, p. 98
+            quotation: >-
+              Foi apresentado como aluno do Conde Koma, de quem deve ter recebido aulas nesse período.
+            informationType: infotype:secondary
+            supports: true
+            evidenceType: evidencetype:direct
+  - id: 01MAF4Q4XG9DJBAMPNHXVGM8A0
+    teacher: 01MAF4Q4XGGB67R7DJ197T8WBW
+    assertedStyle: 01M5H4AFG2PQBX1QXTNW3CMHN5
+    role: teachrole:student
+    hasConfidence:
+      confidenceLevel: conflevel:probable
+      assessedBy: agent:FSM
+      confidenceRationale: Silva and Corrêa only.
+    hasInteraction:
+      - hasEvidence:
+          - basedOnSource: 01KJJAWN29MA64W22606R3WDAH
+            locator: vol. 3, p. 98
+            quotation: >-
+              Aprendeu Capoeira nas ruas de Recife com o temido “Nicolau do Poço da Panela”, famoso chefe de
+              uma malta da cidade no século XIX.
+            informationType: infotype:secondary
+            supports: true
+            evidenceType: evidencetype:direct
+hasEvidence:
+  - basedOnSource: 01KJJAWN29MA64W22606R3WDAH
+    locator: vol. 3, p. 97
+    quotation: >-
+      Montou uma moderna academia na capital pernambucana que se tornou uma grande referência, o “Gymnasio
+      Brasileiro”.
+    informationType: infotype:secondary
+    supports: true
+    evidenceType: evidencetype:direct
+tags:
+  - jiu-jitsu
+  - capoeira
+  - educator

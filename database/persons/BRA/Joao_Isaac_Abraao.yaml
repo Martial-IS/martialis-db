@@ -1,0 +1,43 @@
+type: Person
+id: 01MAFD4D8M7TXCWS9T5GWSNEX4
+name:
+  pt: João Isaac Abraão
+aka:
+  pt: Tarzan Amazonense
+nationality:
+  - countryCode: eucountry:BRA
+    wikidata: wd:Q155
+description:
+  en: >-
+    Heavyweight luta livre fighter, one of the style's leading figures in the Amazon from the 1940s to the
+    1960s. He lost to Guilherme Nery in Manaus in October 1945.
+hasTeacherAssertion:
+  - id: 01MAFD4D8MHR168KYMTWJQK3PC
+    teacher: 01MAFD4D8M1K155K5SYP9NDRV7
+    assertedStyle: 01KYEWRMWERM1HW12W53HE9G4A
+    role: teachrole:student
+    hasConfidence:
+      confidenceLevel: conflevel:probable
+      assessedBy: agent:FSM
+      confidenceRationale: Silva and Corrêa only; they give no dates or place.
+    hasInteraction:
+      - hasEvidence:
+          - basedOnSource: 01KJJAWN29MA64W22606R3WDAH
+            locator: vol. 3, p. 100
+            quotation: >-
+              João Isaac Abraão, também conhecido como “Tarzan Amazonense”, foi aluno de Euclydes Hatem
+              (Tatu).
+            informationType: infotype:secondary
+            supports: true
+            evidenceType: evidencetype:direct
+hasEvidence:
+  - basedOnSource: 01KJJAWN29MA64W22606R3WDAH
+    locator: vol. 3, p. 100
+    quotation: >-
+      Foi um dos maiores representantes da Luta Livre na Amazônia entre as décadas de 1940 e 1960.
+    informationType: infotype:secondary
+    supports: true
+    evidenceType: evidencetype:direct
+tags:
+  - luta-livre
+  - catch-wrestling

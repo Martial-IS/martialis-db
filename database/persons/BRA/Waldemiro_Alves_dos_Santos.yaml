@@ -1,0 +1,66 @@
+type: Person
+id: 01MAFD4D8MB9W4B22DRK1AC6Z8
+name:
+  pt: Waldemiro Alves dos Santos
+nationality:
+  - countryCode: eucountry:BRA
+    wikidata: wd:Q155
+description:
+  en: >-
+    Brazilian Air Force sergeant posted to Natal, where he opened the Academia de Jiu Jitsu de Natal with
+    Luiz França in 1952 and planned a 1953 event with George Gracie and Takeo Yano.
+hasTeacherAssertion:
+  - id: 01MAFD4D8M6DXE97GDRR44FACG
+    teacher: 01MAFD4D8MH6J2PBBN2CPQNHF3
+    assertedStyle: 01KJJAWN29MA64W22606R3WD9B
+    role: teachrole:student
+    hasConfidence:
+      confidenceLevel: conflevel:probable
+      assessedBy: agent:FSM
+      confidenceRationale: >-
+        Silva and Corrêa and a 1953 press report say he earned his black belt at the Ono brothers' academy
+        in São Paulo; neither says which brother taught him, and Yasuichi was the elder.
+    hasInteraction:
+      - interactionPlace: 01MAFD4D8MW8JJQRQ84JHPF7QD
+        hasEvidence:
+          - basedOnSource: 01KJJAWN29MA64W22606R3WDAH
+            locator: vol. 3, p. 107
+            quotation: >-
+              Waldemiro, faixa preta formado na academia dos irmãos Ono, em São Paulo, era sargento da Força
+              Aérea Brasileira
+            informationType: infotype:secondary
+            supports: true
+            evidenceType: evidencetype:indirect
+hasRankAssertion:
+  - id: 01MAFD4D8MW27PR4H2GTD076KD
+    rankStyle: 01KJJAWN29MA64W22606R3WD9B
+    rankSystem: 01M11K25NF0E7HG8HWVWM2P3FG
+    rankType: ranktype:dan
+    rankOrdinal: 1
+    hasConfidence:
+      confidenceLevel: conflevel:probable
+      assessedBy: agent:FSM
+      confidenceRationale: >-
+        His own credentials as reported by Diário de Notícias on 13 January 1953, quoted by Silva and
+        Corrêa; no date of award is given.
+    hasEvidence:
+      - basedOnSource: 01KJJAWN29MA64W22606R3WDAH
+        locator: vol. 3, p. 107
+        quotation: >-
+          faixa-preta de primeiro grau, diplomado pela Academia Ono de Jiu-jitsu de São Paulo e reconhecido
+          pela Academia de Okayama, no Japão.
+        informationType: infotype:primary
+        supports: true
+        evidenceType: evidencetype:direct
+hasEvidence:
+  - basedOnSource: 01KJJAWN29MA64W22606R3WDAH
+    locator: vol. 3, p. 107
+    quotation: >-
+      Em 1953, Waldemiro e França organizaram um evento inédito com a presença de George Gracie e Takeo Yano
+    informationType: infotype:secondary
+    supports: true
+    evidenceType: evidencetype:direct
+tags:
+  - jiu-jitsu
+  - judo
+  - military

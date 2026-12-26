@@ -1,0 +1,36 @@
+type: Person
+id: 01MAFD4D8MJGBQ5K8PEQGHJSRX
+name:
+  pt: Milton Yamada
+description:
+  en: >-
+    Student at Maeda's academy in Belém, shown with him, Takeo Yano and two navy officers in a photograph
+    from Maeda's 1935 book.
+hasTeacherAssertion:
+  - id: 01MAFD4D8MQVMV1DH5MH7Y97M0
+    teacher: 01KJJAWN28MWKKSN4J02MVY1TH
+    assertedStyle: 01KJJAWN29MA64W22606R3WD9B
+    role: teachrole:student
+    hasConfidence:
+      confidenceLevel: conflevel:probable
+      assessedBy: agent:FSM
+      confidenceRationale: >-
+        Known only from Silva and Corrêa's caption to a photograph of Maeda and his students in Belém. The
+        caption also lists Takeo Yano, who was an instructor there.
+    hasInteraction:
+      - hasEvidence:
+          - basedOnSource: 01KJJAWN29MA64W22606R3WDAH
+            locator: vol. 3, p. 104
+            quotation: >-
+              O Conde Koma e vários dos seus alunos em Belém. [...] Sentado à direita: Milton Yamada.
+            informationType: infotype:secondary
+            supports: true
+            evidenceType: evidencetype:direct
+hasEvidence:
+  - basedOnSource: 01KJJAWN29MA64W22606R3WDAH
+    locator: vol. 3, p. 104
+    informationType: infotype:secondary
+    supports: true
+    evidenceType: evidencetype:direct
+tags:
+  - jiu-jitsu

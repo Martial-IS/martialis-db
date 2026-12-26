@@ -1,0 +1,55 @@
+type: Person
+id: 01MAFD4D8MHZYAYFS2GYB39688
+name:
+  pt: Matheus Pereira
+aka:
+  pt: Matheus L. Pereira
+nationality:
+  - countryCode: eucountry:BRA
+    wikidata: wd:Q155
+description:
+  en: >-
+    Jiu-jitsu practitioner in Belém, styled "Dr." in the press. In 1920 he was one of the five students
+    Maeda put forward against the wrestler Jack Murray, and in 1921 he refereed alongside Maeda and Jacintho
+    Ferro.
+hasTeacherAssertion:
+  - id: 01MAFD4D8MDXQG1A4W8TN92YHZ
+    teacher: 01KJJAWN28MWKKSN4J02MVY1TH
+    assertedStyle: 01KJJAWN29MA64W22606R3WD9B
+    role: teachrole:student
+    hasConfidence:
+      confidenceLevel: conflevel:confirmed
+      assessedBy: agent:FSM
+      confidenceRationale: >-
+        Maeda names him as a student in a letter of March 1920, quoted by Silva and Corrêa, and Simon BJJ
+        reports a second newspaper item on his promotion that June.
+    hasInteraction:
+      - hasEvidence:
+          - basedOnSource: 01KJJAWN29MA64W22606R3WDAH
+            locator: vol. 3, p. 89
+            quotation: >-
+              Tenho os seguintes alunos aos quais deposito inteira confiança [...] Jacintho Ferro, Dr.
+              Matheus Pereira, Guilherme de La Rocque, Raphael Gomes e Waldemar Gomes.
+            informationType: infotype:primary
+            supports: true
+            evidenceType: evidencetype:direct
+          - basedOnSource: 01MAFD4D8M7FBXNMCR80VS8C97
+            quotation: >-
+              The students congratulated were: Guilherme de La-Rocque, Matheus Pereira, Waldemar Lopes,
+              Raphael Gomes and Jacyntho Ferro.
+            informationType: infotype:secondary
+            supports: true
+            evidenceType: evidencetype:direct
+notes: >-
+  Simon BJJ reports that Maeda promoted him and four others to "first rank" on 19 June 1920; what grade the
+  Portuguese term meant is unclear, so no rank is asserted.
+hasEvidence:
+  - basedOnSource: 01KJJAWN29MA64W22606R3WDAH
+    locator: vol. 3, p. 94
+    quotation: >-
+      Servirão de árbitros nessa lucta os profs. Conde Koma, Jacintho Ferro e dr. Matheus L. Pereira.
+    informationType: infotype:primary
+    supports: true
+    evidenceType: evidencetype:direct
+tags:
+  - jiu-jitsu

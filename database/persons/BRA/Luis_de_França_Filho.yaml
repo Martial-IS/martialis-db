@@ -13,6 +13,31 @@ birthEvent:
     label: Alagoas
     countryCode: eucountry:BRA
     wikidata: wd:Q40885
+  hasEvidence:
+  - basedOnSource: 01KJJAWN29MA64W22606R3WDA8
+    quotation: 'Luiz de França Filho: Nascido no estado de Alagoas em 02/06/1910'
+    informationType: infotype:secondary
+    supports: true
+    evidenceType: evidencetype:direct
+deathEvent:
+  deathDate: '1982'
+  hasEvidence:
+  - basedOnSource: 01KJJAWN29MA64W22606R3WDA8
+    quotation: O professor França, em 1982 faleceu ocupando o posto de Suboficial
+    informationType: infotype:secondary
+    supports: true
+    evidenceType: evidencetype:direct
+image:
+  contentUrl: https://img1.wsimg.com/isteam/ip/480b94b8-cb6a-48b7-9add-7d9635474067/Luiz%20Franca%20Cropped-0001.jpg
+  imageAttribution:
+    uri: https://simonbjj.com/luiz-franca
+    cite: "Simon BJJ"
+    informationType: infotype:secondary
+description:
+  en: >-
+    Brazilian marine, boxer and jiu-jitsu fighter who taught jiu-jitsu and self-defence in the navy from
+    1937 and opened the Academia França in Natal in the 1950s; the head of the main jiu-jitsu lineage
+    outside the Gracie family's own.
 hasTeacherAssertion:
 - id: 01M3YH7N5FE3Z3HQFYE6QJT88J
   teacher: 01KJJAWN28MWKKSN4J02MVY1TP
@@ -20,12 +45,12 @@ hasTeacherAssertion:
   hasConfidence:
     confidenceLevel: conflevel:probable
     assessedBy: agent:FSM
-    confidenceRationale: BJJ Heroes and Facebook sources mention training with Satake starting 1916
+    confidenceRationale: >-
+      BJJ Heroes says he started at Satake's gym, and Equipe Fadda calls him Satake's former student;
+      neither dates the training or cites a record of it.
   role: teachrole:student
   hasInteraction:
-  - interactionPeriod:
-      startYear: 1916
-    hasEvidence:
+  - hasEvidence:
     - uri: https://www.bjjheroes.com/bjj-fighters/luiz-franca
       cite: 'BJJ Heroes: Luiz França'
       quotation: There Satake settled for a while, opening his own academy in 1916, at the Atlético Clube
@@ -59,8 +84,8 @@ hasTeacherAssertion:
       cite: 'SILVA, Elton; CORRÊA, Eduardo. Muito antes do MMA: O legado dos precursores do Vale Tudo
         no Brasil e no mundo. 2020.'
       locator: vol. 3, p. 106
-      quotation: Se França se iniciou no Jiu Jitsu com o Conde Koma, muito provavelmente foi em 1929 n
-        Marinha, quando esteve em Belém ao serviço no navio Minas Gerais.
+      quotation: Se França se iniciou no Jiu Jitsu com o Conde Koma, muito provavelmente foi em 1929 na
+        Marinha, quando esteve em Belém a serviço no navio Minas Gerais.
       informationType: infotype:secondary
       supports: true
       evidenceType: evidencetype:direct
@@ -80,8 +105,40 @@ hasTeacherAssertion:
       cite: 'SILVA, Elton; CORRÊA, Eduardo. Muito antes do MMA: O legado dos precursores do Vale Tudo
         no Brasil e no mundo. 2020.'
       locator: vol. 3, p. 106
-      quotation: Posteriormente, deu continuidade ao seu aprendizado no Rio de Janeiro com Geo Omori,
+      quotation: Posteriormente deu continuidade ao seu aprendizado no Rio de Janeiro com Geo Omori,
         Takeo Yano e Hélio Gracie
+      informationType: infotype:secondary
+      supports: true
+      evidenceType: evidencetype:direct
+- id: 01MAF4Q4XGR7VXZG5W9VX3M7V4
+  teacher: 01KJJAWN28MWKKSN4J02MVY1S8
+  assertedStyle: 01KJJAWN29MA64W22606R3WD9B
+  hasConfidence:
+    confidenceLevel: conflevel:probable
+    assessedBy: agent:FSM
+    confidenceRationale: >-
+      Silva and Corrêa only. The period runs from Yano's selection as navy instructor in Rio in 1934 to
+      his move to Belo Horizonte at the end of 1937.
+  role: teachrole:student
+  hasInteraction:
+  - interactionPlace: 01KJJAWN29MA64W22606R3WD8Y
+    interactionPeriod:
+      startYear: 1934
+      endYear: 1937
+    hasEvidence:
+    - basedOnSource: 01KJJAWN29MA64W22606R3WDAH
+      locator: vol. 3, p. 106
+      quotation: Posteriormente deu continuidade ao seu aprendizado no Rio de Janeiro com Geo Omori,
+        Takeo Yano e Hélio Gracie
+      informationType: infotype:secondary
+      supports: true
+      evidenceType: evidencetype:direct
+    - basedOnSource: 01KJJAWN29MA64W22606R3WDAH
+      locator: vol. 3, p. 106
+      quotation: >-
+        A ligação entre França e os Gracie estaria relacionada diretamente com a mudança dos mestres
+        japoneses Geo Omori e Takeo Yano para a cidade de Belo Horizonte, no final de 1937. Com a partida
+        dos seus mestres, França procurou os Gracie para manter seus treinamentos em alto padrão.
       informationType: infotype:secondary
       supports: true
       evidenceType: evidencetype:direct
@@ -91,15 +148,50 @@ hasTeacherAssertion:
   hasConfidence:
     confidenceLevel: conflevel:probable
     assessedBy: agent:FSM
-    confidenceRationale: Book source mentions training with Hélio Gracie in Rio de Janeiro
+    confidenceRationale: >-
+      Two Natal newspapers of the 1950s, quoted by Silva and Corrêa, call him Hélio's former student, and
+      Drysdale calls him a former member of the Gracie Academy. The Fadda family site denies it, saying he
+      only represented the academy in fights.
   role: teachrole:student
   hasInteraction:
-  - hasEvidence:
+  - interactionPlace: 01KJJAWN29MA64W22606R3WD8V
+    interactionPeriod:
+      startYear: 1938
+      endYear: 1944
+    hasEvidence:
+    - basedOnSource: 01KJJAWN29MA64W22606R3WDAH
+      locator: vol. 3, p. 109
+      quotation: >-
+        Seus vínculos com os Gracie, que provavelmente ocorreram entre 1938 e 1944, época em que servia no
+        Rio de Janeiro, parecem ter sido bem fortes. Segundo Dupont Saraiva, em entrevista reveladora ao
+        periódico O Poti (14/11/1956), seu mentor Luiz França teria sido “um dos melhores alunos de Hélio
+        Gracie, no Rio de Janeiro”.
+      informationType: infotype:secondary
+      supports: true
+      evidenceType: evidencetype:direct
+    - basedOnSource: 01KJJAWN29MA64W22606R3WDAH
+      locator: vol. 3, p. 107
+      quotation: dirigida pelo prof. Luís de França Filho, faixa-preta ex- aluno de Hélio Gracie.
+      informationType: infotype:secondary
+      supports: true
+      evidenceType: evidencetype:direct
+    - basedOnSource: 01M5G930MNABWTVH5Y4WR93H2B
+      locator: Glossary
+      locatorLabel: section
+      quotation: Oswaldo Fadda – Student of Luis França (former member of the Gracie Academy).
+      informationType: infotype:secondary
+      supports: true
+      evidenceType: evidencetype:indirect
+    - basedOnSource: 01KJJAWN29MA64W22606R3WDA8
+      quotation: entretanto isso nunca fez de França um aluno da Gracie, e sim um colaborador
+      informationType: infotype:secondary
+      supports: false
+      evidenceType: evidencetype:direct
     - basedOnSource: 01KJJAWN29MA64W22606R3WDAH
       cite: 'SILVA, Elton; CORRÊA, Eduardo. Muito antes do MMA: O legado dos precursores do Vale Tudo
         no Brasil e no mundo. 2020.'
       locator: vol. 3, p. 106
-      quotation: Posteriormente, deu continuidade ao seu aprendizado no Rio de Janeiro com Geo Omori,
+      quotation: Posteriormente deu continuidade ao seu aprendizado no Rio de Janeiro com Geo Omori,
         Takeo Yano e Hélio Gracie
       informationType: infotype:secondary
       supports: true
@@ -120,13 +212,15 @@ hasTeacherAssertion:
     - basedOnSource: 01KJJAWN29MA64W22606R3WDAH
       cite: 'SILVA, Elton; CORRÊA, Eduardo. Muito antes do MMA: O legado dos precursores do Vale Tudo
         no Brasil e no mundo. 2020.'
+      locator: vol. 3, p. 105
       quotation: Foi na Marinha, em 1928, que França se iniciou nas artes marciais. Primeiro com o Boxe,
         sob a orientação de Balthazar Cardoso
       informationType: infotype:secondary
       supports: true
       evidenceType: evidencetype:direct
 notes: >-
-  Trained in Belém and Rio de Janeiro.
+  Trained in Belém and Rio de Janeiro. Wikipedia has him born in Manaus; the Fadda family site says
+  Alagoas and names his parents.
 hasEvidence:
 - uri: https://repositorio.ufsc.br/handle/123456789/103771
   cite: Universidade Federal de Santa Catarina Repository

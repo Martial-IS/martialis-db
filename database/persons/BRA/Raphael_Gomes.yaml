@@ -1,0 +1,51 @@
+type: Person
+id: 01MAFD4D8MB9YPSB60TYDMGMWQ
+name:
+  pt: Raphael Gomes
+nationality:
+  - countryCode: eucountry:BRA
+    wikidata: wd:Q155
+description:
+  en: >-
+    Jiu-jitsu practitioner in Belém, one of the five students Maeda put forward against the wrestler Jack
+    Murray in 1920.
+hasTeacherAssertion:
+  - id: 01MAFD4D8M6ZECRBEAJBQXMT1E
+    teacher: 01KJJAWN28MWKKSN4J02MVY1TH
+    assertedStyle: 01KJJAWN29MA64W22606R3WD9B
+    role: teachrole:student
+    hasConfidence:
+      confidenceLevel: conflevel:confirmed
+      assessedBy: agent:FSM
+      confidenceRationale: >-
+        Maeda names him as a student in a letter of March 1920, quoted by Silva and Corrêa, and Simon BJJ
+        reports a second newspaper item on his promotion that June.
+    hasInteraction:
+      - hasEvidence:
+          - basedOnSource: 01KJJAWN29MA64W22606R3WDAH
+            locator: vol. 3, p. 89
+            quotation: >-
+              Tenho os seguintes alunos aos quais deposito inteira confiança [...] Jacintho Ferro, Dr.
+              Matheus Pereira, Guilherme de La Rocque, Raphael Gomes e Waldemar Gomes.
+            informationType: infotype:primary
+            supports: true
+            evidenceType: evidencetype:direct
+          - basedOnSource: 01MAFD4D8M7FBXNMCR80VS8C97
+            quotation: >-
+              The students congratulated were: Guilherme de La-Rocque, Matheus Pereira, Waldemar Lopes,
+              Raphael Gomes and Jacyntho Ferro.
+            informationType: infotype:secondary
+            supports: true
+            evidenceType: evidencetype:direct
+notes: >-
+  Simon BJJ reports that Maeda promoted him and four others to "first rank" on 19 June 1920; what grade the
+  Portuguese term meant is unclear, so no rank is asserted.
+hasEvidence:
+  - basedOnSource: 01MAFD4D8M7FBXNMCR80VS8C97
+    quotation: >-
+      he formally promoted five students to “first rank” on June 19, 1920
+    informationType: infotype:secondary
+    supports: true
+    evidenceType: evidencetype:indirect
+tags:
+  - jiu-jitsu

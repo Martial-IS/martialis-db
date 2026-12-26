@@ -1,0 +1,37 @@
+type: Person
+id: 01MAF4Q4XGWKMGXRYB537N74R1
+name:
+  pt: Diniz Câmara
+nationality:
+  - countryCode: eucountry:BRA
+    wikidata: wd:Q155
+description:
+  en: >-
+    Jiu-jitsu champion of Pernambuco in the early 1950s, who beat Luiz França by strangle in Natal in 1953.
+hasTeacherAssertion:
+  - id: 01MAF4Q4XGAPF4M68QXV51DGRJ
+    teacher: 01KJJAWN28MWKKSN4J02MVY1SB
+    assertedStyle: 01KJJAWN29MA64W22606R3WD9J
+    role: teachrole:student
+    hasConfidence:
+      confidenceLevel: conflevel:probable
+      assessedBy: agent:FSM
+      confidenceRationale: >-
+        Silva and Corrêa only, introducing a 1953 Diário de Natal report of his challenge to França.
+    hasInteraction:
+      - hasEvidence:
+          - basedOnSource: 01KJJAWN29MA64W22606R3WDAH
+            locator: vol. 3, p. 109
+            quotation: Diniz Câmara, campeão pernambucano de Jiu Jitsu e discípulo de George Gracie
+            informationType: infotype:secondary
+            supports: true
+            evidenceType: evidencetype:direct
+hasEvidence:
+  - basedOnSource: 01KJJAWN29MA64W22606R3WDAH
+    locator: vol. 3, p. 109
+    quotation: França perdeu para Diniz, sendo finalizado no segundo round por estrangulamento.
+    informationType: infotype:secondary
+    supports: true
+    evidenceType: evidencetype:direct
+tags:
+  - bjj

@@ -30,11 +30,13 @@ hasTeacherAssertion:
   hasConfidence:
     confidenceLevel: conflevel:confirmed
     assessedBy: agent:FSM
-    confidenceRationale: Independent sources state it.
+    confidenceRationale: >-
+      Drysdale and Silva and Corrêa both state it. The start year is that of the earliest dated record, a
+      1921 newspaper report that has him already among Ferro's students.
   role: teachrole:student
   hasInteraction:
   - interactionPeriod:
-      startYear: 1916
+      startYear: 1921
     hasEvidence:
     - basedOnSource: 01M5G930MNABWTVH5Y4WR93H2B
       locator: Part 1, chapter 2 (A Hard Sell)
@@ -49,9 +51,10 @@ hasTeacherAssertion:
       cite: 'SILVA, Elton; CORRÊA, Eduardo. Muito antes do MMA: O legado dos precursores do Vale Tudo
         no Brasil e no mundo. 2020.'
       locator: vol. 3, p. 94
-      quotation: '''Oscar'' muito provavelmente se trata do nome de Carlos grafado equivocadamente
-        [...] Na notícia, ''Oscar Gracie'' e Donato são apresentados como alunos do famoso esportista
-        paraense Jacyntho Ferro, este sim, discípulo directo de Maeda'
+      quotation: >-
+        “Oscar” muito provavelmente se trata do nome Carlos grafado equivocadamente. [...] Na notícia,
+        “Oscar Gracie” e Donato são apresentados como alunos do famoso esportista paraense Jacyntho Ferro,
+        este sim, discípulo direto de Maeda
       informationType: infotype:secondary
       supports: true
       evidenceType: evidencetype:direct
@@ -63,29 +66,41 @@ hasTeacherAssertion:
     assessedBy: agent:FSM
     confidenceRationale: >-
       Carlos's own quoted account of training under Maeda; Silva et al. attribute Donato's contrary
-      statement to spite, later reversed. Drysdale names Jacyntho Ferro as his real teacher.
+      statement to spite, later reversed. Drysdale names Jacyntho Ferro as his real teacher. Maeda taught
+      at the Paysandu from 1916; Silva and Corrêa think Carlos most likely started in 1917.
   role: teachrole:student
   hasInteraction:
   - interactionPlace: 01KJJAWN29MA64W22606R3WD8Z
     interactionPeriod:
-      startYear: 1916
+      startYear: 1917
     hasEvidence:
+    - basedOnSource: 01KJJAWN29MA64W22606R3WDAH
+      locator: vol. 3, p. 92
+      quotation: >-
+        É muito provável que Carlos tenha começado a treinar em 1917. Pois é a partir desse ano que Koma
+        para de excursionar e passa a se dedicar mais à instrução do Jiu Jitsu em seu dojô no clube
+        paraense.
+      informationType: infotype:secondary
+      supports: true
+      evidenceType: evidencetype:direct
     - basedOnSource: 01KJJAWN29MA64W22606R3WDAH
       cite: 'SILVA, Elton; CORRÊA, Eduardo. Muito antes do MMA: O legado dos precursores do Vale Tudo
         no Brasil e no mundo. 2020.'
-      locator: vol 3, p.91
-      quotation: 'chefiada pelo competentissimo prof. Conde Koma. Aqui, depois de algumas demosntrações,
-        organisou um gymnasio e eu [Carlos] fui um dos primeiros alunos [...] há registos que Maeda deu
-        aulas, em 1916, no Paysandu Sport Club, em Belém, cidade onde Carlos residia com a sua família'
+      locator: vol. 3, p. 91
+      quotation: >-
+        chefiada pelo competentissimo prof. Conde Koma. Aqui, depois de algumas demostrações, organizou
+        um gymnasio e eu [Carlos] fui um dos primeiros alunos inscriptos. [...] há registros de que Maeda
+        deu aulas, em 1916, no Paysandu Sport Club, em Belém, cidade onde Carlos residia com sua família
       informationType: infotype:primary
       supports: true
       evidenceType: evidencetype:direct
     - basedOnSource: 01KJJAWN29MA64W22606R3WDAH
       cite: 'SILVA, Elton; CORRÊA, Eduardo. Muito antes do MMA: O legado dos precursores do Vale Tudo
         no Brasil e no mundo. 2020.'
-      locator: vol 3, p.93
-      quotation: Fui aluno do célebre Conde Koma, no Pará [...] e nessa época Carlos Gracia também estava
-        aprendendo
+      locator: vol. 3, p. 93
+      quotation: >-
+        Fui aluno do célebre Conde Koma, no Pará, a maior autoridade que conheço em matéria de jiu-jitsu
+        e, nessa época Carlos Gracie também estava aprendendo
       informationType: infotype:secondary
       supports: true
       evidenceType: evidencetype:direct
@@ -109,8 +124,9 @@ hasTeacherAssertion:
     - basedOnSource: 01KJJAWN29MA64W22606R3WDAH
       locator: vol. 3, p. 93
       quotation: >-
-        De alguma forma havia os irmãos Gracie. O pai deles era dono de circo e o Conde Koma era próximo
-        dele. E acontecei que os filhos se tornaram discípulos do Conde Koma e aprenderam Judô
+        De alguma forma havia os irmãos Gracie. O pai deles era dono de circo (“Circus”) e o Conde Koma
+        era próximo dele. E aconteceu que os filhos se tornaram discípulos do Conde Koma e aprenderam
+        Judô
       informationType: infotype:secondary
       supports: true
       evidenceType: evidencetype:direct

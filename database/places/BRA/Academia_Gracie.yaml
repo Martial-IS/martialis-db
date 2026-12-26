@@ -3,6 +3,8 @@ id: 01KJJAWN29MA64W22606R3WD8V
 name:
   pt: Academia Gracie
   en: Gracie Academy
+aka:
+  pt: Academia de Jiu-Jitsu
 placeType: placeclass:academy
 hasSite:
   - location:
@@ -14,11 +16,19 @@ hasSite:
         longitude: -43.1776
     address: Rua Marquês de Abrantes, 106, Flamengo, Rio de Janeiro, RJ, 22230-061, Brazil
     sitePeriod:
-      startYear: 1925
+      startYear: 1930
       endYear: 1952
     notes: >-
-      First Academia Gracie site in Rio de Janeiro (dated 1925 by official Gracie Humaitá history;
-      c. 1930-1932 in some secondary histories).
+      The official Gracie Humaitá history dates the academy to 1925. Silva and Corrêa allow that Carlos may
+      have had an earlier academy of his own then, but not at this address.
+    hasEvidence:
+      - basedOnSource: 01KJJAWN29MA64W22606R3WDAH
+        locator: vol. 3, p. 95
+        quotation: >-
+          A “Academia de Jiu-Jitsu”, do Rio de Janeiro, tem a sua sede à Rua Marques de Abrantes, n. 106.
+        informationType: infotype:secondary
+        supports: true
+        evidenceType: evidencetype:direct
   - location:
       label: Rio de Janeiro
       countryCode: eucountry:BRA
@@ -72,7 +82,130 @@ hasSite:
       Established in 1985 inside Colégio Padre Antônio Vieira at Rua Humaitá, 52 (giving rise to
       the name Gracie Humaitá), prior to the later move to Rua Vítor Maúrtua, 14 A in Lagoa. Point
       geocoded from the address (OpenStreetMap).
+foundedEvent:
+  startDate: '1930-09'
+  founder:
+    - 01KJJAWN28MWKKSN4J02MVY1TQ
+  hasEvidence:
+    - basedOnSource: 01M5G930MNABWTVH5Y4WR93H2B
+      quotation: >-
+        In September, Donato Pires dos Reis opens the Academia de Jiu-Jitsu with Carlos and George Gracie
+        as assistant instructors.
+      locator: Timeline (1930)
+      locatorLabel: section
+      informationType: infotype:secondary
+      supports: true
+      evidenceType: evidencetype:direct
+    - basedOnSource: 01KJJAWN29MA64W22606R3WDAH
+      locator: vol. 3, p. 95
+      quotation: >-
+        Foi fundada por um desses brasileiros de energia e ação um paraense, o Sr. Donato Pires dos Reis.
+        [...] A Academia, apesar de funcionada há poucos dias, conta atualmente com 12 a 15 alunos,
+        perfeitamente selecionados.
+      informationType: infotype:secondary
+      supports: true
+      evidenceType: evidencetype:direct
+description:
+  en: >-
+    Jiu-jitsu academy opened in Rio de Janeiro in September 1930 by Donato Pires dos Reis as the Academia de
+    Jiu-Jitsu, with Carlos and George Gracie as his assistants. Donato left it to the Gracies in 1931, and
+    it took their name.
+hasInstructorRole:
+  - id: 01MAF4Q4XGRQZSTDHSVPPVHSSQ
+    instructor: 01KJJAWN28MWKKSN4J02MVY1TQ
+    instructorCapacity: instrcap:head_instructor
+    instructorPeriod:
+      startYear: 1930
+      endYear: 1931
+    hasConfidence:
+      confidenceLevel: conflevel:confirmed
+      assessedBy: agent:FSM
+      confidenceRationale: >-
+        A September 1930 Diário de Notícias report, quoted by Silva and Corrêa, lists him first of the
+        three teachers; Drysdale's timeline agrees and has him leave in 1931.
+    hasEvidence:
+      - basedOnSource: 01KJJAWN29MA64W22606R3WDAH
+        locator: vol. 3, p. 95
+        quotation: >-
+          A “Academia de Jiu-Jitsu” conta com três professores: o próprio Sr. Pires dos Reis, o Sr. Carlos
+          Gracie e o Sr. Jorge Gracie, este último monitor.
+        informationType: infotype:secondary
+        supports: true
+        evidenceType: evidencetype:direct
+      - basedOnSource: 01M5G930MNABWTVH5Y4WR93H2B
+        quotation: >-
+          1931 - Donato and Carlos have a falling out, and Donato leaves the Academia de Jiu-Jitsu.
+        locator: Timeline (1931)
+        locatorLabel: section
+        informationType: infotype:secondary
+        supports: true
+        evidenceType: evidencetype:direct
+  - id: 01MAF4Q4XGCC760TATFPCE49B6
+    instructor: 01KJJAWN28MWKKSN4J02MVY1TN
+    instructorCapacity: instrcap:instructor
+    instructorPeriod:
+      startYear: 1930
+    hasConfidence:
+      confidenceLevel: conflevel:confirmed
+      assessedBy: agent:FSM
+      confidenceRationale: >-
+        The September 1930 Diário de Notícias report quoted by Silva and Corrêa, and Drysdale's timeline.
+    hasEvidence:
+      - basedOnSource: 01KJJAWN29MA64W22606R3WDAH
+        locator: vol. 3, p. 95
+        quotation: >-
+          A “Academia de Jiu-Jitsu” conta com três professores: o próprio Sr. Pires dos Reis, o Sr. Carlos
+          Gracie e o Sr. Jorge Gracie, este último monitor.
+        informationType: infotype:secondary
+        supports: true
+        evidenceType: evidencetype:direct
+      - basedOnSource: 01M5G930MNABWTVH5Y4WR93H2B
+        quotation: >-
+          In September, Donato Pires dos Reis opens the Academia de Jiu-Jitsu with Carlos and George Gracie
+          as assistant instructors.
+        locator: Timeline (1930)
+        locatorLabel: section
+        informationType: infotype:secondary
+        supports: true
+        evidenceType: evidencetype:direct
+  - id: 01MAF4Q4XGG4SD3E8QPNA5RVKH
+    instructor: 01KJJAWN28MWKKSN4J02MVY1SB
+    instructorCapacity: instrcap:instructor
+    instructorPeriod:
+      startYear: 1930
+    hasConfidence:
+      confidenceLevel: conflevel:confirmed
+      assessedBy: agent:FSM
+      confidenceRationale: >-
+        The September 1930 Diário de Notícias report quoted by Silva and Corrêa, which calls him monitor,
+        and Drysdale's timeline.
+    hasEvidence:
+      - basedOnSource: 01KJJAWN29MA64W22606R3WDAH
+        locator: vol. 3, p. 95
+        quotation: >-
+          A “Academia de Jiu-Jitsu” conta com três professores: o próprio Sr. Pires dos Reis, o Sr. Carlos
+          Gracie e o Sr. Jorge Gracie, este último monitor.
+        informationType: infotype:secondary
+        supports: true
+        evidenceType: evidencetype:direct
+      - basedOnSource: 01M5G930MNABWTVH5Y4WR93H2B
+        quotation: >-
+          In September, Donato Pires dos Reis opens the Academia de Jiu-Jitsu with Carlos and George Gracie
+          as assistant instructors.
+        locator: Timeline (1930)
+        locatorLabel: section
+        informationType: infotype:secondary
+        supports: true
+        evidenceType: evidencetype:direct
 hasEvidence:
+  - basedOnSource: 01KJJAWN29MA64W22606R3WDAH
+    locator: vol. 3, p. 95
+    quotation: >-
+      Inaugurada com o nome de “Academia de Jiu-Jitsu”, posteriormente passou a se chamar “Academia
+      Gracie”.
+    informationType: infotype:secondary
+    supports: true
+    evidenceType: evidencetype:direct
   - uri: https://www.graciemag.com/interview-with-red-belt-pedro-valente-sr/
     cite: Interview with red-belt Pedro Valente Sr. - GracieMag
     quotation: My father took me to the Gracie Academy in downtown Rio back in the 50's. I was 13 then and started to learn Jiu-Jitsu. Later on I participated at some fights at Maracanãzinho
